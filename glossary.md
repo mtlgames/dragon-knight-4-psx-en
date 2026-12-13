@@ -42,6 +42,8 @@ SNES translation's glossary (`../dragon-knight-4`), whose names and terms carry 
 | トルへス | Torhes | mercenary broker | |
 | ハーディス | Hardis | | Hades |
 | ネクラマンサー | Necromancer | a person's name | |
+| ベイリット | Bayrit | villain, later an ally (PS1) | Bailit |
+| トルヘス | Torhes | katakana ヘ spelling in the PS1 script | |
 
 ## Places
 | JP | EN | notes |

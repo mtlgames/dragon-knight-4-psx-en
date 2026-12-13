@@ -15,20 +15,20 @@ In part 1 text, hold the twist back: Eto reads as a mysterious older swordsman, 
 - **Eto** (エト) - man, "the man in black armour", party leader; player character of part 2. Really Kakeru grown up (long hair, adult body) after years asleep in Lushifon's dungeon. If young Kakeru learns who he is, the stone's power fails and he vanishes. Talks as a stern adult (私; 俺 in a rush), gruff, proud, dry humour; slips into Kakeru-isms when flustered ("I'm not an old man, I'm a young man"). Part 1's Eto is an earlier loop's future Kakeru who failed ("I lost to my own desire"; apparently he could not let go of Natasha).
 - **Seil** (セイル) - boy, Kakeru's age, son of Bahn (Dragon Knight blood). Crybaby, whiny ("I want to go home!"), devoted to Kakeru. The Dragon Fortress clan hails him as "the Dragon Knight". Crush on Marlene; Rosalind and Sayla chase him.
 - **Natasha** (ナターシャ) - girl, Kakeru's childhood friend from Teres. Tsundere ("I hate you, Kakeru!"), loves him. Shattered while petrified at the end of part 1: the death Eto comes back to undo. Main heroine of the ending; in part 2 she guesses Eto came "to change the future".
-- **Marlene** (マルレーネ) - woman, calm, gentle elf archer, polite です/ます. **True identity: Ino (イノ), Minax's younger daughter, Mano's sister**, who stole her father's black stone and followed Lushifon into the past for love. Part 1: kills the unmasked spy Bailit and leaves for Lushifon; later, in the ruined future, she frees adult Kakeru and sends him back ("my mistake..."). Part 2: Eto tells her the truth, she falls for Eto, seals Lushifon's magic and rejects him. Seil, Vulcan and Cartas all pine for her.
+- **Marlene** (マルレーネ) - woman, calm, gentle elf archer, polite です/ます. **True identity: Ino (イノ), Minax's younger daughter, Mano's sister**, who stole her father's black stone and followed Lushifon into the past for love. Part 1: kills the unmasked spy Bayrit and leaves for Lushifon; later, in the ruined future, she frees adult Kakeru and sends him back ("my mistake..."). Part 2: Eto tells her the truth, she falls for Eto, seals Lushifon's magic and rejects him. Seil, Vulcan and Cartas all pine for her.
 
 ### Villains
 - **Lushifon** (ルシフォン) - male demon, one of the Four Heavenly Kings, Mano's lover. Sealed 3,000 years in the rift between dimensions; Minax frees him to cross time and kill Yamato Takeru. Calls himself "a Dragon Knight" to humans; commands dragons and the Black Mist. Elegant sadist, calls the hero "Kakeru-kun", savours his suffering.
 - **Minax** (ミナクス) - male, ruler of the Demon World, father of Mano and Ino. Chuckles くっくっ.
 - **Mano** (マノ) - demon woman, Minax's elder daughter, Lushifon's lover. The time stone was taken from her womb in a ritual; she is under a curse Lushifon lifts only by killing the god-blooded one. Gave Hardis a pendant.
 - **Hardis** (ハーディス) - male demon general under Lushifon, worships Mano from afar. Proud warrior, 俺/私, "winning is all that counts". Part 1: after his last army is wiped out, Lydia executes him on Lushifon's word. Part 2: Eto treats him as a worthy rival, Charon wins him over, he joins; epilogue: leaves with Lydia to find the way back to Mano.
-- **Bailit** (ベイリット) - female demon martial artist, Lushifon's agent, in love with him, jealous rival of Hardis. Infiltrates the party as a castaway from "Dotechin village" (a clumsy made-up name). Real voice harsh; cover voice sweet. Falls for Roydon. Part 1: unmasked in Riesen, killed by Marlene. Part 2: unmasked early, joins anyway, admits she is a demon, turns on Lushifon.
+- **Bayrit** (ベイリット) - female demon martial artist, Lushifon's agent, in love with him, jealous rival of Hardis. Infiltrates the party as a castaway from "Dotechin village" (a clumsy made-up name). Real voice harsh; cover voice sweet. Falls for Roydon. Part 1: unmasked in Riesen, killed by Marlene. Part 2: unmasked early, joins anyway, admits she is a demon, turns on Lushifon.
 - **Lydia** (リディア) - female, Lushifon's chief aide; her soul was crushed into an obedient doll. Formal, cold.
 
 ### Party and supporting cast
 - Bahn (バーン) - man, Takeru's friend, Seil's father, Sonia; booming "Wahaha!". Petrified by the mist.
 - Takeru (タケル) / Luna (ルナ) - Kakeru's parents: the legendary hero who beat Deed, a doting dad; Luna a sorceress who baby-talks infant Kakeru and scolds her husband.
-- Sara (サラ) - woman, priestess in Bahn's household; sharp-tongued, アタシ, insists her dark skin "is not a tan". First to suspect Bailit.
+- Sara (サラ) - woman, priestess in Bahn's household; sharp-tongued, アタシ, insists her dark skin "is not a tan". First to suspect Bayrit.
 - Nereid (ネレイド) - girl mage freed in Lavinia, timid, polite, adores Eto. Cartas (カルタス) - man, brash fighter, hits on Marlene.
 - Charon (カロン) - woman warrior, stiff samurai speech (カケル殿, ではないか); loves Kakeru, later bonds with Hardis.
 - Gorongon (ゴロンゴン) - man, banana-obsessed, dreams of a banana shop. Neptune (ネプチューン) - woman from Seaboze, flirtatious older-sister teaser.
@@ -42,7 +42,7 @@ In part 1 text, hold the twist back: Eto reads as a mysterious older swordsman, 
 - Rabbit (ラビット) - male hobbit, ends sentences with "nyo". Powell (パウエル) - man, chimney sweep, archaic 拙者/ござる.
 - Tanyan (ターニャン) - girl, cat-like thief, "nyan", silent footsteps. Vulcan (バルカン) - bearded man in love with Marlene.
 - Torul (トルル) - boy of the Dragon Fortress, rides the dragons Lascus (ラスカス) and Cyres (サイレス); Elder Jacob (長老ヤコブ) raised him.
-- Roydon (ロイドン) - man, earnest adventure-novel writer whose coloured notebooks are the save system; joins late; Bailit falls for him (he may die: epilogue variant).
+- Roydon (ロイドン) - man, earnest adventure-novel writer whose coloured notebooks are the save system; joins late; Bayrit falls for him (he may die: epilogue variant).
 - Torhes (トルへス) - mercenary broker (unit hire). Marian (マリアン) runs the Sonia orphanage; Linus (ライナス), a delinquent, is sweet on her. Wendy (ウェンディ) - girl wind mage. Captain Zam (ザム船長).
 
 ### Plot terms
@@ -52,7 +52,7 @@ In part 1 text, hold the twist back: Eto reads as a mysterious older swordsman, 
 
 ## Opening
 scripts: tl/DATA_ETC_OPEN*.tsv
-Demon World: Mano and Lushifon are secret lovers; Minax catches them and seals Lushifon in the rift. Three thousand years later Minax offers freedom: go back in time and kill Yamato Takeru, the god-blooded hero whose legacy keeps humans near the Heavens. The stone came from Mano's womb, at her own wish. Vignettes of Kakeru at one month, 5, 12 and 15 with Takeru, Luna and young Natasha. A villain calling himself a Dragon Knight is seizing towns; Takeru won't go, so Kakeru sets off for Sonia, Natasha pressing a keepsake on him. In the past, Lushifon summons Hardis and Bailit, who snipe at each other.
+Demon World: Mano and Lushifon are secret lovers; Minax catches them and seals Lushifon in the rift. Three thousand years later Minax offers freedom: go back in time and kill Yamato Takeru, the god-blooded hero whose legacy keeps humans near the Heavens. The stone came from Mano's womb, at her own wish. Vignettes of Kakeru at one month, 5, 12 and 15 with Takeru, Luna and young Natasha. A villain calling himself a Dragon Knight is seizing towns; Takeru won't go, so Kakeru sets off for Sonia, Natasha pressing a keepsake on him. In the past, Lushifon summons Hardis and Bayrit, who snipe at each other.
 
 ## Part 1-1: Sonia
 scripts: tl/DATA_MAT1_MAT00_A*.tsv
@@ -96,15 +96,15 @@ Pierre and Gina join. Plan: sail from Blaze to the Dragonia continent.
 
 ## Part 1-11: Blaze, the sea battle
 scripts: tl/DATA_MAT1_MAT10_A*.tsv tl/DATA_HEX1_HEX08A*.tsv
-Helene joins; Angus lends a ship. Lushifon sends Bailit to break the party from inside. At sea, enemy dragons attack and the ship sinks.
+Helene joins; Angus lends a ship. Lushifon sends Bayrit to break the party from inside. At sea, enemy dragons attack and the ship sinks.
 
 ## Part 1-12: The desert island
 scripts: tl/DATA_MAT1_MAT11_A*.tsv tl/DATA_MAT1_MAT12_A*.tsv tl/DATA_MAT1_MAT13_A*.tsv tl/DATA_MAT1_MAT14_A*.tsv
-Castaways on an uninhabited island; Eto organises huts and lookouts. The "stranger woman" who nursed Kakeru is Bailit posing as a fellow castaway; asides show her plotting. A ship arrives (Captain Zam) and Bailit asks to join. Lydia reports to Lushifon.
+Castaways on an uninhabited island; Eto organises huts and lookouts. The "stranger woman" who nursed Kakeru is Bayrit posing as a fellow castaway; asides show her plotting. A ship arrives (Captain Zam) and Bayrit asks to join. Lydia reports to Lushifon.
 
 ## Part 1-13: Tasta (Dragonia continent)
 scripts: tl/DATA_MAT1_MAT15_A*.tsv tl/DATA_HEX1_HEX09A*.tsv
-Landing at Tasta; Tanyan joins. Bailit fumes that Lushifon won't let her kill Kakeru.
+Landing at Tasta; Tanyan joins. Bayrit fumes that Lushifon won't let her kill Kakeru.
 
 ## Part 1-14: Lydia and Hardis's challenge
 scripts: tl/DATA_MAT1_MAT16_A*.tsv tl/DATA_HEX1_HEX10A*.tsv
@@ -116,11 +116,11 @@ Seil leads. Elder Jacob hails him as a Dragon Knight and drops the clan's neutra
 
 ## Part 1-16: Battle of Dwaral
 scripts: tl/DATA_MAT1_MAT18_A*.tsv tl/DATA_HEX1_HEX11A*.tsv
-Farewell to Elder Jacob. Bailit nearly kills Kakeru while "demonstrating" a ki blast.
+Farewell to Elder Jacob. Bayrit nearly kills Kakeru while "demonstrating" a ki blast.
 
 ## Part 1-17: Dwaral, Hardis's last stand
 scripts: tl/DATA_MAT1_MAT19_A*.tsv tl/DATA_HEX1_HEX12A*.tsv
-Bailit trains Kakeru in martial arts and catches herself liking him. Battle against Hardis.
+Bayrit trains Kakeru in martial arts and catches herself liking him. Battle against Hardis.
 
 ## Part 1-18: Poe
 scripts: tl/DATA_MAT1_MAT20_A*.tsv
@@ -128,15 +128,15 @@ Port of Poe freed. Hardis, his army wiped out, cries that any trick is fair; Lyd
 
 ## Part 1-19: Limerin continent, battle of Marcus
 scripts: tl/DATA_MAT1_MAT21_A*.tsv tl/DATA_HEX1_HEX13A*.tsv
-Landing on the Limerin continent. Roydon joins; Bailit, denying it furiously, falls for him.
+Landing on the Limerin continent. Roydon joins; Bayrit, denying it furiously, falls for him.
 
 ## Part 1-20: Marcus, battle of Riesen
 scripts: tl/DATA_MAT1_MAT22_A*.tsv tl/DATA_HEX1_HEX14A*.tsv
-Marlene is troubled and evasive ("everyone has things they cannot say"). Eto says a private goodbye to Natasha ("I have always loved you... you must forget me"). Bailit admits to herself she loves Roydon.
+Marlene is troubled and evasive ("everyone has things they cannot say"). Eto says a private goodbye to Natasha ("I have always loved you... you must forget me"). Bayrit admits to herself she loves Roydon.
 
 ## Part 1-21: Riesen, battle of Limerin
 scripts: tl/DATA_MAT1_MAT23_A*.tsv tl/DATA_HEX1_HEX15A*.tsv
-Bailit is unmasked and boasts she joined for her beloved Lushifon; Eto begs her to join them. As she starts to say another woman is "like her", Marlene kills her with startlingly strong magic, then leaves alone ("I take what I want, even if it is someone else's"). Eto won't chase her: "you will see her again".
+Bayrit is unmasked and boasts she joined for her beloved Lushifon; Eto begs her to join them. As she starts to say another woman is "like her", Marlene kills her with startlingly strong magic, then leaves alone ("I take what I want, even if it is someone else's"). Eto won't chase her: "you will see her again".
 
 ## Part 1-22: Limerin Castle, defeat
 scripts: tl/DATA_MAT1_MAT24_A*.tsv
@@ -144,7 +144,7 @@ Lushifon shows off Lydia's crushed soul, petrifies the party, kills Eto and shat
 
 ## Part 1 affection talks (Kakeru)
 scripts: tl/DATA_MAT1_SHIN1.DAT_*.tsv
-One file per woman (Nereid, Natasha, Rhea, Tanyan, Sara, Bailit, Marlene, Neptune, Mayfair, Clarice, Pandora, Bianca, Sayla, Rosalind, Gina): Kakeru calls her over with nothing to say and she snaps "if it's nothing, later!". Not tied to one chapter.
+One file per woman (Nereid, Natasha, Rhea, Tanyan, Sara, Bayrit, Marlene, Neptune, Mayfair, Clarice, Pandora, Bianca, Sayla, Rosalind, Gina): Kakeru calls her over with nothing to say and she snaps "if it's nothing, later!". Not tied to one chapter.
 
 ## Part 2-1: Eto arrives (Raymond, battle of Ulysses)
 scripts: tl/DATA_MAT2_MAT01_A2*.tsv tl/DATA_HEX2_HEX16A*.tsv
@@ -188,7 +188,7 @@ Sara smells danger in Marlene and asks whether Eto knows who she is; he vouches 
 
 ## Part 2-11: The desert island
 scripts: tl/DATA_MAT2_MAT11_A2*.tsv tl/DATA_MAT2_MAT12_A2*.tsv tl/DATA_MAT2_MAT13_A2*.tsv tl/DATA_MAT2_MAT14_A2*.tsv
-Eto doubts he can change the future, then tells Marlene he is Kakeru from the future; she warns that standing with him betrays her own side. Eto picks holes in Bailit's cover story; she traps him in an "infinite corridor", is exposed, and he dares her to leave. She joins anyway ("I'll fight Lushifon too!"), rattled by how much he knows.
+Eto doubts he can change the future, then tells Marlene he is Kakeru from the future; she warns that standing with him betrays her own side. Eto picks holes in Bayrit's cover story; she traps him in an "infinite corridor", is exposed, and he dares her to leave. She joins anyway ("I'll fight Lushifon too!"), rattled by how much he knows.
 
 ## Part 2-12: Tasta, battle of Death Valley
 scripts: tl/DATA_MAT2_MAT15_A2*.tsv tl/DATA_HEX2_HEX25A*.tsv
@@ -200,31 +200,31 @@ Short: the White Dragon, Torul and Cyres.
 
 ## Part 2-14: Battle of Dwaral
 scripts: tl/DATA_MAT2_MAT18_A2*.tsv tl/DATA_HEX2_HEX26A*.tsv
-Rhea and Helene join together. Bailit talks about Lushifon in her sleep.
+Rhea and Helene join together. Bayrit talks about Lushifon in her sleep.
 
 ## Part 2-15: Dwaral, battle of Poe
 scripts: tl/DATA_MAT2_MAT19_A2*.tsv tl/DATA_HEX2_HEX27A*.tsv
-Eto reminds himself he did not come back to fall in love. Bailit tells of her brutal training under her father. Lushifon speaks to Eto. Eto reads Hardis's and Lydia's moves and spares Hardis as a rival; Charon asks Hardis to join; he refuses, for now.
+Eto reminds himself he did not come back to fall in love. Bayrit tells of her brutal training under her father. Lushifon speaks to Eto. Eto reads Hardis's and Lydia's moves and spares Hardis as a rival; Charon asks Hardis to join; he refuses, for now.
 
 ## Part 2-16: Poe
 scripts: tl/DATA_MAT2_MAT20_A2*.tsv
-Marlene confesses she betrayed her father and sister to have Lushifon for herself; Eto: stranding him in the past won't make him love her. Bailit, raised only to fight and "picked up" by Lushifon, rages at loving a weak human.
+Marlene confesses she betrayed her father and sister to have Lushifon for herself; Eto: stranding him in the past won't make him love her. Bayrit, raised only to fight and "picked up" by Lushifon, rages at loving a weak human.
 
 ## Part 2-17: Limerin continent, battle of Marcus
 scripts: tl/DATA_MAT2_MAT21_A2*.tsv tl/DATA_HEX2_HEX28A*.tsv
-Bailit tells Roydon she is a demon; he does not reject her.
+Bayrit tells Roydon she is a demon; he does not reject her.
 
 ## Part 2-18: Marcus, Hardis turns
 scripts: tl/DATA_MAT2_MAT22_A2*.tsv tl/DATA_HEX2_HEX29A*.tsv
-Bailit vows to protect Roydon even against Lushifon. Hardis fights his last battle, is won over by Charon, and lives.
+Bayrit vows to protect Roydon even against Lushifon. Hardis fights his last battle, is won over by Charon, and lives.
 
 ## Part 2-19: Riesen, battle of Limerin
 scripts: tl/DATA_MAT2_MAT23_A2*.tsv tl/DATA_HEX2_HEX30A*.tsv
-Eto has Bailit confess to everyone she is a demon; the party accepts her and Hardis. Hardis shows a secret path to Limerin Castle and wonders how to confess to Mano. Lydia bars the way.
+Eto has Bayrit confess to everyone she is a demon; the party accepts her and Hardis. Hardis shows a secret path to Limerin Castle and wonders how to confess to Mano. Lydia bars the way.
 
 ## Part 2-20: Limerin Castle, the rift
 scripts: tl/DATA_MAT2_MAT24_A2*.tsv tl/DATA_HEX2_HEX31A*.tsv
-Lushifon petrifies everyone again, cuts down Eto ("I failed... but you..."), spurns Bailit ("I never loved you"). Marlene arrives (via Minax's black stone), seals his magic with Hardis and Bailit, and is exposed as Ino. She begs him to use his last stone and go home to Mano; he offers his love; she answers that she loves Eto. Lushifon drags them into the rift between dimensions; Lydia dies shielding him, and he falls calling on Mano.
+Lushifon petrifies everyone again, cuts down Eto ("I failed... but you..."), spurns Bayrit ("I never loved you"). Marlene arrives (via Minax's black stone), seals his magic with Hardis and Bayrit, and is exposed as Ino. She begs him to use his last stone and go home to Mano; he offers his love; she answers that she loves Eto. Lushifon drags them into the rift between dimensions; Lydia dies shielding him, and he falls calling on Mano.
 
 ## Ending
 scripts: tl/DATA_MAT2_END_LYM*.tsv tl/DATA_MAT2_ENDING*.tsv

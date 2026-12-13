@@ -1,7 +1,6 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Mark every finding with how far it is proven, so a later session doesn't build on a guess:
 
 - **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
   passing roundtrip test. Name the test or savestate.
@@ -12,4 +11,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [text.md](text.md) | character codes, font cells, draw path, script blocks, where the text is | codes and draw path verified; command set unmapped |
+| [files.md](files.md) | disc layout, EXE file table, PAC, LZSS, space | verified; RAM limits not measured |
+| [graphics.md](graphics.md) | graphics-text survey | static TIM sweep + intro tour |
+
+Prior work: none found for PS1 (our SNES translation `../dragon-knight-4` is the text reference, not the format).

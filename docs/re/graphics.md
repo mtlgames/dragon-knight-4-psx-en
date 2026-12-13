@@ -1,0 +1,22 @@
+# Graphics text survey
+
+Method: every TIM on the disc (inside nested PACs too) rendered by `tools/timsheets.py work/extract/files
+work/gfx/sweep` (1391 unique, `index.tsv` maps id -> file@offset), read by four reviewers; unclear ids zoomed.
+Ids below are that sweep's ids. Not covered: STR movies (LOGO/ROBO, logos), art that is not a TIM, lettering too
+small for sheet scale. Phase 8 tours must confirm each row on screen.
+
+| Ids | Source (first place) | Japanese | Plan |
+|---|---|---|---|
+| 505 | `ETC/MWSET.PAC.00.00` | font atlas: digits, full-width Latin, punctuation, 12 px + 16 px kana (codes 0x20-0x17f), battle labels (AT DF .. EXP, already Latin) | the English font goes here / half-width path |
+| 506 | MWSET | large digits/Latin | none |
+| 1-51 (odd ids on sheets 0-1) | unit banners in battle textures | unit-type names `ケンシ隊 ドラゴン:A隊 ニンジャ隊 マホウ隊 ゴーレム隊 キバ隊 コウサク隊 カクトウ隊 センプ隊 タイホウ隊 ソウリョ隊 ユミヤ隊 マホウケンシ隊` + their kana glyph rows | redraw (one strip per unit/colour) |
+| 552 | `HEX1/HEX00A.PAC.03.04` | `ユニットをえらんで下さい` + OK, unit-type name strips, kana glyph rows | redraw |
+| 512 | title assets | `©エルフ1994 ©バンプレ企画1996` | redraw (D5) |
+| 911 | ending credits | `バンプレ企画` logo line, Latin credit font | redraw the line (D3/D5) |
+| 478 | battle effect | `臨兵闘者皆陣列在前` (spell characters) | keep: ritual art (ruling to record if changed) |
+| 406 | `BTLP012` effect | a Sanskrit seed syllable | keep (not Japanese) |
+| 820, 853 | `MAT02_A` map tileset | small red shop sign in kana | redraw (check 853 and other tilesets at full size) |
+| 1335 | `V204` card art | unreadable book-cover scribble | keep |
+
+Title logo, menus on the save-book screen (NEW GAME, EXIT, YES/NO), GAME OVER, TURN OVER: already English.
+Prologue captions (`そんな時代……`) and dialogue are font-drawn script text, not graphics.

@@ -2,8 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon (phase 0 setup passed 2026-12-13). No build yet.
-- **Done:** repo wired (setup_repo.py, hooks, check.py, rom.sha1); tools fetched: PCSX-Redux nightly 34300, SCPH-5500 BIOS, mkpsxiso 2.30, armips 0.11.0, xdelta3 3.1.0; emu.py selfcheck ok on the original (`--frames 2600`; intro runs ~2400 frames); doctor passes (check runs it via `tools/run_doctor.py`, since the harness runs checks through cmd.exe, which does not expand `$(...)`); guard canary blocked.
-- **Next:** phase 1 recon: `dumpsxiso` the disc, map files, text encoding (Shift-JIS?), pointer formats, compression, graphics-text survey. Compare with the SNES project `../dragon-knight-4` (docs/re, script) for reusable knowledge.
+- **Phase:** 2. Debug tool (phase 1 recon passed 2026-12-13: `tools/check_recon.py`). No build yet.
+- **Done:** RE notes in `docs/re/` (text codes, script blocks, PAC/LZSS, EXE file table, graphics survey); tools
+  `pac.py` (unpack), `isols.py` (disc listing), `timsheets.py` (TIM sweep).
+- **Next (phase 2):** debug tool: find the scene/map loader (which MAT/HEX file, which script entry) and warp to it
+  from a cold boot; string viewer. Start from the file table at EXE 0x764ec and its readers. Intro route: Start at
+  frame 2650, then circle every 120 frames reaches the opening story by ~4500 (`--mash 120 --mash-key circle`).
+- **Later (noted in docs/re):** code -> character table (MWSET font TIM + VRAM pages); script command set and argument
+  counts; HEXBIN overlay strings; RAM load limits; relocation of grown files.
 - **Open bugs:** none.
 - **Waiting on the user:** GUI keyboard input in `tools/pcsx/` not checked by hand (unattended run); PCSX-Redux default keyboard map assumed.

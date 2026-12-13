@@ -19,6 +19,7 @@ sys.path.insert(0, HERE)
 import enfont  # noqa: E402
 import gfx  # noqa: E402
 import pac  # noqa: E402
+from skill import SKILL  # noqa: E402
 
 
 def text(s, grad, shadow=None, gap=1):
@@ -43,13 +44,51 @@ def text(s, grad, shadow=None, gap=1):
 JOBS = [
     dict(name='hex_select', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(17, 74, 118, 11), paper=0xe,
          lines=[('Choose a unit.', None, 0)], grad=[8, 8, 8, 8, 8, 7, 6, 5, 4, 4, 4, 4], shadow=2),
+    # ending credits: the バンプレ企画 line between the elf logo and the BANPRESTO plate (white, index 1)
+    dict(name='credits_banpre', src=('DATA/MAT2/ENDING.PAC', '.01.06'), rect=(0, 92, 84, 12), paper=0,
+         lines=[('Banpre Kikaku', None, 0)], grad=[1] * 12, shadow=None),
+    # title copyright line: the elf and Banpre Kikaku parts (BANPRESTO 1996 is already Latin)
+    dict(name='title_copyright', src=('DATA/ETC/TITLE.PAC', '.00'), rect=(8, 204, 180, 26), rgb=True,
+         white_min=150, lines=[('©elf 1994   ©Banpre Kikaku 1996', 3, 9)], ink=(248, 248, 248), shadow=(32, 32, 40)),
 ]
+
+
+COPYRIGHT = ['..###..', '.#...#.', '#..##.#', '#.#...#', '#.#...#', '#..##.#', '.#...#.', '..###..', '.......']
+
+
+def make_rgb(job, tim, px):
+    """16bpp art: the old lettering is inpainted (skill typeset.inpaint), then the English drawn in 15-bit colours."""
+    sys.path.insert(0, os.path.join(SKILL, 'scripts'))
+    import typeset
+    x0, y0, w, h = job['rect']
+    rgb = np.stack([(px & 31) << 3, (px >> 5 & 31) << 3, (px >> 10 & 31) << 3], -1).astype('u1')
+    img = typeset.inpaint(Image.fromarray(rgb[y0:y0 + h, x0:x0 + w]), (0, 0, w, h), white_min=job['white_min'])
+    a = np.array(img.convert('RGB')).astype(int)
+    for s, dx, dy in job['lines']:
+        x = dx
+        for c in s:
+            g = COPYRIGHT if c == '©' else enfont.shape(c) if c != ' ' else ['.' * (enfont.SPACE_W - 1)] * 9
+            for yy, row in enumerate(g):  # 1-px dark outline all round, as the original lettering has
+                for i, ch in enumerate(row):
+                    if ch == '#':
+                        a[dy + yy - 1:dy + yy + 2, x + i - 1:x + i + 2] = job['shadow']
+            for yy, row in enumerate(g):
+                for i, ch in enumerate(row):
+                    if ch == '#':
+                        a[dy + yy, x + i] = job['ink']
+            x += len(g[0]) + 1
+        assert x <= w, '%s: "%s" is %d px, room %d' % (job['name'], s, x, w)
+    patch = Image.fromarray(a.astype('u1'))
+    patch.save(os.path.join(ROOT, 'gfx', job['name'] + '.png'))
+    return tim, px, gfx.rgb15(a)
 
 
 def make(job):
     data = open(os.path.join(gfx.PRISTINE, job['src'][0]), 'rb').read()
     tim = gfx.pac_get(data, job['src'][1])
     px = gfx.get_px(tim)
+    if job.get('rgb'):
+        return make_rgb(job, tim, px)
     x0, y0, w, h = job['rect']
     patch = np.full((h, w), job['paper'], int)
     for s, dx, dy in job['lines']:
@@ -96,10 +135,17 @@ def main(preview):
             new = px.copy()
             x, y, w, h = job['rect']
             new[y:y + h, x:x + w] = patch
-            pal = np.array(gfx.palette(tim), 'u1').reshape(-1, 3)
+            if job.get('rgb'):
+                def look(v):
+                    return np.stack([(v & 31) << 3, (v >> 5 & 31) << 3, (v >> 10 & 31) << 3], -1).astype('u1')
+            else:
+                pal = np.array(gfx.palette(tim), 'u1').reshape(-1, 3)
+
+                def look(v):
+                    return pal[v]
             pad = 8
             x0, y0, x1, y1 = max(0, x - pad), max(0, y - pad), x + w + pad, y + h + pad
-            pair = np.concatenate([pal[px[y0:y1, x0:x1]], pal[new[y0:y1, x0:x1]]], 0)
+            pair = np.concatenate([look(px[y0:y1, x0:x1]), look(new[y0:y1, x0:x1])], 0)
             d = os.path.join(ROOT, 'work', 'gfx', 'preview')
             os.makedirs(d, exist_ok=True)
             im = Image.fromarray(pair)

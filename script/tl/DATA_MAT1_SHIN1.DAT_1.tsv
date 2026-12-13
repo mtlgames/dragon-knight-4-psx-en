@@ -1,19 +1,19 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_SHIN1.DAT_1.0.0	town	ナターシャ	なによ……こんな所に呼び出して‼		
-DATA_MAT1_SHIN1.DAT_1.1.0	town	ナターシャ	あらカケル……どうしたの？		
-DATA_MAT1_SHIN1.DAT_1.2.0	town	ナターシャ	すてきな所ね……\nカケル、何かお話しましょうよ。		
-DATA_MAT1_SHIN1.DAT_1.4.0	town	ナターシャ	あらあ……カケルう……\nこんな所でひなたぼっこ？		
-DATA_MAT1_SHIN1.DAT_1.4.1	town	カケル	ナ、ナターシャっ⁉		
-DATA_MAT1_SHIN1.DAT_1.4.2	town	ナターシャ	私、待ってたのにちっとも呼んで\nくれないんですもの……。		
-DATA_MAT1_SHIN1.DAT_1.4.3	town	カケル	そ、そういうわけじゃ……。		
-DATA_MAT1_SHIN1.DAT_1.4.4	town	ナターシャ	心配しちゃったわ。だめじゃない、\n他の女の人と会ったりしちゃ……。		
-DATA_MAT1_SHIN1.DAT_1.4.6	town	ナターシャ	だめなのよ……ね？\nカケル、わーかーる？		
-DATA_MAT1_SHIN1.DAT_1.4.7	town	カケル	はいいいいいいっ‼\n（こ、こわいっ‼）		
-DATA_MAT1_SHIN1.DAT_1.4.8	town	ナターシャ	あんまり私を怒らせないでちょうだい。		
-DATA_MAT1_SHIN1.DAT_1.4.9	town	ナターシャ	それでなくてもカケルとはすぐケンカに\nなっちゃうんだもの……何も必要以上に\nケンカする事ないわよね……カケル？		
-DATA_MAT1_SHIN1.DAT_1.4.10	town	カケル	そ、そーだねっ‼		
-DATA_MAT1_SHIN1.DAT_1.4.11	town	ナターシャ	じゃあまたあ・と・で……。		
-DATA_MAT1_SHIN1.DAT_1.4.12	town	カケル	……ふう……。		
-DATA_MAT1_SHIN1.DAT_1.5.0	town	カケル	あ、あのね……。		
-DATA_MAT1_SHIN1.DAT_1.5.1	town	ナターシャ	何も用がないんだったら呼ばないでっ‼\nカケルのいじわるっ‼		
-DATA_MAT1_SHIN1.DAT_1.5.2	town	カケル	なんか……怒ってるよ。		
+DATA_MAT1_SHIN1.DAT_1.0.0	town	ナターシャ	なによ……こんな所に呼び出して‼	What is it... calling me out to a place like this!!	
+DATA_MAT1_SHIN1.DAT_1.1.0	town	ナターシャ	あらカケル……どうしたの？	Oh, Kakeru... what's up?	
+DATA_MAT1_SHIN1.DAT_1.2.0	town	ナターシャ	すてきな所ね……\nカケル、何かお話しましょうよ。	What a lovely spot... Kakeru, let's talk about something.	
+DATA_MAT1_SHIN1.DAT_1.4.0	town	ナターシャ	あらあ……カケルう……\nこんな所でひなたぼっこ？	Oh my... Kakeruuu... soaking up the sun out here?	
+DATA_MAT1_SHIN1.DAT_1.4.1	town	カケル	ナ、ナターシャっ⁉	N-Natasha?!	
+DATA_MAT1_SHIN1.DAT_1.4.2	town	ナターシャ	私、待ってたのにちっとも呼んで\nくれないんですもの……。	I've been waiting and waiting, but you never call me...	
+DATA_MAT1_SHIN1.DAT_1.4.3	town	カケル	そ、そういうわけじゃ……。	Th-that's not it...	
+DATA_MAT1_SHIN1.DAT_1.4.4	town	ナターシャ	心配しちゃったわ。だめじゃない、\n他の女の人と会ったりしちゃ……。	I got worried. You mustn't go meeting other women...	
+DATA_MAT1_SHIN1.DAT_1.4.6	town	ナターシャ	だめなのよ……ね？\nカケル、わーかーる？	You mustn't... right? Kakeru, do you un-der-stand?	
+DATA_MAT1_SHIN1.DAT_1.4.7	town	カケル	はいいいいいいっ‼\n（こ、こわいっ‼）	Yes ma'aaaaam!! (Sh-she's scary!!)	
+DATA_MAT1_SHIN1.DAT_1.4.8	town	ナターシャ	あんまり私を怒らせないでちょうだい。	Don't make me too angry, okay?	
+DATA_MAT1_SHIN1.DAT_1.4.9	town	ナターシャ	それでなくてもカケルとはすぐケンカに\nなっちゃうんだもの……何も必要以上に\nケンカする事ないわよね……カケル？	We end up fighting so easily as it is... There's no need to fight more than we have to, is there... Kakeru?	
+DATA_MAT1_SHIN1.DAT_1.4.10	town	カケル	そ、そーだねっ‼	R-riiight!!	
+DATA_MAT1_SHIN1.DAT_1.4.11	town	ナターシャ	じゃあまたあ・と・で……。	Then see you la-ter...	
+DATA_MAT1_SHIN1.DAT_1.4.12	town	カケル	……ふう……。	...Phew...	
+DATA_MAT1_SHIN1.DAT_1.5.0	town	カケル	あ、あのね……。	Uh, um...	
+DATA_MAT1_SHIN1.DAT_1.5.1	town	ナターシャ	何も用がないんだったら呼ばないでっ‼\nカケルのいじわるっ‼	If you don't need anything, don't call me!! Kakeru, you meanie!!	
+DATA_MAT1_SHIN1.DAT_1.5.2	town	カケル	なんか……怒ってるよ。	She's... kinda mad.	

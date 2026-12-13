@@ -78,8 +78,8 @@ DATA_MAT1_MAT19_A.PAC_3.22.1	town	カケル	うん……僕達が孤島にいる
 DATA_MAT1_MAT19_A.PAC_3.22.2	town	カルタス	ようするに、俺達を倒すための\n準備をしてたってことだろ？	In other words, he was getting ready to take us down, right?	
 DATA_MAT1_MAT19_A.PAC_3.22.3	town	カルタス	……考えてみればおかしな\n話だよな。	...Come to think of it, that's kinda weird.	
 DATA_MAT1_MAT19_A.PAC_3.22.4	town	カルタス	そんな事をする時間があるなら、\n……孤島にいる俺達に石の雨を\n降らした方が手っとり早いじゃ\nないか。	If he had time for that... wouldn't it have been quicker to rain stones down on us while we were stuck on that island?	
-DATA_MAT1_MAT19_A.PAC_3.22.6	town	カルタス	まさかルシフォンの野郎。\n……楽しみながら俺達を倒そうと\nしてるわけじゃないだろうな？	Don't tell me that bastard Lushifon... is having fun taking us down?	
-DATA_MAT1_MAT19_A.PAC_3.23.0	town	カルタス	ふん、ルシフォンが楽しみながら\n俺達を倒すなら、	Hmph. If Lushifon's having fun taking us down,	
+DATA_MAT1_MAT19_A.PAC_3.22.6	town	カルタス	まさかルシフォンの野郎。\n……楽しみながら俺達を倒そうと\nしてるわけじゃないだろうな？	Don't tell me that bastard Lushifon... wants to have some fun while he takes us down?	
+DATA_MAT1_MAT19_A.PAC_3.23.0	town	カルタス	ふん、ルシフォンが楽しみながら\n俺達を倒すなら、	Hmph. If Lushifon wants to have fun taking us down,	
 DATA_MAT1_MAT19_A.PAC_3.23.1	town	カルタス	……俺達だって楽しみながら\nルシフォンを倒してやるさ。	...then we'll have fun taking Lushifon down too.	
 DATA_MAT1_MAT19_A.PAC_3.24.0	town	カロン	ぐうぐうぐう……カケル殿、\n好きだあ。	Snore, snore, snore... Kakeru-dono, I love you...	Snore, snore, snore... Master Kakeru, I love you...
 DATA_MAT1_MAT19_A.PAC_3.25.0	town	カケル	カロンは寝ているんだ……そっと\nしておこう。	Charon's asleep... I'll leave her be.	
@@ -128,7 +128,7 @@ DATA_MAT1_MAT19_A.PAC_3.42.3	town	ガリバン	……やつらがいくら軍隊
 DATA_MAT1_MAT19_A.PAC_3.43.0	town	ガリバン	カケル殿、ドワラルの村の東には\nポーの港街があるそうだぞい。	Kakeru-dono, I hear there's a port town called Poe east of Dwaral, I tell ye.	Master Kakeru, I hear there's a port town called Poe east of Dwaral, I tell ye.
 DATA_MAT1_MAT19_A.PAC_3.44.0	town	ビアンカ	カケルさん……ドラゴンが味方に\nついてくれると、やはり心強い\nですね。	Kakeru-san... having dragons on our side is reassuring after all, isn't it?	
 DATA_MAT1_MAT19_A.PAC_3.44.1	town	カケル	うん、ルシフォン軍もびっくり\nしてるよ。	Yeah, Lushifon's army must be shocked.	
-DATA_MAT1_MAT19_A.PAC_3.44.2	town	カケル	……まさかホワイトドラゴンが、\n僕達の味方につくなんて思っても\nみなかっただろうから。	...They never dreamed the White Dragon would join our side.	
+DATA_MAT1_MAT19_A.PAC_3.44.2	town	カケル	……まさかホワイトドラゴンが、\n僕達の味方につくなんて思っても\nみなかっただろうから。	...They never dreamed the White Dragons would join our side.	
 DATA_MAT1_MAT19_A.PAC_3.44.3	town	ビアンカ	思ってもみなかったと言えば……\nエトさんとナターシャさん\nですよね。	Speaking of never dreaming... there's Eto-san and Natasha-san, isn't there?	Speaking of never dreaming... there's Eto and Natasha, isn't there?
 DATA_MAT1_MAT19_A.PAC_3.44.4	town	カケル	いきなり話題を変えないでよ、\nビアンカ。	Don't change the subject out of nowhere, Bianca.	Don't change the subject out of nowhere, Bianca.
 DATA_MAT1_MAT19_A.PAC_3.44.5	town	ビアンカ	カケルさんは悔しくないの\nですか？……おさななじみ\nであるナターシャさんを取られて。	Doesn't it frustrate you, Kakeru-san? ...Having your childhood friend Natasha-san taken from you?	
@@ -208,7 +208,7 @@ DATA_MAT1_MAT19_A.PAC_3.65.3	town	ジーナ	私が普通の女の子だったら
 DATA_MAT1_MAT19_A.PAC_3.65.4	town	カケル	好きだよ……だって、仲間だもの。	I'd still like you... 'cause we're friends.	
 DATA_MAT1_MAT19_A.PAC_3.65.6	town	ジーナ	私が仲間じゃなかったら、\n……嫌い？	If we weren't friends... would you hate me?	
 DATA_MAT1_MAT19_A.PAC_3.65.7	town	カケル	好きだよ……だってジーナは\nかわいいもの。	I'd still like you... 'cause you're cute, Gina.	I'd still like you... 'cause you're cute, Gina.
-DATA_MAT1_MAT19_A.PAC_3.65.9	town	ジーナ	うふふっ……その言葉が聞きた\nかったの。	Ehehe... that's what I wanted to hear.	Ehehe... that's what I wanted to hear.
+DATA_MAT1_MAT19_A.PAC_3.65.9	town	ジーナ	うふふっ……その言葉が聞きた\nかったの。	Hee hee... that's what I wanted to hear.	Ehehe... that's what I wanted to hear.
 DATA_MAT1_MAT19_A.PAC_3.66.0	town	ジーナ	ねえカケルさん。\n……ナターシャさんの事、\nどう思う？	Hey, Kakeru-san. ...What do you think about Natasha-san?	
 DATA_MAT1_MAT19_A.PAC_3.66.1	town	カケル	どう思うって……。	What do I think...?	What do I think...?
 DATA_MAT1_MAT19_A.PAC_3.66.2	town	ジーナ	ナターシャさんって、カケルさん\nの事が好きなんじゃないかしら？	Don't you think Natasha-san likes you, Kakeru-san?	
@@ -279,7 +279,7 @@ DATA_MAT1_MAT19_A.PAC_3.81.7	town	ロイドン	さあカケル君、今日は何
 DATA_MAT1_MAT19_A.PAC_3.82.0	town	ロイドン	やあ、カケル君。\nまた僕に話をしてくれるのかい？	Hi, Kakeru-kun. Here to tell me another story?	
 DATA_MAT1_MAT19_A.PAC_3.83.0	town	ラスカス	こら人間……私に気安く話し\nかけるな。	Hey, human... don't speak to me so casually.	
 DATA_MAT1_MAT19_A.PAC_3.83.2	town	ラスカス	ふん、一つだけいい事を教えて\nやるぞ……空を飛んでいる時に\n見えたんだが、この村の東には\n港街があるようだな。	Hmph, I'll tell you one useful thing... I saw it while flying: there appears to be a port town east of this village.	
-DATA_MAT1_MAT19_A.PAC_3.84.0	town	ラスカス	私は誇り高きホワイトドラゴンだ。\n……人間などと話をする気はない。	I am a proud scion of the White Dragon. ...I have no intention of talking with a mere human.	
+DATA_MAT1_MAT19_A.PAC_3.84.0	town	ラスカス	私は誇り高きホワイトドラゴンだ。\n……人間などと話をする気はない。	I am a proud White Dragon. ...I have no intention of talking with a mere human.	
 DATA_MAT1_MAT19_A.PAC_3.85.0	town	サイレス	しっしっしっ、あっちに行ってろ。\n……私に触っていいのは、\nトルルとセイル様だけだ。	Shoo, shoo, shoo, go away. ...The only ones allowed to touch me are Torul and Seil-sama.	
 DATA_MAT1_MAT19_A.PAC_3.86.0	town	サイレス	しっしっしっ、あっちに行けと\n言うのがわからんのか。	Shoo, shoo, shoo. Don't you understand "go away"?	
 DATA_MAT1_MAT19_A.PAC_3.87.0	town	ライナス	はあはあはあ……ちくしょう、\nやっとドラゴンの砦から逃げ\n出せた。	Huff, huff, huff... Dammit, I finally got away from the Dragon Fortress.	Huff, huff, huff... Dwat it, I finally got away fwom the Dragon Fortress.
@@ -552,15 +552,15 @@ DATA_MAT1_MAT19_A.PAC_3.133.6	town	カケル	僕？わかんないや。	Me? I d
 DATA_MAT1_MAT19_A.PAC_3.133.7	town	ネプチューン	……そうよね、\nとにかく今の方が大切だもんね。	...Right. Anyway, right now is what matters most.	
 DATA_MAT1_MAT19_A.PAC_3.133.9	town	カケル	（でも……みんなバラバラに\nなっちゃうのか……な。）	(But... I guess everyone's gonna go their separate ways...)	
 DATA_MAT1_MAT19_A.PAC_3.134.0	town	カケル	ロザリンド、さっきの闘いではがんばったね。	Rosalind, you did great in that last battle.	
-DATA_MAT1_MAT19_A.PAC_3.134.1	town	ロザリンド	ほんと？うふふ。うれしいな。	Really? Teehee. That makes me happy.	
+DATA_MAT1_MAT19_A.PAC_3.134.1	town	ロザリンド	ほんと？うふふ。うれしいな。	Really? Hee hee. That makes me happy.	
 DATA_MAT1_MAT19_A.PAC_3.134.2	town	カケル	ここのところ、ずいぶん張り切っている様に\n見えるけど。	You seem really fired up lately.	
-DATA_MAT1_MAT19_A.PAC_3.134.3	town	ロザリンド	うふふ。目的を持った女は強いのよ。	Teehee. A woman with a goal is strong, you know.	
+DATA_MAT1_MAT19_A.PAC_3.134.3	town	ロザリンド	うふふ。目的を持った女は強いのよ。	Hee hee. A woman with a goal is strong, you know.	
 DATA_MAT1_MAT19_A.PAC_3.134.4	town	カケル	ねえ、ロザリンド。\nロザリンドの闘う目的って……。	Hey, Rosalind. The reason you fight is...	
 DATA_MAT1_MAT19_A.PAC_3.134.5	town	カケル	A：おじいちゃんの敵を討ちたいんだね。\nB：やっぱりセイルの事かな？\nC：敵と闘う事？	A: You want to avenge your grandpa, right?\nB: It's about Seil, isn't it?\nC: Fighting the enemy?	
 DATA_MAT1_MAT19_A.PAC_3.135.0	town	カケル	やっぱり、おじいちゃんの敵を\n早く討ちたいんだね。	You really want to avenge your grandpa soon, don't you?	
 DATA_MAT1_MAT19_A.PAC_3.135.1	town	ロザリンド	うん……もちろんそれもあるんだけど……ね。	Yeah... of course that's part of it, but...	
 DATA_MAT1_MAT19_A.PAC_3.135.2	town	カケル	あれえ、違うの？	Huh? That's not it?	
-DATA_MAT1_MAT19_A.PAC_3.135.3	town	ロザリンド	うふふ……色々と……ね。	Teehee... there's all sorts of reasons...	
+DATA_MAT1_MAT19_A.PAC_3.135.3	town	ロザリンド	うふふ……色々と……ね。	Hee hee... there's all sorts of reasons...	
 DATA_MAT1_MAT19_A.PAC_3.135.4	town	カケル	うーん、教えて欲しいなあ。	Aww, I wanna know.	
 DATA_MAT1_MAT19_A.PAC_3.135.5	town	ロザリンド	カ、カケル……それ、本気で言ってるの？	K-Kakeru... are you serious?	
 DATA_MAT1_MAT19_A.PAC_3.135.6	town	カケル	うん、ロザリンドの目的ってなあに？	Yeah. What's your goal, Rosalind?	

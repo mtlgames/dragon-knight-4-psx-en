@@ -1,14 +1,14 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_SHIN1.DAT_7.0.0	town	セイラ	今、ロイドンの本を読んでるから\n忙しいんだけど……。		
-DATA_MAT1_SHIN1.DAT_7.1.0	town	セイラ	あらカケル……何の用なの？		
-DATA_MAT1_SHIN1.DAT_7.2.0	town	セイラ	カケル……私も話がしたかったの。		
-DATA_MAT1_SHIN1.DAT_7.3.0	town	セイラ	カ、カケル……こまるわ……。		
-DATA_MAT1_SHIN1.DAT_7.4.0	town	セイラ	あらあカケル……\n私の話をきいてくれるんじゃなかったのお？		
-DATA_MAT1_SHIN1.DAT_7.4.1	town	カケル	セ、セイラ⁉		
-DATA_MAT1_SHIN1.DAT_7.4.2	town	セイラ	カケルがちっとも話を聞いてくれないん\nだったらこっちにも考えがあるわ。		
-DATA_MAT1_SHIN1.DAT_7.4.3	town	カケル	な、何……⁉		
-DATA_MAT1_SHIN1.DAT_7.4.4	town	セイラ	ふふ、ふふふふ……。		
-DATA_MAT1_SHIN1.DAT_7.4.5	town	カケル	（さ、さむい……‼）		
-DATA_MAT1_SHIN1.DAT_7.5.0	town	カケル	あ、あのねセイラ……。		
-DATA_MAT1_SHIN1.DAT_7.5.1	town	セイラ	忙しいの‼\nもう呼ばないでっ‼		
-DATA_MAT1_SHIN1.DAT_7.5.2	town	カケル	……なんだいっ‼ちぇっ‼		
+DATA_MAT1_SHIN1.DAT_7.0.0	town	セイラ	今、ロイドンの本を読んでるから\n忙しいんだけど……。	I'm reading Roydon's book right now, so I'm busy...	
+DATA_MAT1_SHIN1.DAT_7.1.0	town	セイラ	あらカケル……何の用なの？	Oh, Kakeru... what do you want?	
+DATA_MAT1_SHIN1.DAT_7.2.0	town	セイラ	カケル……私も話がしたかったの。	Kakeru... I wanted to talk too.	
+DATA_MAT1_SHIN1.DAT_7.3.0	town	セイラ	カ、カケル……こまるわ……。	K-Kakeru... you're putting me on the spot...	
+DATA_MAT1_SHIN1.DAT_7.4.0	town	セイラ	あらあカケル……\n私の話をきいてくれるんじゃなかったのお？	Oh my, Kakeru... weren't you going to listen to what I had to say?	
+DATA_MAT1_SHIN1.DAT_7.4.1	town	カケル	セ、セイラ⁉	S-Sayla?!	
+DATA_MAT1_SHIN1.DAT_7.4.2	town	セイラ	カケルがちっとも話を聞いてくれないん\nだったらこっちにも考えがあるわ。	If you won't listen to me at all, Kakeru, then I have ideas of my own.	
+DATA_MAT1_SHIN1.DAT_7.4.3	town	カケル	な、何……⁉	Wh-what...?!	
+DATA_MAT1_SHIN1.DAT_7.4.4	town	セイラ	ふふ、ふふふふ……。	Heh heh, heh heh heh heh...	
+DATA_MAT1_SHIN1.DAT_7.4.5	town	カケル	（さ、さむい……‼）	(I-I've got chills...!!)	
+DATA_MAT1_SHIN1.DAT_7.5.0	town	カケル	あ、あのねセイラ……。	U-um, Sayla...	
+DATA_MAT1_SHIN1.DAT_7.5.1	town	セイラ	忙しいの‼\nもう呼ばないでっ‼	I'm busy!! Don't call me anymore!!	
+DATA_MAT1_SHIN1.DAT_7.5.2	town	カケル	……なんだいっ‼ちぇっ‼	...What's her problem?! Tch!!	

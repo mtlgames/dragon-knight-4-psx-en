@@ -1,49 +1,49 @@
 id	box	speaker	jp	en	snes
-DATA_MAT2_MAT17_A2.PAC_3.0.0	town	エト	ふぅ……やっとドラゴンの砦に\nたどり着いたぞ……おや？		
-DATA_MAT2_MAT17_A2.PAC_3.0.1	town	ナターシャ	……エト……ドラゴンが\n見張ってるわ。大丈夫かしら？		...Eto... there's a dragon standing guard. Will we be all right?
-DATA_MAT2_MAT17_A2.PAC_3.0.2	town	エト	大丈夫だろう。あそこにいるのは\nホワイトドラゴンだ。		
-DATA_MAT2_MAT17_A2.PAC_3.0.3	town	エト	ホワイトドラゴンは、ドラゴン\nナイト以外の人間の指示には\n決して従わない。		
-DATA_MAT2_MAT17_A2.PAC_3.0.4	town	エト	ルシフォンも彼らを仲間に\nすることはできないはずだ。		Even Lushifon shouldn't be able to make them his allies.
-DATA_MAT2_MAT17_A2.PAC_3.1.0	town	ホワイトドラゴン	待て！この砦はドラゴンナイト様\nのおわします所だ！\nただの人間が近づいてはならぬ！		
-DATA_MAT2_MAT17_A2.PAC_3.1.1	town	ナターシャ	ドラゴンナイトですって⁉\nや、やっぱりルシフォンの手が\n回って……。		
-DATA_MAT2_MAT17_A2.PAC_3.1.2	town	エト	いや……そうではないだろう。\n確かめてみようか。		
-DATA_MAT2_MAT17_A2.PAC_3.2.0	town	エト	おい、そこのドラゴン！		
-DATA_MAT2_MAT17_A2.PAC_3.2.1	town	エト	君の名はラスカスか、\nさもなければサイレスというの\nではないか⁉		
-DATA_MAT2_MAT17_A2.PAC_3.2.2	town	サイレス	な……なんだと⁉なぜ人間が私の\n名を知っているのだ……\nしかもラスカスの名まで……？		
-DATA_MAT2_MAT17_A2.PAC_3.2.3	town	エト	私はバーンの子息にして新たなる\nドラゴンナイト・セイル殿の\n友人だ！		
-DATA_MAT2_MAT17_A2.PAC_3.2.4	town	エト	疑うなら砦の中にカケルという\n少年がいるはず。\n彼に確認させていただきたい！		
-DATA_MAT2_MAT17_A2.PAC_3.3.0	town	ナターシャ	セイルがドラゴンナイト\nですって⁉……うそ……。		
-DATA_MAT2_MAT17_A2.PAC_3.4.0	town	エト	驚くことはないさ。彼は正真正銘、\nドラゴンナイト・バーンの息子\nなんだからな。		
-DATA_MAT2_MAT17_A2.PAC_3.4.1	town	エト	これで我々の軍にも\nドラゴンナイトが出来たわけだ。		
-DATA_MAT2_MAT17_A2.PAC_3.4.2	town	カケル	おおいっ、ナターシャぁ！\nエトぉ！久しぶりだねえっ！[000A]		
-DATA_MAT2_MAT17_A2.PAC_3.5.0	town	エト	おおカケル、セイル。やったな！		Oh, Kakeru, Seil. You did it!
-DATA_MAT2_MAT17_A2.PAC_3.5.1	town	カケル	うんっ！これでルシフォンなんか\nイチコロさっ！		
-DATA_MAT2_MAT17_A2.PAC_3.5.3	town	カケル	あははっ！気にしないでよ、\n二人とも。		
-DATA_MAT2_MAT17_A2.PAC_3.5.4	town	カケル	セイルはあんまり感動が\n激しすぎて、ずっとこんな調子\nなんだ。		
-DATA_MAT2_MAT17_A2.PAC_3.5.5	town	ナターシャ	……カケルの笑い声を聞くのって、\nなんだかとっても久しぶり\nみたいな気がするわ。		
-DATA_MAT2_MAT17_A2.PAC_3.5.6	town	ナターシャ	こっちまでうれしくなっちゃう。		
-DATA_MAT2_MAT17_A2.PAC_3.5.7	town	エト	マルレーネ、君も無事で\nなによりだ……ありがとう。		Marlene, I'm glad you're safe too... Thank you.
-DATA_MAT2_MAT17_A2.PAC_3.5.8	town	マルレーネ	エト……あなたこそ、よく……\n無事で……。		Eto... I'm the one who's... glad you're... safe...
-DATA_MAT2_MAT17_A2.PAC_3.5.9	town	カケル	あれ？\nなんで泣いてんの、マルレーネ？		Huh? Why're you crying, Marlene?
-DATA_MAT2_MAT17_A2.PAC_3.5.10	town	ナターシャ	……もう、カケルの鈍感！		
-DATA_MAT2_MAT17_A2.PAC_3.5.11	town	カケル	なんだよぉ。		What's that supposed to mean?
-DATA_MAT2_MAT17_A2.PAC_3.5.12	town	エト	こらこら、こんな時にケンカを\nしてどうする。		Now, now, what good is quarreling at a time like this?
-DATA_MAT2_MAT17_A2.PAC_3.6.1	town	レア	ヘレネ‼		
-DATA_MAT2_MAT17_A2.PAC_3.6.2	town	ヘレネ	……レア！		...Rhea!
-DATA_MAT2_MAT17_A2.PAC_3.7.0	town	レア	ヘレネ……やっと会えた！\n私の妹……‼		
-DATA_MAT2_MAT17_A2.PAC_3.7.1	town	ヘレネ	……お姉ちゃん……お姉ちゃん、\nお姉ちゃあんっ‼		
-DATA_MAT2_MAT17_A2.PAC_3.7.2	town	ナターシャ	よかった……（くすん）		
-DATA_MAT2_MAT17_A2.PAC_3.7.3	town	エト	やあ、トルル……久しぶりだな。		Hey, Torul... It's been a while.
-DATA_MAT2_MAT17_A2.PAC_3.7.5	town	トルル	僕はお前なんかにあったことは\nないぞ。それになんで名前を\n知ってるんだ？		
-DATA_MAT2_MAT17_A2.PAC_3.7.6	town	エト	（……しまった）		(...Oops.)
-DATA_MAT2_MAT17_A2.PAC_3.7.7	town	カケル	エト、それとね……このトルルが\n僕達と一緒に闘ってくれるん\nだって！		
-DATA_MAT2_MAT17_A2.PAC_3.7.8	town	トルル	ほんとはいやなんだけどね。		Not that I really want to.
-DATA_MAT2_MAT17_A2.PAC_3.7.9	town	エト	はっはっは、そうか。\nトルル、期待してるぞ。		Ha ha ha, I see. Torul, I'm counting on you.
-DATA_MAT2_MAT17_A2.PAC_3.7.10	town	エト	トルルはすでに仲間に加わっていた‼\n[AC96][A8FD][A3FF][A801][A90A]［ナターシャ］\nね、ねえ、こんなおめでたいこと\nがあったんですもの、\n細かいことはいいじゃない？		
-DATA_MAT2_MAT17_A2.PAC_3.7.11	town	エト	それより私達、中に入れて\nもらえるの？		
-DATA_MAT2_MAT17_A2.PAC_3.7.12	town	カケル	セイルがヤコブに頼んでたから\n大丈夫だと思うけど……。		
-DATA_MAT2_MAT17_A2.PAC_3.7.13	town	ナターシャ	……ヤコブ？		
-DATA_MAT2_MAT17_A2.PAC_3.7.14	town	カケル	ここの長老ドラゴンだよ。でも、\nセイルがあの調子だから……\nちょっと危ないかもしれない……。		
-DATA_MAT2_MAT17_A2.PAC_3.7.15	town	エト	はっはっは。まあいいさ。		
-DATA_MAT2_MAT17_A2.PAC_3.7.16	town	エト	砦に入ってみてとがめだて\nされなければ、それは許可された\nということだろう。		If we go into the fort and nobody stops us, I guess that means we have permission.
-DATA_MAT2_MAT17_A2.PAC_3.7.17	town	エト	みんな、今日はここで身体を\n休めてくれ……明日の朝には\n出発するぞ‼		
+DATA_MAT2_MAT17_A2.PAC_3.0.0	town	エト	ふぅ……やっとドラゴンの砦に\nたどり着いたぞ……おや？	Whew... We've finally reached the Dragon Fortress... Hm?	
+DATA_MAT2_MAT17_A2.PAC_3.0.1	town	ナターシャ	……エト……ドラゴンが\n見張ってるわ。大丈夫かしら？	...Eto... there's a dragon standing guard. Will we be all right?	...Eto... there's a dragon standing guard. Will we be all right?
+DATA_MAT2_MAT17_A2.PAC_3.0.2	town	エト	大丈夫だろう。あそこにいるのは\nホワイトドラゴンだ。	We should be fine. That's a White Dragon over there.	
+DATA_MAT2_MAT17_A2.PAC_3.0.3	town	エト	ホワイトドラゴンは、ドラゴン\nナイト以外の人間の指示には\n決して従わない。	White Dragons never obey the orders of any human but a Dragon Knight.	
+DATA_MAT2_MAT17_A2.PAC_3.0.4	town	エト	ルシフォンも彼らを仲間に\nすることはできないはずだ。	Even Lushifon shouldn't be able to make them his allies.	Even Lushifon shouldn't be able to make them his allies.
+DATA_MAT2_MAT17_A2.PAC_3.1.0	town	ホワイトドラゴン	待て！この砦はドラゴンナイト様\nのおわします所だ！\nただの人間が近づいてはならぬ！	Halt! This fortress is where the Dragon Knight-sama resides! No mere human may approach!	
+DATA_MAT2_MAT17_A2.PAC_3.1.1	town	ナターシャ	ドラゴンナイトですって⁉\nや、やっぱりルシフォンの手が\n回って……。	A Dragon Knight?! Th-then Lushifon got his hands on this place too...	
+DATA_MAT2_MAT17_A2.PAC_3.1.2	town	エト	いや……そうではないだろう。\n確かめてみようか。	No... I doubt that's it. Let's find out.	
+DATA_MAT2_MAT17_A2.PAC_3.2.0	town	エト	おい、そこのドラゴン！	Hey, you there, dragon!	
+DATA_MAT2_MAT17_A2.PAC_3.2.1	town	エト	君の名はラスカスか、\nさもなければサイレスというの\nではないか⁉	Your name wouldn't be Lascus, or else Cyres, would it?!	
+DATA_MAT2_MAT17_A2.PAC_3.2.2	town	サイレス	な……なんだと⁉なぜ人間が私の\n名を知っているのだ……\nしかもラスカスの名まで……？	Wh... what?! How does a human know my name... and Lascus's name as well...?	
+DATA_MAT2_MAT17_A2.PAC_3.2.3	town	エト	私はバーンの子息にして新たなる\nドラゴンナイト・セイル殿の\n友人だ！	I am a friend of Seil-dono, son of Bahn and the new Dragon Knight!	
+DATA_MAT2_MAT17_A2.PAC_3.2.4	town	エト	疑うなら砦の中にカケルという\n少年がいるはず。\n彼に確認させていただきたい！	If you doubt me, there should be a boy named Kakeru inside the fortress. I'd ask that you confirm it with him!	
+DATA_MAT2_MAT17_A2.PAC_3.3.0	town	ナターシャ	セイルがドラゴンナイト\nですって⁉……うそ……。	Seil is a Dragon Knight?! ...No way...	
+DATA_MAT2_MAT17_A2.PAC_3.4.0	town	エト	驚くことはないさ。彼は正真正銘、\nドラゴンナイト・バーンの息子\nなんだからな。	There's nothing to be surprised about. He is, beyond any doubt, the son of Bahn the Dragon Knight.	
+DATA_MAT2_MAT17_A2.PAC_3.4.1	town	エト	これで我々の軍にも\nドラゴンナイトが出来たわけだ。	And with that, our army now has a Dragon Knight of its own.	
+DATA_MAT2_MAT17_A2.PAC_3.4.2	town	カケル	おおいっ、ナターシャぁ！\nエトぉ！久しぶりだねえっ！[000A]	Heeey, Natashaaa! Etooo! Long time no see!![000A]	
+DATA_MAT2_MAT17_A2.PAC_3.5.0	town	エト	おおカケル、セイル。やったな！	Oh, Kakeru, Seil. You did it!	Oh, Kakeru, Seil. You did it!
+DATA_MAT2_MAT17_A2.PAC_3.5.1	town	カケル	うんっ！これでルシフォンなんか\nイチコロさっ！	Yeah! Now Lushifon's a pushover!	
+DATA_MAT2_MAT17_A2.PAC_3.5.3	town	カケル	あははっ！気にしないでよ、\n二人とも。	Ahaha! Don't mind him, you two.	
+DATA_MAT2_MAT17_A2.PAC_3.5.4	town	カケル	セイルはあんまり感動が\n激しすぎて、ずっとこんな調子\nなんだ。	Seil's been so overwhelmed with emotion, he's been like this the whole time.	
+DATA_MAT2_MAT17_A2.PAC_3.5.5	town	ナターシャ	……カケルの笑い声を聞くのって、\nなんだかとっても久しぶり\nみたいな気がするわ。	...It feels like it's been such a long time since I heard Kakeru laugh.	
+DATA_MAT2_MAT17_A2.PAC_3.5.6	town	ナターシャ	こっちまでうれしくなっちゃう。	It makes me happy too.	
+DATA_MAT2_MAT17_A2.PAC_3.5.7	town	エト	マルレーネ、君も無事で\nなによりだ……ありがとう。	Marlene, I'm glad you're safe too... Thank you.	Marlene, I'm glad you're safe too... Thank you.
+DATA_MAT2_MAT17_A2.PAC_3.5.8	town	マルレーネ	エト……あなたこそ、よく……\n無事で……。	Eto... I'm the one who's... glad you're... safe...	Eto... I'm the one who's... glad you're... safe...
+DATA_MAT2_MAT17_A2.PAC_3.5.9	town	カケル	あれ？\nなんで泣いてんの、マルレーネ？	Huh? Why're you crying, Marlene?	Huh? Why're you crying, Marlene?
+DATA_MAT2_MAT17_A2.PAC_3.5.10	town	ナターシャ	……もう、カケルの鈍感！	...Honestly, Kakeru, you're so dense!	
+DATA_MAT2_MAT17_A2.PAC_3.5.11	town	カケル	なんだよぉ。	What's that supposed to mean?	What's that supposed to mean?
+DATA_MAT2_MAT17_A2.PAC_3.5.12	town	エト	こらこら、こんな時にケンカを\nしてどうする。	Now, now, what good is quarreling at a time like this?	Now, now, what good is quarreling at a time like this?
+DATA_MAT2_MAT17_A2.PAC_3.6.1	town	レア	ヘレネ‼	Helene!!	
+DATA_MAT2_MAT17_A2.PAC_3.6.2	town	ヘレネ	……レア！	...Rhea!	...Rhea!
+DATA_MAT2_MAT17_A2.PAC_3.7.0	town	レア	ヘレネ……やっと会えた！\n私の妹……‼	Helene... I finally found you! My little sister...!!	
+DATA_MAT2_MAT17_A2.PAC_3.7.1	town	ヘレネ	……お姉ちゃん……お姉ちゃん、\nお姉ちゃあんっ‼	...Sis... Sis, Siiis!!	
+DATA_MAT2_MAT17_A2.PAC_3.7.2	town	ナターシャ	よかった……（くすん）	Thank goodness... (sniff)	
+DATA_MAT2_MAT17_A2.PAC_3.7.3	town	エト	やあ、トルル……久しぶりだな。	Hey, Torul... It's been a while.	Hey, Torul... It's been a while.
+DATA_MAT2_MAT17_A2.PAC_3.7.5	town	トルル	僕はお前なんかにあったことは\nないぞ。それになんで名前を\n知ってるんだ？	I've never met you before. And how do you know my name?	
+DATA_MAT2_MAT17_A2.PAC_3.7.6	town	エト	（……しまった）	(...Oops.)	(...Oops.)
+DATA_MAT2_MAT17_A2.PAC_3.7.7	town	カケル	エト、それとね……このトルルが\n僕達と一緒に闘ってくれるん\nだって！	Eto, and guess what... Torul here says he'll fight alongside us!	
+DATA_MAT2_MAT17_A2.PAC_3.7.8	town	トルル	ほんとはいやなんだけどね。	Not that I really want to.	Not that I really want to.
+DATA_MAT2_MAT17_A2.PAC_3.7.9	town	エト	はっはっは、そうか。\nトルル、期待してるぞ。	Ha ha ha, I see. Torul, I'm counting on you.	Ha ha ha, I see. Torul, I'm counting on you.
+DATA_MAT2_MAT17_A2.PAC_3.7.10	town	エト	トルルはすでに仲間に加わっていた‼\n[AC96][A8FD][A3FF][A801][A90A]［ナターシャ］\nね、ねえ、こんなおめでたいこと\nがあったんですもの、\n細かいことはいいじゃない？	Torul had already joined the party!!\n[AC96][A8FD][A3FF][A801][A90A]［Natasha］\nH-hey, something this happy has happened, so who cares about the little details, right?	
+DATA_MAT2_MAT17_A2.PAC_3.7.11	town	エト	それより私達、中に入れて\nもらえるの？	More importantly, will they let us inside?	
+DATA_MAT2_MAT17_A2.PAC_3.7.12	town	カケル	セイルがヤコブに頼んでたから\n大丈夫だと思うけど……。	Seil asked Jacob, so I think it'll be okay...	
+DATA_MAT2_MAT17_A2.PAC_3.7.13	town	ナターシャ	……ヤコブ？	...Jacob?	
+DATA_MAT2_MAT17_A2.PAC_3.7.14	town	カケル	ここの長老ドラゴンだよ。でも、\nセイルがあの調子だから……\nちょっと危ないかもしれない……。	He's the elder dragon here. But with Seil the way he is... it might be a little iffy...	
+DATA_MAT2_MAT17_A2.PAC_3.7.15	town	エト	はっはっは。まあいいさ。	Hahaha. Well, never mind.	
+DATA_MAT2_MAT17_A2.PAC_3.7.16	town	エト	砦に入ってみてとがめだて\nされなければ、それは許可された\nということだろう。	If we go into the fort and nobody stops us, I suppose that means we have permission.	If we go into the fort and nobody stops us, I guess that means we have permission.
+DATA_MAT2_MAT17_A2.PAC_3.7.17	town	エト	みんな、今日はここで身体を\n休めてくれ……明日の朝には\n出発するぞ‼	Everyone, rest yourselves here today... We leave tomorrow morning!!	

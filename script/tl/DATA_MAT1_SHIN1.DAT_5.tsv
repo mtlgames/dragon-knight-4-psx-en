@@ -1,12 +1,12 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_SHIN1.DAT_5.0.0	town	パンドラ	なによ？私になんの話があるっていうの⁉		
-DATA_MAT1_SHIN1.DAT_5.1.0	town	パンドラ	どうしたのよ？\nわざわざこんなところに呼びだして。		
-DATA_MAT1_SHIN1.DAT_5.2.0	town	パンドラ	あははは。どうしたのよ、\nあらたまって……。		
-DATA_MAT1_SHIN1.DAT_5.3.0	town	パンドラ	あらカケル……私も会いたかったの。\nどうしたの？		
-DATA_MAT1_SHIN1.DAT_5.4.0	town	パンドラ	あ、カケル……こんなところで\n何してるのよ⁉		
-DATA_MAT1_SHIN1.DAT_5.4.1	town	パンドラ	カケルは私の男なんだからね‼\n手を出さないでちょうだい‼		
-DATA_MAT1_SHIN1.DAT_5.4.2	town	カケル	あの……パンドラ？		
-DATA_MAT1_SHIN1.DAT_5.4.3	town	パンドラ	カケル‼あたしに見える所で他の女に\nちょっかいだすのはやめてちょうだい‼		
-DATA_MAT1_SHIN1.DAT_5.4.4	town	カケル	（こ、こわい……）		
-DATA_MAT1_SHIN1.DAT_5.5.1	town	パンドラ	……いまちょっと話なんかしたくない\n気分なのよね。あとにして。		
-DATA_MAT1_SHIN1.DAT_5.5.2	town	カケル	あらら……。		Whoops...
+DATA_MAT1_SHIN1.DAT_5.0.0	town	パンドラ	なによ？私になんの話があるっていうの⁉	What? What could you possibly have to talk to me about?!	
+DATA_MAT1_SHIN1.DAT_5.1.0	town	パンドラ	どうしたのよ？\nわざわざこんなところに呼びだして。	What's up? Calling me all the way out here.	
+DATA_MAT1_SHIN1.DAT_5.2.0	town	パンドラ	あははは。どうしたのよ、\nあらたまって……。	Ahahaha. What's up, being all formal like this...	
+DATA_MAT1_SHIN1.DAT_5.3.0	town	パンドラ	あらカケル……私も会いたかったの。\nどうしたの？	Oh, Kakeru... I wanted to see you too. What's up?	
+DATA_MAT1_SHIN1.DAT_5.4.0	town	パンドラ	あ、カケル……こんなところで\n何してるのよ⁉	Ah, Kakeru... what are you doing here?!	
+DATA_MAT1_SHIN1.DAT_5.4.1	town	パンドラ	カケルは私の男なんだからね‼\n手を出さないでちょうだい‼	Kakeru is MY man!! Keep your hands off him!!	
+DATA_MAT1_SHIN1.DAT_5.4.2	town	カケル	あの……パンドラ？	Um... Pandora?	
+DATA_MAT1_SHIN1.DAT_5.4.3	town	パンドラ	カケル‼あたしに見える所で他の女に\nちょっかいだすのはやめてちょうだい‼	Kakeru!! Quit messing around with other women where I can see you!!	
+DATA_MAT1_SHIN1.DAT_5.4.4	town	カケル	（こ、こわい……）	(Sh-she's scary...)	
+DATA_MAT1_SHIN1.DAT_5.5.1	town	パンドラ	……いまちょっと話なんかしたくない\n気分なのよね。あとにして。	...I'm not really in the mood to talk right now. Later.	
+DATA_MAT1_SHIN1.DAT_5.5.2	town	カケル	あらら……。	Whoops...	Whoops...

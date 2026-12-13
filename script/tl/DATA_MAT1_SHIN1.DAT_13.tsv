@@ -1,15 +1,15 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_SHIN1.DAT_13.0.0	town	ベイリット	カケルか……何の用？\n大した用事がなきゃ怒るよ。		
-DATA_MAT1_SHIN1.DAT_13.1.0	town	ベイリット	やあ、カケル……今日は何の用？		
-DATA_MAT1_SHIN1.DAT_13.2.0	town	ベイリット	カケル……こんな所で何してるの？		
-DATA_MAT1_SHIN1.DAT_13.3.0	town	ベイリット	カ、カケル……な、何か用……？		
-DATA_MAT1_SHIN1.DAT_13.4.0	town	ベイリット	あらあ……カケルう……何やってんのお？		
-DATA_MAT1_SHIN1.DAT_13.4.1	town	カケル	ベ、ベイリット⁉		
-DATA_MAT1_SHIN1.DAT_13.4.2	town	ベイリット	色々と相談に乗ってもらおうと\n思ったのにー、		
-DATA_MAT1_SHIN1.DAT_13.4.3	town	ベイリット	あたし以外の他の人の相談まで\n受けてるっていうわけ、ふーん。		
-DATA_MAT1_SHIN1.DAT_13.4.4	town	カケル	あのね、ベイリット……。		
-DATA_MAT1_SHIN1.DAT_13.4.5	town	ベイリット	後で絶対呼んでくれなきゃ\nどうなっても知らないよ？		
-DATA_MAT1_SHIN1.DAT_13.4.6	town	カケル	どうなっちゃうの⁉		
-DATA_MAT1_SHIN1.DAT_13.5.0	town	カケル	あ、あのね……ちょっとお話が……。		
-DATA_MAT1_SHIN1.DAT_13.5.1	town	ベイリット	だからあ、くだらない事で呼ばないでって\nいってるでしょーが‼		
-DATA_MAT1_SHIN1.DAT_13.5.2	town	カケル	怒ってる……。		
+DATA_MAT1_SHIN1.DAT_13.0.0	town	ベイリット	カケルか……何の用？\n大した用事がなきゃ怒るよ。	Kakeru, huh... What do you want? If it's nothing big, I'll get mad.	
+DATA_MAT1_SHIN1.DAT_13.1.0	town	ベイリット	やあ、カケル……今日は何の用？	Hey, Kakeru... what's up today?	
+DATA_MAT1_SHIN1.DAT_13.2.0	town	ベイリット	カケル……こんな所で何してるの？	Kakeru... what are you doing here?	
+DATA_MAT1_SHIN1.DAT_13.3.0	town	ベイリット	カ、カケル……な、何か用……？	K-Kakeru... d-did you want something...?	
+DATA_MAT1_SHIN1.DAT_13.4.0	town	ベイリット	あらあ……カケルう……何やってんのお？	Oh my... Kakeruuu... whatcha doin'?	
+DATA_MAT1_SHIN1.DAT_13.4.1	town	カケル	ベ、ベイリット⁉	B-Bayrit?!	
+DATA_MAT1_SHIN1.DAT_13.4.2	town	ベイリット	色々と相談に乗ってもらおうと\n思ったのにー、	And here I was gonna ask you for advice on all kinds of stuff,	
+DATA_MAT1_SHIN1.DAT_13.4.3	town	ベイリット	あたし以外の他の人の相談まで\n受けてるっていうわけ、ふーん。	but you're giving advice to people besides me too, huh. Hmmm.	
+DATA_MAT1_SHIN1.DAT_13.4.4	town	カケル	あのね、ベイリット……。	Look, Bayrit...	
+DATA_MAT1_SHIN1.DAT_13.4.5	town	ベイリット	後で絶対呼んでくれなきゃ\nどうなっても知らないよ？	If you don't call me later, no matter what, I can't promise what'll happen, okay?	
+DATA_MAT1_SHIN1.DAT_13.4.6	town	カケル	どうなっちゃうの⁉	What's gonna happen?!	
+DATA_MAT1_SHIN1.DAT_13.5.0	town	カケル	あ、あのね……ちょっとお話が……。	U-um... I kinda wanted to talk...	
+DATA_MAT1_SHIN1.DAT_13.5.1	town	ベイリット	だからあ、くだらない事で呼ばないでって\nいってるでしょーが‼	Like I keep telling you, don't call me over stupid stuff!!	
+DATA_MAT1_SHIN1.DAT_13.5.2	town	カケル	怒ってる……。	She's mad...	

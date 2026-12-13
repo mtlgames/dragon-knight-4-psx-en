@@ -58,7 +58,7 @@ DATA_MAT1_MAT21_A.PAC_3.19.2	town	ネレイド	マルクスの村の東には…
 DATA_MAT1_MAT21_A.PAC_3.19.4	town	カケル	わからないや。	No idea.	
 DATA_MAT1_MAT21_A.PAC_3.20.0	town	ネレイド	ライムリン大陸って……大きいの\nですか？	Is the Limerin continent... big?	Is the Limerin continent... big?
 DATA_MAT1_MAT21_A.PAC_3.20.1	town	カケル	僕も初めてきたんだよ……エトに\n聞けばわかるんじゃないの？	This is my first time here too... Wouldn't Eto know if you asked him?	This is my first time here too... Wouldn't Eto know if you asked him?
-DATA_MAT1_MAT21_A.PAC_3.20.2	town	ネレイド	だって、エトさんったら……\nナターシャさんと一緒なんです\nもの。	But Eto-san is... always with Natasha-san.	
+DATA_MAT1_MAT21_A.PAC_3.20.2	town	ネレイド	だって、エトさんったら……\nナターシャさんと一緒なんです\nもの。	But Eto-san is... with Natasha-san.	
 DATA_MAT1_MAT21_A.PAC_3.21.0	town	ネレイド	ルシフォンって、どんな人なの\nかしら……？	I wonder what kind of person Lushifon is...?	I wonder what kind of person Lushifon is...?
 DATA_MAT1_MAT21_A.PAC_3.22.0	town	カルタス	ようカケル……長い船旅だったな。\n……陸地に上がった時、脚が\nふらふらしちまったよ。	Hey, Kakeru... that was a long voyage. ...When I got back on land, my legs were all wobbly.	
 DATA_MAT1_MAT21_A.PAC_3.22.1	town	カケル	ルシフォンを倒すまで、もう船に\n乗ることもないね……ここはもう\nライムリン大陸なんだから。	Until we beat Lushifon, we won't need a ship... We're on the Limerin continent now.	Until we beat Lushifon, we won't need a ship... We're on the Limerin continent now.
@@ -166,7 +166,7 @@ DATA_MAT1_MAT21_A.PAC_3.54.3	town	カケル	ただ一生けん命に……相手
 DATA_MAT1_MAT21_A.PAC_3.54.4	town	ロザリンド	……難しくてよくわかんないな。	...That's too hard, I don't really get it.	
 DATA_MAT1_MAT21_A.PAC_3.54.5	town	カケル	ごめん、話すのヘタで……。	Sorry, I'm bad at explaining...	
 DATA_MAT1_MAT21_A.PAC_3.54.6	town	ロザリンド	ううん、いいの。相手を思い\n続けるのが大事だっていうことは\nなんとなくわかったから。	No, it's okay. I kind of got that what matters is to keep caring about them.	
-DATA_MAT1_MAT21_A.PAC_3.54.8	town	ロザリンド	よーしっ。これからもアタック\nつづけるわよ！マルレーネには\n負けないわっ‼	All right! I'll keep on attacking! I won't lose to Marlene!!	
+DATA_MAT1_MAT21_A.PAC_3.54.8	town	ロザリンド	よーしっ。これからもアタック\nつづけるわよ！マルレーネには\n負けないわっ‼	All right! I'll keep making a play for him! I won't lose to Marlene!!	
 DATA_MAT1_MAT21_A.PAC_3.54.10	town	ロザリンド	押しの一手で、セイルにきっと\n私のことを振り返らせて\n見せるわっ！	I'll keep pushing, and I'll make Seil turn and look my way for sure!	I'll keep pushing, and I'll make Seil turn and look my way for sure!
 DATA_MAT1_MAT21_A.PAC_3.54.11	town	カケル	（これでよかったのかなぁ？）	(Was that the right thing to say?)	
 DATA_MAT1_MAT21_A.PAC_3.55.0	town	ロザリンド	カケル……私がこんなことを\n聞いたなんて、セイルには\n言わないでね。	Kakeru... don't tell Seil I asked you about this, okay?	
@@ -193,7 +193,7 @@ DATA_MAT1_MAT21_A.PAC_3.63.1	town	ラビット	僕はがんばるにょ……ル
 DATA_MAT1_MAT21_A.PAC_3.64.0	town	ラビット	にょにょにょ……絶対に\n負けないにょ。	Nyo-nyo-nyo... I'm never gonna lose, nyo.	
 DATA_MAT1_MAT21_A.PAC_3.65.0	town	ラビット	カケル……次の戦闘で、僕が\n大活躍する予定だにょ。	Kakeru... in the next battle, I'm planning to be a big hero, nyo.	Kakeru... in the next battle, I'm planning to be a big hero, nyo.
 DATA_MAT1_MAT21_A.PAC_3.66.0	town	パウエル	おお、カケル殿……また闘いが\n始まるでござるな。	Ah, Kakeru-dono... the battle begins anew, does it not?	
-DATA_MAT1_MAT21_A.PAC_3.66.1	town	パウエル	拙者、がんばるでござる。\n……カケル殿、見てて下され。	I shall give it my all. ...Kakeru-dono, pray watch over me.	
+DATA_MAT1_MAT21_A.PAC_3.66.1	town	パウエル	拙者、がんばるでござる。\n……カケル殿、見てて下され。	I shall give it my all. ...Kakeru-dono, pray watch me.	
 DATA_MAT1_MAT21_A.PAC_3.67.0	town	パウエル	それにしても、ひどい風景で\nござるな。	Even so, 'tis a terrible sight indeed.	
 DATA_MAT1_MAT21_A.PAC_3.67.1	town	パウエル	……ルシフォン軍が、この街を\n破壊したに決まってるでござる。	...Lushifon's army surely laid waste to this town, good sir.	
 DATA_MAT1_MAT21_A.PAC_3.68.0	town	パウエル	この街の住人達も、みんな\nひどい目にあってるでござる。	The people of this town, too, have all suffered terribly.	
@@ -248,8 +248,8 @@ DATA_MAT1_MAT21_A.PAC_3.80.20	town	カケル	……あははははっ！	...Ahah
 DATA_MAT1_MAT21_A.PAC_3.80.21	town	ベイリット	……こ、この……カケルっ‼	...Wh-why you... Kakeru!!	
 DATA_MAT1_MAT21_A.PAC_3.81.0	town	カケル	（あ……ベイリットだ）	(Oh... it's Bayrit.)	
 DATA_MAT1_MAT21_A.PAC_3.81.1	town	ベイリット	そんな……あたしが……\nひかれている？\nあんな……軟弱者に？	No way... me... attracted? To a... wimp like that?	
-DATA_MAT1_MAT21_A.PAC_3.81.2	town	ベイリット	ありえない！あたしはあの方に\n全ての愛を捧げた身、あの方の\nどれい……それが他の男に\nひかれるなど‼	Impossible! I've given all my love to that person, I'm that person's slave... and I'm attracted to another man?!	
-DATA_MAT1_MAT21_A.PAC_3.81.3	town	ベイリット	ベイリット！お前はあの方の愛を\n得るためなら、どんなことでも\nするのではなかったの⁉	Bayrit! Weren't you going to do anything at all to win that person's love?!	
+DATA_MAT1_MAT21_A.PAC_3.81.2	town	ベイリット	ありえない！あたしはあの方に\n全ての愛を捧げた身、あの方の\nどれい……それが他の男に\nひかれるなど‼	Impossible! I've given all my love to my master, I'm my master's slave... and I'm drawn to another man?!	
+DATA_MAT1_MAT21_A.PAC_3.81.3	town	ベイリット	ベイリット！お前はあの方の愛を\n得るためなら、どんなことでも\nするのではなかったの⁉	Bayrit! Weren't you going to do anything at all to win your master's love?!	
 DATA_MAT1_MAT21_A.PAC_3.81.4	town	ベイリット	それが……それが……\nこのザマは何⁉	And yet... and yet... what is this sorry state?!	
 DATA_MAT1_MAT21_A.PAC_3.81.5	town	ベイリット	あたしは……あたしは……。	I... I...	
 DATA_MAT1_MAT21_A.PAC_3.81.6	town	カケル	（なんか……声をかけづらいな\n……そっとしておこう）	(Somehow... it's hard to talk to her... I'll leave her alone.)	
@@ -258,9 +258,9 @@ DATA_MAT1_MAT21_A.PAC_3.83.0	town	ロイドン	カケル……僕は決心した
 DATA_MAT1_MAT21_A.PAC_3.83.1	town	カケル	決心したって……何を？	Made up your mind... about what?	
 DATA_MAT1_MAT21_A.PAC_3.83.2	town	ロイドン	決まってるじゃないか……僕も君達と一緒に\n闘うんだ。	Isn't it obvious? ...I'm going to fight alongside you all.	
 DATA_MAT1_MAT21_A.PAC_3.83.3	town	カケル	ほ、本気なの⁉	A-are you serious?!	
-DATA_MAT1_MAT21_A.PAC_3.84.0	town	ロイドン	もちろん本気さ……正直言って恐いけど、\n彼女と相談して決めたことなんだ。	Of course I'm serious... Honestly, I'm scared, but I decided it with my girlfriend.	Of course I'm serious... Honestly, I'm scared, but I decided it with my girlfriend.
-DATA_MAT1_MAT21_A.PAC_3.84.2	town	カケル	彼女って……誰のこと？	Your girlfriend... who's that?	
-DATA_MAT1_MAT21_A.PAC_3.84.4	town	ロイドン	僕は彼女なんて言ってないぞ。	I never said anything about a girlfriend.	I never said anything about a girlfriend.
+DATA_MAT1_MAT21_A.PAC_3.84.0	town	ロイドン	もちろん本気さ……正直言って恐いけど、\n彼女と相談して決めたことなんだ。	Of course I'm serious... Honestly, I'm scared, but I decided it after talking it over with her.	Of course I'm serious... Honestly, I'm scared, but I decided it with my girlfriend.
+DATA_MAT1_MAT21_A.PAC_3.84.2	town	カケル	彼女って……誰のこと？	Her... who's that?	
+DATA_MAT1_MAT21_A.PAC_3.84.4	town	ロイドン	僕は彼女なんて言ってないぞ。	I never said anything about "her".	I never said anything about a girlfriend.
 DATA_MAT1_MAT21_A.PAC_3.84.5	town	カケル	言ったよ。	Yes, you did.	Yes, you did.
 DATA_MAT1_MAT21_A.PAC_3.85.0	town	ロイドン	もちろん本気さ……正直言って恐いけど、\n自分で決めたことなんだ。	Of course I'm serious... Honestly, I'm scared, but it's what I decided for myself.	Of course I'm serious... Honestly, I'm scared, but it's what I decided for myself.
 DATA_MAT1_MAT21_A.PAC_3.85.1	town	カケル	大丈夫かなあ、ルシフォン軍は強いよ。	Are you sure about this? Lushifon's army is strong.	Are you sure about this? Lushifon's army is strong.
@@ -270,8 +270,8 @@ DATA_MAT1_MAT21_A.PAC_3.86.2	town	ロイドン	この街に隠れてた連中を
 DATA_MAT1_MAT21_A.PAC_3.86.3	town	ロイドン	……僕と同じように弱そうなやつらだけど、\n誰もいないよりはマシだろう？	...They look about as weak as me, but they're better than nobody, right?	
 DATA_MAT1_MAT21_A.PAC_3.86.4	town	ロイドン	これでさらにリアルな冒険小説が書けるぞ。\n……カケル君、期待しててくれ‼	Now I can write an even more realistic adventure novel. ...Kakeru-kun, look forward to it!!	
 DATA_MAT1_MAT21_A.PAC_3.86.5	town	ロイドン	ロイドンが仲間に加わった‼	Roydon joined the party!!	
-DATA_MAT1_MAT21_A.PAC_3.87.0	town	ロイドン	よーし、さっそく彼女に\n報告するぞ‼	All right, I'll go tell my girlfriend right away!!	
-DATA_MAT1_MAT21_A.PAC_3.87.1	town	カケル	ほら……また彼女って言った。	See... you said "girlfriend" again.	See... you said "girlfriend" again.
+DATA_MAT1_MAT21_A.PAC_3.87.0	town	ロイドン	よーし、さっそく彼女に\n報告するぞ‼	All right, I'll go tell her right away!!	
+DATA_MAT1_MAT21_A.PAC_3.87.1	town	カケル	ほら……また彼女って言った。	See... you said "her" again.	See... you said "girlfriend" again.
 DATA_MAT1_MAT21_A.PAC_3.88.0	town	ロイドン	よーし、これでさらにすばらしい\n文章が書けるぞ‼	All right, now I can write even more wonderful prose!!	
 DATA_MAT1_MAT21_A.PAC_3.89.0	town	ロイドン	さてと、これで僕も仲間になれたわけだ。\n……これからもよろしく頼むよ。	Well then, now I'm one of your comrades too. ...I'm counting on you from here on.	
 DATA_MAT1_MAT21_A.PAC_3.89.1	town	カケル	うん……じゃあもう、話をしなくて\nいいんだね。	Okay... So I don't have to tell you stories anymore, right?	
@@ -291,7 +291,7 @@ DATA_MAT1_MAT21_A.PAC_3.96.0	town	サイレス	おい……私に近づくな。
 DATA_MAT1_MAT21_A.PAC_3.97.0	town	サイレス	私に近づくなと言っているだろう。\n……人間の匂いがつくと、\n砦に戻った時に嫌われるからな。	I told you to stay away from me. ...If I get the human smell on me, they'll shun me when I go back to the fortress.	
 DATA_MAT1_MAT21_A.PAC_3.98.0	town	サイレス	おいお前、人間の言葉が\nわからないのか？\n……私に近づくなと言ってるんだ。	Hey, you, don't you understand human speech? ...I'm telling you to stay away from me.	
 DATA_MAT1_MAT21_A.PAC_3.99.0	town	カケル	やあ、ロイドン。	Hi, Roydon.	Hi, Roydon.
-DATA_MAT1_MAT21_A.PAC_3.99.1	town	ベンガル	私はロイドンではない……ペンを\n片手にルシフォンと闘う戦士、\nベンガル様だ。	I am not Roydon... I am the great Bengal, the warrior who fights Lushifon pen in hand.	I am not Roydon... I am the great Bengal, the warrior who fights Lushifon pen in hand.
+DATA_MAT1_MAT21_A.PAC_3.99.1	town	ベンガル	私はロイドンではない……ペンを\n片手にルシフォンと闘う戦士、\nベンガル様だ。	I am not Roydon... I am Bengal-sama, the warrior who fights Lushifon pen in hand.	I am not Roydon... I am the great Bengal, the warrior who fights Lushifon pen in hand.
 DATA_MAT1_MAT21_A.PAC_3.99.2	town	カケル	ペンを片手に闘う戦士？	A warrior who fights with pen in hand?	A warrior who fights with pen in hand?
 DATA_MAT1_MAT21_A.PAC_3.99.3	town	ベンガル	ふっふっふっ……剣で闘うなど、\nもはやふるいのだ。	Heh heh heh... Fighting with swords is old hat now.	
 DATA_MAT1_MAT21_A.PAC_3.99.4	town	ベンガル	我らが手に持つペンこそ、悪事を\n滅ぼすゆいいつの武器だ‼	The pen we hold in our hands is the one weapon that can destroy evil!!	
@@ -452,7 +452,7 @@ DATA_MAT1_MAT21_A.PAC_3.130.6	town	カケル	じゃあ弱いって言われた�
 DATA_MAT1_MAT21_A.PAC_3.130.7	town	パンドラ	それも寂しいわね……。	That would make me sad too...	
 DATA_MAT1_MAT21_A.PAC_3.130.8	town	カケル	……女の人って難しいなあ……。	...Women sure are complicated...	
 DATA_MAT1_MAT21_A.PAC_3.131.0	town	カケル	それだけじゃない。\nすごくきれいになったよ。	That's not all. You've gotten really beautiful, too.	
-DATA_MAT1_MAT21_A.PAC_3.131.1	town	パンドラ	あはははっ。カケルって\nウソがつけない性格だから大好きよ。	Ahahaha. I love that you can't tell a lie, Kakeru.	
+DATA_MAT1_MAT21_A.PAC_3.131.1	town	パンドラ	あはははっ。カケルって\nウソがつけない性格だから大好きよ。	Ahahaha. That's why I love you, Kakeru. You just can't tell a lie.	
 DATA_MAT1_MAT21_A.PAC_3.131.2	town	カケル	……パンドラは僕にとって\nおねーさんって感じなんだ。	...To me, Pandora, you're like a big sister.	
 DATA_MAT1_MAT21_A.PAC_3.131.3	town	パンドラ	おねーさん？カケルにとったら\nそうなっちゃうのかしらね……。	A big sister? I suppose that's how it would seem to you, Kakeru...	
 DATA_MAT1_MAT21_A.PAC_3.131.4	town	カケル	きれいだし、とっても大人だし、\nすてきなおねーさんだよ、パンドラは。	You're pretty, and really grown-up... You're a wonderful big sister, Pandora.	
@@ -486,7 +486,7 @@ DATA_MAT1_MAT21_A.PAC_3.136.11	town	カケル	僕？そうだなあ……	Me? Le
 DATA_MAT1_MAT21_A.PAC_3.136.12	town	カケル	A：もちろんいるよ。\nB：いるよ……目の前に。\nC：全ての女の子さ。	A: Of course there is.\nB: There is... right in front of me.\nC: All girls.	
 DATA_MAT1_MAT21_A.PAC_3.137.0	town	カケル	うん。もちろんいるよ。	Yeah. Of course there is.	
 DATA_MAT1_MAT21_A.PAC_3.137.1	town	ターニャン	そうかにゃん。	I see, nya.	
-DATA_MAT1_MAT21_A.PAC_3.137.2	town	カケル	な、何か答えがあっさりしてるねえ。	Y-you're kinda taking that lightly.	
+DATA_MAT1_MAT21_A.PAC_3.137.2	town	カケル	な、何か答えがあっさりしてるねえ。	Th-that's all you've got to say?	
 DATA_MAT1_MAT21_A.PAC_3.137.4	town	ターニャン	カケルは何て答えて\n欲しかったのかにゃん？	How did you want me to answer, Kakeru, nya?	
 DATA_MAT1_MAT21_A.PAC_3.137.5	town	カケル	別に大きなリアクションは要らないけれど、\n逆に何のリアクションもないってのは……。	I don't need a big reaction or anything, but no reaction at all is kinda...	
 DATA_MAT1_MAT21_A.PAC_3.137.6	town	ターニャン	わかったにゃん。\nじゃあ、カケルは誰が好きかにゃん？	Understood, nya. So, who do you like, Kakeru, nya?	
@@ -575,7 +575,7 @@ DATA_MAT1_MAT21_A.PAC_3.146.4	town	カケル	セイルの好みは知らない�
 DATA_MAT1_MAT21_A.PAC_3.146.5	town	ロザリンド	どうしてそんな事が言えるのよう。	How can you say that?	
 DATA_MAT1_MAT21_A.PAC_3.146.6	town	カケル	だって、ロザリンドは真剣に悩む程\nセイルが好きなんじゃないか。	Because you like Seil so much you're seriously worrying over it.	
 DATA_MAT1_MAT21_A.PAC_3.146.7	town	ロザリンド	それはそうだけど……。	Well, yes, but...	
-DATA_MAT1_MAT21_A.PAC_3.146.8	town	カケル	だったらきっとその想いはセイルにも\n届くはずだよ。	Then I'm sure Seil will feel it too.	
+DATA_MAT1_MAT21_A.PAC_3.146.8	town	カケル	だったらきっとその想いはセイルにも\n届くはずだよ。	Then I'm sure Seil will realize how you feel.	
 DATA_MAT1_MAT21_A.PAC_3.146.10	town	ロザリンド	そうよね……そうよ‼\nきっとセイルは私の事を見てくれるわ‼	You're right... That's it!! I'm sure Seil will look at me!!	
 DATA_MAT1_MAT21_A.PAC_3.146.11	town	カケル	僕も応援してるよ、ロザリンド。	I'm rooting for you too, Rosalind.	
 DATA_MAT1_MAT21_A.PAC_3.146.12	town	ロザリンド	ありがとう、カケル。\n私がんばるわ‼	Thank you, Kakeru. I'll do my best!!	

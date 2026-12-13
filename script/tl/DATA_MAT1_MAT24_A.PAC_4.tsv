@@ -1,429 +1,429 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_MAT24_A.PAC_4.0.0	town	エト	とうとう着いたぞ……ここが\nライムリン王国だ。		
-DATA_MAT1_MAT24_A.PAC_4.0.1	town	カケル	エト……誰もいないね。		
-DATA_MAT1_MAT24_A.PAC_4.0.2	town	セイル	きっとお城の中に隠れてるんだよ。		They must be hiding inside the castle.
-DATA_MAT1_MAT24_A.PAC_4.0.3	town	ラスカス	さすがセイル様。\n……私もそう思います。		
-DATA_MAT1_MAT24_A.PAC_4.1.0	town	ネレイド	なんだか……恐い。		Somehow... I'm scared.
-DATA_MAT1_MAT24_A.PAC_4.2.0	town	カルタス	なんだか……いやな雰囲気だぜ。		Somethin' about this place... feels nasty.
-DATA_MAT1_MAT24_A.PAC_4.3.0	town	カロン	カケル殿、ルシフォンはこの城の\n中にいるはずだ。		
-DATA_MAT1_MAT24_A.PAC_4.4.0	town	ネプチューン	気味が悪いほど静かね……何か\nたくらんでるんじゃないかしら？		
-DATA_MAT1_MAT24_A.PAC_4.5.0	town	ゴロンゴン	この王国には、バナナ台が\nないのか？		
-DATA_MAT1_MAT24_A.PAC_4.5.1	town	ゴロンゴン	……もしそうだとしたら、\n不きんしんな国だ。		
-DATA_MAT1_MAT24_A.PAC_4.6.0	town	パンドラ	カケル、早くお城の中に\n入りましょうよ。		Kakeru, let's hurry into the castle.
-DATA_MAT1_MAT24_A.PAC_4.7.0	town	メイフェア	ああ……やっとみんなのかたきが\n討てるのですね。		
-DATA_MAT1_MAT24_A.PAC_4.8.0	town	クラリス	ああ、やっとみんなのかたきが\n討てるんだな。		Yeah, at last we can avenge everyone.
-DATA_MAT1_MAT24_A.PAC_4.9.0	town	サントス	おい、何をぐずぐずしてるんだよ。\n……とっとと城の中に\nなだれ込もうぜ‼		
-DATA_MAT1_MAT24_A.PAC_4.10.0	town	ガリバン	エト殿……早く城の中に入るぞい。		Eto... let's get inside the castle quick, I tell ye.
-DATA_MAT1_MAT24_A.PAC_4.11.0	town	ビアンカ	お父様……やっとルシフォンと\n闘うことが出来そうですわ。		
-DATA_MAT1_MAT24_A.PAC_4.13.0	town	セイラ	ルシフォンに、このすらりと\n伸びた脚を見せてあげるわ。		
-DATA_MAT1_MAT24_A.PAC_4.14.0	town	ロザリンド	セイル、お城の中に入ったら、\n私の側にいて‼		
-DATA_MAT1_MAT24_A.PAC_4.15.0	town	ピエール	お、俺は……恐くないぞ。		I-I'm... not scared.
-DATA_MAT1_MAT24_A.PAC_4.16.0	town	ジーナ	カケル、爆弾を山ほど\n用意しちゃった。		
-DATA_MAT1_MAT24_A.PAC_4.16.1	town	ジーナ	……いつお城に入っても\n大丈夫だからね。		
-DATA_MAT1_MAT24_A.PAC_4.17.0	town	ラビット	にょにょにょ……あ、脚が\n震えるにょ。		Nyonyonyo... m-my legs are shaking, nyo.
-DATA_MAT1_MAT24_A.PAC_4.18.0	town	パウエル	拙者、この時のためにがんばって\nきたでござる。ルシフォンに、\n爆弾をくらわしてやるでござる。		
-DATA_MAT1_MAT24_A.PAC_4.19.0	town	ターニャン	にゃにゃにゃ。ルシフォンは敵の\nボスだから、きっと高価な物を\n持ってるにゃん。		Nyanyanya. Lushifon's the enemy boss, so he must have lots of expensive stuff, nya.
-DATA_MAT1_MAT24_A.PAC_4.20.0	town	バルカン	カケル……マルレーネの姿が\n見えないな。		Kakeru... I don't see Marlene anywhere.
-DATA_MAT1_MAT24_A.PAC_4.21.0	town	レア	ヘレネのかたきは必ずとるわ。		
-DATA_MAT1_MAT24_A.PAC_4.22.0	town	サラ	へへっ。いよいよ悪の親玉に\n会えるってわけね。		
-DATA_MAT1_MAT24_A.PAC_4.23.0	town	ロイドン	カ、カケル君……この中に\nルシフォンがいるかと思うと、\n失神しちゃいそうだ。		
-DATA_MAT1_MAT24_A.PAC_4.24.0	town	トルル	カケル、僕達は観光に来たんじゃ\nないでしょ？		
-DATA_MAT1_MAT24_A.PAC_4.24.1	town	トルル	……早くお城の中に入って、\nルシフォンをやっつけようよ。		
-DATA_MAT1_MAT24_A.PAC_4.24.2	town	サイレス	トルルの言う通りだ。私はもう\n砦に帰りたい。		
-DATA_MAT1_MAT24_A.PAC_4.25.0	town	エト	よーしみんな、城の入口に\n集合だ‼……ルシフォンは城の中\nにいるはずだぞ‼		
-DATA_MAT1_MAT24_A.PAC_4.26.0	town	エト	ここが……ライムリン城か。		So this... is Limerin Castle.
-DATA_MAT1_MAT24_A.PAC_4.26.1	town	カケル	エト……物音一つしないね。		
-DATA_MAT1_MAT24_A.PAC_4.26.2	town	セイル	そうか、ルシフォンは逃げたんだ。\n……だから僕達も、城の中に入る\n必要はないってことだね。		
-DATA_MAT1_MAT24_A.PAC_4.26.3	town	ナターシャ	まさか……ルシフォンが逃げる\nなんて考えられないわ。		
-DATA_MAT1_MAT24_A.PAC_4.27.0	town	ネレイド	この城の中に……ルシフォンが\nいるんですね。		Inside this castle... is Lushifon.
-DATA_MAT1_MAT24_A.PAC_4.28.0	town	カルタス	なあエト、本当にここが\nライムリン王国なのか？		
-DATA_MAT1_MAT24_A.PAC_4.29.0	town	カロン	カケル殿、早く城の中に\n入ろうではないか。		Master Kakeru, shall we not enter the castle at once?
-DATA_MAT1_MAT24_A.PAC_4.30.0	town	ネプチューン	ルシフォン……とうとうやつの\n顔を拝むことが出来るわ。		
-DATA_MAT1_MAT24_A.PAC_4.31.0	town	ゴロンゴン	バナナ屋さんのためだ……。\nがんばるぞっ‼		
-DATA_MAT1_MAT24_A.PAC_4.32.0	town	パンドラ	らららら～～……歌をうたえば、\nルシフォンが出てくるとか？		La la la la~~... Maybe if I sing a song, Lushifon will come out?
-DATA_MAT1_MAT24_A.PAC_4.33.0	town	メイフェア	クラリス……待ってて。		Clarice... wait for me.
-DATA_MAT1_MAT24_A.PAC_4.34.0	town	クラリス	メイフェア……私が助けてやるぜ。		Mayfair... I'll save you.
-DATA_MAT1_MAT24_A.PAC_4.35.0	town	サントス	ち、ちっくしょう。脚の震えが\n止まらないぞ。		D-dammit. My legs won't stop shaking.
-DATA_MAT1_MAT24_A.PAC_4.36.0	town	ガリバン	が、がんばるぞいっ‼		
-DATA_MAT1_MAT24_A.PAC_4.37.0	town	ビアンカ	カケルさん、ロンボニ城よりも\n大きいですわ。		Kakeru, it's even bigger than Romboni Castle.
-DATA_MAT1_MAT24_A.PAC_4.39.0	town	セイラ	私がルシフォンの周りをぐるぐる\n回るから、その間にみんなで\n袋だたきにしちゃいましょうよ。		
-DATA_MAT1_MAT24_A.PAC_4.40.0	town	ロザリンド	あーんっ……恐いよぉ。		Waaah... I'm scared...
-DATA_MAT1_MAT24_A.PAC_4.41.0	town	ピエール	お、俺様の伝記のために……\nが、がんばるぞお‼		
-DATA_MAT1_MAT24_A.PAC_4.42.0	town	ジーナ	カケル、城の入口にカギが\nかかってたら……私の爆弾で\n吹っ飛ばしてあげる。		
-DATA_MAT1_MAT24_A.PAC_4.43.0	town	ラビット	にょにょにょにょにょ。\n……脚だけじゃなくて、身体全身\nが震えてきたにょ。		
-DATA_MAT1_MAT24_A.PAC_4.44.0	town	パウエル	カケル殿、エト殿……拙者達は\n観光に来たのではないでござるぞ。		
-DATA_MAT1_MAT24_A.PAC_4.45.0	town	ターニャン	にゃんにゃん……初めて\nライムリン城を見たにゃん。		
-DATA_MAT1_MAT24_A.PAC_4.46.0	town	バルカン	何度も言うが、マルレーネは\nどこに行ったのだ？		
-DATA_MAT1_MAT24_A.PAC_4.47.0	town	レア	ヘレネ……すぐにかたきを討って\nあげるからね。		
-DATA_MAT1_MAT24_A.PAC_4.48.0	town	サラ	ベイリットに遊ばれたぶんまで、\n百倍にしてたたき返して\nあげるわよ！		
-DATA_MAT1_MAT24_A.PAC_4.49.0	town	ロイドン	と、とうとう小説も最終章に\n入る訳だ……うーん。		
-DATA_MAT1_MAT24_A.PAC_4.50.0	town	エト	みんな！気をひきしめていくぞ‼		
-DATA_MAT1_MAT24_A.PAC_4.51.0	town	セイル	この城の中に、ルシフォンは\nいるんだね……。		Lushifon is inside this castle...
-DATA_MAT1_MAT24_A.PAC_4.51.1	town	セイル	ルシフォンを倒せば、パパは元に\n戻るんだ……そう考えると、脚の\n震えが止まるんだ。		
-DATA_MAT1_MAT24_A.PAC_4.52.0	town	セイル	僕はドラゴンナイトなんだ……。		I'm a Dragon Knight...
-DATA_MAT1_MAT24_A.PAC_4.53.0	town	エト	カケル……そろそろ入るか？		Kakeru... shall we go in?
-DATA_MAT1_MAT24_A.PAC_4.54.0	town	カケル	うん……中に入ろう。		Yeah... let's go in.
-DATA_MAT1_MAT24_A.PAC_4.54.1	town	エト	よーし……みんな、今から\n城の中に入るぞ‼		
-DATA_MAT1_MAT24_A.PAC_4.54.2	town	セイル	どきどきどき……\nき、緊張するなあ。		Ba-dump ba-dump ba-dump... I-I'm so nervous.
-DATA_MAT1_MAT24_A.PAC_4.55.0	town	カケル	いや……まだ入らない。		No... not going in yet.
-DATA_MAT1_MAT24_A.PAC_4.55.1	town	エト	そうか……カケルでも緊張する\nことがあるんだな。		
-DATA_MAT1_MAT24_A.PAC_4.56.0	town	ナターシャ	カケル……緊張してるの？		Kakeru... are you nervous?
-DATA_MAT1_MAT24_A.PAC_4.56.2	town	ナターシャ	カケルにしてはめずらしく、顔が\n強ばってるみたい。		
-DATA_MAT1_MAT24_A.PAC_4.56.4	town	カケル	別に緊張なんかしてないよ。\n……ただ、ちょっとだけいやな\n予感がするんだ。		
-DATA_MAT1_MAT24_A.PAC_4.57.0	town	ナターシャ	カケル……今度こそ、最後の闘い\nなのね。		
-DATA_MAT1_MAT24_A.PAC_4.58.0	town	ネレイド	カケルさん……ここまで\n来れたのも、あなたのおかげです。		
-DATA_MAT1_MAT24_A.PAC_4.59.0	town	ネレイド	私の魔法ではかなわないかも\nしれませんが……\nせいいっぱい闘ってみます。		
-DATA_MAT1_MAT24_A.PAC_4.60.0	town	カルタス	カケルよう、心臓が\n破裂しそうだぜ。		Hey, Kakeru, my heart feels like it's gonna burst.
-DATA_MAT1_MAT24_A.PAC_4.61.0	town	カルタス	カケル……本当にルシフォンは、\n城の中にいるんだろうな？		
-DATA_MAT1_MAT24_A.PAC_4.62.1	town	カロン	たとえルシフォンに破れ、死に\n絶えたとしても、\n……私はカケル殿の事を忘れんぞ。		
-DATA_MAT1_MAT24_A.PAC_4.63.0	town	カロン	カケル殿……早く城の中に入ろう\nではないか。		
-DATA_MAT1_MAT24_A.PAC_4.64.0	town	ネプチューン	とうとう来たわね……この城の\n中にルシフォンがいるのね。		
-DATA_MAT1_MAT24_A.PAC_4.65.0	town	ネプチューン	ルシフォンの顔を、じっくり\n拝んでやるわ。		I'm gonna get a good long look at Lushifon's face.
-DATA_MAT1_MAT24_A.PAC_4.66.0	town	ゴロンゴン	私はルシフォンを倒して、\n世界一のバナナ屋さんになって\nやるんだ。		
-DATA_MAT1_MAT24_A.PAC_4.67.0	town	ゴロンゴン	カケル、男は夢を実現させない\nとな……世界一のバナナ屋さんに\nなったら、また会いに来てくれよ。		
-DATA_MAT1_MAT24_A.PAC_4.68.0	town	パンドラ	ルシフォンを倒したら、\nまた踊り子でもしようかしら？		Once we beat Lushifon, maybe I'll go back to being a dancer?
-DATA_MAT1_MAT24_A.PAC_4.69.0	town	パンドラ	カケル……ルシフォンを倒したら、\nお店に見に来てね。		
-DATA_MAT1_MAT24_A.PAC_4.70.0	town	メイフェア	カケルさん、私の弓でルシフォン\nの心臓を射ぬいてみせます。		
-DATA_MAT1_MAT24_A.PAC_4.71.0	town	メイフェア	殺された仲間達の恨みを、やっと\nはらすことが出来そうです。		
-DATA_MAT1_MAT24_A.PAC_4.72.0	town	クラリス	ちくしょう……心臓が\nどきどきするぜ。		
-DATA_MAT1_MAT24_A.PAC_4.73.0	town	クラリス	カケル、早く城の中に入ろうぜ。		Kakeru, let's hurry into the castle.
-DATA_MAT1_MAT24_A.PAC_4.73.1	town	クラリス	……ここで待ってても、\nルシフォンが出てくるとは\n思えないからな。		
-DATA_MAT1_MAT24_A.PAC_4.74.0	town	サントス	カケルよう、ルシフォンを倒して\n軍隊を解散しても……俺の事を\n忘れるんじゃねーぞ。		
-DATA_MAT1_MAT24_A.PAC_4.75.0	town	サントス	城に入って、ルシフォンの顔に\nつばを吐きかけてやる……。		
-DATA_MAT1_MAT24_A.PAC_4.76.0	town	ガリバン	カケル殿、ここで待ってる場合\nではないぞい……早く城の中に\n入ろうではないか。		
-DATA_MAT1_MAT24_A.PAC_4.77.0	town	ガリバン	ルシフォンに、私達の力を\n思い知らせてやるぞい。		
-DATA_MAT1_MAT24_A.PAC_4.78.0	town	ビアンカ	カケルさん……がんばりましょう。		Kakeru... let's do our best.
-DATA_MAT1_MAT24_A.PAC_4.81.0	town	ネクラマンサー	カケル……色々とありがとうな。		Kakeru... thanks for everything.
-DATA_MAT1_MAT24_A.PAC_4.82.0	town	セイラ	私のすらりと伸びた脚が\n大活躍する時が来たようね……。		
-DATA_MAT1_MAT24_A.PAC_4.83.0	town	セイラ	カケル、私の活躍を見ててね。		
-DATA_MAT1_MAT24_A.PAC_4.84.0	town	ロザリンド	ルシフォンを倒したら……私、\nセイルと結婚するの。		Once we beat Lushifon... I'm going to marry Seil.
-DATA_MAT1_MAT24_A.PAC_4.85.0	town	ロザリンド	カケルも、結婚しきによんで\nあげるわね。		
-DATA_MAT1_MAT24_A.PAC_4.86.0	town	ピエール	なあカケル、マルレーネは\nどこに行ったんだい？		
-DATA_MAT1_MAT24_A.PAC_4.87.0	town	ピエール	マルレーネが逃げ出すとは\n思えないし……まさか、前の戦闘\nでやられちゃったとか⁉		
-DATA_MAT1_MAT24_A.PAC_4.88.0	town	ジーナ	カケル、準備は出来てるわ。\n……後は、爆弾に火をつけるだけ。		
-DATA_MAT1_MAT24_A.PAC_4.89.0	town	ジーナ	私……カケルの事、絶対に\n忘れないからね。		
-DATA_MAT1_MAT24_A.PAC_4.90.0	town	ラビット	にょにょにょ……やっと\n落ち着いたにょ。		Nyo nyo nyo... I've finally calmed down, nyo.
-DATA_MAT1_MAT24_A.PAC_4.90.1	town	ラビット	もう脚も震えないにょ……これで\n思いっきり闘うことが出来るにょ。		
-DATA_MAT1_MAT24_A.PAC_4.91.0	town	ラビット	カケル、最後の闘いだにょ。\n……がんばるにょ。		
-DATA_MAT1_MAT24_A.PAC_4.92.0	town	パウエル	カケル殿……マルレーネ殿は\nどこに行ったでござるか？		
-DATA_MAT1_MAT24_A.PAC_4.93.0	town	パウエル	マルレーネ殿の姿が見えないで\nござるな……心配でござる。		I see no sign of Lady Marlene, good sir... I am most worried.
-DATA_MAT1_MAT24_A.PAC_4.94.0	town	ターニャン	にゃんにゃん……早く城に入って、\nルシフォンに会うにゃん。		
-DATA_MAT1_MAT24_A.PAC_4.95.0	town	ターニャン	ルシフォンから色々と盗んで\nやるにゃん……楽しみだにゃん。		I'm gonna steal all kinds of stuff from Lushifon, nya... I can't wait, nya.
-DATA_MAT1_MAT24_A.PAC_4.96.0	town	バルカン	カケル……マルレーネはどこに\n行ったのだ？		
-DATA_MAT1_MAT24_A.PAC_4.96.1	town	バルカン	まさか、逃げ出したなんてことは\nないだろうな……もしそうだと\nしたら、私が後でたっぷりと\nお仕置きをしてやろう。		
-DATA_MAT1_MAT24_A.PAC_4.97.0	town	バルカン	みんなビビっているようだな……。		Looks like everybody's scared stiff...
-DATA_MAT1_MAT24_A.PAC_4.98.0	town	サラ	ここまで来てもったいつけること\nはないでしょう？\nはやくケリをつけましょうよ。		
-DATA_MAT1_MAT24_A.PAC_4.99.0	town	サラ	……ここまできて怖じけづいたん\nじゃないでしょーね。\n……敵前逃亡はその場で死けいよ。		
-DATA_MAT1_MAT24_A.PAC_4.100.0	town	ロイドン	これでやっと、冒険小説を\n書き終ることができるんだ。		
-DATA_MAT1_MAT24_A.PAC_4.100.1	town	ロイドン	……カケル君、決戦の前に\nもう一度話を聞かせて\nもらえないかい？		
-DATA_MAT1_MAT24_A.PAC_4.101.0	town	ロイドン	カケル君、最後の決戦の前に\nもう少し話を聞かせて\nくれないかな？		
-DATA_MAT1_MAT24_A.PAC_4.101.1	town	ロイドン	さてと、今度は何色のノートに\n書くかなあ。		Now then, what color notebook should I write in this time?
-DATA_MAT1_MAT24_A.PAC_4.102.0	town	トルル	ふふん、僕はルシフォンなんか\n恐くないよ。		
-DATA_MAT1_MAT24_A.PAC_4.102.1	town	トルル	……ルシフォンなんか、\nサイレスの炎で真っ黒こげに\nしてやる。		
-DATA_MAT1_MAT24_A.PAC_4.103.0	town	トルル	カケル、城の中に入ろうよ。\n……僕は早くドラゴンの砦に\n戻りたいんだ。		
-DATA_MAT1_MAT24_A.PAC_4.104.0	town	レア	カケルさん、ルシフォンに会えば\n……彼の本当の目的が\nわかりますね。		
-DATA_MAT1_MAT24_A.PAC_4.105.0	town	レア	ルシフォンを倒しましょう。		
-DATA_MAT1_MAT24_A.PAC_4.106.0	town	ライナス	おいカケル……みんななんで\n並んでるんだ？		
-DATA_MAT1_MAT24_A.PAC_4.107.0	town	ライナス	いいじゃないか、俺様がここに\nいたって……長いつき合いだろ？		
-DATA_MAT1_MAT24_A.PAC_4.108.0	town	ラスカス	くんくんくん……この城の中に\nいるのは、ドラゴンナイトじゃ\nないな。		Sniff sniff sniff... Whatever's inside this castle isn't a Dragon Knight.
-DATA_MAT1_MAT24_A.PAC_4.109.0	town	ラスカス	偽物のドラゴンナイトが\nどんなやつか、しっかり顔を\n拝んでやるぜ。		
-DATA_MAT1_MAT24_A.PAC_4.110.0	town	サイレス	この城の中にいるやつを倒せば、\n俺達はドラゴンの砦に\n戻れるんだな。		
-DATA_MAT1_MAT24_A.PAC_4.112.1	town	カケル	一人で逃げるなんて……\nひきょう者のすることだよ。		
-DATA_MAT1_MAT24_A.PAC_4.113.0	town	カケル	違う‼僕は城の中に入るんだっ‼		
-DATA_MAT1_MAT24_A.PAC_4.114.1	town	カケル	絵を見てるよゆうなんてないや\n……もしかして、僕も緊張してる\nのかな？		
-DATA_MAT1_MAT24_A.PAC_4.115.0	town	カケル	本を読んでる場合じゃない。\n……みんなの所に戻ろう。		
-DATA_MAT1_MAT24_A.PAC_4.120.0	town		カケルは守りの種を10個手に入れた‼		
-DATA_MAT1_MAT24_A.PAC_4.123.0	town	ナターシャ	エ、エト……すごい魔力を\n感じるわ。		E-Eto... I sense tremendous magic power.
-DATA_MAT1_MAT24_A.PAC_4.123.1	town	エト	私も感じるぞ……この部屋の奥に、\nすさまじく邪悪な気配を。		I sense it too... A presence of terrible evil, deep within this room.
-DATA_MAT1_MAT24_A.PAC_4.123.2	town	セイル	や、やっぱり恐い……。		I-I'm scared after all...
-DATA_MAT1_MAT24_A.PAC_4.123.3	town	カケル	エト、僕が奥に行ってみるよ。		Eto, I'll go in and take a look.
-DATA_MAT1_MAT24_A.PAC_4.123.4	town	エト	ま、待てカケル……一つだけ\n約束してくれ、あまりルシフォン\nに近づくんじゃないぞ。		
-DATA_MAT1_MAT24_A.PAC_4.123.5	town	カケル	近づかないと闘うことが\n出来ないよ。		
-DATA_MAT1_MAT24_A.PAC_4.123.6	town	エト	ルシフォンの魔力は、半端では\nないはずだ……あんいに近づく\nことは危険すぎる。		
-DATA_MAT1_MAT24_A.PAC_4.123.7	town	ルシフォン	はーっはっはっ‼そこで何を\n相談している……ここまで来て\nおくしたのか⁉		
-DATA_MAT1_MAT24_A.PAC_4.123.8	town	エト	ル、ルシフォンか⁉		
-DATA_MAT1_MAT24_A.PAC_4.123.9	town	カケル	よーし、僕がルシフォンの顔を\n見て来てやる‼		
-DATA_MAT1_MAT24_A.PAC_4.124.0	town	ルシフォン	よく来たな……歓迎するぞ。		
-DATA_MAT1_MAT24_A.PAC_4.124.1	town	カケル	（エ、エトがたくさんいる⁉）		
-DATA_MAT1_MAT24_A.PAC_4.124.2	town	ルシフォン	これで楽しい遊びが終るかと思うと……\nおしい気もするがね。		
-DATA_MAT1_MAT24_A.PAC_4.124.3	town	カケル	お前がルシフォンだな。		
-DATA_MAT1_MAT24_A.PAC_4.124.4	town	ルシフォン	ほほう、私の事を知ってるのか、\n……それは光栄だね。		
-DATA_MAT1_MAT24_A.PAC_4.124.5	town	エト	カケル‼		
-DATA_MAT1_MAT24_A.PAC_4.125.0	town	ルシフォン	おっと、お前はそこまでだ……それ以上私に\n近づいてはいけない。		Ah-ah, that's far enough for you... You may come no closer to me.
-DATA_MAT1_MAT24_A.PAC_4.125.1	town	エト	はあはあはあ……こいつがルシフォンだな。		Huff, huff, huff... So this guy is Lushifon.
-DATA_MAT1_MAT24_A.PAC_4.125.2	town	ルシフォン	おい人間、気安く呼ぶのはやめてもらおうか。		You there, human. I'll thank you not to address me so casually.
-DATA_MAT1_MAT24_A.PAC_4.125.3	town	ルシフォン	カケル君以外の人間など、どうでもいいのだ。		I care nothing for any human other than Kakeru.
-DATA_MAT1_MAT24_A.PAC_4.125.4	town	ルシフォン	……私はカケル君との出会いをすばらしい\nものにするため、わざわざ無駄な時間を\nかけてきたのだ。		
-DATA_MAT1_MAT24_A.PAC_4.125.5	town	カケル	ど、どうして僕の名前を？		H-how do you know my name?
-DATA_MAT1_MAT24_A.PAC_4.125.6	town	ルシフォン	カケル君、色々と楽しませてもらったよ。		
-DATA_MAT1_MAT24_A.PAC_4.125.7	town	ルシフォン	……君達が私のそくせきの軍隊と、必死で\n闘う姿はとても感動的だった。		
-DATA_MAT1_MAT24_A.PAC_4.125.8	town	カケル	強がりを言ってもだめだよ……お前は僕達が\nここにくるのを止められなかっただけだ。		
-DATA_MAT1_MAT24_A.PAC_4.125.9	town	ルシフォン	ふっ……ふふ。		
-DATA_MAT1_MAT24_A.PAC_4.125.10	town	カケル	な、何がおかしいんだ⁉		
-DATA_MAT1_MAT24_A.PAC_4.125.11	town	ルシフォン	私はね……よゆうなんだよ、カケル君。		
-DATA_MAT1_MAT24_A.PAC_4.125.12	town	ルシフォン	私の言っている意味がわかるかい？\n……こうやって君がここに来るのも、\n私にとっては予定通りの事だ。		
-DATA_MAT1_MAT24_A.PAC_4.125.13	town	カケル	う、ウソをつけ！		
-DATA_MAT1_MAT24_A.PAC_4.125.14	town	ルシフォン	もっとも、息子の君が来るとは\n意外だったがね。		
-DATA_MAT1_MAT24_A.PAC_4.125.15	town	ルシフォン	……本当は、君の父親がここに来ると\n思っていたのだが。		
-DATA_MAT1_MAT24_A.PAC_4.125.17	town	ルシフォン	しかし困ったことだ。		
-DATA_MAT1_MAT24_A.PAC_4.125.18	town	ルシフォン	……君の父親ならまだしも、カケル君の\nような子供を殺したとあっては、私の\nプライドに傷がついてしまうな。		
-DATA_MAT1_MAT24_A.PAC_4.125.19	town	カケル	安心していいよ……プライドどころか、\nお前の全身を傷だらけにしてやる。		Don't worry... Forget your pride, I'm gonna leave wounds all over your body.
-DATA_MAT1_MAT24_A.PAC_4.125.20	town	ルシフォン	ふふん、本気でそう言ってるのか？		Hmph, do you really mean that?
-DATA_MAT1_MAT24_A.PAC_4.125.21	town	カケル	もちろんさ。		Of course.
-DATA_MAT1_MAT24_A.PAC_4.125.22	town	カケル	……一人じゃ無理かも知れないけど、僕には\n今まで一緒に闘ってきた仲間がいるんだい‼		
-DATA_MAT1_MAT24_A.PAC_4.125.23	town	ルシフォン	仲間だと……？		Friends...?
-DATA_MAT1_MAT24_A.PAC_4.125.24	town	カケル	そうさ……僕達は仲間としてお互いに\n助け合って、ここまでやってきたんだっ！		
-DATA_MAT1_MAT24_A.PAC_4.125.25	town	カケル	仲間の命をなんとも思ってないお前なんかに、\n僕達が負けるはずはない！		
-DATA_MAT1_MAT24_A.PAC_4.125.26	town	ルシフォン	フ……なるほど、ハーディスの事を\n言っているのか。		
-DATA_MAT1_MAT24_A.PAC_4.125.27	town	ルシフォン	あれは単なる持ちゴマだ。しかもデキの悪い\n……捨てゴマにしか使えない程度のな。\n私が自分の持ちゴマをどう使おうと私の勝手。		
-DATA_MAT1_MAT24_A.PAC_4.125.28	town	ルシフォン	……そうは思わないかね？\nカケル君。		
-DATA_MAT1_MAT24_A.PAC_4.125.29	town	カケル	な……。		
-DATA_MAT1_MAT24_A.PAC_4.125.30	town	エト	そんなことを平然と言い捨てる\nお前のようなやつに、		
-DATA_MAT1_MAT24_A.PAC_4.125.31	town	エト	……仲間がいつまでもついてくると\n思うのか？		
-DATA_MAT1_MAT24_A.PAC_4.125.32	town	ルシフォン	フン、今度はこのリディアのことかね。		Hmph, now you mean Lydia here, do you?
-DATA_MAT1_MAT24_A.PAC_4.125.33	town	ルシフォン	では、せっかくだから君達の言い分が誤って\nいるということを証明してあげよう。\n……こっちに来い、リディア。		
-DATA_MAT1_MAT24_A.PAC_4.125.34	town	リディア	はい、ルシフォン様。		Yes, Lord Lushifon.
-DATA_MAT1_MAT24_A.PAC_4.125.35	town	カケル	……っ⁉		
-DATA_MAT1_MAT24_A.PAC_4.126.0	town	ルシフォン	どうかね？カケル君。リディアは私を裏切る\nことはない。		
-DATA_MAT1_MAT24_A.PAC_4.126.1	town	ルシフォン	私がこれを裏切ろうと殺そうと、ね。\nなぜだかわかるかね？		
-DATA_MAT1_MAT24_A.PAC_4.126.2	town	ルシフォン	リディアには魂なんてものがないのだよ。\n言わば生きている人形だ。		
-DATA_MAT1_MAT24_A.PAC_4.126.3	town	カケル	な、なんだってっ⁉		
-DATA_MAT1_MAT24_A.PAC_4.126.4	town	ルシフォン	その証拠を見せてあげよう。リディアが私に\nはんこうしない証……楽しい余興を、ね。		
-DATA_MAT1_MAT24_A.PAC_4.126.6	town	ルシフォン	どうだリディア。仲間とやらである私に\nこんな事をされて……にくいか？悲しいか？		
-DATA_MAT1_MAT24_A.PAC_4.126.7	town	リディア	いえ、ルシフォン様。		No, Lord Lushifon.
-DATA_MAT1_MAT24_A.PAC_4.126.8	town	カケル	な、なんで……。		
-DATA_MAT1_MAT24_A.PAC_4.126.9	town	ルシフォン	実を言うとね、かつてリディアは神界の中\nでも最も優しゅうな戦士の一人だったのだ。		
-DATA_MAT1_MAT24_A.PAC_4.126.10	town	ルシフォン	神話の時代、神界と魔界が闘いをくり返して\nいたことは知っているだろう？		
-DATA_MAT1_MAT24_A.PAC_4.126.11	town	ルシフォン	ある闘いの時、私はある幸運のおかげで\n彼女を捕らえる事にせいこうしてね。		
-DATA_MAT1_MAT24_A.PAC_4.126.12	town	ルシフォン	せっかく手に入れた最上のえものだ。\nただ殺してしまうのではおしいだろう？		
-DATA_MAT1_MAT24_A.PAC_4.126.13	town	ルシフォン	だから魂だけをつぶして、私のいうがままに\n動く人形に仕立てたというわけだ。		
-DATA_MAT1_MAT24_A.PAC_4.126.14	town	カケル	き、貴様……！		Y-you bastard...!
-DATA_MAT1_MAT24_A.PAC_4.126.15	town	ルシフォン	カケル君、君も私にとっては最高のえものの\n一つなのだよ。		
-DATA_MAT1_MAT24_A.PAC_4.126.16	town	ルシフォン	光栄に思ってもらいたいものだな。\n……虫のようにひねり殺されなかったことを。		
-DATA_MAT1_MAT24_A.PAC_4.126.17	town	カケル	うるさいっ‼もうお前なんかと\n話すことはないっ‼		
-DATA_MAT1_MAT24_A.PAC_4.126.18	town	カケル	みんな‼ルシフォンはここに\nいるよ‼		
-DATA_MAT1_MAT24_A.PAC_4.126.19	town	カケル	……みんなで力を合わせて、\nルシフォンをやっつけるんだ‼		
-DATA_MAT1_MAT24_A.PAC_4.126.20	town	エト	カ、カケルっ……早まるなっ‼		
-DATA_MAT1_MAT24_A.PAC_4.127.0	town	ルシフォン	ふふん……そのクズどもが、\nカケル君の仲間なのかね？		
-DATA_MAT1_MAT24_A.PAC_4.127.1	town	カケル	クズかどうかは、闘ってみれば\nわかるさ！		Fight us and you'll find out if we're trash!
-DATA_MAT1_MAT24_A.PAC_4.127.2	town	ルシフォン	カケル君、私をあまり\n失望させないでくれ……。		
-DATA_MAT1_MAT24_A.PAC_4.127.3	town	ルシフォン	君のように思い上がりが強いと、\n私達の未来をおびやかす存在だ\nとは思えなくなるからね。		
-DATA_MAT1_MAT24_A.PAC_4.127.4	town	カケル	私達の未来？		
-DATA_MAT1_MAT24_A.PAC_4.127.5	town	ルシフォン	ふふん、それはいいとして、		
-DATA_MAT1_MAT24_A.PAC_4.127.6	town	ルシフォン	……君の仲間がどれだけクズか、\n本人達から直接聞いてみたら\nどうだい？		
-DATA_MAT1_MAT24_A.PAC_4.128.0	town	セイル	カ、カケル……身体が動かない。		
-DATA_MAT1_MAT24_A.PAC_4.129.0	town	エト	うううっ……カ、カケル。\n……私は失敗したが……あ、後は\n頼んだぞ‼		
-DATA_MAT1_MAT24_A.PAC_4.130.0	town	エト	私は……自分の欲望に\n勝てなかったのだ。		
-DATA_MAT1_MAT24_A.PAC_4.131.0	town	ナターシャ	カケル助けて……身体が\n動かないの。		
-DATA_MAT1_MAT24_A.PAC_4.132.0	town	ネレイド	か、身体が動かないっ‼		
-DATA_MAT1_MAT24_A.PAC_4.133.0	town	カルタス	むむむっ……か、身体が\n石のようだ。		
-DATA_MAT1_MAT24_A.PAC_4.134.0	town	カロン	カ、カケル殿……身体が\n動かんぞ⁉		
-DATA_MAT1_MAT24_A.PAC_4.135.0	town	ネプチューン	身体が……動かないわ。		
-DATA_MAT1_MAT24_A.PAC_4.136.0	town	ゴロンゴン	か、身体が動かない。\n……バナナ屋さんの夢が\n遠ざかるぅ‼		
-DATA_MAT1_MAT24_A.PAC_4.137.0	town	パンドラ	ルシフォンの目を見てたら……\n身体が動かなくなっちゃったの。		
-DATA_MAT1_MAT24_A.PAC_4.138.0	town	メイフェア	カケルさん……身体が動きません。		
-DATA_MAT1_MAT24_A.PAC_4.139.0	town	クラリス	カ、カケル……身体が動かないぞ。		
-DATA_MAT1_MAT24_A.PAC_4.140.0	town	サントス	ロ、ロンボニ王……私に力を\n与えて下さい‼		
-DATA_MAT1_MAT24_A.PAC_4.141.0	town	ガリバン	カケル殿、指一本動かなくなって\nしまったぞい……。		
-DATA_MAT1_MAT24_A.PAC_4.142.0	town	ビアンカ	カケルさん……身体がまったく\n動きません。		
-DATA_MAT1_MAT24_A.PAC_4.143.0	town	ネクラマンサー	ぶつぶつぶつ……ちくしょう。		
-DATA_MAT1_MAT24_A.PAC_4.144.0	town	セイラ	あーんっ‼すらりと伸びた脚が\n動かないぃ‼		
-DATA_MAT1_MAT24_A.PAC_4.145.0	town	ロザリンド	セイルぅ‼助けてっ‼		
-DATA_MAT1_MAT24_A.PAC_4.146.0	town	ピエール	ち、ちくしょう……身体が\n動かなくなっちまった‼		
-DATA_MAT1_MAT24_A.PAC_4.147.0	town	ジーナ	カケル……身体が石のように\nかたまって、動かなく\nなっちゃったの。		
-DATA_MAT1_MAT24_A.PAC_4.148.0	town	ラビット	にょにょにょ……ルシフォンの目\nを見てたら、身体がかたまって\nしまったにょ⁉		
-DATA_MAT1_MAT24_A.PAC_4.149.0	town	パウエル	カケル殿……身体が動かないで\nござる。		
-DATA_MAT1_MAT24_A.PAC_4.150.0	town	ターニャン	にゃんにゃん……身体が\n動かないにゃん。		
-DATA_MAT1_MAT24_A.PAC_4.151.0	town	バルカン	むむむっ……だ、だめだ、身体が\n動かんぞ‼		
-DATA_MAT1_MAT24_A.PAC_4.152.0	town	ロイドン	カケル君……ルシフォンの目を\n見てたら、身体がかたまっちゃっ\nたんだ。		
-DATA_MAT1_MAT24_A.PAC_4.153.0	town	トルル	カケルっ‼身体が動かないよっ‼		
-DATA_MAT1_MAT24_A.PAC_4.154.0	town	レア	カケルさん……身体を動かす\nことが出来ません。		
-DATA_MAT1_MAT24_A.PAC_4.155.0	town	サラ	まさかっ‼ここまで……力の差が\nあるなんてっ⁉		
-DATA_MAT1_MAT24_A.PAC_4.156.0	town	ライナス	ち、ちくしょうっ‼こんな所に\n来るんじゃなかった‼		
-DATA_MAT1_MAT24_A.PAC_4.157.0	town	ラスカス	く、くそっ……つばさを動かす\nことが出来ない。		
-DATA_MAT1_MAT24_A.PAC_4.158.0	town	サイレス	むむむっ……つばさが動かないぞ。		
-DATA_MAT1_MAT24_A.PAC_4.159.0	town	ルシフォン	さてと……もういいだろう。		
-DATA_MAT1_MAT24_A.PAC_4.159.1	town	ルシフォン	カケル君、君の仲間……クズで\n無力な存在がどのような最後を\nむかえるのか。		
-DATA_MAT1_MAT24_A.PAC_4.159.2	town	ルシフォン	この私が見せてあげよう。\nとてもわかりやすくね。		
-DATA_MAT1_MAT24_A.PAC_4.159.3	town	みんなの声	うわああああああぁぁぁぁああぁっ⁉		
-DATA_MAT1_MAT24_A.PAC_4.160.0	town	エト	カ、カケル、ナターシャを、\nみんなを頼むっ‼		
-DATA_MAT1_MAT24_A.PAC_4.161.0	town	セイル	あ、あ。身体が石に\nなっちゃうよお‼		
-DATA_MAT1_MAT24_A.PAC_4.162.0	town	ラスカス	は、はねが動かないっ‼		
-DATA_MAT1_MAT24_A.PAC_4.163.0	town	ネレイド	きゃあああっ‼身体が石にいっ‼		
-DATA_MAT1_MAT24_A.PAC_4.164.0	town	カルタス	うわわわ‼し、死にたくないっ‼		
-DATA_MAT1_MAT24_A.PAC_4.165.0	town	カロン	カケル殿ぉ‼		
-DATA_MAT1_MAT24_A.PAC_4.166.0	town	ネプチューン	きゃああああっ‼た、助けてっ‼		
-DATA_MAT1_MAT24_A.PAC_4.167.0	town	ゴロンゴン	バ、バナナ屋さんの夢があぁぁぁ。		M-my dream of a banana shop...
-DATA_MAT1_MAT24_A.PAC_4.168.0	town	パンドラ	きゃあああああっ‼		
-DATA_MAT1_MAT24_A.PAC_4.169.0	town	メイフェア	きゃあああっ‼た、助けてぇっ‼		
-DATA_MAT1_MAT24_A.PAC_4.170.0	town	クラリス	うわわわわっ‼		
-DATA_MAT1_MAT24_A.PAC_4.171.0	town	サントス	ち、ちっくしょう、\nここまでかぁ‼		
-DATA_MAT1_MAT24_A.PAC_4.172.0	town	ガリバン	わわわわっ‼\nか、かたまっちまうぞいっ‼		
-DATA_MAT1_MAT24_A.PAC_4.173.0	town	ビアンカ	きゃあああっ！\nお父様っ、ごめんなさい‼		
-DATA_MAT1_MAT24_A.PAC_4.174.0	town	ネクラマンサー	せ、石化解除の魔法を、覚えて\nおけばよかったあぁぁぁ。		
-DATA_MAT1_MAT24_A.PAC_4.175.0	town	セイラ	わ、私のすらりと伸びた\n脚がぁぁぁぁ。		M-my long, slender legs...
-DATA_MAT1_MAT24_A.PAC_4.176.0	town	ロザリンド	セイルぅっ‼助けてえっ‼		
-DATA_MAT1_MAT24_A.PAC_4.177.0	town	ピエール	うわーーーーっ‼身体がっ‼\n石にっ‼		
-DATA_MAT1_MAT24_A.PAC_4.178.0	town	ジーナ	あーんっ‼助けてっ‼		
-DATA_MAT1_MAT24_A.PAC_4.179.0	town	ラビット	にょにょにょぉぉぉぉぉ‼		
-DATA_MAT1_MAT24_A.PAC_4.180.0	town	パウエル	せ、拙者の命もここまでで\nござるぅぅぅ。		S-so my life ends here, good sirs...
-DATA_MAT1_MAT24_A.PAC_4.181.0	town	ターニャン	にゃにゃにゃにゃにゃにゃ⁉		
-DATA_MAT1_MAT24_A.PAC_4.182.0	town	バルカン	うわわわわわっ‼マルレーネに\n愛を告白できずに死ぬのかぁぁぁ。		
-DATA_MAT1_MAT24_A.PAC_4.183.0	town	レア	あああっ……ぁぁぁ。		Aaah... aaah...
-DATA_MAT1_MAT24_A.PAC_4.184.0	town	サラ	こんなポーズはいやああぁっ！\nやり直しを要求させてええぇっ‼		
-DATA_MAT1_MAT24_A.PAC_4.185.0	town	ロイドン	ぼ、僕の小説は未完で\n終るのかぁぁぁ……。		M-my novel will be left unfinished...
-DATA_MAT1_MAT24_A.PAC_4.186.0	town	トルル	サイレスっ‼飛ぶんだっ‼		
-DATA_MAT1_MAT24_A.PAC_4.187.0	town	サイレス	トルル、はねが動かないのだ……。\nもう……どうしようもないっ‼		
-DATA_MAT1_MAT24_A.PAC_4.188.0	town	ライナス	わああああぁっ‼		
-DATA_MAT1_MAT24_A.PAC_4.189.0	town	ナターシャ	きゃああっ‼		
-DATA_MAT1_MAT24_A.PAC_4.189.1	town	カケル	ナ、ナターシャ‼		
-DATA_MAT1_MAT24_A.PAC_4.189.3	town	カケル	ナ、ナターシャの身体が……\nナターシャ‼		
-DATA_MAT1_MAT24_A.PAC_4.189.4	town	ナターシャ	カ、カケル……もう……身体が\n……動かないわ……。		
-DATA_MAT1_MAT24_A.PAC_4.189.5	town	カケル	ナターシャ！しっかりして、\nナターシャ‼		
-DATA_MAT1_MAT24_A.PAC_4.189.6	town	ナターシャ	だめよ……カケル……無理だわ。		It's no use... Kakeru... I can't...
-DATA_MAT1_MAT24_A.PAC_4.189.7	town	カケル	だめだ！最後まであきらめちゃ\nだめだっ‼		
-DATA_MAT1_MAT24_A.PAC_4.189.8	town	ナターシャ	カケル……お願い……手を……\nにぎっていて……。		
-DATA_MAT1_MAT24_A.PAC_4.189.9	town	カケル	わかった……いつまでもこうしててあげる。		
-DATA_MAT1_MAT24_A.PAC_4.189.10	town	カケル	……だから、だからがんばってよ！\nナターシャ‼		
-DATA_MAT1_MAT24_A.PAC_4.189.13	town	ナターシャ	カケル……もう……いいの……ごめんなさい。		
-DATA_MAT1_MAT24_A.PAC_4.190.0	town	カケル	だめだっ！石像になんかなっちゃだめだよ、\nナターシャ‼		
-DATA_MAT1_MAT24_A.PAC_4.192.0	town	ナターシャ	大好きよ。		I love you.
-DATA_MAT1_MAT24_A.PAC_4.193.0	town	カケル	ナ……っ。		Na...
-DATA_MAT1_MAT24_A.PAC_4.193.1	town	カケル	ナターシャあああああああああぁぁっっ‼		
-DATA_MAT1_MAT24_A.PAC_4.193.2	town	ルシフォン	カケル君、今のはなかなか感動的だったよ。		
-DATA_MAT1_MAT24_A.PAC_4.193.3	town	カケル	ル、ルシフォンっ‼		
-DATA_MAT1_MAT24_A.PAC_4.193.4	town	ルシフォン	せっかくの趣向だ……私ももういっぴつ\n書き加えさせていただこう。		
-DATA_MAT1_MAT24_A.PAC_4.193.5	town	カケル	な、何を……っ！		
-DATA_MAT1_MAT24_A.PAC_4.193.6	town	ルシフォン	さて、まずは……。		Now, first...
-DATA_MAT1_MAT24_A.PAC_4.194.1	town	カケル	エ、エトおおおおおぉぉぉっ⁉		
-DATA_MAT1_MAT24_A.PAC_4.195.0	town	ルシフォン	フ、フフフ……。		Heh, heh heh heh...
-DATA_MAT1_MAT24_A.PAC_4.195.1	town	カケル	セイルっ……みんなっ‼		
-DATA_MAT1_MAT24_A.PAC_4.195.2	town	カケル	や、やめろぉぉぉぉっ\nルシフォぉぉン……っ‼		
-DATA_MAT1_MAT24_A.PAC_4.195.3	town	ルシフォン	さて、最後は……。		Now, last of all...
-DATA_MAT1_MAT24_A.PAC_4.196.0	town	カケル	‼や、やめろ……ナターシャに\nさわるなあ！		
-DATA_MAT1_MAT24_A.PAC_4.196.2	town	カケル	か、身体が……動かないっ‼		
-DATA_MAT1_MAT24_A.PAC_4.196.3	town	ルシフォン	さあ、これで最後だ。\n君は愛する者が目の前で\n殺されようとしているというのに		
-DATA_MAT1_MAT24_A.PAC_4.196.4	town	ルシフォン	……助けるどころか、指一本、\n動かすことが出来ず、\nただ見ているしかないのだ。		
-DATA_MAT1_MAT24_A.PAC_4.196.5	town	カケル	や、やめ……。		S-sto...
-DATA_MAT1_MAT24_A.PAC_4.197.0	town	カケル	がぁああああああぁぁぁ……っ⁉		
-DATA_MAT1_MAT24_A.PAC_4.197.1	town	カケル	よ、よくもナターシャを……。		H-how dare you do that to Natasha...
-DATA_MAT1_MAT24_A.PAC_4.197.2	town	ルシフォン	私がにくいかい？		
-DATA_MAT1_MAT24_A.PAC_4.197.3	town	ルシフォン	……そうだ、もっとにくむがいい。\nおのれが無力ゆえに愛する者も\n守れぬ……。		
-DATA_MAT1_MAT24_A.PAC_4.197.4	town	ルシフォン	私ならマノをそんな目には\nあわせることはない。		
-DATA_MAT1_MAT24_A.PAC_4.197.5	town	ルシフォン	さあ、私を八つ裂きにしたいと\n思うほどにくむのだ……		
-DATA_MAT1_MAT24_A.PAC_4.197.6	town	ルシフォン	そう、もっと恐ろしい目で私を\nにらめ‼		
-DATA_MAT1_MAT24_A.PAC_4.197.8	town	ルシフォン	そう、その目だ……もっと\nにくしみのこもった目で私を\n見ろ‼		
-DATA_MAT1_MAT24_A.PAC_4.197.9	town	カケル	こ、殺してやるっ‼		
-DATA_MAT1_MAT24_A.PAC_4.197.10	town	ルシフォン	ほほう……誰を殺すんだ？		
-DATA_MAT1_MAT24_A.PAC_4.197.11	town	カケル	お、お前だっ‼		
-DATA_MAT1_MAT24_A.PAC_4.197.12	town	ルシフォン	人間ごときが……思い上がるな。		A mere human... Do not get above yourself.
-DATA_MAT1_MAT24_A.PAC_4.197.13	town	カケル	ぎゃああああっ‼		
-DATA_MAT1_MAT24_A.PAC_4.198.0	town	ルシフォン	なかなかいい目をしていたね。\n……でも、今の君では\n役不足のようだ。		
-DATA_MAT1_MAT24_A.PAC_4.198.2	town	ルシフォン	安心したまえ、私は逃げること\nなどしない。		Rest assured, I have no intention of running away.
-DATA_MAT1_MAT24_A.PAC_4.198.3	town	ルシフォン	……私は人間界にしばらく止まり、\n閉ざされた魔界のとびらを\n開けようではないか。		
-DATA_MAT1_MAT24_A.PAC_4.198.4	town	カケル	ま、魔界……。		Th-the Demon World...
-DATA_MAT1_MAT24_A.PAC_4.198.5	town	ルシフォン	カケル君はしばらく\n寝ているがいい。		
-DATA_MAT1_MAT24_A.PAC_4.198.6	town	ルシフォン	……君が目を覚ました時、\n地上には魔族の者が\nあふれかえっていることだろう。		
-DATA_MAT1_MAT24_A.PAC_4.198.7	town	カケル	ル、ルシフォン……。		L-Lushifon...
-DATA_MAT1_MAT24_A.PAC_4.198.8	town	ルシフォン	これで君の父親がしたことは\nすべてむだになったわけだ。		And with this, everything your father did has come to nothing.
-DATA_MAT1_MAT24_A.PAC_4.198.10	town	ルシフォン	君は魔族のあふれかえる人間界を\n見て、そして死んでいくのだ。		
-DATA_MAT1_MAT24_A.PAC_4.198.11	town	ルシフォン	……ああ、なんて美しい\n殺し方だろう。		
-DATA_MAT1_MAT24_A.PAC_4.198.12	town	ルシフォン	神の血を引く者が、愛する者も\n守れず、自分の完全なる敗北を\n知って死んでいく。		
-DATA_MAT1_MAT24_A.PAC_4.198.13	town	ルシフォン	……これぞ四天王のちょうてん\nである私にとって、ふさわしい\n殺し方なのだ。		
-DATA_MAT1_MAT24_A.PAC_4.198.15	town	ルシフォン	そうそう、目が覚めた時も\n私へのにくしみを忘れては\nいけないよ……。		
-DATA_MAT1_MAT24_A.PAC_4.198.16	town	カケル	ル、ルシ……。		
-DATA_MAT1_MAT24_A.PAC_4.198.18	town	ルシフォン	……それではおやすみ、カケル君。		
-DATA_MAT1_MAT24_A.PAC_4.198.19	town	カケル	……ル……フォン……。		...Lu...fon...
-DATA_MAT1_MAT24_A.PAC_4.199.0	town	右の衛兵	相棒……今日も退屈だな。		Partner... another boring day, huh.
-DATA_MAT1_MAT24_A.PAC_4.199.2	town	右の衛兵	しかしこいつ……\nいつまで眠り続けてるんだろ？		
-DATA_MAT1_MAT24_A.PAC_4.199.3	town	左の衛兵	……さあ。		...Who knows.
-DATA_MAT1_MAT24_A.PAC_4.199.4	town	右の衛兵	お前、無口だよな……俺なんか\n話をしてないと、退屈で退屈で。		
-DATA_MAT1_MAT24_A.PAC_4.199.6	town	右の衛兵	それにしても悪趣味だぜ……わざわざ\n眠らせて、眠りからさめたら殺すなんて。		
-DATA_MAT1_MAT24_A.PAC_4.199.7	town	左の衛兵	たぶん、神の血を引く者に……最大の敗北\nを味あわせたいのだろう。		
-DATA_MAT1_MAT24_A.PAC_4.199.8	town	右の衛兵	眠らせる前に殺しちまったって、りっぱな\n敗北じゃねーか。		
-DATA_MAT1_MAT24_A.PAC_4.199.9	town	左の衛兵	ルシフォン様には美学があるんだ。		
-DATA_MAT1_MAT24_A.PAC_4.199.10	town	左の衛兵	……神の血を引く者に、今の人間界を見せて\nから殺したいんだろうよ。		
-DATA_MAT1_MAT24_A.PAC_4.199.11	town	右の衛兵	魔族がうじゃうじゃいて、悪者ばかりの人間\nがいる世界をかい？		
-DATA_MAT1_MAT24_A.PAC_4.199.12	town	右の衛兵	……やっぱり悪趣味だよな。		
-DATA_MAT1_MAT24_A.PAC_4.199.13	town	左の衛兵	しいっ……ルシフォン様の事を悪く言うと、\nとんでもないことになる。		
-DATA_MAT1_MAT24_A.PAC_4.199.14	town	右の衛兵	わ、わかってるよ……今のは冗談だからな。		
-DATA_MAT1_MAT24_A.PAC_4.200.0	town	右の衛兵	お、おい……何か言ったか⁉		
-DATA_MAT1_MAT24_A.PAC_4.200.1	town	左の衛兵	わ、私は何も言ってない。		
-DATA_MAT1_MAT24_A.PAC_4.200.2	town	右の衛兵	もしかして……こいつの目がさめたのか⁉		
-DATA_MAT1_MAT24_A.PAC_4.200.4	town	右の衛兵	ま、間違いないぜ‼		
-DATA_MAT1_MAT24_A.PAC_4.200.5	town	左の衛兵	おい、私はここで見張ってる……お前は\nすぐに、ルシフォン様に伝えてこい‼		
-DATA_MAT1_MAT24_A.PAC_4.200.6	town	右の衛兵	わ、わかった‼		
-DATA_MAT1_MAT24_A.PAC_4.201.0	town	カケル	こ、ここは……どこだ？		
-DATA_MAT1_MAT24_A.PAC_4.201.1	town	左の衛兵	カケルさん……やっと目覚めたのですね。		Kakeru... you've finally awakened.
-DATA_MAT1_MAT24_A.PAC_4.201.4	town	左の衛兵	私の声を……忘れてしまったのですか？		Have you... forgotten my voice?
-DATA_MAT1_MAT24_A.PAC_4.201.5	town	カケル	そ、その声は……。		Th-that voice...
-DATA_MAT1_MAT24_A.PAC_4.201.6	town	カケル	マ、マルレーネっ⁉		
-DATA_MAT1_MAT24_A.PAC_4.201.7	town	マルレーネ	しいっ‼説明してる時間はありません。\n……さあ、これを身につけて。		
-DATA_MAT1_MAT24_A.PAC_4.201.8	town	カケル	これは……鎧？エトがつけていたのと同じ。		
-DATA_MAT1_MAT24_A.PAC_4.201.9	town	カケル	でもこんな大きな鎧じゃ、身体に合わないよ。		But armor this big won't fit me.
-DATA_MAT1_MAT24_A.PAC_4.201.10	town	マルレーネ	今のあなたには、この鎧でも小さい\nくらいです。		
-DATA_MAT1_MAT24_A.PAC_4.201.11	town	マルレーネ	カケルさん、自分の髪を触ってごらんなさい。		
-DATA_MAT1_MAT24_A.PAC_4.201.13	town	カケル	あ……髪が……こんなに伸びてる⁉		
-DATA_MAT1_MAT24_A.PAC_4.201.14	town	マルレーネ	そしてこれは……\nあなたが一番大事にしてた物。		
-DATA_MAT1_MAT24_A.PAC_4.201.15	town	カケル	あ……ぼ、僕のお守り⁉		
-DATA_MAT1_MAT24_A.PAC_4.201.16	town	マルレーネ	ああ、あの時に……\nあなたの言う事を聞いていれば。		
-DATA_MAT1_MAT24_A.PAC_4.201.17	town	マルレーネ	カケルさん、\nお願いですから私の言う通りにして下さい。\n……まず、この黒い石を握りしめて。		
-DATA_MAT1_MAT24_A.PAC_4.201.18	town	カケル	なんなの……この石は？		What... is this stone?
-DATA_MAT1_MAT24_A.PAC_4.201.19	town	マルレーネ	この石は私がルシフォンから盗んだ物です。		This is a stone I stole from Lushifon.
-DATA_MAT1_MAT24_A.PAC_4.201.20	town	マルレーネ	……これでもうあの人は、\n未来に戻ることが出来ないでしょう。		
-DATA_MAT1_MAT24_A.PAC_4.201.22	town	マルレーネ	カケルさん、私の事を信じて……とにかく今\nは説明してる時間がありません。		
-DATA_MAT1_MAT24_A.PAC_4.201.23	town	マルレーネ	さあ、握りしめた手を胸に当てて下さい。\n……胸に当てながら願うのです。		
-DATA_MAT1_MAT24_A.PAC_4.201.24	town	カケル	何を……願えばいいの？		
-DATA_MAT1_MAT24_A.PAC_4.201.25	town	マルレーネ	カケルさんはルシフォンを倒すことに\n失敗しました。		
-DATA_MAT1_MAT24_A.PAC_4.201.26	town	マルレーネ	……ですから、\n過去に戻って私を説得するのです。		
-DATA_MAT1_MAT24_A.PAC_4.201.28	town	マルレーネ	私がいればルシフォンの魔力を\n防ぐことが出来ます。		
-DATA_MAT1_MAT24_A.PAC_4.201.29	town	マルレーネ	……それとも、このままライムリン城の\nろう屋でくち果てますか？		
-DATA_MAT1_MAT24_A.PAC_4.201.30	town	カケル	か、過去に戻れるの⁉		
-DATA_MAT1_MAT24_A.PAC_4.201.31	town	マルレーネ	戻れます……\nただし一つだけ約束を守って下さい。		
-DATA_MAT1_MAT24_A.PAC_4.201.32	town	カケル	約束？		
-DATA_MAT1_MAT24_A.PAC_4.201.33	town	マルレーネ	カケルさん、絶対に過去のあなた自身に、\n今のあなたの正体を知られてはなりません。		
-DATA_MAT1_MAT24_A.PAC_4.201.34	town	マルレーネ	……もし知られてしまったら石に\nふうじ込められた力は失われ、\nあなたは永遠に消え失せてしまうでしょう。		
-DATA_MAT1_MAT24_A.PAC_4.201.35	town	カケル	よくわからないけど……。		
-DATA_MAT1_MAT24_A.PAC_4.201.36	town	カケル	とにかく過去の自分に、\n自分が誰なのかを言わなければいいんだね。		
-DATA_MAT1_MAT24_A.PAC_4.201.37	town	マルレーネ	カケルさん、その話し方も問題です。		
-DATA_MAT1_MAT24_A.PAC_4.201.38	town	マルレーネ	……すぐにあなたがカケルさんだと\nばれてしまいますよ。		
-DATA_MAT1_MAT24_A.PAC_4.201.39	town	カケル	ど、どう話せばいいの？		Wh-what am I supposed to talk like?
-DATA_MAT1_MAT24_A.PAC_4.201.40	town	マルレーネ	あなたはもう大人です……大人らしい話し方\nをすればいいのです。		You are a grown man now... You need only speak like a grown man.
-DATA_MAT1_MAT24_A.PAC_4.201.41	town	カケル	大人らしい話し方……難しそうだなあ。		Speak like a grown man... Sounds hard.
-DATA_MAT1_MAT24_A.PAC_4.201.42	town	マルレーネ	さあカケルさん、真剣に祈るのです……。\n早くしないとルシフォンがやって来ますよ。		
-DATA_MAT1_MAT24_A.PAC_4.201.43	town	カケル	でも……\nマルレーネをここにおいたまま行けないよ。		
-DATA_MAT1_MAT24_A.PAC_4.201.45	town	マルレーネ	カケルさんは、相変わらず優しいのですね。\n……その優しさがあれば、\n今度こそ失敗しないでしょう。		
-DATA_MAT1_MAT24_A.PAC_4.201.46	town	カケル	マルレーネ……一緒に逃げよう。		
-DATA_MAT1_MAT24_A.PAC_4.201.47	town	マルレーネ	心配しないで……。		
-DATA_MAT1_MAT24_A.PAC_4.201.48	town	マルレーネ	あなたが過去を変えてくれれば、\n私はここにいない事になるんですから。		
-DATA_MAT1_MAT24_A.PAC_4.201.49	town	マルレーネ	カ、カケルさん、人がきました。\n……急いで下さい‼		
-DATA_MAT1_MAT24_A.PAC_4.201.50	town	カケル	う、うん……石を胸に当てて……\n過去に戻りたい、戻りたい‼		
-DATA_MAT1_MAT24_A.PAC_4.201.52	town	カケル	だ、だめだ……何も起こらないよ。		
-DATA_MAT1_MAT24_A.PAC_4.201.53	town	マルレーネ	カケルさん、ナターシャさんが死んだ事を\n思い出すのです。		
-DATA_MAT1_MAT24_A.PAC_4.201.54	town	カケル	そ、そうだ……ナターシャはルシフォンに\n石にされて……くだかれてしまったんだ‼		
-DATA_MAT1_MAT24_A.PAC_4.201.55	town	マルレーネ	あなたが過去を変えなければ……\nナターシャさんは死んだままですよ‼		
-DATA_MAT1_MAT24_A.PAC_4.201.57	town	カケル	……も、戻りたい‼過去に戻って、\nナターシャを助けたいっ‼		
-DATA_MAT1_MAT24_A.PAC_4.201.58	town	マルレーネ	そう、もっと強く願うのです‼		
-DATA_MAT1_MAT24_A.PAC_4.201.59	town	マルレーネ	ナターシャさんを助けるには、\n時を超えるしかありません‼		
-DATA_MAT1_MAT24_A.PAC_4.201.60	town	カケル	ナターシャが死ぬなんて、絶対にいやだあ‼		
-DATA_MAT1_MAT24_A.PAC_4.201.61	town	マルレーネ	ああ、私が間違っていたのです……\n今頃になって自分の気持ちに気づくなんて。		
-DATA_MAT1_MAT24_A.PAC_4.201.62	town	カケル	戻りたい‼過去に戻りたい‼\n僕は過去に戻りたいんだ‼		
-DATA_MAT1_MAT24_A.PAC_4.201.63	town	マルレーネ	お願い、カケルさん……私のあやまちを……\n私のあやまちを……あなたの力で……っ‼		
-DATA_MAT1_MAT24_A.PAC_4.201.64	town	マルレーネ	行って……カケルさんっ‼		
-DATA_MAT1_MAT24_A.PAC_4.201.65	town	カケル	ナターシャアアアアアァァっ‼		
-DATA_MAT1_MAT24_A.PAC_4.202.0	town	ルシフォン	カケル君、それ以上近づいたら\nだめだよ。		
-DATA_MAT1_MAT24_A.PAC_4.203.0	town	ルシフォン	カケル君……もっと仲間と話を\nして、どんなにクズか理解して\nくれたまえ。		
-DATA_MAT1_MAT24_A.PAC_4.204.0	town	ルシフォン	ほほう、逃げようというのか？		
-DATA_MAT1_MAT24_A.PAC_4.204.1	town	ルシフォン	無駄だよ、カケル君……君には\n城のとびらを開けることは\n出来ない。		
-DATA_MAT1_MAT24_A.PAC_4.205.0	town	ルシフォン	カケル君……\n私を失望させないでくれよ。		
-DATA_MAT1_MAT24_A.PAC_4.206.0	town	カケル	ナ、ナターシャっ‼		
-DATA_MAT1_MAT24_A.PAC_4.207.0	town	カケル	ネ、ネレイドっ‼		
-DATA_MAT1_MAT24_A.PAC_4.208.0	town	カケル	ネ、ネプチューンっ‼		
-DATA_MAT1_MAT24_A.PAC_4.209.0	town	カケル	サ、サラっ‼		
-DATA_MAT1_MAT24_A.PAC_4.210.0	town	カケル	パ、パンドラっ‼		
-DATA_MAT1_MAT24_A.PAC_4.213.0	town	カケル	ビ、ビアンカっ‼		
-DATA_MAT1_MAT24_A.PAC_4.214.0	town	カケル	セ、セイラっ‼		
-DATA_MAT1_MAT24_A.PAC_4.215.0	town	カケル	ジ、ジーナっ‼		
-DATA_MAT1_MAT24_A.PAC_4.216.0	town	カケル	レ、レアっ‼		
-DATA_MAT1_MAT24_A.PAC_4.217.0	town	カケル	タ、ターニャンっ‼		
-DATA_MAT1_MAT24_A.PAC_4.218.0	town	カケル	ロ、ロザリンドっ‼		
+DATA_MAT1_MAT24_A.PAC_4.0.0	town	エト	とうとう着いたぞ……ここが\nライムリン王国だ。	We've finally arrived... This is the Kingdom of Limerin.	
+DATA_MAT1_MAT24_A.PAC_4.0.1	town	カケル	エト……誰もいないね。	Eto... there's nobody here.	
+DATA_MAT1_MAT24_A.PAC_4.0.2	town	セイル	きっとお城の中に隠れてるんだよ。	They must be hiding inside the castle.	They must be hiding inside the castle.
+DATA_MAT1_MAT24_A.PAC_4.0.3	town	ラスカス	さすがセイル様。\n……私もそう思います。	Just as I'd expect of you, Seil-sama. ...I think so too.	
+DATA_MAT1_MAT24_A.PAC_4.1.0	town	ネレイド	なんだか……恐い。	Somehow... I'm scared.	Somehow... I'm scared.
+DATA_MAT1_MAT24_A.PAC_4.2.0	town	カルタス	なんだか……いやな雰囲気だぜ。	Somethin' about this place... feels nasty.	Somethin' about this place... feels nasty.
+DATA_MAT1_MAT24_A.PAC_4.3.0	town	カロン	カケル殿、ルシフォンはこの城の\n中にいるはずだ。	Kakeru-dono, Lushifon should be inside this castle.	
+DATA_MAT1_MAT24_A.PAC_4.4.0	town	ネプチューン	気味が悪いほど静かね……何か\nたくらんでるんじゃないかしら？	It's eerily quiet... I wonder if they're plotting something.	
+DATA_MAT1_MAT24_A.PAC_4.5.0	town	ゴロンゴン	この王国には、バナナ台が\nないのか？	Doesn't this kingdom have a banana stand?	
+DATA_MAT1_MAT24_A.PAC_4.5.1	town	ゴロンゴン	……もしそうだとしたら、\n不きんしんな国だ。	...If so, it's a disgraceful country.	
+DATA_MAT1_MAT24_A.PAC_4.6.0	town	パンドラ	カケル、早くお城の中に\n入りましょうよ。	Kakeru, let's hurry into the castle.	Kakeru, let's hurry into the castle.
+DATA_MAT1_MAT24_A.PAC_4.7.0	town	メイフェア	ああ……やっとみんなのかたきが\n討てるのですね。	Ah... at last we can avenge everyone.	
+DATA_MAT1_MAT24_A.PAC_4.8.0	town	クラリス	ああ、やっとみんなのかたきが\n討てるんだな。	Yeah, at last we can avenge everyone.	Yeah, at last we can avenge everyone.
+DATA_MAT1_MAT24_A.PAC_4.9.0	town	サントス	おい、何をぐずぐずしてるんだよ。\n……とっとと城の中に\nなだれ込もうぜ‼	Hey, what're you dawdling for? ...Let's storm right into that castle!!	
+DATA_MAT1_MAT24_A.PAC_4.10.0	town	ガリバン	エト殿……早く城の中に入るぞい。	Eto-dono... let's get inside the castle quick, I tell ye.	Eto... let's get inside the castle quick, I tell ye.
+DATA_MAT1_MAT24_A.PAC_4.11.0	town	ビアンカ	お父様……やっとルシフォンと\n闘うことが出来そうですわ。	Father... it seems I can finally fight Lushifon.	
+DATA_MAT1_MAT24_A.PAC_4.13.0	town	セイラ	ルシフォンに、このすらりと\n伸びた脚を見せてあげるわ。	I'll show Lushifon these long, slender legs of mine.	
+DATA_MAT1_MAT24_A.PAC_4.14.0	town	ロザリンド	セイル、お城の中に入ったら、\n私の側にいて‼	Seil, once we're inside the castle, stay by my side!!	
+DATA_MAT1_MAT24_A.PAC_4.15.0	town	ピエール	お、俺は……恐くないぞ。	I-I'm... not scared.	I-I'm... not scared.
+DATA_MAT1_MAT24_A.PAC_4.16.0	town	ジーナ	カケル、爆弾を山ほど\n用意しちゃった。	Kakeru, I've got a whole mountain of bombs ready.	
+DATA_MAT1_MAT24_A.PAC_4.16.1	town	ジーナ	……いつお城に入っても\n大丈夫だからね。	...So we can go into the castle anytime.	
+DATA_MAT1_MAT24_A.PAC_4.17.0	town	ラビット	にょにょにょ……あ、脚が\n震えるにょ。	Nyo nyo nyo... m-my legs are shaking, nyo.	Nyonyonyo... m-my legs are shaking, nyo.
+DATA_MAT1_MAT24_A.PAC_4.18.0	town	パウエル	拙者、この時のためにがんばって\nきたでござる。ルシフォンに、\n爆弾をくらわしてやるでござる。	I have striven hard for this very moment, good sir. I shall make Lushifon taste my bombs.	
+DATA_MAT1_MAT24_A.PAC_4.19.0	town	ターニャン	にゃにゃにゃ。ルシフォンは敵の\nボスだから、きっと高価な物を\n持ってるにゃん。	Nya nya nya. Lushifon's the enemy boss, so he must have lots of expensive stuff, nya.	Nyanyanya. Lushifon's the enemy boss, so he must have lots of expensive stuff, nya.
+DATA_MAT1_MAT24_A.PAC_4.20.0	town	バルカン	カケル……マルレーネの姿が\n見えないな。	Kakeru... I don't see Marlene anywhere.	Kakeru... I don't see Marlene anywhere.
+DATA_MAT1_MAT24_A.PAC_4.21.0	town	レア	ヘレネのかたきは必ずとるわ。	I will avenge Helene, no matter what.	
+DATA_MAT1_MAT24_A.PAC_4.22.0	town	サラ	へへっ。いよいよ悪の親玉に\n会えるってわけね。	Heheh. So we finally get to meet the big boss of evil.	
+DATA_MAT1_MAT24_A.PAC_4.23.0	town	ロイドン	カ、カケル君……この中に\nルシフォンがいるかと思うと、\n失神しちゃいそうだ。	K-Kakeru-kun... When I think Lushifon is in there, I feel like I'm going to faint.	
+DATA_MAT1_MAT24_A.PAC_4.24.0	town	トルル	カケル、僕達は観光に来たんじゃ\nないでしょ？	Kakeru, we didn't come here sightseeing, did we?	
+DATA_MAT1_MAT24_A.PAC_4.24.1	town	トルル	……早くお城の中に入って、\nルシフォンをやっつけようよ。	...Let's hurry inside the castle and take Lushifon down.	
+DATA_MAT1_MAT24_A.PAC_4.24.2	town	サイレス	トルルの言う通りだ。私はもう\n砦に帰りたい。	Torul is right. I want to go back to the Fortress already.	
+DATA_MAT1_MAT24_A.PAC_4.25.0	town	エト	よーしみんな、城の入口に\n集合だ‼……ルシフォンは城の中\nにいるはずだぞ‼	All right, everyone, gather at the castle entrance!! ...Lushifon should be inside the castle!!	
+DATA_MAT1_MAT24_A.PAC_4.26.0	town	エト	ここが……ライムリン城か。	So this... is Limerin Castle.	So this... is Limerin Castle.
+DATA_MAT1_MAT24_A.PAC_4.26.1	town	カケル	エト……物音一つしないね。	Eto... there's not a sound.	
+DATA_MAT1_MAT24_A.PAC_4.26.2	town	セイル	そうか、ルシフォンは逃げたんだ。\n……だから僕達も、城の中に入る\n必要はないってことだね。	I get it, Lushifon ran away. ...So that means we don't need to go into the castle either, right?	
+DATA_MAT1_MAT24_A.PAC_4.26.3	town	ナターシャ	まさか……ルシフォンが逃げる\nなんて考えられないわ。	No way... I can't imagine Lushifon running away.	
+DATA_MAT1_MAT24_A.PAC_4.27.0	town	ネレイド	この城の中に……ルシフォンが\nいるんですね。	Inside this castle... is Lushifon.	Inside this castle... is Lushifon.
+DATA_MAT1_MAT24_A.PAC_4.28.0	town	カルタス	なあエト、本当にここが\nライムリン王国なのか？	Hey, Eto, is this really the Kingdom of Limerin?	
+DATA_MAT1_MAT24_A.PAC_4.29.0	town	カロン	カケル殿、早く城の中に\n入ろうではないか。	Kakeru-dono, shall we not enter the castle at once?	Master Kakeru, shall we not enter the castle at once?
+DATA_MAT1_MAT24_A.PAC_4.30.0	town	ネプチューン	ルシフォン……とうとうやつの\n顔を拝むことが出来るわ。	Lushifon... I finally get to see that guy's face.	
+DATA_MAT1_MAT24_A.PAC_4.31.0	town	ゴロンゴン	バナナ屋さんのためだ……。\nがんばるぞっ‼	It's for my banana shop... I'll give it my all!!	
+DATA_MAT1_MAT24_A.PAC_4.32.0	town	パンドラ	らららら～～……歌をうたえば、\nルシフォンが出てくるとか？	La la la la~~... Maybe if I sing a song, Lushifon will come out?	La la la la~~... Maybe if I sing a song, Lushifon will come out?
+DATA_MAT1_MAT24_A.PAC_4.33.0	town	メイフェア	クラリス……待ってて。	Clarice... wait for me.	Clarice... wait for me.
+DATA_MAT1_MAT24_A.PAC_4.34.0	town	クラリス	メイフェア……私が助けてやるぜ。	Mayfair... I'll save you.	Mayfair... I'll save you.
+DATA_MAT1_MAT24_A.PAC_4.35.0	town	サントス	ち、ちっくしょう。脚の震えが\n止まらないぞ。	D-dammit. My legs won't stop shaking.	D-dammit. My legs won't stop shaking.
+DATA_MAT1_MAT24_A.PAC_4.36.0	town	ガリバン	が、がんばるぞいっ‼	I-I'll give it my all, I tell ye!!	
+DATA_MAT1_MAT24_A.PAC_4.37.0	town	ビアンカ	カケルさん、ロンボニ城よりも\n大きいですわ。	Kakeru-san, it's even bigger than Romboni Castle.	Kakeru, it's even bigger than Romboni Castle.
+DATA_MAT1_MAT24_A.PAC_4.39.0	town	セイラ	私がルシフォンの周りをぐるぐる\n回るから、その間にみんなで\n袋だたきにしちゃいましょうよ。	I'll run circles around Lushifon, and while I do, you all gang up and beat him to a pulp.	
+DATA_MAT1_MAT24_A.PAC_4.40.0	town	ロザリンド	あーんっ……恐いよぉ。	Waaah... I'm scared...	Waaah... I'm scared...
+DATA_MAT1_MAT24_A.PAC_4.41.0	town	ピエール	お、俺様の伝記のために……\nが、がんばるぞお‼	F-for my biography... I-I'll give it my all!!	
+DATA_MAT1_MAT24_A.PAC_4.42.0	town	ジーナ	カケル、城の入口にカギが\nかかってたら……私の爆弾で\n吹っ飛ばしてあげる。	Kakeru, if the castle entrance is locked... I'll blow it away with my bombs.	
+DATA_MAT1_MAT24_A.PAC_4.43.0	town	ラビット	にょにょにょにょにょ。\n……脚だけじゃなくて、身体全身\nが震えてきたにょ。	Nyo nyo nyo nyo nyo. ...Now it's not just my legs, my whole body is shaking, nyo.	
+DATA_MAT1_MAT24_A.PAC_4.44.0	town	パウエル	カケル殿、エト殿……拙者達は\n観光に来たのではないでござるぞ。	Kakeru-dono, Eto-dono... we did not come here to see the sights, good sirs.	
+DATA_MAT1_MAT24_A.PAC_4.45.0	town	ターニャン	にゃんにゃん……初めて\nライムリン城を見たにゃん。	Nya nya... It's my first time seeing Limerin Castle, nya.	
+DATA_MAT1_MAT24_A.PAC_4.46.0	town	バルカン	何度も言うが、マルレーネは\nどこに行ったのだ？	I've said it before, but where did Marlene go?	
+DATA_MAT1_MAT24_A.PAC_4.47.0	town	レア	ヘレネ……すぐにかたきを討って\nあげるからね。	Helene... I'll avenge you very soon.	
+DATA_MAT1_MAT24_A.PAC_4.48.0	town	サラ	ベイリットに遊ばれたぶんまで、\n百倍にしてたたき返して\nあげるわよ！	I'll pay them back a hundredfold, for all the toying Bayrit did with me too!	
+DATA_MAT1_MAT24_A.PAC_4.49.0	town	ロイドン	と、とうとう小説も最終章に\n入る訳だ……うーん。	S-so my novel is finally entering its last chapter... Hmmm.	
+DATA_MAT1_MAT24_A.PAC_4.50.0	town	エト	みんな！気をひきしめていくぞ‼	Everyone! Stay sharp!!	
+DATA_MAT1_MAT24_A.PAC_4.51.0	town	セイル	この城の中に、ルシフォンは\nいるんだね……。	Lushifon is inside this castle...	Lushifon is inside this castle...
+DATA_MAT1_MAT24_A.PAC_4.51.1	town	セイル	ルシフォンを倒せば、パパは元に\n戻るんだ……そう考えると、脚の\n震えが止まるんだ。	If we defeat Lushifon, Papa will go back to normal... When I think that, my legs stop shaking.	
+DATA_MAT1_MAT24_A.PAC_4.52.0	town	セイル	僕はドラゴンナイトなんだ……。	I'm a Dragon Knight...	I'm a Dragon Knight...
+DATA_MAT1_MAT24_A.PAC_4.53.0	town	エト	カケル……そろそろ入るか？	Kakeru... shall we go in?	Kakeru... shall we go in?
+DATA_MAT1_MAT24_A.PAC_4.54.0	town	カケル	うん……中に入ろう。	Yeah... let's go in.	Yeah... let's go in.
+DATA_MAT1_MAT24_A.PAC_4.54.1	town	エト	よーし……みんな、今から\n城の中に入るぞ‼	All right... everyone, we're going into the castle now!!	
+DATA_MAT1_MAT24_A.PAC_4.54.2	town	セイル	どきどきどき……\nき、緊張するなあ。	Ba-dump ba-dump ba-dump... I-I'm so nervous.	Ba-dump ba-dump ba-dump... I-I'm so nervous.
+DATA_MAT1_MAT24_A.PAC_4.55.0	town	カケル	いや……まだ入らない。	No... not going in yet.	No... not going in yet.
+DATA_MAT1_MAT24_A.PAC_4.55.1	town	エト	そうか……カケルでも緊張する\nことがあるんだな。	I see... So even you get nervous sometimes, Kakeru.	
+DATA_MAT1_MAT24_A.PAC_4.56.0	town	ナターシャ	カケル……緊張してるの？	Kakeru... are you nervous?	Kakeru... are you nervous?
+DATA_MAT1_MAT24_A.PAC_4.56.2	town	ナターシャ	カケルにしてはめずらしく、顔が\n強ばってるみたい。	Your face looks stiff. That's rare for you, Kakeru.	
+DATA_MAT1_MAT24_A.PAC_4.56.4	town	カケル	別に緊張なんかしてないよ。\n……ただ、ちょっとだけいやな\n予感がするんだ。	I'm not nervous or anything. ...I just have a bit of a bad feeling.	
+DATA_MAT1_MAT24_A.PAC_4.57.0	town	ナターシャ	カケル……今度こそ、最後の闘い\nなのね。	Kakeru... this time it really is the final battle, isn't it?	
+DATA_MAT1_MAT24_A.PAC_4.58.0	town	ネレイド	カケルさん……ここまで\n来れたのも、あなたのおかげです。	Kakeru-san... it's thanks to you that we made it this far.	
+DATA_MAT1_MAT24_A.PAC_4.59.0	town	ネレイド	私の魔法ではかなわないかも\nしれませんが……\nせいいっぱい闘ってみます。	My magic may not be a match for him... but I'll fight with everything I have.	
+DATA_MAT1_MAT24_A.PAC_4.60.0	town	カルタス	カケルよう、心臓が\n破裂しそうだぜ。	Hey, Kakeru, my heart feels like it's gonna burst.	Hey, Kakeru, my heart feels like it's gonna burst.
+DATA_MAT1_MAT24_A.PAC_4.61.0	town	カルタス	カケル……本当にルシフォンは、\n城の中にいるんだろうな？	Kakeru... Lushifon's really in the castle, right?	
+DATA_MAT1_MAT24_A.PAC_4.62.1	town	カロン	たとえルシフォンに破れ、死に\n絶えたとしても、\n……私はカケル殿の事を忘れんぞ。	Even if Lushifon defeats me and I perish... I shall not forget you, Kakeru-dono.	
+DATA_MAT1_MAT24_A.PAC_4.63.0	town	カロン	カケル殿……早く城の中に入ろう\nではないか。	Kakeru-dono... shall we not enter the castle at once?	
+DATA_MAT1_MAT24_A.PAC_4.64.0	town	ネプチューン	とうとう来たわね……この城の\n中にルシフォンがいるのね。	We're finally here... Lushifon is inside this castle.	
+DATA_MAT1_MAT24_A.PAC_4.65.0	town	ネプチューン	ルシフォンの顔を、じっくり\n拝んでやるわ。	I'm gonna get a good long look at Lushifon's face.	I'm gonna get a good long look at Lushifon's face.
+DATA_MAT1_MAT24_A.PAC_4.66.0	town	ゴロンゴン	私はルシフォンを倒して、\n世界一のバナナ屋さんになって\nやるんだ。	I'll defeat Lushifon and become the world's greatest banana shop owner.	
+DATA_MAT1_MAT24_A.PAC_4.67.0	town	ゴロンゴン	カケル、男は夢を実現させない\nとな……世界一のバナナ屋さんに\nなったら、また会いに来てくれよ。	Kakeru, a man has to make his dream come true... Once I'm the world's greatest banana shop owner, come see me again.	
+DATA_MAT1_MAT24_A.PAC_4.68.0	town	パンドラ	ルシフォンを倒したら、\nまた踊り子でもしようかしら？	Once we beat Lushifon, maybe I'll go back to being a dancer?	Once we beat Lushifon, maybe I'll go back to being a dancer?
+DATA_MAT1_MAT24_A.PAC_4.69.0	town	パンドラ	カケル……ルシフォンを倒したら、\nお店に見に来てね。	Kakeru... once we beat Lushifon, come see me at the shop.	
+DATA_MAT1_MAT24_A.PAC_4.70.0	town	メイフェア	カケルさん、私の弓でルシフォン\nの心臓を射ぬいてみせます。	Kakeru-san, my bow will pierce Lushifon's heart.	
+DATA_MAT1_MAT24_A.PAC_4.71.0	town	メイフェア	殺された仲間達の恨みを、やっと\nはらすことが出来そうです。	It seems I can finally avenge our comrades who were killed.	
+DATA_MAT1_MAT24_A.PAC_4.72.0	town	クラリス	ちくしょう……心臓が\nどきどきするぜ。	Dammit... my heart's pounding.	
+DATA_MAT1_MAT24_A.PAC_4.73.0	town	クラリス	カケル、早く城の中に入ろうぜ。	Kakeru, let's hurry into the castle.	Kakeru, let's hurry into the castle.
+DATA_MAT1_MAT24_A.PAC_4.73.1	town	クラリス	……ここで待ってても、\nルシフォンが出てくるとは\n思えないからな。	...I don't think Lushifon's gonna come out if we just wait here.	
+DATA_MAT1_MAT24_A.PAC_4.74.0	town	サントス	カケルよう、ルシフォンを倒して\n軍隊を解散しても……俺の事を\n忘れるんじゃねーぞ。	Hey, Kakeru, even after we beat Lushifon and the army breaks up... don't you go forgettin' me.	
+DATA_MAT1_MAT24_A.PAC_4.75.0	town	サントス	城に入って、ルシフォンの顔に\nつばを吐きかけてやる……。	I'm gonna go in that castle and spit right in Lushifon's face...	
+DATA_MAT1_MAT24_A.PAC_4.76.0	town	ガリバン	カケル殿、ここで待ってる場合\nではないぞい……早く城の中に\n入ろうではないか。	Kakeru-dono, this ain't the time to be waitin' around, I tell ye... Let's get inside the castle quick.	
+DATA_MAT1_MAT24_A.PAC_4.77.0	town	ガリバン	ルシフォンに、私達の力を\n思い知らせてやるぞい。	We'll show Lushifon what we're made of, I tell ye.	
+DATA_MAT1_MAT24_A.PAC_4.78.0	town	ビアンカ	カケルさん……がんばりましょう。	Kakeru-san... let's do our best.	Kakeru... let's do our best.
+DATA_MAT1_MAT24_A.PAC_4.81.0	town	ネクラマンサー	カケル……色々とありがとうな。	Kakeru... thanks for everything.	Kakeru... thanks for everything.
+DATA_MAT1_MAT24_A.PAC_4.82.0	town	セイラ	私のすらりと伸びた脚が\n大活躍する時が来たようね……。	It looks like the time has come for my long, slender legs to shine...	
+DATA_MAT1_MAT24_A.PAC_4.83.0	town	セイラ	カケル、私の活躍を見ててね。	Kakeru, watch me shine.	
+DATA_MAT1_MAT24_A.PAC_4.84.0	town	ロザリンド	ルシフォンを倒したら……私、\nセイルと結婚するの。	Once we beat Lushifon... I'm going to marry Seil.	Once we beat Lushifon... I'm going to marry Seil.
+DATA_MAT1_MAT24_A.PAC_4.85.0	town	ロザリンド	カケルも、結婚しきによんで\nあげるわね。	I'll invite you to the wedding too, Kakeru.	
+DATA_MAT1_MAT24_A.PAC_4.86.0	town	ピエール	なあカケル、マルレーネは\nどこに行ったんだい？	Hey, Kakeru, where'd Marlene go?	
+DATA_MAT1_MAT24_A.PAC_4.87.0	town	ピエール	マルレーネが逃げ出すとは\n思えないし……まさか、前の戦闘\nでやられちゃったとか⁉	I can't see Marlene running away... Don't tell me she got killed in the last battle?!	
+DATA_MAT1_MAT24_A.PAC_4.88.0	town	ジーナ	カケル、準備は出来てるわ。\n……後は、爆弾に火をつけるだけ。	Kakeru, I'm all set. ...All that's left is to light the bombs.	
+DATA_MAT1_MAT24_A.PAC_4.89.0	town	ジーナ	私……カケルの事、絶対に\n忘れないからね。	I... will never forget you, Kakeru.	
+DATA_MAT1_MAT24_A.PAC_4.90.0	town	ラビット	にょにょにょ……やっと\n落ち着いたにょ。	Nyo nyo nyo... I've finally calmed down, nyo.	Nyo nyo nyo... I've finally calmed down, nyo.
+DATA_MAT1_MAT24_A.PAC_4.90.1	town	ラビット	もう脚も震えないにょ……これで\n思いっきり闘うことが出来るにょ。	My legs aren't shaking anymore, nyo... Now I can fight with everything I've got, nyo.	
+DATA_MAT1_MAT24_A.PAC_4.91.0	town	ラビット	カケル、最後の闘いだにょ。\n……がんばるにょ。	Kakeru, it's the final battle, nyo. ...Let's do our best, nyo.	
+DATA_MAT1_MAT24_A.PAC_4.92.0	town	パウエル	カケル殿……マルレーネ殿は\nどこに行ったでござるか？	Kakeru-dono... whither has Marlene-dono gone?	
+DATA_MAT1_MAT24_A.PAC_4.93.0	town	パウエル	マルレーネ殿の姿が見えないで\nござるな……心配でござる。	I see no sign of Marlene-dono, good sir... I am most worried.	I see no sign of Lady Marlene, good sir... I am most worried.
+DATA_MAT1_MAT24_A.PAC_4.94.0	town	ターニャン	にゃんにゃん……早く城に入って、\nルシフォンに会うにゃん。	Nya nya... Let's hurry into the castle and go see Lushifon, nya.	
+DATA_MAT1_MAT24_A.PAC_4.95.0	town	ターニャン	ルシフォンから色々と盗んで\nやるにゃん……楽しみだにゃん。	I'm gonna steal all kinds of stuff from Lushifon, nya... I can't wait, nya.	I'm gonna steal all kinds of stuff from Lushifon, nya... I can't wait, nya.
+DATA_MAT1_MAT24_A.PAC_4.96.0	town	バルカン	カケル……マルレーネはどこに\n行ったのだ？	Kakeru... where has Marlene gone?	
+DATA_MAT1_MAT24_A.PAC_4.96.1	town	バルカン	まさか、逃げ出したなんてことは\nないだろうな……もしそうだと\nしたら、私が後でたっぷりと\nお仕置きをしてやろう。	Surely she hasn't run away... If she has, I shall give her a good, thorough punishment later.	
+DATA_MAT1_MAT24_A.PAC_4.97.0	town	バルカン	みんなビビっているようだな……。	Looks like everybody's scared stiff...	Looks like everybody's scared stiff...
+DATA_MAT1_MAT24_A.PAC_4.98.0	town	サラ	ここまで来てもったいつけること\nはないでしょう？\nはやくケリをつけましょうよ。	No need to drag things out after coming all this way, right? Let's hurry up and settle this.	
+DATA_MAT1_MAT24_A.PAC_4.99.0	town	サラ	……ここまできて怖じけづいたん\nじゃないでしょーね。\n……敵前逃亡はその場で死けいよ。	...Don't tell me you've lost your nerve now that we're here. ...Desertion in the face of the enemy means execution on the spot.	
+DATA_MAT1_MAT24_A.PAC_4.100.0	town	ロイドン	これでやっと、冒険小説を\n書き終ることができるんだ。	Now at last I'll be able to finish writing my adventure novel.	
+DATA_MAT1_MAT24_A.PAC_4.100.1	town	ロイドン	……カケル君、決戦の前に\nもう一度話を聞かせて\nもらえないかい？	...Kakeru-kun, before the decisive battle, would you tell me your story one more time?	
+DATA_MAT1_MAT24_A.PAC_4.101.0	town	ロイドン	カケル君、最後の決戦の前に\nもう少し話を聞かせて\nくれないかな？	Kakeru-kun, before the final battle, could you tell me a little more of your story?	
+DATA_MAT1_MAT24_A.PAC_4.101.1	town	ロイドン	さてと、今度は何色のノートに\n書くかなあ。	Now then, what color notebook should I write in this time?	Now then, what color notebook should I write in this time?
+DATA_MAT1_MAT24_A.PAC_4.102.0	town	トルル	ふふん、僕はルシフォンなんか\n恐くないよ。	Hmph, I'm not scared of Lushifon.	
+DATA_MAT1_MAT24_A.PAC_4.102.1	town	トルル	……ルシフォンなんか、\nサイレスの炎で真っ黒こげに\nしてやる。	...I'll burn Lushifon to a crisp with Cyres's flames.	
+DATA_MAT1_MAT24_A.PAC_4.103.0	town	トルル	カケル、城の中に入ろうよ。\n……僕は早くドラゴンの砦に\n戻りたいんだ。	Kakeru, let's go inside the castle. ...I want to get back to the Dragon Fortress soon.	
+DATA_MAT1_MAT24_A.PAC_4.104.0	town	レア	カケルさん、ルシフォンに会えば\n……彼の本当の目的が\nわかりますね。	Kakeru-san, once we meet Lushifon... we'll learn his true purpose, won't we?	
+DATA_MAT1_MAT24_A.PAC_4.105.0	town	レア	ルシフォンを倒しましょう。	Let's defeat Lushifon.	
+DATA_MAT1_MAT24_A.PAC_4.106.0	town	ライナス	おいカケル……みんななんで\n並んでるんだ？	Hey, Kakeru... why's everybody lined up?	
+DATA_MAT1_MAT24_A.PAC_4.107.0	town	ライナス	いいじゃないか、俺様がここに\nいたって……長いつき合いだろ？	What's wrong with the great me being here? ...We go way back, don't we?	
+DATA_MAT1_MAT24_A.PAC_4.108.0	town	ラスカス	くんくんくん……この城の中に\nいるのは、ドラゴンナイトじゃ\nないな。	Sniff sniff sniff... Whatever's inside this castle isn't a Dragon Knight.	Sniff sniff sniff... Whatever's inside this castle isn't a Dragon Knight.
+DATA_MAT1_MAT24_A.PAC_4.109.0	town	ラスカス	偽物のドラゴンナイトが\nどんなやつか、しっかり顔を\n拝んでやるぜ。	I'm gonna get a good look at the face of this fake Dragon Knight.	
+DATA_MAT1_MAT24_A.PAC_4.110.0	town	サイレス	この城の中にいるやつを倒せば、\n俺達はドラゴンの砦に\n戻れるんだな。	So if we beat whoever's inside this castle, we can go back to the Dragon Fortress.	
+DATA_MAT1_MAT24_A.PAC_4.112.1	town	カケル	一人で逃げるなんて……\nひきょう者のすることだよ。	Running away on my own... that's what a coward does.	
+DATA_MAT1_MAT24_A.PAC_4.113.0	town	カケル	違う‼僕は城の中に入るんだっ‼	No!! I'm going into the castle!!	
+DATA_MAT1_MAT24_A.PAC_4.114.1	town	カケル	絵を見てるよゆうなんてないや\n……もしかして、僕も緊張してる\nのかな？	I can't even relax enough to look at the paintings... Maybe I'm nervous too?	
+DATA_MAT1_MAT24_A.PAC_4.115.0	town	カケル	本を読んでる場合じゃない。\n……みんなの所に戻ろう。	This is no time to be reading books. ...I'll go back to the others.	
+DATA_MAT1_MAT24_A.PAC_4.120.0	town		カケルは守りの種を10個手に入れた‼	Kakeru got Seed of Defense x10!!	
+DATA_MAT1_MAT24_A.PAC_4.123.0	town	ナターシャ	エ、エト……すごい魔力を\n感じるわ。	E-Eto... I sense tremendous magic power.	E-Eto... I sense tremendous magic power.
+DATA_MAT1_MAT24_A.PAC_4.123.1	town	エト	私も感じるぞ……この部屋の奥に、\nすさまじく邪悪な気配を。	I sense it too... A presence of terrible evil, deep within this room.	I sense it too... A presence of terrible evil, deep within this room.
+DATA_MAT1_MAT24_A.PAC_4.123.2	town	セイル	や、やっぱり恐い……。	I-I'm scared after all...	I-I'm scared after all...
+DATA_MAT1_MAT24_A.PAC_4.123.3	town	カケル	エト、僕が奥に行ってみるよ。	Eto, I'll go in and take a look.	Eto, I'll go in and take a look.
+DATA_MAT1_MAT24_A.PAC_4.123.4	town	エト	ま、待てカケル……一つだけ\n約束してくれ、あまりルシフォン\nに近づくんじゃないぞ。	W-wait, Kakeru... Promise me just one thing: don't get too close to Lushifon.	
+DATA_MAT1_MAT24_A.PAC_4.123.5	town	カケル	近づかないと闘うことが\n出来ないよ。	If I don't get close, I can't fight him.	
+DATA_MAT1_MAT24_A.PAC_4.123.6	town	エト	ルシフォンの魔力は、半端では\nないはずだ……あんいに近づく\nことは危険すぎる。	Lushifon's magic power must be beyond anything we know... Approaching him carelessly is far too dangerous.	
+DATA_MAT1_MAT24_A.PAC_4.123.7	town	ルシフォン	はーっはっはっ‼そこで何を\n相談している……ここまで来て\nおくしたのか⁉	Hahahaha!! What are you whispering about over there... Have you lost your nerve after coming all this way?!	
+DATA_MAT1_MAT24_A.PAC_4.123.8	town	エト	ル、ルシフォンか⁉	L-Lushifon?!	
+DATA_MAT1_MAT24_A.PAC_4.123.9	town	カケル	よーし、僕がルシフォンの顔を\n見て来てやる‼	All right, I'll go take a look at Lushifon's face!!	
+DATA_MAT1_MAT24_A.PAC_4.124.0	town	ルシフォン	よく来たな……歓迎するぞ。	So you have come... You are most welcome.	
+DATA_MAT1_MAT24_A.PAC_4.124.1	town	カケル	（エ、エトがたくさんいる⁉）	(Th-there's a whole bunch of Etos?!)	
+DATA_MAT1_MAT24_A.PAC_4.124.2	town	ルシフォン	これで楽しい遊びが終るかと思うと……\nおしい気もするがね。	To think this delightful game is about to end... I find it rather a pity.	
+DATA_MAT1_MAT24_A.PAC_4.124.3	town	カケル	お前がルシフォンだな。	You're Lushifon, aren't you.	
+DATA_MAT1_MAT24_A.PAC_4.124.4	town	ルシフォン	ほほう、私の事を知ってるのか、\n……それは光栄だね。	Oho, you know who I am... How flattering.	
+DATA_MAT1_MAT24_A.PAC_4.124.5	town	エト	カケル‼	Kakeru!!	
+DATA_MAT1_MAT24_A.PAC_4.125.0	town	ルシフォン	おっと、お前はそこまでだ……それ以上私に\n近づいてはいけない。	Ah-ah, that's far enough for you... You may come no closer to me.	Ah-ah, that's far enough for you... You may come no closer to me.
+DATA_MAT1_MAT24_A.PAC_4.125.1	town	エト	はあはあはあ……こいつがルシフォンだな。	Huff, huff, huff... So this guy is Lushifon.	Huff, huff, huff... So this guy is Lushifon.
+DATA_MAT1_MAT24_A.PAC_4.125.2	town	ルシフォン	おい人間、気安く呼ぶのはやめてもらおうか。	You there, human. I'll thank you not to address me so casually.	You there, human. I'll thank you not to address me so casually.
+DATA_MAT1_MAT24_A.PAC_4.125.3	town	ルシフォン	カケル君以外の人間など、どうでもいいのだ。	I care nothing for any human other than Kakeru-kun.	I care nothing for any human other than Kakeru.
+DATA_MAT1_MAT24_A.PAC_4.125.4	town	ルシフォン	……私はカケル君との出会いをすばらしい\nものにするため、わざわざ無駄な時間を\nかけてきたのだ。	...I went to the trouble of wasting all this time so that my meeting with Kakeru-kun would be a splendid one.	
+DATA_MAT1_MAT24_A.PAC_4.125.5	town	カケル	ど、どうして僕の名前を？	H-how do you know my name?	H-how do you know my name?
+DATA_MAT1_MAT24_A.PAC_4.125.6	town	ルシフォン	カケル君、色々と楽しませてもらったよ。	Kakeru-kun, you have amused me in so many ways.	
+DATA_MAT1_MAT24_A.PAC_4.125.7	town	ルシフォン	……君達が私のそくせきの軍隊と、必死で\n闘う姿はとても感動的だった。	...The sight of you all fighting so desperately against my makeshift army was truly moving.	
+DATA_MAT1_MAT24_A.PAC_4.125.8	town	カケル	強がりを言ってもだめだよ……お前は僕達が\nここにくるのを止められなかっただけだ。	Acting tough won't work... You just couldn't stop us from getting here, that's all.	
+DATA_MAT1_MAT24_A.PAC_4.125.9	town	ルシフォン	ふっ……ふふ。	Heh... heh heh.	
+DATA_MAT1_MAT24_A.PAC_4.125.10	town	カケル	な、何がおかしいんだ⁉	Wh-what's so funny?!	
+DATA_MAT1_MAT24_A.PAC_4.125.11	town	ルシフォン	私はね……よゆうなんだよ、カケル君。	You see... I have nothing whatsoever to worry about, Kakeru-kun.	
+DATA_MAT1_MAT24_A.PAC_4.125.12	town	ルシフォン	私の言っている意味がわかるかい？\n……こうやって君がここに来るのも、\n私にとっては予定通りの事だ。	Do you understand what I mean? ...Even your coming here like this is going exactly as I planned.	
+DATA_MAT1_MAT24_A.PAC_4.125.13	town	カケル	う、ウソをつけ！	L-liar!	
+DATA_MAT1_MAT24_A.PAC_4.125.14	town	ルシフォン	もっとも、息子の君が来るとは\n意外だったがね。	Though I confess, I did not expect his son to be the one who came.	
+DATA_MAT1_MAT24_A.PAC_4.125.15	town	ルシフォン	……本当は、君の父親がここに来ると\n思っていたのだが。	...In truth, I thought your father would be the one to come here.	
+DATA_MAT1_MAT24_A.PAC_4.125.17	town	ルシフォン	しかし困ったことだ。	But this is troublesome.	
+DATA_MAT1_MAT24_A.PAC_4.125.18	town	ルシフォン	……君の父親ならまだしも、カケル君の\nような子供を殺したとあっては、私の\nプライドに傷がついてしまうな。	...Your father would be one thing, but killing a child like you, Kakeru-kun, would wound my pride.	
+DATA_MAT1_MAT24_A.PAC_4.125.19	town	カケル	安心していいよ……プライドどころか、\nお前の全身を傷だらけにしてやる。	Don't worry... It won't just be your pride. I'm gonna leave wounds all over your body.	Don't worry... Forget your pride, I'm gonna leave wounds all over your body.
+DATA_MAT1_MAT24_A.PAC_4.125.20	town	ルシフォン	ふふん、本気でそう言ってるのか？	Hmph, do you really mean that?	Hmph, do you really mean that?
+DATA_MAT1_MAT24_A.PAC_4.125.21	town	カケル	もちろんさ。	Of course.	Of course.
+DATA_MAT1_MAT24_A.PAC_4.125.22	town	カケル	……一人じゃ無理かも知れないけど、僕には\n今まで一緒に闘ってきた仲間がいるんだい‼	...Maybe I couldn't do it alone, but I've got the friends I've been fighting alongside all this time!!	
+DATA_MAT1_MAT24_A.PAC_4.125.23	town	ルシフォン	仲間だと……？	Friends...?	Friends...?
+DATA_MAT1_MAT24_A.PAC_4.125.24	town	カケル	そうさ……僕達は仲間としてお互いに\n助け合って、ここまでやってきたんだっ！	That's right... We've helped each other as friends, and that's how we made it all the way here!	
+DATA_MAT1_MAT24_A.PAC_4.125.25	town	カケル	仲間の命をなんとも思ってないお前なんかに、\n僕達が負けるはずはない！	There's no way we'll lose to someone like you, who doesn't care one bit about his comrades' lives!	
+DATA_MAT1_MAT24_A.PAC_4.125.26	town	ルシフォン	フ……なるほど、ハーディスの事を\n言っているのか。	Heh... I see, you mean Hardis.	
+DATA_MAT1_MAT24_A.PAC_4.125.27	town	ルシフォン	あれは単なる持ちゴマだ。しかもデキの悪い\n……捨てゴマにしか使えない程度のな。\n私が自分の持ちゴマをどう使おうと私の勝手。	He is merely a pawn. A poorly made one at that... fit only to be sacrificed. How I use my own pawns is my own business.	
+DATA_MAT1_MAT24_A.PAC_4.125.28	town	ルシフォン	……そうは思わないかね？\nカケル君。	...Don't you agree, Kakeru-kun?	
+DATA_MAT1_MAT24_A.PAC_4.125.29	town	カケル	な……。	Wh...	
+DATA_MAT1_MAT24_A.PAC_4.125.30	town	エト	そんなことを平然と言い捨てる\nお前のようなやつに、	Someone like you, who can toss off such words without a second thought,	
+DATA_MAT1_MAT24_A.PAC_4.125.31	town	エト	……仲間がいつまでもついてくると\n思うのか？	...do you think your comrades will follow you forever?	
+DATA_MAT1_MAT24_A.PAC_4.125.32	town	ルシフォン	フン、今度はこのリディアのことかね。	Hmph, now you mean Lydia here, do you?	Hmph, now you mean Lydia here, do you?
+DATA_MAT1_MAT24_A.PAC_4.125.33	town	ルシフォン	では、せっかくだから君達の言い分が誤って\nいるということを証明してあげよう。\n……こっちに来い、リディア。	Then, since the occasion presents itself, allow me to prove that your argument is mistaken. ...Come here, Lydia.	
+DATA_MAT1_MAT24_A.PAC_4.125.34	town	リディア	はい、ルシフォン様。	Yes, Lushifon-sama.	Yes, Lord Lushifon.
+DATA_MAT1_MAT24_A.PAC_4.125.35	town	カケル	……っ⁉	...?!	
+DATA_MAT1_MAT24_A.PAC_4.126.0	town	ルシフォン	どうかね？カケル君。リディアは私を裏切る\nことはない。	Well, Kakeru-kun? Lydia will never betray me.	
+DATA_MAT1_MAT24_A.PAC_4.126.1	town	ルシフォン	私がこれを裏切ろうと殺そうと、ね。\nなぜだかわかるかね？	Whether I betray her or kill her. Do you know why?	
+DATA_MAT1_MAT24_A.PAC_4.126.2	town	ルシフォン	リディアには魂なんてものがないのだよ。\n言わば生きている人形だ。	Lydia has no such thing as a soul. She is, so to speak, a living doll.	
+DATA_MAT1_MAT24_A.PAC_4.126.3	town	カケル	な、なんだってっ⁉	Wh-what?!	
+DATA_MAT1_MAT24_A.PAC_4.126.4	town	ルシフォン	その証拠を見せてあげよう。リディアが私に\nはんこうしない証……楽しい余興を、ね。	Let me show you the proof. Proof that Lydia will never defy me... a delightful little diversion.	
+DATA_MAT1_MAT24_A.PAC_4.126.6	town	ルシフォン	どうだリディア。仲間とやらである私に\nこんな事をされて……にくいか？悲しいか？	Well, Lydia? Treated like this by me, your so-called comrade... Do you hate me? Are you sad?	
+DATA_MAT1_MAT24_A.PAC_4.126.7	town	リディア	いえ、ルシフォン様。	No, Lushifon-sama.	No, Lord Lushifon.
+DATA_MAT1_MAT24_A.PAC_4.126.8	town	カケル	な、なんで……。	Wh-why...	
+DATA_MAT1_MAT24_A.PAC_4.126.9	town	ルシフォン	実を言うとね、かつてリディアは神界の中\nでも最も優しゅうな戦士の一人だったのだ。	To tell the truth, Lydia was once among the finest warriors of the divine realm.	
+DATA_MAT1_MAT24_A.PAC_4.126.10	town	ルシフォン	神話の時代、神界と魔界が闘いをくり返して\nいたことは知っているだろう？	You know, surely, that in the age of myth the divine realm and the Demon World waged war after war?	
+DATA_MAT1_MAT24_A.PAC_4.126.11	town	ルシフォン	ある闘いの時、私はある幸運のおかげで\n彼女を捕らえる事にせいこうしてね。	In one of those battles, by a stroke of good fortune, I succeeded in capturing her.	
+DATA_MAT1_MAT24_A.PAC_4.126.12	town	ルシフォン	せっかく手に入れた最上のえものだ。\nただ殺してしまうのではおしいだろう？	A prize catch, and hard-won at that. It would be a waste simply to kill her, would it not?	
+DATA_MAT1_MAT24_A.PAC_4.126.13	town	ルシフォン	だから魂だけをつぶして、私のいうがままに\n動く人形に仕立てたというわけだ。	And so I crushed her soul alone, and fashioned her into a doll that moves only as I command.	
+DATA_MAT1_MAT24_A.PAC_4.126.14	town	カケル	き、貴様……！	Y-you bastard...!	Y-you bastard...!
+DATA_MAT1_MAT24_A.PAC_4.126.15	town	ルシフォン	カケル君、君も私にとっては最高のえものの\n一つなのだよ。	Kakeru-kun, you too are one of my finest catches.	
+DATA_MAT1_MAT24_A.PAC_4.126.16	town	ルシフォン	光栄に思ってもらいたいものだな。\n……虫のようにひねり殺されなかったことを。	You should feel honored... that I did not simply crush you to death like an insect.	
+DATA_MAT1_MAT24_A.PAC_4.126.17	town	カケル	うるさいっ‼もうお前なんかと\n話すことはないっ‼	Shut up!! I've got nothing more to say to you!!	
+DATA_MAT1_MAT24_A.PAC_4.126.18	town	カケル	みんな‼ルシフォンはここに\nいるよ‼	Everyone!! Lushifon is in here!!	
+DATA_MAT1_MAT24_A.PAC_4.126.19	town	カケル	……みんなで力を合わせて、\nルシフォンをやっつけるんだ‼	...Let's all join forces and take Lushifon down!!	
+DATA_MAT1_MAT24_A.PAC_4.126.20	town	エト	カ、カケルっ……早まるなっ‼	K-Kakeru... don't be rash!!	
+DATA_MAT1_MAT24_A.PAC_4.127.0	town	ルシフォン	ふふん……そのクズどもが、\nカケル君の仲間なのかね？	Hmph... so this trash is your band of friends, Kakeru-kun?	
+DATA_MAT1_MAT24_A.PAC_4.127.1	town	カケル	クズかどうかは、闘ってみれば\nわかるさ！	Fight us and you'll find out if we're trash!	Fight us and you'll find out if we're trash!
+DATA_MAT1_MAT24_A.PAC_4.127.2	town	ルシフォン	カケル君、私をあまり\n失望させないでくれ……。	Kakeru-kun, please don't disappoint me too much...	
+DATA_MAT1_MAT24_A.PAC_4.127.3	town	ルシフォン	君のように思い上がりが強いと、\n私達の未来をおびやかす存在だ\nとは思えなくなるからね。	When you are this conceited, I can no longer believe you are a being who threatens our future.	
+DATA_MAT1_MAT24_A.PAC_4.127.4	town	カケル	私達の未来？	"Our" future?	
+DATA_MAT1_MAT24_A.PAC_4.127.5	town	ルシフォン	ふふん、それはいいとして、	Hmph, never mind that,	
+DATA_MAT1_MAT24_A.PAC_4.127.6	town	ルシフォン	……君の仲間がどれだけクズか、\n本人達から直接聞いてみたら\nどうだい？	...why not ask your friends themselves just how worthless they are?	
+DATA_MAT1_MAT24_A.PAC_4.128.0	town	セイル	カ、カケル……身体が動かない。	K-Kakeru... I can't move.	
+DATA_MAT1_MAT24_A.PAC_4.129.0	town	エト	うううっ……カ、カケル。\n……私は失敗したが……あ、後は\n頼んだぞ‼	Urrgh... K-Kakeru. ...I failed... but... I-I'm counting on you for the rest!!	
+DATA_MAT1_MAT24_A.PAC_4.130.0	town	エト	私は……自分の欲望に\n勝てなかったのだ。	I... could not overcome my own desires.	
+DATA_MAT1_MAT24_A.PAC_4.131.0	town	ナターシャ	カケル助けて……身体が\n動かないの。	Kakeru, help me... I can't move.	
+DATA_MAT1_MAT24_A.PAC_4.132.0	town	ネレイド	か、身体が動かないっ‼	M-my body won't move!!	
+DATA_MAT1_MAT24_A.PAC_4.133.0	town	カルタス	むむむっ……か、身体が\n石のようだ。	Mmmgh... m-my body is like stone.	
+DATA_MAT1_MAT24_A.PAC_4.134.0	town	カロン	カ、カケル殿……身体が\n動かんぞ⁉	K-Kakeru-dono... I cannot move?!	
+DATA_MAT1_MAT24_A.PAC_4.135.0	town	ネプチューン	身体が……動かないわ。	My body... won't move.	
+DATA_MAT1_MAT24_A.PAC_4.136.0	town	ゴロンゴン	か、身体が動かない。\n……バナナ屋さんの夢が\n遠ざかるぅ‼	I-I can't move. ...My banana shop dream is slipping awaaay!!	
+DATA_MAT1_MAT24_A.PAC_4.137.0	town	パンドラ	ルシフォンの目を見てたら……\n身体が動かなくなっちゃったの。	I was looking into Lushifon's eyes... and now I can't move.	
+DATA_MAT1_MAT24_A.PAC_4.138.0	town	メイフェア	カケルさん……身体が動きません。	Kakeru-san... I cannot move.	
+DATA_MAT1_MAT24_A.PAC_4.139.0	town	クラリス	カ、カケル……身体が動かないぞ。	K-Kakeru... I can't move.	
+DATA_MAT1_MAT24_A.PAC_4.140.0	town	サントス	ロ、ロンボニ王……私に力を\n与えて下さい‼	K-King of Romboni... please give me strength!!	
+DATA_MAT1_MAT24_A.PAC_4.141.0	town	ガリバン	カケル殿、指一本動かなくなって\nしまったぞい……。	Kakeru-dono, I can't move so much as a finger, I tell ye...	
+DATA_MAT1_MAT24_A.PAC_4.142.0	town	ビアンカ	カケルさん……身体がまったく\n動きません。	Kakeru-san... I cannot move at all.	
+DATA_MAT1_MAT24_A.PAC_4.143.0	town	ネクラマンサー	ぶつぶつぶつ……ちくしょう。	Mutter mutter mutter... dammit.	
+DATA_MAT1_MAT24_A.PAC_4.144.0	town	セイラ	あーんっ‼すらりと伸びた脚が\n動かないぃ‼	Waaah!! My long, slender legs won't move!!	
+DATA_MAT1_MAT24_A.PAC_4.145.0	town	ロザリンド	セイルぅ‼助けてっ‼	Seil!! Help meee!!	
+DATA_MAT1_MAT24_A.PAC_4.146.0	town	ピエール	ち、ちくしょう……身体が\n動かなくなっちまった‼	D-dammit... I can't move!!	
+DATA_MAT1_MAT24_A.PAC_4.147.0	town	ジーナ	カケル……身体が石のように\nかたまって、動かなく\nなっちゃったの。	Kakeru... my body's gone stiff as stone, and I can't move.	
+DATA_MAT1_MAT24_A.PAC_4.148.0	town	ラビット	にょにょにょ……ルシフォンの目\nを見てたら、身体がかたまって\nしまったにょ⁉	Nyo nyo nyo... I looked into Lushifon's eyes and my body froze up, nyo?!	
+DATA_MAT1_MAT24_A.PAC_4.149.0	town	パウエル	カケル殿……身体が動かないで\nござる。	Kakeru-dono... my body moveth not, good sir.	
+DATA_MAT1_MAT24_A.PAC_4.150.0	town	ターニャン	にゃんにゃん……身体が\n動かないにゃん。	Nya nya... I can't move, nya.	
+DATA_MAT1_MAT24_A.PAC_4.151.0	town	バルカン	むむむっ……だ、だめだ、身体が\n動かんぞ‼	Mmmgh... n-no good, I cannot move!!	
+DATA_MAT1_MAT24_A.PAC_4.152.0	town	ロイドン	カケル君……ルシフォンの目を\n見てたら、身体がかたまっちゃっ\nたんだ。	Kakeru-kun... I looked into Lushifon's eyes and my body froze up.	
+DATA_MAT1_MAT24_A.PAC_4.153.0	town	トルル	カケルっ‼身体が動かないよっ‼	Kakeru!! I can't move!!	
+DATA_MAT1_MAT24_A.PAC_4.154.0	town	レア	カケルさん……身体を動かす\nことが出来ません。	Kakeru-san... I cannot move my body.	
+DATA_MAT1_MAT24_A.PAC_4.155.0	town	サラ	まさかっ‼ここまで……力の差が\nあるなんてっ⁉	No way!! Is the gap in power... this huge?!	
+DATA_MAT1_MAT24_A.PAC_4.156.0	town	ライナス	ち、ちくしょうっ‼こんな所に\n来るんじゃなかった‼	D-dammit!! I never should've come here!!	
+DATA_MAT1_MAT24_A.PAC_4.157.0	town	ラスカス	く、くそっ……つばさを動かす\nことが出来ない。	D-damn... I can't move my wings.	
+DATA_MAT1_MAT24_A.PAC_4.158.0	town	サイレス	むむむっ……つばさが動かないぞ。	Mmmgh... my wings won't move.	
+DATA_MAT1_MAT24_A.PAC_4.159.0	town	ルシフォン	さてと……もういいだろう。	Well then... that should be enough.	
+DATA_MAT1_MAT24_A.PAC_4.159.1	town	ルシフォン	カケル君、君の仲間……クズで\n無力な存在がどのような最後を\nむかえるのか。	Kakeru-kun, your friends... what sort of end such worthless, powerless beings will meet...	
+DATA_MAT1_MAT24_A.PAC_4.159.2	town	ルシフォン	この私が見せてあげよう。\nとてもわかりやすくね。	I shall show you myself. In a way that is very easy to understand.	
+DATA_MAT1_MAT24_A.PAC_4.159.3	town	みんなの声	うわああああああぁぁぁぁああぁっ⁉	Waaaaaaaaaaaaaaaah?!	
+DATA_MAT1_MAT24_A.PAC_4.160.0	town	エト	カ、カケル、ナターシャを、\nみんなを頼むっ‼	K-Kakeru, take care of Natasha... of everyone!!	
+DATA_MAT1_MAT24_A.PAC_4.161.0	town	セイル	あ、あ。身体が石に\nなっちゃうよお‼	Ah, ah... I'm turning to stooone!!	
+DATA_MAT1_MAT24_A.PAC_4.162.0	town	ラスカス	は、はねが動かないっ‼	M-my wings won't move!!	
+DATA_MAT1_MAT24_A.PAC_4.163.0	town	ネレイド	きゃあああっ‼身体が石にいっ‼	Kyaaah!! I'm turning to stooone!!	
+DATA_MAT1_MAT24_A.PAC_4.164.0	town	カルタス	うわわわ‼し、死にたくないっ‼	Waaah!! I-I don't wanna die!!	
+DATA_MAT1_MAT24_A.PAC_4.165.0	town	カロン	カケル殿ぉ‼	Kakeru-donooo!!	
+DATA_MAT1_MAT24_A.PAC_4.166.0	town	ネプチューン	きゃああああっ‼た、助けてっ‼	Kyaaaah!! H-help me!!	
+DATA_MAT1_MAT24_A.PAC_4.167.0	town	ゴロンゴン	バ、バナナ屋さんの夢があぁぁぁ。	M-my dream of a banana shop...	M-my dream of a banana shop...
+DATA_MAT1_MAT24_A.PAC_4.168.0	town	パンドラ	きゃあああああっ‼	Kyaaaaah!!	
+DATA_MAT1_MAT24_A.PAC_4.169.0	town	メイフェア	きゃあああっ‼た、助けてぇっ‼	Kyaaah!! H-help meee!!	
+DATA_MAT1_MAT24_A.PAC_4.170.0	town	クラリス	うわわわわっ‼	Waaaaah!!	
+DATA_MAT1_MAT24_A.PAC_4.171.0	town	サントス	ち、ちっくしょう、\nここまでかぁ‼	D-damn it all, so this is the end!!	
+DATA_MAT1_MAT24_A.PAC_4.172.0	town	ガリバン	わわわわっ‼\nか、かたまっちまうぞいっ‼	Whoa whoa whoa!! I-I'm turnin' to stone, I tell ye!!	
+DATA_MAT1_MAT24_A.PAC_4.173.0	town	ビアンカ	きゃあああっ！\nお父様っ、ごめんなさい‼	Kyaaah! Father, I'm sorry!!	
+DATA_MAT1_MAT24_A.PAC_4.174.0	town	ネクラマンサー	せ、石化解除の魔法を、覚えて\nおけばよかったあぁぁぁ。	I-I should've learned the spell to cure petrification...	
+DATA_MAT1_MAT24_A.PAC_4.175.0	town	セイラ	わ、私のすらりと伸びた\n脚がぁぁぁぁ。	M-my long, slender legs...	M-my long, slender legs...
+DATA_MAT1_MAT24_A.PAC_4.176.0	town	ロザリンド	セイルぅっ‼助けてえっ‼	Seil!! Heeelp!!	
+DATA_MAT1_MAT24_A.PAC_4.177.0	town	ピエール	うわーーーーっ‼身体がっ‼\n石にっ‼	Waaaaaah!! My body!! It's turning to stone!!	
+DATA_MAT1_MAT24_A.PAC_4.178.0	town	ジーナ	あーんっ‼助けてっ‼	Waaah!! Help me!!	
+DATA_MAT1_MAT24_A.PAC_4.179.0	town	ラビット	にょにょにょぉぉぉぉぉ‼	Nyo nyo nyoooooo!!	
+DATA_MAT1_MAT24_A.PAC_4.180.0	town	パウエル	せ、拙者の命もここまでで\nござるぅぅぅ。	S-so my life ends here, good sirs...	S-so my life ends here, good sirs...
+DATA_MAT1_MAT24_A.PAC_4.181.0	town	ターニャン	にゃにゃにゃにゃにゃにゃ⁉	Nya nya nya nya nya nya?!	
+DATA_MAT1_MAT24_A.PAC_4.182.0	town	バルカン	うわわわわわっ‼マルレーネに\n愛を告白できずに死ぬのかぁぁぁ。	Waaaaah!! Am I to die without confessing my love to Marlene...?	
+DATA_MAT1_MAT24_A.PAC_4.183.0	town	レア	あああっ……ぁぁぁ。	Aaah... aaah...	Aaah... aaah...
+DATA_MAT1_MAT24_A.PAC_4.184.0	town	サラ	こんなポーズはいやああぁっ！\nやり直しを要求させてええぇっ‼	Not in this pose, nooo! I demand a do-over!!	
+DATA_MAT1_MAT24_A.PAC_4.185.0	town	ロイドン	ぼ、僕の小説は未完で\n終るのかぁぁぁ……。	M-my novel will be left unfinished...	M-my novel will be left unfinished...
+DATA_MAT1_MAT24_A.PAC_4.186.0	town	トルル	サイレスっ‼飛ぶんだっ‼	Cyres!! Fly!!	
+DATA_MAT1_MAT24_A.PAC_4.187.0	town	サイレス	トルル、はねが動かないのだ……。\nもう……どうしようもないっ‼	Torul, my wings won't move... There's... nothing I can do!!	
+DATA_MAT1_MAT24_A.PAC_4.188.0	town	ライナス	わああああぁっ‼	Waaaaah!!	
+DATA_MAT1_MAT24_A.PAC_4.189.0	town	ナターシャ	きゃああっ‼	Kyaaah!!	
+DATA_MAT1_MAT24_A.PAC_4.189.1	town	カケル	ナ、ナターシャ‼	N-Natasha!!	
+DATA_MAT1_MAT24_A.PAC_4.189.3	town	カケル	ナ、ナターシャの身体が……\nナターシャ‼	N-Natasha's body is... Natasha!!	
+DATA_MAT1_MAT24_A.PAC_4.189.4	town	ナターシャ	カ、カケル……もう……身体が\n……動かないわ……。	K-Kakeru... I can't... move... anymore...	
+DATA_MAT1_MAT24_A.PAC_4.189.5	town	カケル	ナターシャ！しっかりして、\nナターシャ‼	Natasha! Hang in there, Natasha!!	
+DATA_MAT1_MAT24_A.PAC_4.189.6	town	ナターシャ	だめよ……カケル……無理だわ。	It's no use... Kakeru... I can't...	It's no use... Kakeru... I can't...
+DATA_MAT1_MAT24_A.PAC_4.189.7	town	カケル	だめだ！最後まであきらめちゃ\nだめだっ‼	No! You can't give up, not till the very end!!	
+DATA_MAT1_MAT24_A.PAC_4.189.8	town	ナターシャ	カケル……お願い……手を……\nにぎっていて……。	Kakeru... please... hold... my hand...	
+DATA_MAT1_MAT24_A.PAC_4.189.9	town	カケル	わかった……いつまでもこうしててあげる。	Okay... I'll stay like this forever.	
+DATA_MAT1_MAT24_A.PAC_4.189.10	town	カケル	……だから、だからがんばってよ！\nナターシャ‼	...So, so hang in there! Natasha!!	
+DATA_MAT1_MAT24_A.PAC_4.189.13	town	ナターシャ	カケル……もう……いいの……ごめんなさい。	Kakeru... it's... all right... I'm sorry.	
+DATA_MAT1_MAT24_A.PAC_4.190.0	town	カケル	だめだっ！石像になんかなっちゃだめだよ、\nナターシャ‼	No! Don't turn into a statue, Natasha!!	
+DATA_MAT1_MAT24_A.PAC_4.192.0	town	ナターシャ	大好きよ。	I love you.	I love you.
+DATA_MAT1_MAT24_A.PAC_4.193.0	town	カケル	ナ……っ。	Na...	Na...
+DATA_MAT1_MAT24_A.PAC_4.193.1	town	カケル	ナターシャあああああああああぁぁっっ‼	Natashaaaaaaaaaaa!!	
+DATA_MAT1_MAT24_A.PAC_4.193.2	town	ルシフォン	カケル君、今のはなかなか感動的だったよ。	Kakeru-kun, that was quite moving.	
+DATA_MAT1_MAT24_A.PAC_4.193.3	town	カケル	ル、ルシフォンっ‼	L-Lushifon!!	
+DATA_MAT1_MAT24_A.PAC_4.193.4	town	ルシフォン	せっかくの趣向だ……私ももういっぴつ\n書き加えさせていただこう。	Such a fine scene deserves a finishing touch... allow me to add a stroke of my own.	
+DATA_MAT1_MAT24_A.PAC_4.193.5	town	カケル	な、何を……っ！	Wh-what are you...!	
+DATA_MAT1_MAT24_A.PAC_4.193.6	town	ルシフォン	さて、まずは……。	Now, first...	Now, first...
+DATA_MAT1_MAT24_A.PAC_4.194.1	town	カケル	エ、エトおおおおおぉぉぉっ⁉	E-Etooooooo?!	
+DATA_MAT1_MAT24_A.PAC_4.195.0	town	ルシフォン	フ、フフフ……。	Heh, heh heh heh...	Heh, heh heh heh...
+DATA_MAT1_MAT24_A.PAC_4.195.1	town	カケル	セイルっ……みんなっ‼	Seil... everyone!!	
+DATA_MAT1_MAT24_A.PAC_4.195.2	town	カケル	や、やめろぉぉぉぉっ\nルシフォぉぉン……っ‼	S-stooooop it, Lushifooooon!!	
+DATA_MAT1_MAT24_A.PAC_4.195.3	town	ルシフォン	さて、最後は……。	Now, last of all...	Now, last of all...
+DATA_MAT1_MAT24_A.PAC_4.196.0	town	カケル	‼や、やめろ……ナターシャに\nさわるなあ！	!! S-stop... Don't touch Natasha!	
+DATA_MAT1_MAT24_A.PAC_4.196.2	town	カケル	か、身体が……動かないっ‼	M-my body... won't move!!	
+DATA_MAT1_MAT24_A.PAC_4.196.3	town	ルシフォン	さあ、これで最後だ。\n君は愛する者が目の前で\n殺されようとしているというのに	Now, this is the end. The one you love is about to be killed before your very eyes, and yet	
+DATA_MAT1_MAT24_A.PAC_4.196.4	town	ルシフォン	……助けるどころか、指一本、\n動かすことが出来ず、\nただ見ているしかないのだ。	...far from saving her, you cannot move a single finger. All you can do is watch.	
+DATA_MAT1_MAT24_A.PAC_4.196.5	town	カケル	や、やめ……。	S-sto...	S-sto...
+DATA_MAT1_MAT24_A.PAC_4.197.0	town	カケル	がぁああああああぁぁぁ……っ⁉	Gaaaaaaaaah...?!	
+DATA_MAT1_MAT24_A.PAC_4.197.1	town	カケル	よ、よくもナターシャを……。	H-how dare you do that to Natasha...	H-how dare you do that to Natasha...
+DATA_MAT1_MAT24_A.PAC_4.197.2	town	ルシフォン	私がにくいかい？	Do you hate me?	
+DATA_MAT1_MAT24_A.PAC_4.197.3	town	ルシフォン	……そうだ、もっとにくむがいい。\nおのれが無力ゆえに愛する者も\n守れぬ……。	...Yes, hate me more. Too powerless to protect even the one you love...	
+DATA_MAT1_MAT24_A.PAC_4.197.4	town	ルシフォン	私ならマノをそんな目には\nあわせることはない。	I would never let such a fate befall Mano.	
+DATA_MAT1_MAT24_A.PAC_4.197.5	town	ルシフォン	さあ、私を八つ裂きにしたいと\n思うほどにくむのだ……	Come, hate me so much you wish to tear me limb from limb...	
+DATA_MAT1_MAT24_A.PAC_4.197.6	town	ルシフォン	そう、もっと恐ろしい目で私を\nにらめ‼	Yes, glare at me with even more fearsome eyes!!	
+DATA_MAT1_MAT24_A.PAC_4.197.8	town	ルシフォン	そう、その目だ……もっと\nにくしみのこもった目で私を\n見ろ‼	Yes, those are the eyes... Look at me with eyes even fuller of hatred!!	
+DATA_MAT1_MAT24_A.PAC_4.197.9	town	カケル	こ、殺してやるっ‼	I-I'll kill you!!	
+DATA_MAT1_MAT24_A.PAC_4.197.10	town	ルシフォン	ほほう……誰を殺すんだ？	Oho... and whom will you kill?	
+DATA_MAT1_MAT24_A.PAC_4.197.11	town	カケル	お、お前だっ‼	Y-you!!	
+DATA_MAT1_MAT24_A.PAC_4.197.12	town	ルシフォン	人間ごときが……思い上がるな。	A mere human... Do not get above yourself.	A mere human... Do not get above yourself.
+DATA_MAT1_MAT24_A.PAC_4.197.13	town	カケル	ぎゃああああっ‼	Gyaaaaah!!	
+DATA_MAT1_MAT24_A.PAC_4.198.0	town	ルシフォン	なかなかいい目をしていたね。\n……でも、今の君では\n役不足のようだ。	Those were rather fine eyes. ...But it seems you, as you are now, are not up to the task.	
+DATA_MAT1_MAT24_A.PAC_4.198.2	town	ルシフォン	安心したまえ、私は逃げること\nなどしない。	Rest assured, I have no intention of running away.	Rest assured, I have no intention of running away.
+DATA_MAT1_MAT24_A.PAC_4.198.3	town	ルシフォン	……私は人間界にしばらく止まり、\n閉ざされた魔界のとびらを\n開けようではないか。	...I shall remain in the human world for a time, and open the sealed door to the Demon World.	
+DATA_MAT1_MAT24_A.PAC_4.198.4	town	カケル	ま、魔界……。	Th-the Demon World...	Th-the Demon World...
+DATA_MAT1_MAT24_A.PAC_4.198.5	town	ルシフォン	カケル君はしばらく\n寝ているがいい。	Kakeru-kun, you may sleep for a while.	
+DATA_MAT1_MAT24_A.PAC_4.198.6	town	ルシフォン	……君が目を覚ました時、\n地上には魔族の者が\nあふれかえっていることだろう。	...By the time you awaken, the surface will be overflowing with demons.	
+DATA_MAT1_MAT24_A.PAC_4.198.7	town	カケル	ル、ルシフォン……。	L-Lushifon...	L-Lushifon...
+DATA_MAT1_MAT24_A.PAC_4.198.8	town	ルシフォン	これで君の父親がしたことは\nすべてむだになったわけだ。	And with this, everything your father did has come to nothing.	And with this, everything your father did has come to nothing.
+DATA_MAT1_MAT24_A.PAC_4.198.10	town	ルシフォン	君は魔族のあふれかえる人間界を\n見て、そして死んでいくのだ。	You shall look upon a human world overflowing with demons, and then you shall die.	
+DATA_MAT1_MAT24_A.PAC_4.198.11	town	ルシフォン	……ああ、なんて美しい\n殺し方だろう。	...Ah, what a beautiful way to kill.	
+DATA_MAT1_MAT24_A.PAC_4.198.12	town	ルシフォン	神の血を引く者が、愛する者も\n守れず、自分の完全なる敗北を\n知って死んでいく。	One of divine blood, unable to protect even the one he loves, dying in the knowledge of his own utter defeat.	
+DATA_MAT1_MAT24_A.PAC_4.198.13	town	ルシフォン	……これぞ四天王のちょうてん\nである私にとって、ふさわしい\n殺し方なのだ。	...Truly a fitting way to kill for one such as I, the pinnacle of the Four Heavenly Kings.	
+DATA_MAT1_MAT24_A.PAC_4.198.15	town	ルシフォン	そうそう、目が覚めた時も\n私へのにくしみを忘れては\nいけないよ……。	Oh yes, and when you awaken, you mustn't forget your hatred for me...	
+DATA_MAT1_MAT24_A.PAC_4.198.16	town	カケル	ル、ルシ……。	L-Lushi...	
+DATA_MAT1_MAT24_A.PAC_4.198.18	town	ルシフォン	……それではおやすみ、カケル君。	...Good night then, Kakeru-kun.	
+DATA_MAT1_MAT24_A.PAC_4.198.19	town	カケル	……ル……フォン……。	...Lu...fon...	...Lu...fon...
+DATA_MAT1_MAT24_A.PAC_4.199.0	town	右の衛兵	相棒……今日も退屈だな。	Partner... another boring day, huh.	Partner... another boring day, huh.
+DATA_MAT1_MAT24_A.PAC_4.199.2	town	右の衛兵	しかしこいつ……\nいつまで眠り続けてるんだろ？	But this guy... how long's he gonna keep on sleeping?	
+DATA_MAT1_MAT24_A.PAC_4.199.3	town	左の衛兵	……さあ。	...Who knows.	...Who knows.
+DATA_MAT1_MAT24_A.PAC_4.199.4	town	右の衛兵	お前、無口だよな……俺なんか\n話をしてないと、退屈で退屈で。	You sure don't talk much... Me, if I'm not talking, I get bored out of my skull.	
+DATA_MAT1_MAT24_A.PAC_4.199.6	town	右の衛兵	それにしても悪趣味だぜ……わざわざ\n眠らせて、眠りからさめたら殺すなんて。	Still, it's twisted... Putting him to sleep on purpose, just to kill him when he wakes up.	
+DATA_MAT1_MAT24_A.PAC_4.199.7	town	左の衛兵	たぶん、神の血を引く者に……最大の敗北\nを味あわせたいのだろう。	He probably wants the one of divine blood... to taste the greatest defeat there is.	
+DATA_MAT1_MAT24_A.PAC_4.199.8	town	右の衛兵	眠らせる前に殺しちまったって、りっぱな\n敗北じゃねーか。	Killing him before putting him to sleep would've been a fine defeat too, wouldn't it?	
+DATA_MAT1_MAT24_A.PAC_4.199.9	town	左の衛兵	ルシフォン様には美学があるんだ。	Lushifon-sama has a sense of aesthetics.	
+DATA_MAT1_MAT24_A.PAC_4.199.10	town	左の衛兵	……神の血を引く者に、今の人間界を見せて\nから殺したいんだろうよ。	...I guess he wants to show the one of divine blood the human world as it is now, then kill him.	
+DATA_MAT1_MAT24_A.PAC_4.199.11	town	右の衛兵	魔族がうじゃうじゃいて、悪者ばかりの人間\nがいる世界をかい？	A world crawling with demons, where the humans are all villains?	
+DATA_MAT1_MAT24_A.PAC_4.199.12	town	右の衛兵	……やっぱり悪趣味だよな。	...Yep, it's twisted.	
+DATA_MAT1_MAT24_A.PAC_4.199.13	town	左の衛兵	しいっ……ルシフォン様の事を悪く言うと、\nとんでもないことになる。	Shh... Speak ill of Lushifon-sama and something terrible will happen to you.	
+DATA_MAT1_MAT24_A.PAC_4.199.14	town	右の衛兵	わ、わかってるよ……今のは冗談だからな。	I-I know... That was just a joke, okay?	
+DATA_MAT1_MAT24_A.PAC_4.200.0	town	右の衛兵	お、おい……何か言ったか⁉	H-hey... did you say something?!	
+DATA_MAT1_MAT24_A.PAC_4.200.1	town	左の衛兵	わ、私は何も言ってない。	I-I didn't say anything.	
+DATA_MAT1_MAT24_A.PAC_4.200.2	town	右の衛兵	もしかして……こいつの目がさめたのか⁉	Could it be... this guy's woken up?!	
+DATA_MAT1_MAT24_A.PAC_4.200.4	town	右の衛兵	ま、間違いないぜ‼	N-no doubt about it!!	
+DATA_MAT1_MAT24_A.PAC_4.200.5	town	左の衛兵	おい、私はここで見張ってる……お前は\nすぐに、ルシフォン様に伝えてこい‼	Hey, I'll keep watch here... You go tell Lushifon-sama right away!!	
+DATA_MAT1_MAT24_A.PAC_4.200.6	town	右の衛兵	わ、わかった‼	G-got it!!	
+DATA_MAT1_MAT24_A.PAC_4.201.0	town	カケル	こ、ここは……どこだ？	Wh-where... am I?	
+DATA_MAT1_MAT24_A.PAC_4.201.1	town	左の衛兵	カケルさん……やっと目覚めたのですね。	Kakeru-san... you've finally awakened.	Kakeru... you've finally awakened.
+DATA_MAT1_MAT24_A.PAC_4.201.4	town	左の衛兵	私の声を……忘れてしまったのですか？	Have you... forgotten my voice?	Have you... forgotten my voice?
+DATA_MAT1_MAT24_A.PAC_4.201.5	town	カケル	そ、その声は……。	Th-that voice...	Th-that voice...
+DATA_MAT1_MAT24_A.PAC_4.201.6	town	カケル	マ、マルレーネっ⁉	M-Marlene?!	
+DATA_MAT1_MAT24_A.PAC_4.201.7	town	マルレーネ	しいっ‼説明してる時間はありません。\n……さあ、これを身につけて。	Shh!! There's no time to explain. ...Here, put this on.	
+DATA_MAT1_MAT24_A.PAC_4.201.8	town	カケル	これは……鎧？エトがつけていたのと同じ。	This is... armor? The same kind Eto wore.	
+DATA_MAT1_MAT24_A.PAC_4.201.9	town	カケル	でもこんな大きな鎧じゃ、身体に合わないよ。	But armor this big won't fit me.	But armor this big won't fit me.
+DATA_MAT1_MAT24_A.PAC_4.201.10	town	マルレーネ	今のあなたには、この鎧でも小さい\nくらいです。	For you as you are now, even this armor is a little small.	
+DATA_MAT1_MAT24_A.PAC_4.201.11	town	マルレーネ	カケルさん、自分の髪を触ってごらんなさい。	Kakeru-san, try touching your hair.	
+DATA_MAT1_MAT24_A.PAC_4.201.13	town	カケル	あ……髪が……こんなに伸びてる⁉	Ah... my hair... it's grown this long?!	
+DATA_MAT1_MAT24_A.PAC_4.201.14	town	マルレーネ	そしてこれは……\nあなたが一番大事にしてた物。	And this is... the thing you treasured most.	
+DATA_MAT1_MAT24_A.PAC_4.201.15	town	カケル	あ……ぼ、僕のお守り⁉	Ah... m-my charm?!	
+DATA_MAT1_MAT24_A.PAC_4.201.16	town	マルレーネ	ああ、あの時に……\nあなたの言う事を聞いていれば。	Ah, if only I had listened to you back then.	
+DATA_MAT1_MAT24_A.PAC_4.201.17	town	マルレーネ	カケルさん、\nお願いですから私の言う通りにして下さい。\n……まず、この黒い石を握りしめて。	Kakeru-san, I beg you, please do as I say. ...First, grip this black stone tightly.	
+DATA_MAT1_MAT24_A.PAC_4.201.18	town	カケル	なんなの……この石は？	What... is this stone?	What... is this stone?
+DATA_MAT1_MAT24_A.PAC_4.201.19	town	マルレーネ	この石は私がルシフォンから盗んだ物です。	This is a stone I stole from Lushifon.	This is a stone I stole from Lushifon.
+DATA_MAT1_MAT24_A.PAC_4.201.20	town	マルレーネ	……これでもうあの人は、\n未来に戻ることが出来ないでしょう。	...Without it, he will no longer be able to return to the future.	
+DATA_MAT1_MAT24_A.PAC_4.201.22	town	マルレーネ	カケルさん、私の事を信じて……とにかく今\nは説明してる時間がありません。	Kakeru-san, trust me... There's simply no time to explain right now.	
+DATA_MAT1_MAT24_A.PAC_4.201.23	town	マルレーネ	さあ、握りしめた手を胸に当てて下さい。\n……胸に当てながら願うのです。	Now, press your clenched hand to your chest. ...And as you do, make a wish.	
+DATA_MAT1_MAT24_A.PAC_4.201.24	town	カケル	何を……願えばいいの？	What... should I wish for?	
+DATA_MAT1_MAT24_A.PAC_4.201.25	town	マルレーネ	カケルさんはルシフォンを倒すことに\n失敗しました。	Kakeru-san, you failed to defeat Lushifon.	
+DATA_MAT1_MAT24_A.PAC_4.201.26	town	マルレーネ	……ですから、\n過去に戻って私を説得するのです。	...So you must go back to the past and persuade me.	
+DATA_MAT1_MAT24_A.PAC_4.201.28	town	マルレーネ	私がいればルシフォンの魔力を\n防ぐことが出来ます。	If I am there, I can hold back Lushifon's magic.	
+DATA_MAT1_MAT24_A.PAC_4.201.29	town	マルレーネ	……それとも、このままライムリン城の\nろう屋でくち果てますか？	...Or would you rather rot away here in the dungeon of Limerin Castle?	
+DATA_MAT1_MAT24_A.PAC_4.201.30	town	カケル	か、過去に戻れるの⁉	I-I can go back to the past?!	
+DATA_MAT1_MAT24_A.PAC_4.201.31	town	マルレーネ	戻れます……\nただし一つだけ約束を守って下さい。	You can... But you must keep one promise.	
+DATA_MAT1_MAT24_A.PAC_4.201.32	town	カケル	約束？	A promise?	
+DATA_MAT1_MAT24_A.PAC_4.201.33	town	マルレーネ	カケルさん、絶対に過去のあなた自身に、\n今のあなたの正体を知られてはなりません。	Kakeru-san, you must never, ever let your past self learn who you really are now.	
+DATA_MAT1_MAT24_A.PAC_4.201.34	town	マルレーネ	……もし知られてしまったら石に\nふうじ込められた力は失われ、\nあなたは永遠に消え失せてしまうでしょう。	...If he does, the power sealed in the stone will be lost, and you will vanish forever.	
+DATA_MAT1_MAT24_A.PAC_4.201.35	town	カケル	よくわからないけど……。	I don't really get it, but...	
+DATA_MAT1_MAT24_A.PAC_4.201.36	town	カケル	とにかく過去の自分に、\n自分が誰なのかを言わなければいいんだね。	Basically, I just can't tell my past self who I am, right?	
+DATA_MAT1_MAT24_A.PAC_4.201.37	town	マルレーネ	カケルさん、その話し方も問題です。	Kakeru-san, the way you talk is a problem too.	
+DATA_MAT1_MAT24_A.PAC_4.201.38	town	マルレーネ	……すぐにあなたがカケルさんだと\nばれてしまいますよ。	...Anyone would see right away that you're Kakeru-san.	
+DATA_MAT1_MAT24_A.PAC_4.201.39	town	カケル	ど、どう話せばいいの？	Wh-what am I supposed to talk like?	Wh-what am I supposed to talk like?
+DATA_MAT1_MAT24_A.PAC_4.201.40	town	マルレーネ	あなたはもう大人です……大人らしい話し方\nをすればいいのです。	You are a grown man now... You need only speak like a grown man.	You are a grown man now... You need only speak like a grown man.
+DATA_MAT1_MAT24_A.PAC_4.201.41	town	カケル	大人らしい話し方……難しそうだなあ。	Speak like a grown man... Sounds hard.	Speak like a grown man... Sounds hard.
+DATA_MAT1_MAT24_A.PAC_4.201.42	town	マルレーネ	さあカケルさん、真剣に祈るのです……。\n早くしないとルシフォンがやって来ますよ。	Now, Kakeru-san, pray with all your heart... If you don't hurry, Lushifon will come.	
+DATA_MAT1_MAT24_A.PAC_4.201.43	town	カケル	でも……\nマルレーネをここにおいたまま行けないよ。	But... I can't just leave you here, Marlene.	
+DATA_MAT1_MAT24_A.PAC_4.201.45	town	マルレーネ	カケルさんは、相変わらず優しいのですね。\n……その優しさがあれば、\n今度こそ失敗しないでしょう。	You're as kind as ever, Kakeru-san. ...With that kindness, surely this time you won't fail.	
+DATA_MAT1_MAT24_A.PAC_4.201.46	town	カケル	マルレーネ……一緒に逃げよう。	Marlene... let's escape together.	
+DATA_MAT1_MAT24_A.PAC_4.201.47	town	マルレーネ	心配しないで……。	Don't worry...	
+DATA_MAT1_MAT24_A.PAC_4.201.48	town	マルレーネ	あなたが過去を変えてくれれば、\n私はここにいない事になるんですから。	If you change the past, I will never have been here at all.	
+DATA_MAT1_MAT24_A.PAC_4.201.49	town	マルレーネ	カ、カケルさん、人がきました。\n……急いで下さい‼	K-Kakeru-san, someone's coming. ...Please hurry!!	
+DATA_MAT1_MAT24_A.PAC_4.201.50	town	カケル	う、うん……石を胸に当てて……\n過去に戻りたい、戻りたい‼	O-okay... Stone to my chest... I want to go back, I want to go back!!	
+DATA_MAT1_MAT24_A.PAC_4.201.52	town	カケル	だ、だめだ……何も起こらないよ。	I-it's no good... Nothing's happening.	
+DATA_MAT1_MAT24_A.PAC_4.201.53	town	マルレーネ	カケルさん、ナターシャさんが死んだ事を\n思い出すのです。	Kakeru-san, remember how Natasha-san died.	
+DATA_MAT1_MAT24_A.PAC_4.201.54	town	カケル	そ、そうだ……ナターシャはルシフォンに\n石にされて……くだかれてしまったんだ‼	Th-that's right... Lushifon turned Natasha to stone... and smashed her to pieces!!	
+DATA_MAT1_MAT24_A.PAC_4.201.55	town	マルレーネ	あなたが過去を変えなければ……\nナターシャさんは死んだままですよ‼	If you don't change the past... Natasha-san will stay dead!!	
+DATA_MAT1_MAT24_A.PAC_4.201.57	town	カケル	……も、戻りたい‼過去に戻って、\nナターシャを助けたいっ‼	...I-I want to go back!! I want to go back to the past and save Natasha!!	
+DATA_MAT1_MAT24_A.PAC_4.201.58	town	マルレーネ	そう、もっと強く願うのです‼	Yes, wish harder!!	
+DATA_MAT1_MAT24_A.PAC_4.201.59	town	マルレーネ	ナターシャさんを助けるには、\n時を超えるしかありません‼	The only way to save Natasha-san is to cross time itself!!	
+DATA_MAT1_MAT24_A.PAC_4.201.60	town	カケル	ナターシャが死ぬなんて、絶対にいやだあ‼	I won't let Natasha die, no way, never!!	
+DATA_MAT1_MAT24_A.PAC_4.201.61	town	マルレーネ	ああ、私が間違っていたのです……\n今頃になって自分の気持ちに気づくなんて。	Ah, I was wrong... To realize my own feelings only now...	
+DATA_MAT1_MAT24_A.PAC_4.201.62	town	カケル	戻りたい‼過去に戻りたい‼\n僕は過去に戻りたいんだ‼	I want to go back!! I want to go back to the past!! I want to go back to the past!!	
+DATA_MAT1_MAT24_A.PAC_4.201.63	town	マルレーネ	お願い、カケルさん……私のあやまちを……\n私のあやまちを……あなたの力で……っ‼	Please, Kakeru-san... my mistake... my mistake... with your power...!!	
+DATA_MAT1_MAT24_A.PAC_4.201.64	town	マルレーネ	行って……カケルさんっ‼	Go... Kakeru-san!!	
+DATA_MAT1_MAT24_A.PAC_4.201.65	town	カケル	ナターシャアアアアアァァっ‼	Natashaaaaaaa!!	
+DATA_MAT1_MAT24_A.PAC_4.202.0	town	ルシフォン	カケル君、それ以上近づいたら\nだめだよ。	Kakeru-kun, you mustn't come any closer than that.	
+DATA_MAT1_MAT24_A.PAC_4.203.0	town	ルシフォン	カケル君……もっと仲間と話を\nして、どんなにクズか理解して\nくれたまえ。	Kakeru-kun... talk with your friends some more, and come to understand how worthless they are.	
+DATA_MAT1_MAT24_A.PAC_4.204.0	town	ルシフォン	ほほう、逃げようというのか？	Oho, trying to run away?	
+DATA_MAT1_MAT24_A.PAC_4.204.1	town	ルシフォン	無駄だよ、カケル君……君には\n城のとびらを開けることは\n出来ない。	It's useless, Kakeru-kun... You cannot open the castle doors.	
+DATA_MAT1_MAT24_A.PAC_4.205.0	town	ルシフォン	カケル君……\n私を失望させないでくれよ。	Kakeru-kun... don't disappoint me.	
+DATA_MAT1_MAT24_A.PAC_4.206.0	town	カケル	ナ、ナターシャっ‼	N-Natasha!!	
+DATA_MAT1_MAT24_A.PAC_4.207.0	town	カケル	ネ、ネレイドっ‼	N-Nereid!!	
+DATA_MAT1_MAT24_A.PAC_4.208.0	town	カケル	ネ、ネプチューンっ‼	N-Neptune!!	
+DATA_MAT1_MAT24_A.PAC_4.209.0	town	カケル	サ、サラっ‼	S-Sara!!	
+DATA_MAT1_MAT24_A.PAC_4.210.0	town	カケル	パ、パンドラっ‼	P-Pandora!!	
+DATA_MAT1_MAT24_A.PAC_4.213.0	town	カケル	ビ、ビアンカっ‼	B-Bianca!!	
+DATA_MAT1_MAT24_A.PAC_4.214.0	town	カケル	セ、セイラっ‼	S-Sayla!!	
+DATA_MAT1_MAT24_A.PAC_4.215.0	town	カケル	ジ、ジーナっ‼	G-Gina!!	
+DATA_MAT1_MAT24_A.PAC_4.216.0	town	カケル	レ、レアっ‼	R-Rhea!!	
+DATA_MAT1_MAT24_A.PAC_4.217.0	town	カケル	タ、ターニャンっ‼	T-Tanyan!!	
+DATA_MAT1_MAT24_A.PAC_4.218.0	town	カケル	ロ、ロザリンドっ‼	R-Rosalind!!	

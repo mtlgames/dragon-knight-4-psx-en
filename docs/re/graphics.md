@@ -10,12 +10,13 @@ small for sheet scale. Phase 8 tours must confirm each row on screen.
 | 505 | `ETC/MWSET.PAC.00.00` | font atlas: digits, full-width Latin, punctuation, 12 px + 16 px kana (codes 0x20-0x17f), battle labels (AT DF .. EXP, already Latin) | done: English VWF font drawn here (phase 5, `tools/enfont.py`) |
 | 506 | MWSET | large digits/Latin | keep: no Japanese |
 | 1-51 (odd ids on sheets 0-1) | unit banners in battle textures | unit-type names `ケンシ隊 ドラゴン:A隊 ニンジャ隊 マホウ隊 ゴーレム隊 キバ隊 コウサク隊 カクトウ隊 センプ隊 タイホウ隊 ソウリョ隊 ユミヤ隊 マホウケンシ隊` + their kana glyph rows | redraw (one strip per unit/colour) |
-| 552 | `HEX1/HEX00A.PAC.03.04` | `ユニットをえらんで下さい` + OK, unit-type name strips, kana glyph rows | redraw |
-| 512 | title assets | `©エルフ1994 ©バンプレ企画1996` | redraw (D5) |
-| 911 | ending credits | `バンプレ企画` logo line, Latin credit font | redraw the line (D3/D5) |
+| 552 | `HEX1/HEX00A.PAC.03.04` | `ユニットをえらんで下さい` + OK, unit-type name strips, kana glyph rows | prompt done (`hex_select`, all 33 HEX*A copies); strips + kana rows: see the mini-font row |
+| 1-51, 552 (kana rows) | battle mini-font: 8x8 cells at x 104+, 16 per row | digits, small kana, katakana, IPT, drawn from **game glyph codes** by HEX.BIN (code at file 0x1224: < 0x28 ends; 0x6a/0x83/0x3a/0x41/0x3e punctuation; < 0xe7: x = ((code-0x88)&15)*8+0x68; >= 0xe7 katakana from code-0xd0). English names (codes 0x32-0x65, space 0x08) would hit wrong cells / end early | redraw cells as Latin + patch the code->cell map (not done; find what strings it draws first) |
+| 512 | `ETC/TITLE.PAC.00` (16 bpp) | `©エルフ1994 ©バンプレ企画1996` | done: `title_copyright` (inpainted, "©elf 1994 ©Banpre Kikaku 1996"; in-game shot in phase 8) |
+| 911 | `MAT2/ENDING.PAC.01.06` | `バンプレ企画` logo line, Latin credit font | done: `credits_banpre` ("Banpre Kikaku"; in-game shot in phase 8) |
 | 478 | battle effect | `臨兵闘者皆陣列在前` (spell characters) | keep: ritual art (ruling to record if changed) |
 | 406 | `BTLP012` effect | a Sanskrit seed syllable | keep (not Japanese) |
-| 820, 853 | `MAT02_A` map tileset | small red shop sign in kana | redraw (check 853 and other tilesets at full size) |
+| 820, 853 | `MAT02_A` map tileset | small red shop sign in kana | keep for now: 5-px red kana on a wall poster (`MAT02_A`/`MAT08_A.PAC.01.00`, x 147-174, y 100-108), unreadable even zoomed; open question in docs/status.md |
 | 1335 | `V204` card art | unreadable book-cover scribble | keep |
 
 Title logo, menus on the save-book screen (NEW GAME, EXIT, YES/NO), GAME OVER, TURN OVER: already English.

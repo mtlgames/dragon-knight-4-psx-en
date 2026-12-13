@@ -233,11 +233,11 @@ DATA_MAT1_MAT22_A.PAC_5.78.3	town	カケル	……な、泣いてるの？	...A-
 DATA_MAT1_MAT22_A.PAC_5.78.4	town	ベイリット	……泣いてる？あたし……が。	...Crying? Me...?	
 DATA_MAT1_MAT22_A.PAC_5.78.5	town	ベイリット	あたしは……あたしは、\n……あああっ！	I... I... ...Aaahh!	
 DATA_MAT1_MAT22_A.PAC_5.79.0	town	カケル	ベイリット……	Bayrit...	
-DATA_MAT1_MAT22_A.PAC_5.80.0	town	ベイリット	あたしは……ロイドンを愛して\nなんかいない！そう、あたしは\nあの方に愛の全てを捧げたはず。	I... I don't love Roydon! That's right, I gave all of my love to him.	
+DATA_MAT1_MAT22_A.PAC_5.80.0	town	ベイリット	あたしは……ロイドンを愛して\nなんかいない！そう、あたしは\nあの方に愛の全てを捧げたはず。	I... I don't love Roydon! That's right, I thought I'd given all my love to my master.	
 DATA_MAT1_MAT22_A.PAC_5.80.1	town	ベイリット	あたしは……あたしは\nベイリットなのよ！	I... I am Bayrit!	
 DATA_MAT1_MAT22_A.PAC_5.81.0	town	カケル	あれ？ベイリット、\nそんな所で何やってんの？	Huh? Bayrit, what are you doing over there?	
 DATA_MAT1_MAT22_A.PAC_5.83.0	town	ベイリット	あたしは……ロイドンを愛して\nなんかいなかった！	I... I never loved Roydon!	
-DATA_MAT1_MAT22_A.PAC_5.83.1	town	ベイリット	そうよ、あたしはあの方に愛の\n全てを捧げたはず……。	That's right, I gave all of my love to him...	
+DATA_MAT1_MAT22_A.PAC_5.83.1	town	ベイリット	そうよ、あたしはあの方に愛の\n全てを捧げたはず……。	That's right, I thought I'd given all my love to my master...	
 DATA_MAT1_MAT22_A.PAC_5.83.2	town	ベイリット	もう……あたしを惑わすものは\nない……だってロイドンはもう\nいないのだから……。	Now... nothing can lead me astray... because Roydon is gone...	
 DATA_MAT1_MAT22_A.PAC_5.83.3	town	ベイリット	ロイドン……どうして……\nうっうっ……。	Roydon... why... *sob, sob*...	
 DATA_MAT1_MAT22_A.PAC_5.85.1	town	ベイリット	……うるさいわね。\nあっちに行ってちょうだい。	...Be quiet. Go away.	
@@ -322,7 +322,7 @@ DATA_MAT1_MAT22_A.PAC_5.117.5	town	ベイリット	……どうして？どう�
 DATA_MAT1_MAT22_A.PAC_5.117.6	town	カケル	何か悲しい事があったんだね。	Something sad happened, didn't it?	
 DATA_MAT1_MAT22_A.PAC_5.117.7	town	ベイリット	悲しい事……？\nあれがあたしにとって悲しい事……？	Something sad...? That was something sad for me...?	
 DATA_MAT1_MAT22_A.PAC_5.117.8	town	カケル	あれってもしかして……？	By "that," do you mean...?	
-DATA_MAT1_MAT22_A.PAC_5.117.9	town	ベイリット	ち、違うっ‼あたしはあの方が……‼	N-no!! It's him that I...!!	
+DATA_MAT1_MAT22_A.PAC_5.117.9	town	ベイリット	ち、違うっ‼あたしはあの方が……‼	N-no!! It's my master I...!!	
 DATA_MAT1_MAT22_A.PAC_5.117.10	town	カケル	ねえねえ、どうしちゃったの？	Hey, hey, what's wrong?	
 DATA_MAT1_MAT22_A.PAC_5.117.11	town	ベイリット	……カケル、\nあたしはどうしたらいいんだ……？	...Kakeru, what am I supposed to do...?	
 DATA_MAT1_MAT22_A.PAC_5.117.12	town	カケル	ベイリット……？	Bayrit...?	
@@ -439,7 +439,7 @@ DATA_MAT1_MAT22_A.PAC_5.129.1	town	クラリス	……え、えらく大きい�
 DATA_MAT1_MAT22_A.PAC_5.129.2	town	カケル	僕が世界を救うんだ。\nわくわくするなあ……。	I'm gonna save the world. It's so exciting...	
 DATA_MAT1_MAT22_A.PAC_5.129.3	town	クラリス	……そんなかっこいいもんじゃないぞ。	...It's not that glamorous.	
 DATA_MAT1_MAT22_A.PAC_5.129.4	town	クラリス	私だって家族のかたき……村のみんなの\nかたきを討つためにこうして旅してるんだ、	I'm traveling like this to avenge my family... to avenge everyone in my village,	
-DATA_MAT1_MAT22_A.PAC_5.129.5	town	クラリス	世界の平和なんて……\nそんないいもんじゃないよ。	world peace... it's nothing that nice.	
+DATA_MAT1_MAT22_A.PAC_5.129.5	town	クラリス	世界の平和なんて……\nそんないいもんじゃないよ。	so it's not for anything as noble as world peace.	
 DATA_MAT1_MAT22_A.PAC_5.129.7	town	クラリス	カケルは何のために闘っているのか\n自分でも分からないんじゃないのか？	Kakeru, you don't even know yourself what you're fighting for, do you?	
 DATA_MAT1_MAT22_A.PAC_5.129.9	town	クラリス	遊び半分なら私は嫌だからな‼	If you're just in it for fun, count me out!!	
 DATA_MAT1_MAT22_A.PAC_5.129.10	town	カケル	別に、そういうつもりじゃ……。	That's not what I meant...	
@@ -465,7 +465,7 @@ DATA_MAT1_MAT22_A.PAC_5.132.7	town	メイフェア	そうですね‼\nがんば
 DATA_MAT1_MAT22_A.PAC_5.133.1	town	メイフェア	……お、大きい理由ですね。	...Wh-what a big reason.	
 DATA_MAT1_MAT22_A.PAC_5.133.3	town	メイフェア	……そんな格好のいいものでは\nありませんよ。	...It is not anything so glamorous.	
 DATA_MAT1_MAT22_A.PAC_5.133.4	town	メイフェア	私だって家族のかたき……\n村のみんなのかたきを討つために\nこうして旅しているのです、	I am traveling like this to avenge my family... to avenge everyone in my village,	
-DATA_MAT1_MAT22_A.PAC_5.133.5	town	メイフェア	世界の平和なんて……\nそんな格好のいいものではありません‼	world peace... it is nothing so glamorous!!	
+DATA_MAT1_MAT22_A.PAC_5.133.5	town	メイフェア	世界の平和なんて……\nそんな格好のいいものではありません‼	so it is hardly for anything as noble as world peace!!	
 DATA_MAT1_MAT22_A.PAC_5.133.7	town	メイフェア	カケルさんは何のために闘っているのか\n自分でも分からないんじゃないのですか？	Kakeru-san, you don't even know yourself what you're fighting for, do you?	
 DATA_MAT1_MAT22_A.PAC_5.133.9	town	メイフェア	遊び半分なら私は嫌です‼	If you're only in it for fun, I want no part of it!!	
 DATA_MAT1_MAT22_A.PAC_5.133.10	town	カケル	別にそういうつもりじゃ……。	That's not what I meant...	
@@ -503,7 +503,7 @@ DATA_MAT1_MAT22_A.PAC_5.140.2	town	カケル	だって知りたいんだ。僕�
 DATA_MAT1_MAT22_A.PAC_5.140.3	town	パンドラ	それだったら私の歳なんか聞いても\n仕方ないわよ？	If that's what you want, asking my age won't help much, you know?	
 DATA_MAT1_MAT22_A.PAC_5.140.4	town	カケル	ううん……パンドラと同じ立場で\n色々考えたいんだ。	No... I wanna think about stuff from where you're standing, Pandora.	
 DATA_MAT1_MAT22_A.PAC_5.140.5	town	パンドラ	ふーん……\n絶対内緒よ？ごにょごにょ。	Hmm... It's a total secret, okay? Whisper whisper.	
-DATA_MAT1_MAT22_A.PAC_5.140.6	town	パンドラ	A：意外だなあ……\nB：じ、じょうだんでしょ⁉\nC：そんなに……⁉	A: That's a surprise...\nB: Y-you're joking, right?!\nC: That much...?!	
+DATA_MAT1_MAT22_A.PAC_5.140.6	town	パンドラ	A：意外だなあ……\nB：じ、じょうだんでしょ⁉\nC：そんなに……⁉	A: That's a surprise...\nB: Y-you're joking, right?!\nC: You're that...?!	
 DATA_MAT1_MAT22_A.PAC_5.141.0	town	カケル	意外だなあ……\nパンドラって若くみえるよ。	That's a surprise... You look young, Pandora.	
 DATA_MAT1_MAT22_A.PAC_5.141.1	town	パンドラ	おせじはいいわよ。	You don't have to flatter me.	
 DATA_MAT1_MAT22_A.PAC_5.141.2	town	カケル	本当だって！僕……本当の事しか\n言わないもん。本当にきれいだよ。	I mean it! I... only ever tell the truth. You're really pretty.	
@@ -525,9 +525,9 @@ DATA_MAT1_MAT22_A.PAC_5.142.8	town	パンドラ	もう……約束よ？\n教え
 DATA_MAT1_MAT22_A.PAC_5.142.9	town	カケル	えっ……僕だけ……？	Huh... only me...?	
 DATA_MAT1_MAT22_A.PAC_5.142.10	town	パンドラ	そうよ。私の事をもっとカケルに\n知ってほしいからよ。	That's right. Because I want you to know more about me, Kakeru.	
 DATA_MAT1_MAT22_A.PAC_5.142.12	town	パンドラ	あははは‼照れちゃうわねぇ。\n分かった？内緒よ？	Ahahaha!! How embarrassing. Got it? It's a secret, okay?	
-DATA_MAT1_MAT22_A.PAC_5.143.0	town	カケル	そんなに……⁉	That much...?!	
-DATA_MAT1_MAT22_A.PAC_5.143.1	town	パンドラ	そんなに……って何よ？	What do you mean, "that much"?	
-DATA_MAT1_MAT22_A.PAC_5.143.2	town	カケル	歳……離れてないんだ。	We're... not that far apart in age.	
+DATA_MAT1_MAT22_A.PAC_5.143.0	town	カケル	そんなに……⁉	You're that...?!	
+DATA_MAT1_MAT22_A.PAC_5.143.1	town	パンドラ	そんなに……って何よ？	I'm that what?	
+DATA_MAT1_MAT22_A.PAC_5.143.2	town	カケル	歳……離れてないんだ。	...That close to my age.	
 DATA_MAT1_MAT22_A.PAC_5.143.3	town	パンドラ	あはははは‼そうね、すっごく歳が\n離れている様に見えるけど、	Ahahahaha!! That's right. We look like we're really far apart in age,	
 DATA_MAT1_MAT22_A.PAC_5.143.4	town	パンドラ	実はそれだけしか離れていないのね。	but actually it's only that much.	
 DATA_MAT1_MAT22_A.PAC_5.143.5	town	カケル	じゃあ……パンドラが年下に見える\nという事は……。	So... if Pandora looks younger than me, that means...	
@@ -612,12 +612,12 @@ DATA_MAT1_MAT22_A.PAC_5.151.11	town	カケル	じゃあ、もう少しこうし�
 DATA_MAT1_MAT22_A.PAC_5.151.12	town	ターニャン	カケルってやさしいにゃん。\n私はカケルの事が好きになりそうだにゃん。	You're sweet, Kakeru, nya. I think I'm starting to like you, nya.	
 DATA_MAT1_MAT22_A.PAC_5.152.0	town	カケル	じゃあ、僕がいると邪魔になっちゃうね。	Then I'd just be in the way, huh.	
 DATA_MAT1_MAT22_A.PAC_5.152.2	town	カケル	じゃ、邪魔しちゃ悪いから僕はもう行くよ。\n出発の時がきたら呼んであげるよ。	W-well, I don't wanna bother you, so I'll get going. I'll call you when it's time to leave.	
-DATA_MAT1_MAT22_A.PAC_5.152.4	town	ターニャン	……気を使ってもらって悪いにゃん。	...Sorry to make you go out of your way, nya.	
+DATA_MAT1_MAT22_A.PAC_5.152.4	town	ターニャン	……気を使ってもらって悪いにゃん。	...Thanks for being so considerate, nya.	
 DATA_MAT1_MAT22_A.PAC_5.152.5	town	カケル	お礼を言われるほどの事じゃないよ。	It's nothing worth thanking me for.	
 DATA_MAT1_MAT22_A.PAC_5.152.6	town	ターニャン	……カケルの……馬鹿……にゃん。	...Kakeru... you dummy... nya.	
 DATA_MAT1_MAT22_A.PAC_5.152.7	town	カケル	え？\n何か言った？	Huh? Did you say something?	
 DATA_MAT1_MAT22_A.PAC_5.152.8	town	ターニャン	何でもないにゃん。\n気にしないにゃん。	It's nothing, nya. Don't worry about it, nya.	
-DATA_MAT1_MAT22_A.PAC_5.152.10	town	ターニャン	カケルはここにいていいにゃん。\n……私があっちに行くにゃん。	You can stay here, Kakeru. ...I'll go over there, nya.	
+DATA_MAT1_MAT22_A.PAC_5.152.10	town	ターニャン	カケルはここにいていいにゃん。\n……私があっちに行くにゃん。	You can stay here, Kakeru, nya. ...I'll go over there, nya.	
 DATA_MAT1_MAT22_A.PAC_5.152.11	town	カケル	なんか、ターニャン寂しそうだったなあ……。	Tanyan seemed kinda lonely...	
 DATA_MAT1_MAT22_A.PAC_5.153.2	town	カケル	エトとはもういいの？	Are you done with Eto already?	
 DATA_MAT1_MAT22_A.PAC_5.153.4	town	カケル	な、なんだよ……だまって。\nナターシャなんて呼ばなきゃよかったよ‼	Wh-what? ...Not saying anything? I shouldn't have called you over, Natasha!!	

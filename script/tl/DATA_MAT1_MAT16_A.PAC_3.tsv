@@ -73,7 +73,7 @@ DATA_MAT1_MAT16_A.PAC_3.24.1	town	カケル	うん……どこに隠れてるん
 DATA_MAT1_MAT16_A.PAC_3.24.2	town	カロン	大丈夫だ。私とカケル殿が力を\n合わせればきっと見つかるぞ。	Fear not. If you and I join forces, Kakeru-dono, we are sure to find them.	
 DATA_MAT1_MAT16_A.PAC_3.25.0	town	カロン	カケル殿のためだ、\nがんばらないとな。	It's for Kakeru-dono's sake. I must do my best.	
 DATA_MAT1_MAT16_A.PAC_3.26.0	town	メイフェア	あ……カケルさん。このあたりに\n怪しい物はありません。	Ah... Kakeru-san. There's nothing suspicious around here.	
-DATA_MAT1_MAT16_A.PAC_3.26.1	town	カケル	こっちもさっぱりだ。あいつは\nどこにいるんだろうなあ。	No luck over here either. Where could that guy be?	
+DATA_MAT1_MAT16_A.PAC_3.26.1	town	カケル	こっちもさっぱりだ。あいつは\nどこにいるんだろうなあ。	No luck over here either. Where could they be?	
 DATA_MAT1_MAT16_A.PAC_3.26.2	town	メイフェア	私、もう少しこのあたりを\nさがしてみます。	I'll search around here a little more.	
 DATA_MAT1_MAT16_A.PAC_3.26.3	town	カケル	うん。頼むよメイフェア。	Okay. I'm counting on you, Mayfair.	
 DATA_MAT1_MAT16_A.PAC_3.27.0	town	メイフェア	もう少しこのあたりを\nさがしてみます。	I'll search around here a little more.	
@@ -135,7 +135,7 @@ DATA_MAT1_MAT16_A.PAC_3.40.13	town	リディア	……どうやらあれは、�
 DATA_MAT1_MAT16_A.PAC_3.40.14	town	カケル	そ、そんなっ⁉	N-no way?!	
 DATA_MAT1_MAT16_A.PAC_3.40.15	town	リディア	まあ、それは私にとってはどうでもいいこと。	Well, that matters nothing to me.	
 DATA_MAT1_MAT16_A.PAC_3.40.16	town	リディア	……どうやら私の軍もとうちゃくした\nようですね。	...It seems my army has arrived as well.	
-DATA_MAT1_MAT16_A.PAC_3.40.17	town	リディア	……さあ、ここで私の部隊と絶望的な闘いを\nするか、それとも肉親や知人と殺しあうか。\n……お好きな方を選ばせてさしあげます……。	...Now, will you fight a hopeless battle against my troops here, or kill your own family and friends? ...I shall let you choose whichever you prefer...	
+DATA_MAT1_MAT16_A.PAC_3.40.17	town	リディア	……さあ、ここで私の部隊と絶望的な闘いを\nするか、それとも肉親や知人と殺しあうか。\n……お好きな方を選ばせてさしあげます……。	...Now, will you fight a hopeless battle against my troops here, or fight your own family and friends to the death? ...I shall let you choose whichever you prefer...	
 DATA_MAT1_MAT16_A.PAC_3.40.18	town	カケル	くっ……こ、こいつ……っ‼	Ngh... Wh-why you...!!	
 DATA_MAT1_MAT16_A.PAC_3.40.19	town	エト	カケル、落ち着け！冷静さをかいたら\n負けだぞ！	Kakeru, calm down! Lose your composure and you lose the fight!	
 DATA_MAT1_MAT16_A.PAC_3.40.20	town	カケル	エト……！	Eto...!	
@@ -164,7 +164,7 @@ DATA_MAT1_MAT16_A.PAC_3.43.16	town	ハーディス	なんとでもほざくが�
 DATA_MAT1_MAT16_A.PAC_3.43.17	town	ハーディス	小僧！必ず来い‼殺されになぁ‼\n待っているぞ‼	Brat! You'd better come!! To be killed!! I'll be waiting!!	
 DATA_MAT1_MAT16_A.PAC_3.43.18	town	ナターシャ	カケルうぅっ‼	Kakeruuu!!	
 DATA_MAT1_MAT16_A.PAC_3.43.19	town	カケル	ナターシャああああああぁぁっ‼	Natashaaaaaaaa!!	
-DATA_MAT1_MAT16_A.PAC_3.44.0	town	見知らぬ女の子	あら、カケルぅ……\nマルレーネおねーさまを知らない？	Oh, Kakeruuu... Do you know where Big Sis Marlene is?	
+DATA_MAT1_MAT16_A.PAC_3.44.0	town	見知らぬ女の子	あら、カケルぅ……\nマルレーネおねーさまを知らない？	Oh, Kakeruuu... Do you know where Marlene-onee-sama is?	
 DATA_MAT1_MAT16_A.PAC_3.44.1	town	カケル	君……だあれ？	Who... are you?	
 DATA_MAT1_MAT16_A.PAC_3.44.2	town	見知らぬ女の子	何言ってるのよ、もう……あたしよ、あたし、\nわすれちゃったのお？	What are you saying, geez... It's me, me! Did you forget?	
 DATA_MAT1_MAT16_A.PAC_3.44.3	town	カケル	知らないよ、一体誰なの？\nどうして僕の事、知ってるの⁉	I don't know you. Who are you, anyway? How do you know who I am?!	
@@ -176,8 +176,8 @@ DATA_MAT1_MAT16_A.PAC_3.44.10	town	見知らぬ女の子	ほんと言うとね�
 DATA_MAT1_MAT16_A.PAC_3.44.11	town	カケル	えーっ？いつ会ったっけ⁉	Whaaat? When did we meet?!	
 DATA_MAT1_MAT16_A.PAC_3.44.12	town	ウェンディ	うーんと……違う世界なのっ‼	Ummm... In a different world!!	
 DATA_MAT1_MAT16_A.PAC_3.44.13	town	カケル	……。\n（な、なんだかアブナイ……。）	...... (Sh-she seems kinda dangerous...)	
-DATA_MAT1_MAT16_A.PAC_3.44.14	town	ウェンディ	で……マルレーネおねえ様はどこなの？	So... where's Big Sis Marlene?	
+DATA_MAT1_MAT16_A.PAC_3.44.14	town	ウェンディ	で……マルレーネおねえ様はどこなの？	So... where's Marlene-onee-sama?	
 DATA_MAT1_MAT16_A.PAC_3.44.15	town	カケル	……今僕達とっても緊張している\nシーンなんだ。	...We're in a really tense scene right now.	
 DATA_MAT1_MAT16_A.PAC_3.44.16	town	ウェンディ	そ、そういえば……ぶるぶるするね……\nはっ、この気は……⁉	N-now that you mention it... it's kinda shivery... Ah, this aura...?!	
-DATA_MAT1_MAT16_A.PAC_3.44.18	town	ウェンディ	マルレーネおねー様だわっ‼\nおねーさまあーっ‼	It's Big Sis Marlene!! Big Siiiis!!	
+DATA_MAT1_MAT16_A.PAC_3.44.18	town	ウェンディ	マルレーネおねー様だわっ‼\nおねーさまあーっ‼	It's Marlene-onee-sama!! Onee-samaaaa!!	
 DATA_MAT1_MAT16_A.PAC_3.44.19	town	カケル	なんだか気が抜けちゃったよ……。	That kinda took the wind out of my sails...	

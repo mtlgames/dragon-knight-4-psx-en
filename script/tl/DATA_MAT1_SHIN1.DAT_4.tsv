@@ -1,15 +1,15 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_SHIN1.DAT_4.0.0	town	クラリス	一体何の用だよ？\nカケルにつき合うほどヒマじゃないぜ‼		
-DATA_MAT1_SHIN1.DAT_4.1.0	town	クラリス	カケル、呼んだか？		
-DATA_MAT1_SHIN1.DAT_4.2.0	town	クラリス	カケル……今日はどうしたんだ？		
-DATA_MAT1_SHIN1.DAT_4.3.0	town	クラリス	カ、カケル……\n会いたかったよ。		
-DATA_MAT1_SHIN1.DAT_4.3.1	town	クラリス	で、どうしたんだ？		
-DATA_MAT1_SHIN1.DAT_4.4.0	town	クラリス	カケル‼こんな所何やってんだ⁉		
-DATA_MAT1_SHIN1.DAT_4.4.1	town	カケル	ク、クラリス‼		
-DATA_MAT1_SHIN1.DAT_4.4.2	town	クラリス	まったく……ちょっと目を離すと\nすぐこれだ……。		
-DATA_MAT1_SHIN1.DAT_4.4.3	town	クラリス	いっとくけどもカケルは私のモンだからな、\n誰にも手は出させないぜ‼		
-DATA_MAT1_SHIN1.DAT_4.4.4	town	クラリス	……というわけで、カケル、また後でな。		
-DATA_MAT1_SHIN1.DAT_4.5.0	town	カケル	い、いや……あのね、クラリス……。		
-DATA_MAT1_SHIN1.DAT_4.5.1	town	クラリス	まさか用がないのに呼んだんじゃ\nないだろうな⁉		
-DATA_MAT1_SHIN1.DAT_4.5.3	town	クラリス	……ったく何なんだよ‼\nうじうじした男は嫌いだっ‼		
-DATA_MAT1_SHIN1.DAT_4.5.4	town	カケル	ただ話したかっただけなのに……\nクラリス、怒ってるよ……。		
+DATA_MAT1_SHIN1.DAT_4.0.0	town	クラリス	一体何の用だよ？\nカケルにつき合うほどヒマじゃないぜ‼	What the heck do you want? I ain't got time to hang around with you, Kakeru!!	
+DATA_MAT1_SHIN1.DAT_4.1.0	town	クラリス	カケル、呼んだか？	Kakeru, you called?	
+DATA_MAT1_SHIN1.DAT_4.2.0	town	クラリス	カケル……今日はどうしたんだ？	Kakeru... what's up today?	
+DATA_MAT1_SHIN1.DAT_4.3.0	town	クラリス	カ、カケル……\n会いたかったよ。	K-Kakeru... I wanted to see you.	
+DATA_MAT1_SHIN1.DAT_4.3.1	town	クラリス	で、どうしたんだ？	So, what's up?	
+DATA_MAT1_SHIN1.DAT_4.4.0	town	クラリス	カケル‼こんな所何やってんだ⁉	Kakeru!! What're you doin' here?!	
+DATA_MAT1_SHIN1.DAT_4.4.1	town	カケル	ク、クラリス‼	C-Clarice!!	
+DATA_MAT1_SHIN1.DAT_4.4.2	town	クラリス	まったく……ちょっと目を離すと\nすぐこれだ……。	Jeez... I take my eyes off you for one second and this happens...	
+DATA_MAT1_SHIN1.DAT_4.4.3	town	クラリス	いっとくけどもカケルは私のモンだからな、\n誰にも手は出させないぜ‼	Just so you know, Kakeru's mine, and I ain't lettin' anybody lay a hand on him!!	
+DATA_MAT1_SHIN1.DAT_4.4.4	town	クラリス	……というわけで、カケル、また後でな。	...So, Kakeru, later.	
+DATA_MAT1_SHIN1.DAT_4.5.0	town	カケル	い、いや……あのね、クラリス……。	W-well... um, Clarice...	
+DATA_MAT1_SHIN1.DAT_4.5.1	town	クラリス	まさか用がないのに呼んだんじゃ\nないだろうな⁉	Don't tell me you called me without needin' anything?!	
+DATA_MAT1_SHIN1.DAT_4.5.3	town	クラリス	……ったく何なんだよ‼\nうじうじした男は嫌いだっ‼	...Jeez, what is it?! I hate wishy-washy guys!!	
+DATA_MAT1_SHIN1.DAT_4.5.4	town	カケル	ただ話したかっただけなのに……\nクラリス、怒ってるよ……。	I just wanted to talk... Clarice is mad...	

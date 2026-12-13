@@ -1,14 +1,14 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_SHIN1.DAT_8.0.0	town	ロザリンド	何よカケル？\n私、セイルと一緒にいたいのよ。		
-DATA_MAT1_SHIN1.DAT_8.1.0	town	ロザリンド	何の用なの？\n私に何か話があるの？		
-DATA_MAT1_SHIN1.DAT_8.2.0	town	ロザリンド	うふふ……私のことを呼んで\nくれるなんて、とってもうれしい。		
-DATA_MAT1_SHIN1.DAT_8.6.0	town	ロザリンド	あ、カケル‼		
-DATA_MAT1_SHIN1.DAT_8.6.1	town	ロザリンド	だめ！カケルは私とお話するんだから！		
-DATA_MAT1_SHIN1.DAT_8.6.2	town	カケル	もう……ロザリンドったら……。		
-DATA_MAT1_SHIN1.DAT_8.6.3	town	ロザリンド	何よ、何よ……他の女の子なんか\n見たりして！		
-DATA_MAT1_SHIN1.DAT_8.6.4	town	ロザリンド	浮気なんかしたら、\n絶対許さないんだからね！		
-DATA_MAT1_SHIN1.DAT_8.6.5	town	カケル	（……はあああ……なんでこうなるの？）		
-DATA_MAT1_SHIN1.DAT_8.7.0	town	カケル	いや……\nちょっと話がしたかったんだけど……		
-DATA_MAT1_SHIN1.DAT_8.7.1	town	カケル	だめかな？		
-DATA_MAT1_SHIN1.DAT_8.7.2	town	ロザリンド	……だめ‼		
-DATA_MAT1_SHIN1.DAT_8.7.3	town	カケル	か、かみつかれるかと\n思っちゃった……。		
+DATA_MAT1_SHIN1.DAT_8.0.0	town	ロザリンド	何よカケル？\n私、セイルと一緒にいたいのよ。	What is it, Kakeru? I wanna be with Seil.	
+DATA_MAT1_SHIN1.DAT_8.1.0	town	ロザリンド	何の用なの？\n私に何か話があるの？	What do you want? Do you have something to tell me?	
+DATA_MAT1_SHIN1.DAT_8.2.0	town	ロザリンド	うふふ……私のことを呼んで\nくれるなんて、とってもうれしい。	Hee hee... You called me! I'm so happy.	
+DATA_MAT1_SHIN1.DAT_8.6.0	town	ロザリンド	あ、カケル‼	Ah, Kakeru!!	
+DATA_MAT1_SHIN1.DAT_8.6.1	town	ロザリンド	だめ！カケルは私とお話するんだから！	No! Kakeru's gonna talk with me!	
+DATA_MAT1_SHIN1.DAT_8.6.2	town	カケル	もう……ロザリンドったら……。	Geez... Rosalind...	
+DATA_MAT1_SHIN1.DAT_8.6.3	town	ロザリンド	何よ、何よ……他の女の子なんか\n見たりして！	Hmph, hmph... looking at other girls!	
+DATA_MAT1_SHIN1.DAT_8.6.4	town	ロザリンド	浮気なんかしたら、\n絶対許さないんだからね！	If you cheat on me, I'll never, ever forgive you!	
+DATA_MAT1_SHIN1.DAT_8.6.5	town	カケル	（……はあああ……なんでこうなるの？）	(...Haaah... why does this always happen?)	
+DATA_MAT1_SHIN1.DAT_8.7.0	town	カケル	いや……\nちょっと話がしたかったんだけど……	Nah... I just wanted to talk a little...	
+DATA_MAT1_SHIN1.DAT_8.7.1	town	カケル	だめかな？	Is that a no?	
+DATA_MAT1_SHIN1.DAT_8.7.2	town	ロザリンド	……だめ‼	...No!!	
+DATA_MAT1_SHIN1.DAT_8.7.3	town	カケル	か、かみつかれるかと\n思っちゃった……。	I-I thought she was gonna bite me...	

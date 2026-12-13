@@ -1,17 +1,17 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_SHIN1.DAT_0.0.0	town	ネレイド	なんですか一体？\n私、忙しいんですけど……。		
-DATA_MAT1_SHIN1.DAT_0.1.0	town	ネレイド	どうしたんです？\nこんな所に呼び出したりして……。		
-DATA_MAT1_SHIN1.DAT_0.2.0	town	ネレイド	カケルさんと二人っきりになれて……\n私うれしいです。		
-DATA_MAT1_SHIN1.DAT_0.2.1	town	ネレイド	で……どうしたんです？		
-DATA_MAT1_SHIN1.DAT_0.3.0	town	ネレイド	カケルさん……私、会いたかった‼		
-DATA_MAT1_SHIN1.DAT_0.3.1	town	ネレイド	何かあったのですか？		
-DATA_MAT1_SHIN1.DAT_0.4.0	town	ネレイド	あら……こんな所で私のカケルさんと\n何してるんですか？		
-DATA_MAT1_SHIN1.DAT_0.4.2	town	ネレイド	カケルさんは私とお話があるのです‼\nあなたは向こうへ行ってて下さい‼		
-DATA_MAT1_SHIN1.DAT_0.4.3	town	カケル	あの……ネレイド？		
-DATA_MAT1_SHIN1.DAT_0.4.4	town	ネレイド	知りません‼カケルさんなんて……。		
-DATA_MAT1_SHIN1.DAT_0.4.5	town	ネレイド	私がこんなに好きなのに……\nカケルさんのバカ‼		
-DATA_MAT1_SHIN1.DAT_0.4.6	town	カケル	（……あーうー……）		
-DATA_MAT1_SHIN1.DAT_0.5.0	town	カケル	いや……ちょっと話がしたかったんだけど。		
-DATA_MAT1_SHIN1.DAT_0.5.1	town	ネレイド	用がないなら後にしてください。\n私、忙しいんです‼		
-DATA_MAT1_SHIN1.DAT_0.5.2	town	カケル	かなり怒ってる……あんなに怒ってたら、\nもう呼んでも来てくれそうにないな。		
-DATA_MAT1_SHIN1.DAT_0.5.3	town	カケル	あーあ……。		
+DATA_MAT1_SHIN1.DAT_0.0.0	town	ネレイド	なんですか一体？\n私、忙しいんですけど……。	What is it, anyway? I'm busy, you know...	
+DATA_MAT1_SHIN1.DAT_0.1.0	town	ネレイド	どうしたんです？\nこんな所に呼び出したりして……。	What's the matter? Calling me out to a place like this...	
+DATA_MAT1_SHIN1.DAT_0.2.0	town	ネレイド	カケルさんと二人っきりになれて……\n私うれしいです。	Being alone with you, Kakeru-san... I'm so happy.	
+DATA_MAT1_SHIN1.DAT_0.2.1	town	ネレイド	で……どうしたんです？	So... what is it?	
+DATA_MAT1_SHIN1.DAT_0.3.0	town	ネレイド	カケルさん……私、会いたかった‼	Kakeru-san... I missed you so much!!	
+DATA_MAT1_SHIN1.DAT_0.3.1	town	ネレイド	何かあったのですか？	Did something happen?	
+DATA_MAT1_SHIN1.DAT_0.4.0	town	ネレイド	あら……こんな所で私のカケルさんと\n何してるんですか？	Oh my... and what are you doing here with my Kakeru-san?	
+DATA_MAT1_SHIN1.DAT_0.4.2	town	ネレイド	カケルさんは私とお話があるのです‼\nあなたは向こうへ行ってて下さい‼	Kakeru-san has things to talk about with me!! You go over there!!	
+DATA_MAT1_SHIN1.DAT_0.4.3	town	カケル	あの……ネレイド？	Um... Nereid?	
+DATA_MAT1_SHIN1.DAT_0.4.4	town	ネレイド	知りません‼カケルさんなんて……。	Hmph!! I don't care about you, Kakeru-san...	
+DATA_MAT1_SHIN1.DAT_0.4.5	town	ネレイド	私がこんなに好きなのに……\nカケルさんのバカ‼	And here I like you so much... Kakeru-san, you idiot!!	
+DATA_MAT1_SHIN1.DAT_0.4.6	town	カケル	（……あーうー……）	(...Uh... um...)	
+DATA_MAT1_SHIN1.DAT_0.5.0	town	カケル	いや……ちょっと話がしたかったんだけど。	Nah... I just wanted to talk a little.	
+DATA_MAT1_SHIN1.DAT_0.5.1	town	ネレイド	用がないなら後にしてください。\n私、忙しいんです‼	If you don't need anything, make it later. I'm busy!!	
+DATA_MAT1_SHIN1.DAT_0.5.2	town	カケル	かなり怒ってる……あんなに怒ってたら、\nもう呼んでも来てくれそうにないな。	She's really mad... If she's that mad, she probably won't come even if I call her again.	
+DATA_MAT1_SHIN1.DAT_0.5.3	town	カケル	あーあ……。	Aw, man...	

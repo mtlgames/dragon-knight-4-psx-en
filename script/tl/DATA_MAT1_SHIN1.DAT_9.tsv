@@ -1,15 +1,15 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_SHIN1.DAT_9.0.0	town	ジーナ	なあに？\n私、火薬の調合をしたいんだけどな。		
-DATA_MAT1_SHIN1.DAT_9.1.0	town	ジーナ	どうしたの？急に呼びだしたりして……。		
-DATA_MAT1_SHIN1.DAT_9.2.0	town	ジーナ	うふふ……カケルが呼んでくれるなんて、\nとってもうれしいなっ‼		
-DATA_MAT1_SHIN1.DAT_9.3.0	town	ジーナ	カケルと二人っきりで\nお話したいなあって思ってたの。		
-DATA_MAT1_SHIN1.DAT_9.4.0	town	ジーナ	あ……‼		
-DATA_MAT1_SHIN1.DAT_9.4.1	town	ジーナ	だめえっ！\nカケルは私とおしゃべりするの‼		
-DATA_MAT1_SHIN1.DAT_9.4.2	town	カケル	どうしたの？……ジーナ。		
-DATA_MAT1_SHIN1.DAT_9.4.3	town	ジーナ	ごめんなさい……でも……\nどうしてもイヤなの……ぐすっ。		
-DATA_MAT1_SHIN1.DAT_9.4.4	town	ジーナ	他の……女の子なんて見ないで……\nお願い……ひっく。		
-DATA_MAT1_SHIN1.DAT_9.4.5	town	カケル	（……困っちゃったな……）		
-DATA_MAT1_SHIN1.DAT_9.5.0	town	カケル	あ、あのね……ちょっと話が\nしたかったんだけど……。		
-DATA_MAT1_SHIN1.DAT_9.5.1	town	ジーナ	用がないなら後にしてよ‼		
-DATA_MAT1_SHIN1.DAT_9.5.2	town	ジーナ	火薬の爆発に巻きこんだら\nケガしちゃうでしょ‼		
-DATA_MAT1_SHIN1.DAT_9.5.3	town	カケル	がーん……怒ってるよ……。		
+DATA_MAT1_SHIN1.DAT_9.0.0	town	ジーナ	なあに？\n私、火薬の調合をしたいんだけどな。	Whaaat? I wanted to mix some gunpowder, though.	
+DATA_MAT1_SHIN1.DAT_9.1.0	town	ジーナ	どうしたの？急に呼びだしたりして……。	What's wrong? Calling me out all of a sudden...	
+DATA_MAT1_SHIN1.DAT_9.2.0	town	ジーナ	うふふ……カケルが呼んでくれるなんて、\nとってもうれしいなっ‼	Hee hee... I'm so happy you called me, Kakeru!!	
+DATA_MAT1_SHIN1.DAT_9.3.0	town	ジーナ	カケルと二人っきりで\nお話したいなあって思ってたの。	I was hoping I could talk with you, just the two of us, Kakeru.	
+DATA_MAT1_SHIN1.DAT_9.4.0	town	ジーナ	あ……‼	Ah...!!	
+DATA_MAT1_SHIN1.DAT_9.4.1	town	ジーナ	だめえっ！\nカケルは私とおしゃべりするの‼	Nooo! Kakeru's gonna chat with me!!	
+DATA_MAT1_SHIN1.DAT_9.4.2	town	カケル	どうしたの？……ジーナ。	What's wrong...? Gina.	
+DATA_MAT1_SHIN1.DAT_9.4.3	town	ジーナ	ごめんなさい……でも……\nどうしてもイヤなの……ぐすっ。	I'm sorry... but... I just hate it... sniff.	
+DATA_MAT1_SHIN1.DAT_9.4.4	town	ジーナ	他の……女の子なんて見ないで……\nお願い……ひっく。	Please... don't look at... other girls... hic.	
+DATA_MAT1_SHIN1.DAT_9.4.5	town	カケル	（……困っちゃったな……）	(...Now what do I do...)	
+DATA_MAT1_SHIN1.DAT_9.5.0	town	カケル	あ、あのね……ちょっと話が\nしたかったんだけど……。	U-um... I just wanted to talk a little...	
+DATA_MAT1_SHIN1.DAT_9.5.1	town	ジーナ	用がないなら後にしてよ‼	If you don't need anything, make it later!!	
+DATA_MAT1_SHIN1.DAT_9.5.2	town	ジーナ	火薬の爆発に巻きこんだら\nケガしちゃうでしょ‼	You'll get hurt if you get caught in a gunpowder explosion!!	
+DATA_MAT1_SHIN1.DAT_9.5.3	town	カケル	がーん……怒ってるよ……。	*Shock*... She's mad...	

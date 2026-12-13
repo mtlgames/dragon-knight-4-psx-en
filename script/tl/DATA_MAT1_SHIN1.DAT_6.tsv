@@ -1,12 +1,12 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_SHIN1.DAT_6.0.1	town	ビアンカ	何かご用ですか？		
-DATA_MAT1_SHIN1.DAT_6.1.0	town	ビアンカ	どうしたのです？\nこんな所に呼び出したりして。		
-DATA_MAT1_SHIN1.DAT_6.2.0	town		ふふっ、なんです？\nご用って。		
-DATA_MAT1_SHIN1.DAT_6.5.0	town	ビアンカ	……どういうことですか？\n私以外の女性と待ち合わせなんて。		
-DATA_MAT1_SHIN1.DAT_6.5.1	town	カケル	い、いや……その……。		
-DATA_MAT1_SHIN1.DAT_6.5.2	town	ビアンカ	……わかってますよね？\nカケルさん？		
-DATA_MAT1_SHIN1.DAT_6.5.3	town	カケル	や、やばい……かも。		
-DATA_MAT1_SHIN1.DAT_6.6.0	town	カケル	やあ、ビアンカ。\n何か、お話をしようよ。		
-DATA_MAT1_SHIN1.DAT_6.6.1	town	ビアンカ	……今、あなたとお話する\n気分じゃありませんの。		
-DATA_MAT1_SHIN1.DAT_6.6.2	town	ビアンカ	またにしてくださいます？		
-DATA_MAT1_SHIN1.DAT_6.6.3	town	カケル	……つ、冷たいなあ……。		
+DATA_MAT1_SHIN1.DAT_6.0.1	town	ビアンカ	何かご用ですか？	Is there something you need?	
+DATA_MAT1_SHIN1.DAT_6.1.0	town	ビアンカ	どうしたのです？\nこんな所に呼び出したりして。	What is the matter? Calling me out to a place like this.	
+DATA_MAT1_SHIN1.DAT_6.2.0	town		ふふっ、なんです？\nご用って。	Hee hee, what is it? What do you need?	
+DATA_MAT1_SHIN1.DAT_6.5.0	town	ビアンカ	……どういうことですか？\n私以外の女性と待ち合わせなんて。	...What is the meaning of this? Meeting a woman other than me?	
+DATA_MAT1_SHIN1.DAT_6.5.1	town	カケル	い、いや……その……。	W-well... um...	
+DATA_MAT1_SHIN1.DAT_6.5.2	town	ビアンカ	……わかってますよね？\nカケルさん？	...You do understand, don't you? Kakeru-san?	
+DATA_MAT1_SHIN1.DAT_6.5.3	town	カケル	や、やばい……かも。	Th-this might be... bad.	
+DATA_MAT1_SHIN1.DAT_6.6.0	town	カケル	やあ、ビアンカ。\n何か、お話をしようよ。	Hey, Bianca. Let's talk about something.	
+DATA_MAT1_SHIN1.DAT_6.6.1	town	ビアンカ	……今、あなたとお話する\n気分じゃありませんの。	...I'm not in the mood to talk with you right now.	
+DATA_MAT1_SHIN1.DAT_6.6.2	town	ビアンカ	またにしてくださいます？	Would you mind making it another time?	
+DATA_MAT1_SHIN1.DAT_6.6.3	town	カケル	……つ、冷たいなあ……。	...S-so cold...	

@@ -392,7 +392,7 @@ DATA_MAT1_MAT14_A.PAC_3.85.14	town	マルレーネ	A：マルレーネは大人�
 DATA_MAT1_MAT14_A.PAC_3.86.0	town	カケル	マルレーネは大人だよ。	You're a grown-up, Marlene.	
 DATA_MAT1_MAT14_A.PAC_3.86.1	town	マルレーネ	大人なんかじゃ……ありません。	I'm not... a grown-up at all.	
 DATA_MAT1_MAT14_A.PAC_3.86.2	town	カケル	だってナターシャとは全然\n違うんだもの……大人だよ。	But you're totally different from Natasha... You're a grown-up.	
-DATA_MAT1_MAT14_A.PAC_3.86.3	town	マルレーネ	……大人のふりをしているだけです。\n聞き分けのいい……ただの大人に……。	...I'm only pretending to be one. Just a grown-up... who does as she's told...	
+DATA_MAT1_MAT14_A.PAC_3.86.3	town	マルレーネ	……大人のふりをしているだけです。\n聞き分けのいい……ただの大人に……。	...I'm only pretending to be one. Just a grown-up... who goes along with everything...	
 DATA_MAT1_MAT14_A.PAC_3.87.0	town	カケル	マルレーネも変わったよ。	You've changed too, Marlene.	
 DATA_MAT1_MAT14_A.PAC_3.87.1	town	マルレーネ	そうですか……？	Have I...?	
 DATA_MAT1_MAT14_A.PAC_3.87.2	town	カケル	うん、変わった。なんて言うか……\n人らしくなったって言うか……。	Yeah, you've changed. How do I put it... You've become more human, I guess...	
@@ -444,12 +444,12 @@ DATA_MAT1_MAT14_A.PAC_3.90.6	town	カケル	だってつきあっているんだ
 DATA_MAT1_MAT14_A.PAC_3.90.7	town	クラリス	ふ、ふーん……でも関係ないけどな。	Hm, I see... Not that it matters to me.	
 DATA_MAT1_MAT14_A.PAC_3.90.8	town	カケル	エトの事？	You mean Eto?	
 DATA_MAT1_MAT14_A.PAC_3.90.9	town	クラリス	ああ……私はナターシャとエトが\nつきあっていると知った所で……	Yeah... Even knowing that Natasha and Eto are going out...	
-DATA_MAT1_MAT14_A.PAC_3.90.10	town	クラリス	私は何も変わらないからな。	nothing changes for me.	
+DATA_MAT1_MAT14_A.PAC_3.90.10	town	クラリス	私は何も変わらないからな。	it doesn't change how I feel.	
 DATA_MAT1_MAT14_A.PAC_3.90.12	town	クラリス	だってそうだろ？\nそれともカケルは……違うのか？	I mean, right? Or is it... different for you, Kakeru?	
-DATA_MAT1_MAT14_A.PAC_3.90.13	town	カケル	そうだね……僕は変わらない……\nでも……そんなの……。	I guess... nothing changes for me either... But... that's just...	
+DATA_MAT1_MAT14_A.PAC_3.90.13	town	カケル	そうだね……僕は変わらない……\nでも……そんなの……。	I guess... I still feel the same way too... But... that's just...	
 DATA_MAT1_MAT14_A.PAC_3.90.15	town	クラリス	カケルって大人になったな。	You've grown up, Kakeru.	
 DATA_MAT1_MAT14_A.PAC_3.90.17	town	クラリス	ああ。出会った時よりも大人になってるぜ。	Yeah. You're more grown-up than when we first met.	
-DATA_MAT1_MAT14_A.PAC_3.90.18	town	カケル	もしそうだとしても……聞き分けのいい\n大人になんかはなりたくない。	Even if I am... I don't wanna become a grown-up who just does as he's told.	
+DATA_MAT1_MAT14_A.PAC_3.90.18	town	カケル	もしそうだとしても……聞き分けのいい\n大人になんかはなりたくない。	Even if I am... I don't wanna become a grown-up who just goes along with everything.	
 DATA_MAT1_MAT14_A.PAC_3.90.19	town	クラリス	……何？一体どうしたんだ？カケル……。	...What? What's gotten into you, Kakeru...?	
 DATA_MAT1_MAT14_A.PAC_3.90.20	town	カケル	ううん……何でもないって‼	Nah... It's nothing!!	
 DATA_MAT1_MAT14_A.PAC_3.91.0	town	カケル	調子はどう？メイフェア。	How're you doing, Mayfair?	
@@ -458,7 +458,7 @@ DATA_MAT1_MAT14_A.PAC_3.91.3	town	メイフェア	でも……エトさんは忙
 DATA_MAT1_MAT14_A.PAC_3.91.5	town	メイフェア	ナ、ナターシャ……さんですか？	N-Natasha... -san?	
 DATA_MAT1_MAT14_A.PAC_3.91.7	town	メイフェア	ふ、ふーん……でも関係ないですよ。	Oh, I see... Not that it matters to me.	
 DATA_MAT1_MAT14_A.PAC_3.91.9	town	メイフェア	ええ……私はナターシャさんとエトさんが\nつきあっていると知った所で……	Yes... Even knowing that Natasha-san and Eto-san are going out...	
-DATA_MAT1_MAT14_A.PAC_3.91.10	town	メイフェア	私は私で何も変わらないですから。	nothing changes for me, either way.	
+DATA_MAT1_MAT14_A.PAC_3.91.10	town	メイフェア	私は私で何も変わらないですから。	it doesn't change how I feel, either.	
 DATA_MAT1_MAT14_A.PAC_3.91.12	town	メイフェア	だってそうでしょ？\nそれともカケルさんは……違うのですか？	Isn't that right? Or is it... different for you, Kakeru-san?	
 DATA_MAT1_MAT14_A.PAC_3.91.15	town	メイフェア	カケルさん……\nなんだか大人になったみたいです。	Kakeru-san... you seem to have grown up somehow.	
 DATA_MAT1_MAT14_A.PAC_3.91.17	town	メイフェア	ええ。出会った時よりも、\nずっと……大人びて見えます。	Yes. You look... so much more mature than when we first met.	
@@ -585,7 +585,7 @@ DATA_MAT1_MAT14_A.PAC_3.101.2	town	カケル	き、気味が悪いなあ……�
 DATA_MAT1_MAT14_A.PAC_3.101.3	town	ロザリンド	だって……セイルと……ふふふふふ‼	Because... Seil and I... Hee hee hee hee hee!!	
 DATA_MAT1_MAT14_A.PAC_3.101.4	town	カケル	ロザリンドとセイルってお似合いだよ。	You and Seil make a great couple, Rosalind.	
 DATA_MAT1_MAT14_A.PAC_3.101.5	town	ロザリンド	本当？私……うれしい。	Really? That makes me... so happy.	
-DATA_MAT1_MAT14_A.PAC_3.101.6	town	カケル	うらやましいな、\n好きな人と一緒にいられるって。	I'm jealous, getting to be with the one you love.	
+DATA_MAT1_MAT14_A.PAC_3.101.6	town	カケル	うらやましいな、\n好きな人と一緒にいられるって。	I'm jealous... You get to be with the one you love.	
 DATA_MAT1_MAT14_A.PAC_3.101.8	town	カケル	ううん……‼\nロザリンドはかわいいなって言ったの‼	Nothing...!! I just said you're cute, Rosalind!!	
 DATA_MAT1_MAT14_A.PAC_3.101.9	town	ロザリンド	い、いやだわあ……セイルという将来を\n決めた人がいるのに……いやだあっ‼	Oh, st-stop it... I already have Seil, the one I've chosen for my future... Stop iiit!!	
 DATA_MAT1_MAT14_A.PAC_3.101.10	town	カケル	そ、そうだったね……。	R-right, you do...	

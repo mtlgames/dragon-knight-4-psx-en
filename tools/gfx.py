@@ -24,27 +24,39 @@ INDEX = os.path.join(ROOT, 'gfx', 'index.tsv')
 
 
 def _image(tim):
-    """(bpp, pixel offset, h, w in 16-bit units, clut array or None) of a 4/8bpp TIM."""
+    """(bpp, pixel offset, h, w in 16-bit units, clut array or None) of a 4/8/16bpp TIM."""
     flags = struct.unpack_from('<I', tim, 4)[0]
-    assert flags & 3 in (0, 1), 'only 4/8bpp TIMs'
+    assert flags & 3 in (0, 1, 2), 'only 4/8/16bpp TIMs'
     clut, q = None, 8
     if flags & 8:
         n, _, _, cw, ch = struct.unpack_from('<IHHHH', tim, 8)
         clut = np.frombuffer(tim, '<u2', cw * ch, 20).reshape(ch, cw)
         q += n
     _, _, _, w, h = struct.unpack_from('<IHHHH', tim, q)
-    return (4 if flags & 3 == 0 else 8), q + 12, h, w, clut
+    return (4, 8, 16)[flags & 3], q + 12, h, w, clut
 
 
 def get_px(tim):
+    """Palette indices (4/8bpp) or raw 15-bit colours (16bpp) as an (h, width in pixels) array."""
     bpp, p, h, w, _ = _image(tim)
+    if bpp == 16:
+        return np.frombuffer(tim, '<u2', h * w, p).reshape(h, w).copy()
     raw = np.frombuffer(tim, 'u1', h * w * 2, p).reshape(h, w * 2)
     return np.stack([raw & 15, raw >> 4], -1).reshape(h, w * 4) if bpp == 4 else raw.copy()
 
 
+def rgb15(rgb):
+    """(..., 3) 8-bit RGB -> PS1 15-bit colour (STP clear)."""
+    rgb = np.asarray(rgb).astype(int) >> 3
+    return (rgb[..., 0] | rgb[..., 1] << 5 | rgb[..., 2] << 10).astype('<u2')
+
+
 def set_px(tim, px):
     bpp, p, h, w, _ = _image(tim)
-    if bpp == 4:
+    if bpp == 16:
+        assert px.shape == (h, w)
+        data = px.astype('<u2').tobytes()
+    elif bpp == 4:
         assert px.shape == (h, w * 4) and px.max() < 16
         pr = px.reshape(h, w * 2, 2).astype('u1')
         data = (pr[..., 0] | (pr[..., 1] << 4)).tobytes()
@@ -103,8 +115,12 @@ def rows():
 
 def paste(tim, img, x, y):
     px = get_px(tim)
-    a = np.array(img)
-    assert img.mode == 'P', 'PNG must be indexed (mode P) with the TIM\'s index numbers'
+    if _image(tim)[0] == 16:  # 16bpp: an RGB PNG; pure black is transparent on PS1, so it keeps the old texel
+        a = rgb15(np.array(img.convert('RGB')))
+        a = np.where(a == 0, px[y:y + a.shape[0], x:x + a.shape[1]], a)
+    else:
+        a = np.array(img)
+        assert img.mode == 'P', 'PNG must be indexed (mode P) with the TIM\'s index numbers'
     assert y + a.shape[0] <= px.shape[0] and x + a.shape[1] <= px.shape[1], 'PNG runs past the TIM'
     px[y:y + a.shape[0], x:x + a.shape[1]] = a
     new = set_px(tim, px)

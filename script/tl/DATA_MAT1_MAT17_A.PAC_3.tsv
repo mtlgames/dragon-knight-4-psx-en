@@ -34,10 +34,10 @@ DATA_MAT1_MAT17_A.PAC_3.5.9	town	エト	……ただ少しだけ休ませてく�
 DATA_MAT1_MAT17_A.PAC_3.5.10	town	ラスカス	断る……我々は闘いに\n巻き込まれたくない。	I refuse... We do not wish to be dragged into your battle.	I refuse... We do not wish to be dragged into your battle.
 DATA_MAT1_MAT17_A.PAC_3.5.11	town	カケル	何を言ってるんだい……\nお前達ドラゴンは、ルシフォン軍\nの仲間じゃないか。	What are you talking about... You dragons are on Lushifon's army's side!	
 DATA_MAT1_MAT17_A.PAC_3.5.12	town	トルル	お前、馬鹿じゃないのか⁉	Are you stupid or something?!	
-DATA_MAT1_MAT17_A.PAC_3.5.13	town	トルル	……あの汚い色をしたドラゴン達\nと、ホワイトドラゴンを一緒に\nするなっ‼	...Don't lump the White Dragon in with those filthy-colored dragons!!	
+DATA_MAT1_MAT17_A.PAC_3.5.13	town	トルル	……あの汚い色をしたドラゴン達\nと、ホワイトドラゴンを一緒に\nするなっ‼	...Don't lump the White Dragons in with those filthy-colored dragons!!	
 DATA_MAT1_MAT17_A.PAC_3.5.14	town	ラスカス	トルル、あっちに行ってろ……\n話は私がつける。	Torul, go over there... I will handle this.	
 DATA_MAT1_MAT17_A.PAC_3.5.15	town	トルル	ちぇっ……わかったよ、ラスカス。	Tch... Fine, Lascus.	
-DATA_MAT1_MAT17_A.PAC_3.6.0	town	ラスカス	我々ホワイトドラゴンは、\nルシフォン軍の味方など\nしていない。	We of the White Dragon do not side with Lushifon's army.	
+DATA_MAT1_MAT17_A.PAC_3.6.0	town	ラスカス	我々ホワイトドラゴンは、\nルシフォン軍の味方など\nしていない。	We White Dragons do not side with Lushifon's army.	
 DATA_MAT1_MAT17_A.PAC_3.6.1	town	ラスカス	……やつらが利用してるのは、\n我々とは違う種族のドラゴン達だ。	...The ones they use are dragons of a different race from ours.	
 DATA_MAT1_MAT17_A.PAC_3.6.2	town	ラスカス	我々は誇り高きドラゴンだ。\n……人間などには仕えん。	We are proud dragons. ...We serve no human.	
 DATA_MAT1_MAT17_A.PAC_3.6.3	town	ラスカス	もし我々が人間に仕えるとすれば、\nそれはドラゴンナイト様だけだ。	If we were ever to serve a human, it would be the Dragon Knight-sama alone.	
@@ -178,9 +178,9 @@ DATA_MAT1_MAT17_A.PAC_3.43.2	town	ガリバン	ドラゴン達も、我々人間
 DATA_MAT1_MAT17_A.PAC_3.43.3	town	ガリバン	……私達が、ドラゴンを全て同じ\nだと思うようにだぞい。	...Just like we think all dragons are the same, I tell ye.	
 DATA_MAT1_MAT17_A.PAC_3.44.0	town	ガリバン	セイル殿、あまり歩き回らないで\n身体を休めた方がいいぞい……。	Seil-dono, you'd best not wander about too much and rest your body, I tell ye...	Master Seil, you'd best not wander about too much and rest your body, I tell ye...
 DATA_MAT1_MAT17_A.PAC_3.44.1	town	ガリバン	明日の朝には、またルシフォン軍\nと闘わなければならんぞい。	Tomorrow morning we must fight Lushifon's army again, I tell ye.	
-DATA_MAT1_MAT17_A.PAC_3.45.0	town	ビアンカ	セイルさん……ここはホワイト\nドラゴンの砦だったのですね。	Seil-san... So the Dragon Fortress belonged to the White Dragon.	
+DATA_MAT1_MAT17_A.PAC_3.45.0	town	ビアンカ	セイルさん……ここはホワイト\nドラゴンの砦だったのですね。	Seil-san... So the Dragon Fortress was the White Dragons' home.	
 DATA_MAT1_MAT17_A.PAC_3.45.2	town	ビアンカ	私、お父様に聞いた事があります。	I once heard about it from Father.	
-DATA_MAT1_MAT17_A.PAC_3.45.3	town	ビアンカ	……ホワイトドラゴンは、\nドラゴン一族の中でも、一番気品\nがあって誇り高いそうです。	...They say the White Dragon is the most dignified and proudest of all the dragon clans.	
+DATA_MAT1_MAT17_A.PAC_3.45.3	town	ビアンカ	……ホワイトドラゴンは、\nドラゴン一族の中でも、一番気品\nがあって誇り高いそうです。	...They say the White Dragons are the most dignified and proudest of all the dragon clans.	
 DATA_MAT1_MAT17_A.PAC_3.46.0	town	ビアンカ	そう言えば……セイルさんは\nドラゴンナイトなんですよね。	Come to think of it... you're a Dragon Knight, aren't you, Seil-san?	
 DATA_MAT1_MAT17_A.PAC_3.46.2	town	ビアンカ	あら……私、変な事を\n言いましたか？	Oh... did I say something strange?	
 DATA_MAT1_MAT17_A.PAC_3.46.3	town	セイル	できれば、僕がドラゴンナイトの\n血を引いてることを言わないで\n欲しいんだ……特にこの場所では。	If you can, I'd rather you didn't say I've got Dragon Knight blood... especially not here.	
@@ -195,8 +195,8 @@ DATA_MAT1_MAT17_A.PAC_3.48.3	town	セイル	さすが魔導師だなあ……死
 DATA_MAT1_MAT17_A.PAC_3.48.4	town	セイル	でもさあ……自分が死んだら、\n誰が自分を生き返らせて\nくれるの？	But hey... if you're dead, who's gonna bring you back to life?	
 DATA_MAT1_MAT17_A.PAC_3.49.0	town	ネクラマンサー	ぶつぶつぶつ……やっぱり\n死にたくない。	Mutter mutter mutter... I don't want to die after all.	Mutter mutter mutter... I don't want to die after all.
 DATA_MAT1_MAT17_A.PAC_3.50.0	town	セイル	あれ？……セイラと……\nベイリットかな？なんかもめてる\nみたいだぞ？	Huh? ...Is that Sayla and... Bayrit? Looks like they're arguing about something.	
-DATA_MAT1_MAT17_A.PAC_3.50.1	town	ベイリット	何よ……ヤケにつっかかるじゃ\nない？あたしがあなたに何か\nしたっていうの？	What is it? You're awfully picky with me, aren't you? Did I do something to you?	
-DATA_MAT1_MAT17_A.PAC_3.50.2	town	セイラ	しらじらしい……人の恋人に手を\n出さないでちょうだい、この\nドロボウネコ！	Don't play innocent... Keep your hands off other people's boyfriends, you thieving cat!	
+DATA_MAT1_MAT17_A.PAC_3.50.1	town	ベイリット	何よ……ヤケにつっかかるじゃ\nない？あたしがあなたに何か\nしたっていうの？	What is it? Why are you picking a fight with me? Did I do something to you?	
+DATA_MAT1_MAT17_A.PAC_3.50.2	town	セイラ	しらじらしい……人の恋人に手を\n出さないでちょうだい、この\nドロボウネコ！	Don't play innocent... Keep your hands off my boyfriend, you man-stealer!	
 DATA_MAT1_MAT17_A.PAC_3.50.3	town	ベイリット	は？……何の事言ってんのよ。	Huh? ...What are you talking about?	
 DATA_MAT1_MAT17_A.PAC_3.50.4	town	セイラ	……あくまでしらばっくれる気\nなの……ロイドンの事よ！	...So you're going to keep playing dumb... I mean Roydon!	
 DATA_MAT1_MAT17_A.PAC_3.50.5	town	ベイリット	ロイドン？あはははっ！\nよしてよ……あたしはひ弱な人間\nの男になんて興味ないわよ。	Roydon? Ahahaha! Give me a break... I've got no interest in some feeble human man.	
@@ -292,7 +292,7 @@ DATA_MAT1_MAT17_A.PAC_3.75.5	town	ロイドン	ドラゴン達から話を聞け
 DATA_MAT1_MAT17_A.PAC_3.75.6	town	セイル	ロイドンさんは、カケルの物語を\n書いてるの？	Roydon-san, are you writing Kakeru's story?	Roydon, are you writing Kakeru's story?
 DATA_MAT1_MAT17_A.PAC_3.75.7	town	ロイドン	ああ、彼の話は面白いし。\n……なんとなく魅力があるじゃ\nないか、カケル君って。	Yeah, his tale is a fun one. ...There's something charming about him, don't you think? About Kakeru-kun.	
 DATA_MAT1_MAT17_A.PAC_3.75.9	town	ロイドン	も、もちろんセイル君だって\n魅力的だよ。	O-of course you're charming too, Seil-kun.	
-DATA_MAT1_MAT17_A.PAC_3.75.10	town	セイル	いいんだ、ロイドンさん……僕も\nカケルにはかなわないって\n思ってるから。	It's okay, Roydon-san... I know I'm no match for Kakeru either.	
+DATA_MAT1_MAT17_A.PAC_3.75.10	town	セイル	いいんだ、ロイドンさん……僕も\nカケルにはかなわないって\n思ってるから。	It's okay, Roydon-san... I think so too. I'm no match for Kakeru.	
 DATA_MAT1_MAT17_A.PAC_3.75.11	town	ロイドン	ふーん……どこがかなわないん\nだい？	Hmm... In what way are you no match for him?	
 DATA_MAT1_MAT17_A.PAC_3.75.14	town	セイル	あれれ……自分でもわからないや。	Huh... I don't even know myself.	
 DATA_MAT1_MAT17_A.PAC_3.75.15	town	ロイドン	だろう？……そのわからない所が\nカケル君の魅力的な所なんだよ。	See? ...That part you can't pin down is what makes Kakeru-kun so charming.	
@@ -317,7 +317,7 @@ DATA_MAT1_MAT17_A.PAC_3.82.5	town	長老ヤコブ	あ、あなた様は……ま
 DATA_MAT1_MAT17_A.PAC_3.82.6	town	セイル	ご、ごめんなさい……勝手に洞窟に入って。	I-I'm sorry... for coming into the cave without asking.	
 DATA_MAT1_MAT17_A.PAC_3.82.7	town	長老ヤコブ	な、何をおっしゃいます……私には\nわかりますぞ。	Wh-what are you saying... I can tell.	
 DATA_MAT1_MAT17_A.PAC_3.82.8	town	長老ヤコブ	おお、確かにあなた様は\nドラゴンナイト様じゃ。	Oh, you are indeed Dragon Knight-sama.	
-DATA_MAT1_MAT17_A.PAC_3.82.9	town	長老ヤコブ	……ルシフォンのような偽者ではない、\n正真正銘のドラゴンナイト様‼	...Not a fake like Lushifon, but the one true Dragon Knight-sama!!	
+DATA_MAT1_MAT17_A.PAC_3.82.9	town	長老ヤコブ	……ルシフォンのような偽者ではない、\n正真正銘のドラゴンナイト様‼	...Not a fake like Lushifon, but a genuine Dragon Knight-sama!!	
 DATA_MAT1_MAT17_A.PAC_3.82.10	town	セイル	ひ、人違いだよ……僕はただの人間なんだ。	Y-you've got the wrong person... I'm just a regular human.	
 DATA_MAT1_MAT17_A.PAC_3.82.11	town	長老ヤコブ	このヤコブをごまかすおつもりですか⁉	Do you think you can fool old Jacob?!	
 DATA_MAT1_MAT17_A.PAC_3.82.13	town	長老ヤコブ	どうか正直にお答え下さい……もしや、\nあなた様のお父上のお名前は？	Please, answer me honestly... Might your honored father's name be...?	

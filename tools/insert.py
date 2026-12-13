@@ -10,7 +10,9 @@ Marker text (phase 5): every glyph token 0x20-0x5ff of a script is replaced in p
 (block = row order of the block in script/index.tsv's file order).  Commands, line breaks and waits stay
 where they are, so every script keeps its byte length.  work/text/marker.tsv lists id, group, jp page.
 """
+import glob
 import os
+import re
 import shutil
 import struct
 import subprocess
@@ -27,7 +29,9 @@ import enfont  # noqa: E402
 import filetable  # noqa: E402
 import isols  # noqa: E402
 import pac  # noqa: E402
+import pages  # noqa: E402
 import scripts  # noqa: E402
+import wrap  # noqa: E402
 
 PRISTINE = os.path.join(ROOT, 'work', 'extract', 'files')
 DISC = os.path.join(ROOT, 'rom', 'Dragon Knight 4 (Japan).bin')
@@ -123,14 +127,88 @@ def block_bytes(data, regs, sid_prefix, rows, bid):
     return bytes(out)
 
 
-def script_files():
+# ---- English text -------------------------------------------------------------------------------------
+
+def load_english():
+    """({jp page as in script/tl: en}, {jp name: en name})"""
+    tl = {}
+    for p in glob.glob(os.path.join(ROOT, 'script', 'tl', '*.tsv')):
+        for r in pages.read_tsv(p):
+            if r['en']:
+                tl[r['jp']] = r['en']
+    names = {}
+    for ln in open(os.path.join(ROOT, 'tbl', 'names.tsv'), encoding='utf-8'):
+        if '\t' in ln and not ln.startswith('#'):
+            jp, en = ln.rstrip('\n').split('\t')[:2]
+            names[jp] = en
+    return tl, names
+
+
+def en_tokens(text):
+    """English (wrap.py output joined with \\n and {p}) -> tokens; [XXXX] commands pass through."""
+    out = []
+    for piece in re.findall(r'\[[0-9A-F]{4}\]|\{p\}|.', text, flags=re.S):
+        if piece == '{p}':
+            out.append(dk4tbl.WAIT)
+        elif piece == '\n':
+            out.append(dk4tbl.LINE)
+        elif len(piece) == 6:
+            out.append(int(piece[1:5], 16))
+        else:
+            out.append(enfont.CHARS[piece])
+    return out
+
+
+def english_script(toks, box, tl, names, codes, stats):
+    """One script's tokens with every translated page replaced by its wrapped English."""
+    text = dk4tbl.decode(toks, codes)
+    out = []
+    for i, pg in enumerate(text.split('{p}')):
+        if i:
+            out.append(dk4tbl.WAIT)
+        lead, name, body, rest = pages.parts(pg)
+        en = tl.get(body.replace('\n', '\\n')) if pages.JP.search(body) else None
+        stats['pages'] += 1
+        if en is None:
+            out += dk4tbl.encode(pg, codes)
+            continue
+        stats['english'] += 1
+        out += dk4tbl.encode(lead, codes)
+        if name is not None:
+            out += en_tokens('［%s］\n' % names.get(name, name))
+        out += en_tokens('{p}'.join('\n'.join(p) for p in wrap.paginate(en, box)))
+        out += dk4tbl.encode(rest, codes)
+    return out
+
+
+def english_block(data, regs, bid, tl, names, codes, stats):
+    """The block rebuilt: new scripts, header table of word offsets recomputed."""
+    box = group_of(bid)
+    streams = [english_script(scripts.tokens(data, s, e), box, tl, names, codes, stats) for s, e in regs]
+    offs, at = [], len(regs)
+    for st in streams:
+        offs.append(at)
+        at += len(st)
+    if at > 0xffff:
+        sys.exit('%s: %d words, over the u16 offset table' % (bid, at))
+    return struct.pack('<%dH' % len(offs), *offs) + b''.join(struct.pack('<%dH' % len(s), *s) for s in streams)
+
+
+def script_files(marker=True):
     """{rel path: new bytes} for every file holding script blocks, plus the marker rows."""
     blocks = scripts.blocks()
     order = sorted({b[0] for b in blocks})
     by_file, rows = {}, []
+    if not marker:
+        tl, names = load_english()
+        codes = dk4tbl.load_codes()
+        stats = {'pages': 0, 'english': 0}
     for bid, data, regs in blocks:
         rel, _, entry = bid.partition('#')
-        new = block_bytes(data, regs, order.index(bid), rows, bid)
+        if marker:
+            new = block_bytes(data, regs, order.index(bid), rows, bid)
+        else:
+            new = english_block(data, regs, bid, tl, names, codes, stats)
         by_file.setdefault(rel, []).append((entry, new))
     out = {}
     for rel, parts in by_file.items():
@@ -146,6 +224,8 @@ def script_files():
             k = ents[int(entry)][0]
             items[int(entry)] = (k, pac.lzss_encode(new) if k == 0x1001 else new)
         out[rel] = pac.pack(items, align)
+    if not marker:
+        print('english: %(english)d of %(pages)d pages' % stats)
     return out, rows
 
 
@@ -222,10 +302,8 @@ def apply(tree, marker=True):
     edits = {MWSET: font_pac(orig(MWSET))}
     for rel, sites in SPACE_SITES.items():
         edits[rel] = space_patch(orig(rel), sites)
-    rows = []
-    if marker:
-        files, rows = script_files()
-        edits.update(files)
+    files, rows = script_files(marker)
+    edits.update(files)
     sizes = {}
     for rel, data in edits.items():
         old = len(orig(rel))

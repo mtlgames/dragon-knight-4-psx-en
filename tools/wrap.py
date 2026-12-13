@@ -1,0 +1,81 @@
+"""Word-wrap and paginate one English page for its box (docs/boxes.tsv).
+
+    python -X utf8 tools/wrap.py "English text" [--box town]
+
+A box shows 3 lines under the name line. Every line must fit 234 px (tools/entext.py width) and 39
+tokens incl. spaces (the EXE line buffer, 0x50 bytes); a battle-box page draws at most 90 glyph sprites
+(spaces are free). Text longer than one page continues on a new page (a wait, {p}), which the engine
+shows in the same box. \\n in the English forces a line break; [XXXX] engine commands cost one token
+and no width.
+"""
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import entext  # noqa: E402
+
+LINE_PX = 234
+LINE_TOKENS = 39
+LINES = 3
+PAGE_GLYPHS = {'battle': 90}
+CMD = re.compile(r'\[[0-9A-F]{4}\]')
+PIECE = re.compile(r'\[[0-9A-F]{4}\]|.', re.S)
+
+
+def tokens(s):
+    return len(PIECE.findall(s))
+
+
+def px(s):
+    return entext.width(CMD.sub('', s))
+
+
+def glyphs(s):
+    return sum(1 for c in CMD.sub('', s) if c != ' ')
+
+
+def fits(line):
+    return px(line) <= LINE_PX and tokens(line) <= LINE_TOKENS
+
+
+def wrap_lines(en):
+    """[line]; a word longer than a line is an error (ValueError)."""
+    out = []
+    for para in en.replace('\\n', '\n').split('\n'):
+        cur = ''
+        for word in para.split(' '):
+            if not word:
+                continue
+            cand = word if not cur else cur + ' ' + word
+            if fits(cand):
+                cur = cand
+                continue
+            if not cur or not fits(word):
+                raise ValueError('word does not fit a line: %r' % word)
+            out.append(cur)
+            cur = word
+        out.append(cur)
+    return out
+
+
+def paginate(en, box='town'):
+    """[[line, ..], ..] pages of at most LINES lines (and the box's glyph cap)."""
+    cap = PAGE_GLYPHS.get(box)
+    pages, cur = [], []
+    for ln in wrap_lines(en):
+        if cur and (len(cur) == LINES or (cap and sum(map(glyphs, cur)) + glyphs(ln) > cap)):
+            pages.append(cur)
+            cur = []
+        cur.append(ln)
+    pages.append(cur)
+    return pages
+
+
+if __name__ == '__main__':
+    box = sys.argv[sys.argv.index('--box') + 1] if '--box' in sys.argv else 'town'
+    for i, pg in enumerate(paginate(sys.argv[1], box)):
+        print('-- page %d' % (i + 1))
+        for ln in pg:
+            print('%-39s |%3d px %2d tok' % (ln, px(ln), tokens(ln)))

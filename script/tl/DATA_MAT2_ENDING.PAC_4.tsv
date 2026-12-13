@@ -1,0 +1,771 @@
+id	box	speaker	jp	en	snes
+DATA_MAT2_ENDING.PAC_4.0.0	ending		そして再び、カケル達の住む世界に\n平和が訪れる。		
+DATA_MAT2_ENDING.PAC_4.0.1	ending		捕らわれの人々はルシフォンの魔力から\n解放され、それぞれ自分達が生まれ育った\n街や村へと戻って行った。		
+DATA_MAT2_ENDING.PAC_4.0.2	ending		そして石になった人々も元に戻り、\n街や村は除々に活気を取り戻し始める。		
+DATA_MAT2_ENDING.PAC_4.0.3	ending		レイモンド王の娘とその孫も、ライムリン王\nと共に助け出された。		
+DATA_MAT2_ENDING.PAC_4.0.4	ending	レイモンド王	おお、かわいい孫よ……よくぞ無事であった。		
+DATA_MAT2_ENDING.PAC_4.0.5	ending	レイモンド王	\n[000A][000A][000A]そして共に闘った仲間達は……。		
+DATA_MAT2_ENDING.PAC_4.1.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ネレイド］\nあっ、ごめんなさい。		
+DATA_MAT2_ENDING.PAC_4.1.1	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［せいと］\nげ、げほげほ\nげほげほっ‼		
+DATA_MAT2_ENDING.PAC_4.1.2	ending		\nネレイドはエトへの\n思いを心の奥に\nそっとしまって、\nユリシーズの街で\n魔法教室を開いています。\n彼女に教えられる\nかわいいせいと達は、\nちょっとドジで\nおマヌケなネレイド先生\nが大好きです。		
+DATA_MAT2_ENDING.PAC_4.1.3	ending		\n[000A]\n[000A]\n[000A]\nきっと彼女は\n素敵な男性を見つけて、\nかわいいお嫁さんに\nなることでしょう。		
+DATA_MAT2_ENDING.PAC_4.1.4	ending		\n[000A]\n[000A]\n[000A]\n［ネレイド］\nいやだ、\nまだ結婚するつもりは\nないの。		
+DATA_MAT2_ENDING.PAC_4.2.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［カルタス］\nさてと、今日はどこで\nやどをとるかな。		
+DATA_MAT2_ENDING.PAC_4.2.1	ending		\n[000A]\n[000A]\n[000A]\nカルタスはルシフォンを\n倒したあと、\n生まれ故郷である\nユリシーズの街に\n戻りました。		
+DATA_MAT2_ENDING.PAC_4.2.2	ending		\n[000A]\n[000A]\nしかしカケル達との\n冒険ですっかり旅の\nおもしろさを知った彼は、\nすぐに街を飛び出し\n新しい冒険を求めて\n街から街へと旅を\n続けています。		
+DATA_MAT2_ENDING.PAC_4.2.3	ending		\n[000A]\n[000A]\n[000A]\nそしていつの日にか、\n再びカケル達と一緒に\n冒険の旅が出来る事を\n夢見ているのです。		
+DATA_MAT2_ENDING.PAC_4.2.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［カルタス］\nカケルぅ、俺と遊んで\nくれよお。		
+DATA_MAT2_ENDING.PAC_4.3.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［カロン］\n何だよ、文句あるのか？		
+DATA_MAT2_ENDING.PAC_4.3.1	ending		\n[000A]\nカケルとの実らぬ愛に\n悲観したカロンは、\nしばらくレイモンド王国\nで放心状態の生活を\nしていましたが、\nその心の痛手をバネに\n美少年の本\n「れんたろう」を\n作りました。		
+DATA_MAT2_ENDING.PAC_4.3.2	ending		\n[000A]\n[000A]\nその業界では名前を\n知らない者がないほどの\n大御所になって\nしまいました。\nしかし心の底ではカケル\nと共に過ごした楽しい\n日々が忘れられません。		He became such a big shot that there's no one in the business who doesn't know his name. But deep in his heart, he can't forget the happy days he spent with Kakeru.
+DATA_MAT2_ENDING.PAC_4.3.3	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［カロン］\nカケル殿、今でも\n愛してるぞ。		
+DATA_MAT2_ENDING.PAC_4.4.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ハーディス］\nリディア……魔界に\n……マノのもとに帰ろう。		
+DATA_MAT2_ENDING.PAC_4.4.1	ending		\n[000A]\n[000A]\n[000A]\nあの魔界での闘いで\nルシフォンが倒された時、\nリディアは精神を失い、\n魂の抜けがらに\nなってしまいました。		
+DATA_MAT2_ENDING.PAC_4.4.2	ending		\n[000A]\nその彼女を連れて、\nどこへともなく去って\nいったのが\nハーディスです。\n彼はリディアとともに、\n未来の魔界に帰る方法を\nさがして旅に出たのです。\n心にマノの面影を\nひきずって……。		
+DATA_MAT2_ENDING.PAC_4.4.3	ending		\n[000A]\n[000A]\n[000A]\nしかし彼の心の中には、\nもう一人の人物が\nやどっていました。\nそれは……		
+DATA_MAT2_ENDING.PAC_4.4.4	ending		\n[000A]\n[000A]\n[000A]\n［ハーディス］\nカロン……。\nあなたは、どうしている\nだろうか……。		
+DATA_MAT2_ENDING.PAC_4.5.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ネプチューン］\nやっぱり魚は\nこうでなくっちゃ‼		
+DATA_MAT2_ENDING.PAC_4.5.1	ending		\n[000A]\n生まれ故郷である\nシーボーズの港街に\n戻ったネプチューンは、\n父親の後を継ぎ漁師に\nなりました。\n真っ黒に日焼けさせた\n肌をかがやかせながら、\n彼女は今日も仕事に精を\n出しています。		
+DATA_MAT2_ENDING.PAC_4.5.2	ending		\n[000A]\n[000A]\n[000A]\n彼女にとってエトや\nカケル達と共に闘った\n日々は、すでに思い出の\n1ページになろうと\nしていました。		
+DATA_MAT2_ENDING.PAC_4.5.3	ending		\n[000A]\n[000A]\nそんな彼女でも、\nベッドに入る前に\n必ず言う言葉があります。\nそしてその言葉を言うと、\n彼女の心はなぜか\nあたたかい気持ちで\nいっぱいになるのです。		
+DATA_MAT2_ENDING.PAC_4.5.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ネプチューン］\nおやすみ……エト。		
+DATA_MAT2_ENDING.PAC_4.6.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ゴロンゴン］\nこのバナナを見てくれ‼		
+DATA_MAT2_ENDING.PAC_4.6.1	ending		\n[000A]\n孤島から持ち帰った\nバナナのなえに品種\nかいりょうを重ねに\n重ね、ついに見事な\nバナナを作り出した\nゴロンゴンは、\nそのバナナを\n「ゴロンゴンバナナ」\nと命名、		
+DATA_MAT2_ENDING.PAC_4.6.2	ending		\n[000A]\n[000A]\n[000A]\n夢であったバナナ屋さん\nチェーン店も大当たり‼\n今ではりっぱな\n実業家となりました。		
+DATA_MAT2_ENDING.PAC_4.6.3	ending		\n[000A]\n[000A]\n[000A]\nあと彼がしなければ\nならないことは、\nかわいいお嫁さんを\nもらうことだけです。		All he has left to do is find himself a lovely bride.
+DATA_MAT2_ENDING.PAC_4.6.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ゴロンゴン］\nふん、私は女より\nバナナが好きなのだ。		
+DATA_MAT2_ENDING.PAC_4.7.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［パンドラ］\nあーら、いらっしゃい。		
+DATA_MAT2_ENDING.PAC_4.7.1	ending		\n[000A]\nパンドラは生まれ故郷で\nあるミシエルの街に\n戻ると、\nそこでルシフォンを\n倒した立役者として\n一けんの酒場を\nプレゼントされることに\nなりました。		
+DATA_MAT2_ENDING.PAC_4.7.2	ending		\n[000A]\n[000A]\nしかし彼女はその申し出\nをていちょうに断ると、\nシーボーズの港街にある、\nカケルやエトと初めて\n出会った思い出の\n酒場に戻ってきて\nしまいました。		
+DATA_MAT2_ENDING.PAC_4.7.3	ending		\n[000A]\n[000A]\n[000A]\n[000A]\nそして今日もその酒場の\n踊り子として元気に\nはたらいているのです。		
+DATA_MAT2_ENDING.PAC_4.7.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［パンドラ］\nただでもらうなんて、\n私はいやなの。		
+DATA_MAT2_ENDING.PAC_4.8.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［メイフェア］\nさあみなさん、\nご飯の時間ですよ。		
+DATA_MAT2_ENDING.PAC_4.8.1	ending		\n[000A]\n[000A]\nルシフォン軍に\n捕らえられていた\nエルフ一族を助け出し、\nトリアノンの村に\n戻ったメイフェアは、\n毎日が目の回るような\n忙しさです。		
+DATA_MAT2_ENDING.PAC_4.8.2	ending		\n[000A]\n[000A]\n[000A]\n両親を失った子供達の\n母親がわりとなった\n彼女は、今日も優しい\nまなざしを子供達に\n投げかけてます。		
+DATA_MAT2_ENDING.PAC_4.8.3	ending		\n[000A]\n[000A]\n[000A]\nいつの日か彼女のくろうは\nむくわれ、\nトリアノンの村は\n昔のように明るく美しい\n村に戻ることでしょう。		
+DATA_MAT2_ENDING.PAC_4.8.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［メイフェア］\nエトさん、私を\n見守っててくださいね。		
+DATA_MAT2_ENDING.PAC_4.9.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［クラリス］\nさあみんな、ご飯だぞ。		
+DATA_MAT2_ENDING.PAC_4.9.1	ending		\n[000A]\n[000A]\nルシフォン軍に\n捕らえられていた\nエルフ一族を助け出し、\nトリアノンの村に\n戻ったクラリスは、\n毎日が目の回るような\n忙しさです。		
+DATA_MAT2_ENDING.PAC_4.9.3	ending		\n[000A]\n[000A]\n[000A]\nいつの日か彼女のくろう\nはむくわれ、\nトリアノンの村は\n昔のように明るく美しい\n村に戻ることでしょう。		
+DATA_MAT2_ENDING.PAC_4.9.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［クラリス］\nエト……\n私、がんばるからな。		
+DATA_MAT2_ENDING.PAC_4.10.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［サントス］\n誰か、俺の相手を\nしてくれ。		
+DATA_MAT2_ENDING.PAC_4.10.1	ending		\n[000A]\n[000A]\n[000A]\nエトとカケルに\n影響されたサントスは\nロンボニ王国に戻らず、\n新たなる冒険を求め、\n一人で旅を続けています。		
+DATA_MAT2_ENDING.PAC_4.10.2	ending		\n[000A]\n[000A]\n道すがら剣士を\n見つけては仲間に\nならないかと誘い、\nそして街にたどり着けば\nどこかに悪いやつが\nいないか\n聞き回っています。		
+DATA_MAT2_ENDING.PAC_4.10.3	ending		\n[000A]\n[000A]\nしかしルシフォンは\nもちろん、エトやカケル、\nそして共に闘った仲間達\nがいない今、退屈な冒険\nに飽きているという\nうわさです。		
+DATA_MAT2_ENDING.PAC_4.10.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［サントス］\nロンボニ王国に\n戻ろうかな……。		
+DATA_MAT2_ENDING.PAC_4.11.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ガリバン］\nそんな掃除の仕方じゃ\nだめだぞい。		
+DATA_MAT2_ENDING.PAC_4.11.1	ending		\n[000A]\n[000A]\n生まれ故郷である\nミシエルの街に戻った\nガリバンは、\nその後レイモンド王国に\nまねかれ、\n今ではレイモンド王国\n大砲部隊長をしています。		
+DATA_MAT2_ENDING.PAC_4.11.2	ending		\n[000A]\n[000A]\n[000A]\n若い砲術隊兵士を\n訓練しながら、\nいつもガリバンの頭に\n浮かぶのは共に闘った\n仲間達のことです。		
+DATA_MAT2_ENDING.PAC_4.11.3	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ガリバン］\nみんなどうしてるか\nぞい？		
+DATA_MAT2_ENDING.PAC_4.11.4	ending		\n[000A]\n[000A]\nガリバンはピカピカに\n磨かれた大砲を見ながら\n思います。\nこの大砲が火を\n吹くような世の中で\nあってはいけない、と。		
+DATA_MAT2_ENDING.PAC_4.11.5	ending		\n[000A]\n[000A]\n[000A]\nしかしカケル達と共に\n闘った熱く燃えるような\n日々が、ガリバンには\n懐かしくて\nならないのです。		
+DATA_MAT2_ENDING.PAC_4.12.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ビアンカ］\nアンナ、カケルさんに\n手紙を出しましたか？		
+DATA_MAT2_ENDING.PAC_4.12.1	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［アンナ］\nはい、ビアンカ様。		
+DATA_MAT2_ENDING.PAC_4.12.2	ending		\n[000A]\n[000A]\n[000A]\nビアンカ姫は\nロンボニ王国に戻り、\n以前と同じように平和な\n日々を送っています。		Princess Bianca returned to the Kingdom of Romboni and lives peaceful days just as before.
+DATA_MAT2_ENDING.PAC_4.12.3	ending		\nロンボニ王はビアンカ姫\nにレイモンド国王との\n結婚をすすめていますが、\nビアンカ姫は絶対に首を\nたてに振りません。\n彼女の心の中にはエトの\n存在が大きすぎ、\nどんなに素敵な男性を\n見てもエトとくらべると\n見おとりがしてしまうの\nです。		
+DATA_MAT2_ENDING.PAC_4.12.4	ending		\n[000A]\n[000A]\n[000A]\n［ロンボニ王］\nビアンカ、この世に\nいない男を思っていても\n仕方がないではないか。		
+DATA_MAT2_ENDING.PAC_4.12.5	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ビアンカ］\nいいえお父様、\n今はいないだけですわ。		
+DATA_MAT2_ENDING.PAC_4.12.6	ending		\n[000A]\n[000A]\n[000A]\n[000A]\nそう言うとビアンカは、\nロンボニ王に\nほほえみます。		
+DATA_MAT2_ENDING.PAC_4.12.7	ending		\n[000A]\n[000A]\nそう、彼女の言うとおり\nなのです。\nエトがいないのは今だけ、\n数年後にはエトと\n全く同じ姿をしたカケル\nがいるはずなのですから。		
+DATA_MAT2_ENDING.PAC_4.13.0	ending		\n[000A]\n[000A]\n［ネクラマンサー］\nふん、俺はいつもそうだ。\n……いつもいつも\nソンな役まわり\nばっかりで……\nもういいかげんにして\nほしいもんだ……。		
+DATA_MAT2_ENDING.PAC_4.13.1	ending		\n[000A]\n[000A]\n[000A]\n[000A]\nネクラマンサーが\nどうしてるかと\nいうと……。		As for what the Necromancer is up to...
+DATA_MAT2_ENDING.PAC_4.13.2	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ネクラマンサー］\nぶつぶつぶつ……。		
+DATA_MAT2_ENDING.PAC_4.13.3	ending		\n[000A]\n[000A]\n[000A]\nそれは彼自身しか\n知りません。\nどこかの街で今日も一人、\nぶつぶつとぐちを\n言ってるのでしょう。		
+DATA_MAT2_ENDING.PAC_4.13.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ネクラマンサー］\nふん、大きなお世話だ。		
+DATA_MAT2_ENDING.PAC_4.14.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［セイラ］\nきゃっほう‼		
+DATA_MAT2_ENDING.PAC_4.14.1	ending		\n[000A]\n[000A]\n世の中が平和になった\nある日、世界中から\n脚の速さをじまんする\n強者が集まる大会が、\nレイモンド王国で\n行われました。		
+DATA_MAT2_ENDING.PAC_4.14.2	ending		\n[000A]\n[000A]\n[000A]\n数万人の人々が見守る中、\nセイラはその大会で見事\n総合優勝をとげ、\nじまんの脚の実力を\n世界に証明したわけです。		
+DATA_MAT2_ENDING.PAC_4.14.3	ending		\n[000A]\n[000A]\nその大会後の彼女は\nスターのように\nもてはやされ、\n今では各大陸から\n引っ張りだこの有名人と\nなってしまいました。		After the contest she was fawned over like a star, and now she's a celebrity in demand on every continent.
+DATA_MAT2_ENDING.PAC_4.14.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［セイラ］\n女は恋愛よりも仕事よ。		
+DATA_MAT2_ENDING.PAC_4.15.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n……ロイドンとは\nどうなったかって？		...What happened with Roydon, you ask?
+DATA_MAT2_ENDING.PAC_4.15.6	ending		\n[000A]\n[000A]\nというわけで、\nすっぱりロイドンと\n別れたセイラは、\n今ではライムリン王国の\n王子と浮名を流している\nといううわさです。		And so, having dumped Roydon cleanly, Sayla is now rumored to be romantically involved with the prince of Limerin.
+DATA_MAT2_ENDING.PAC_4.15.7	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［セイラ］\n何よ、文句ある？		
+DATA_MAT2_ENDING.PAC_4.16.0	ending		\n[000A]\nセイラにふられた\nロイドンは失恋の痛手を\n感じるヒマもなく、\nトリアノンの村で\nもくもくと冒険小説を\n書き上げ、\nそしてそれを各大陸に\n向けて出版。		Dumped by Sayla, Roydon didn't even have time to feel the sting of heartbreak. He quietly wrote an adventure novel in Trianon and published it across every continent.
+DATA_MAT2_ENDING.PAC_4.16.1	ending		\n[000A]\n[000A]\nエトとカケル達が\nおりなすその冒険小説は\n各大陸で売れに売れ、\nロイドンは\n一躍有名小説家と\nなってしまいました。		
+DATA_MAT2_ENDING.PAC_4.16.2	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ロイドン］\nうーん……でもなあ。		
+DATA_MAT2_ENDING.PAC_4.16.3	ending		\n[000A]\n[000A]\n[000A]\n夢であった有名小説家と\nなっても、ロイドンの\n心はなぜか\n満ち足りてません。		
+DATA_MAT2_ENDING.PAC_4.16.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\nある晩ロイドンは\nミネルバ大陸あてに\n手紙を書いています。		
+DATA_MAT2_ENDING.PAC_4.16.5	ending		\n[000A]\n[000A]\n[000A]\n［ロイドン］\nはいけいカケル殿、\nそろそろ冒険の旅に\n出ませんか？		
+DATA_MAT2_ENDING.PAC_4.17.0	ending		\n[000A]\nルシフォンを倒し\nカケル達と別れた\nロイドンは、\nトリアノンの村で\nもくもくと冒険小説を\n書き上げ、\nそしてそれを各大陸に\n向けて出版。		
+DATA_MAT2_ENDING.PAC_4.18.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ロザリンド］\nあーあ、退屈だなぁ。		
+DATA_MAT2_ENDING.PAC_4.18.1	ending		\nルシフォンを倒し\nミシエルの街に戻った\nロザリンドは、\n今は亡きおじいちゃんの\n後を継ぎ、\nその若さで街の長と\nなってしまいました。\n街の人々は彼女のことを\nお姫様のように扱い、\n街のシンボルとして\n大事にしてくれています。		
+DATA_MAT2_ENDING.PAC_4.18.2	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ロザリンド］\nセイル何してるのかな？		
+DATA_MAT2_ENDING.PAC_4.18.3	ending		\n[000A]\n[000A]\n[000A]\n今は仕方なく離れ離れに\nなっていますが、\n彼女はセイルのことを\nあきらめたわけでは\nありません。		
+DATA_MAT2_ENDING.PAC_4.18.4	ending		\n[000A]\n[000A]\n[000A]\nいつの日か街の人達の目\nを盗み、セイルのいる\nミネルバ大陸に行こうと\n心に決めているのです。		
+DATA_MAT2_ENDING.PAC_4.18.5	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ロザリンド］\n私、セイルのお嫁さんに\nなりたいの。		
+DATA_MAT2_ENDING.PAC_4.19.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ピエール］\nうーい、ひっく‼		
+DATA_MAT2_ENDING.PAC_4.19.1	ending		\n[000A]\n[000A]\n期待していたピエールの\n自伝は誰も書いてくれる\nはずもなく、\nやけになったピエールは\nホビットの村で\n酒びたりの毎日を\n送っているようです。		
+DATA_MAT2_ENDING.PAC_4.19.2	ending		\n[000A]\n[000A]\n[000A]\nしかしピエールは心に\nちかいました、誰も\n書いてくれないのなら\n自分で書いてやろうと。		
+DATA_MAT2_ENDING.PAC_4.19.3	ending		\n[000A]\n[000A]\n[000A]\nいつの日か、ピエールが\n主人公でカケルとエトが\nわき役の冒険小説が世に\n出回るでしょう。		
+DATA_MAT2_ENDING.PAC_4.19.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ピエール］\nひっく、絶対に\n書いてやるからなぁ。		
+DATA_MAT2_ENDING.PAC_4.20.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ジーナ］\nやっほー‼		
+DATA_MAT2_ENDING.PAC_4.20.1	ending		\nホビットの村に戻った\nジーナは、ルシフォンを\n倒した英雄として\n迎えられました。\nそして孤島で\nエトに教えられた\n爆弾の作り方に\nかいりょうを加え、\nさらに強力な火薬の開発\nにせいこうしました。		
+DATA_MAT2_ENDING.PAC_4.20.2	ending		\n[000A]\n[000A]\n[000A]\n今では村一番の爆弾使い\nとして、相変わらず\n村の地面に穴を\n開け続けているという\nうわさです。		
+DATA_MAT2_ENDING.PAC_4.20.3	ending		\n[000A]\n[000A]\n[000A]\n彼女にとって\nルシフォン軍との闘いは、\nすでに過去のものに\nなろうとしてました。		
+DATA_MAT2_ENDING.PAC_4.20.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ジーナ］\n今度、ミネルバ大陸に\n行ってみようかな。		
+DATA_MAT2_ENDING.PAC_4.21.4	ending		\n[000A]\n[000A]\n[000A]\nいつも明るく振舞う\nジーナでも、思い出すと\n胸が熱くなることが\nあります。		
+DATA_MAT2_ENDING.PAC_4.21.5	ending		\n[000A]\n[000A]\n[000A]\nドラゴンの砦での\nできごとが頭に浮かぶ\nたびに、彼女の心の中は\nカケルのことでいっぱい\nになってしまうのです。		
+DATA_MAT2_ENDING.PAC_4.21.6	ending		\n[000A]\n[000A]\n[000A]\nその時だけ彼女の顔から\n笑顔が消えて、\n遠いミネルバ大陸の\nほうをぼんやりと\n眺めるのでした。		
+DATA_MAT2_ENDING.PAC_4.22.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［レア］\n上手じゃない、ヘレネ。		
+DATA_MAT2_ENDING.PAC_4.22.1	ending		\n[000A]\n[000A]\n[000A]\n[000A]\nレアとヘレネの姉妹は、\n共にロンボニ王国で\n幸せに暮らしています。		
+DATA_MAT2_ENDING.PAC_4.22.2	ending		\n[000A]\nルシフォンを倒した\n立役者として街中の\n人気者になった\n彼女達には、たくさんの\n男友達ができました。\nレアも今では普通の\n女の子のように、\nその男友達と花や本の\n話をしています。		
+DATA_MAT2_ENDING.PAC_4.22.3	ending		\n[000A]\n[000A]\n[000A]\n[000A]\nもはや彼女に弓や武術の\n話をする人は一人も\nいません。		
+DATA_MAT2_ENDING.PAC_4.22.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ヘレネ］\n……退屈だわ。		
+DATA_MAT2_ENDING.PAC_4.22.5	ending		\n[000A]\n[000A]\nレアは思っています。\n普通の女の子に\nなることがこんなに\n退屈なことだったのかと。\nそして、その思いは\nヘレネも同じでした。		
+DATA_MAT2_ENDING.PAC_4.22.6	ending		\n[000A]\n[000A]\n冒険の旅の楽しさを\n知ってしまった彼女達は、\n今でもカケルが再び\n自分を冒険に連れて\nいってくれることを\n信じています。		
+DATA_MAT2_ENDING.PAC_4.22.7	ending		\n[000A]\n[000A]\n[000A]\nレアはその日のために\nヘレネに一生けん命\n弓の練習を\nさせているのです。		
+DATA_MAT2_ENDING.PAC_4.22.8	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［レア］\nヘレネ、今度はあなたも\n一緒に闘うのよ。		
+DATA_MAT2_ENDING.PAC_4.23.0	ending		\n[000A]\n[000A]\nレアとヘレネの姉妹は、\n闘いの中で別れ別れに\nなっても互いに求め合い、\nついには再会を果たした\nほどに深いきずなで結び\n合わされた姉妹でした。		
+DATA_MAT2_ENDING.PAC_4.23.1	ending		\nけれど闘いは、\n結局この姉妹を一方の死\nによって引きさいて\nしまったのです。\n今彼女は、自分達が\nもたらした平和な世界で、\nかつて冒険中に送った、\nみじかくとも楽しかった\n姉妹一緒の日々を\n思い返しているのです。		
+DATA_MAT2_ENDING.PAC_4.23.2	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ヘレネ］\nレア……今ここに\nあなたがいたら……。		
+DATA_MAT2_ENDING.PAC_4.24.1	ending		\nけれど闘いは、\n結局この姉妹を一方の\n死によって引きさいて\nしまったのです。\n今彼女は、自分達が\nもたらした平和な世界で、\nかつて冒険中に送った、\nみじかくとも楽しかった\n姉妹一緒の日々を\n思い返しているのです。		
+DATA_MAT2_ENDING.PAC_4.24.2	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［レア］\nヘレネ……あなたが\nここにいてくれたら……。		
+DATA_MAT2_ENDING.PAC_4.25.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ラビット］\nにょにょ、難しいにょ。		
+DATA_MAT2_ENDING.PAC_4.25.1	ending		\n生まれ故郷である\nホビットの村に\n戻ったラビットは、\nそこで英雄扱い\nされることに嫌気がさし、\nとうとうドラゴニア大陸\nにあるドワラルの村に\n引っこしてしまいました。\nどうやら彼は目立つこと\nが苦手のようです。		
+DATA_MAT2_ENDING.PAC_4.25.2	ending		\n[000A]\n[000A]\nそして今は、\nドワラルの村でかじ屋の\n見習いをしながら、\n夜は魔法教室に\n通うという毎日を\n過ごしています。		
+DATA_MAT2_ENDING.PAC_4.25.3	ending		\n[000A]\n[000A]\n[000A]\n[000A]\nそう、ラビットは\n再び冒険の旅が始まると\n信じているのです。		
+DATA_MAT2_ENDING.PAC_4.25.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ラビット］\nこれからの時代は、\n魔導師だにょ。		
+DATA_MAT2_ENDING.PAC_4.26.0	ending		\n[000A]\n[000A]\n[000A]\n［パウエル］\n拙者が掃除する\nえんとつは、いつも\nぴかぴかでござる。		
+DATA_MAT2_ENDING.PAC_4.26.1	ending		\n[000A]\nミシエルの街に戻った\nパウエルは、\nそこでなんと\nえんとつ掃除屋さんを\n始めました。\n周りの人達は、\nルシフォンを倒した英雄\nがそんなことをする必要\nはないと言ってくれます。		
+DATA_MAT2_ENDING.PAC_4.26.2	ending		\n[000A]\n[000A]\n[000A]\nしかしパウエルはそんな\n言葉を気にもとめず、\n今日も元気に\nえんとつ掃除を\nしているのです。		
+DATA_MAT2_ENDING.PAC_4.26.3	ending		\n[000A]\n[000A]\nそう、彼は自分のことを\n英雄だとは\n思っていません。\nパウエルにとって本当の\n英雄はエト一人だと\n思ってるからなのです。		
+DATA_MAT2_ENDING.PAC_4.26.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［パウエル］\n拙者、エト殿の\nファンでござる。		
+DATA_MAT2_ENDING.PAC_4.27.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ターニャン］\nにゃああん。		
+DATA_MAT2_ENDING.PAC_4.27.1	ending		\n[000A]\n[000A]\n[000A]\nルシフォンを倒した後、\nターニャンは誰にも\nわからないように\nそっと姿を消しました。		
+DATA_MAT2_ENDING.PAC_4.27.2	ending		\n[000A]\nカケルやセイルが自分を\nミネルバ大陸に\n誘ってくれたことは\n知っています。\n生まれて初めて人間に\n優しくされた彼女には、\nその優しさだけで\n十分なのでした。		
+DATA_MAT2_ENDING.PAC_4.27.3	ending		\n[000A]\n[000A]\n[000A]\nそして彼女は今日も\nどこかで、一人夜空を\n見上げて鳴き声を\n上げていることでしょう。		
+DATA_MAT2_ENDING.PAC_4.27.4	ending		\n[000A]\n[000A]\n[000A]\n[000A]\nそれにしても彼女は\n一体何者だったの\nでしょうか？		
+DATA_MAT2_ENDING.PAC_4.27.5	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ターニャン］\n教えない、にゃん。		
+DATA_MAT2_ENDING.PAC_4.28.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［バルカン］\nわ、私のパンツを\n洗ってください。		
+DATA_MAT2_ENDING.PAC_4.28.1	ending		\n[000A]\n[000A]\nルシフォンを倒した後、\nポーの港街に戻った\nバルカンは街の\n名誉しみんとなり、\n何不自由なく\n暮らしています。		
+DATA_MAT2_ENDING.PAC_4.28.2	ending		\n[000A]\n[000A]\n[000A]\nしかし実は、\nバルカンの心は\nぽっかりと穴が開いた\nような状態なのです。		
+DATA_MAT2_ENDING.PAC_4.28.3	ending		\n[000A]\nどんなに街の人達から\n尊敬され敬われようと、\n彼には足りないものが\n一つだけあります。\nそしてそのぽっかりと\n開いた穴をうめるために、\n今日もバルカンは\n愛の告白の練習を\nしているのです。		
+DATA_MAT2_ENDING.PAC_4.28.4	ending		\n[000A]\n[000A]\n[000A]\nはたして彼に、\n幸せの日々は\nやってくるので\nしょうか？		
+DATA_MAT2_ENDING.PAC_4.28.5	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［バルカン］\nくる、必ずくる‼		
+DATA_MAT2_ENDING.PAC_4.29.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［トルル］\nひゃっほー‼		
+DATA_MAT2_ENDING.PAC_4.29.1	ending		\nトルルはルシフォンを\n倒した後、ラスカスと\nサイレスを連れて\nドラゴンの砦に\n帰りました。\n一度は人間と一緒に\n生活しろと言った長老も、\n今ではトルルと別れる\nことがつらくなったのか\n二度と口にしません。		
+DATA_MAT2_ENDING.PAC_4.29.2	ending		\n[000A]\n[000A]\n[000A]\nそしてトルルは、今日も\nホワイトドラゴン達と\n一緒に、元気いっぱいに\n遊んでいるのです。		
+DATA_MAT2_ENDING.PAC_4.29.3	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［トルル］\nラスカス、セイルに\n会いに行こうよ‼		
+DATA_MAT2_ENDING.PAC_4.30.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［トルヘス］\n馬鹿者、そのへっぴり\nごしはなんだ‼		
+DATA_MAT2_ENDING.PAC_4.30.1	ending		\n[000A]\nそしてトルヘスはと\nいうと、カケル達を\n助けたこうせきとして\nロンボニ王国にまねかれ、\nそこでやっぱり訓練所の\nおやじをしています。\n彼の厳しさは有名で、\n今までに何人もの若者が\n逃げ出したという話です。		
+DATA_MAT2_ENDING.PAC_4.30.2	ending		\nしかしトルヘスは\n真剣なのです、\n再び暗黒の日々が\nいつ訪れるか\nわかりません。\nその時にカケルを\n助ける若者を一人でも\n育てようと、\n今日も若い剣士達を\nしごきまくっています。		
+DATA_MAT2_ENDING.PAC_4.30.3	ending		\n[000A]\n[000A]\n[000A]\n［トルヘス］\nそんな剣の腕じゃ、\nカケルの足手まといに\nなるだけだ‼		
+DATA_MAT2_ENDING.PAC_4.31.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［ザム船長］\nさあさあ、これが冒険で\n使用した船だよ‼		
+DATA_MAT2_ENDING.PAC_4.31.1	ending		\n[000A]\n[000A]\nエトとカケル達が\n使用した船は\nタスタの港街で\nモニュメントとなり、\n船長を引退したザム船長\nはそのモニュメントの\n館長をしています。		
+DATA_MAT2_ENDING.PAC_4.31.2	ending		\n[000A]\n[000A]\n[000A]\nそのモニュメントの\nおかげでタスタの港街は\n一大観光地となり、\n今日もたくさんの人々が\n船を見にやってきました。		
+DATA_MAT2_ENDING.PAC_4.31.3	ending		\n[000A]\n[000A]\nザム船長は船の傷一つ\n見るたびに、\nエトやカケルのことを\n思い出します。\n彼にとってこの船は、\n宝物のような存在です。		
+DATA_MAT2_ENDING.PAC_4.32.0	ending		\n[000A]\n[000A]\n[000A]\n［ベイリット］\nロイドンったら、\nあたしを置いて\nいなくなるなんて、\n許せないわ‼		
+DATA_MAT2_ENDING.PAC_4.32.1	ending		\n[000A]\n[000A]\n[000A]\n過激な魔女・ベイリット\nは、恋するロイドンに\n去られてすっかり\nおかんむりです。		
+DATA_MAT2_ENDING.PAC_4.32.2	ending		\n欲しいものはどんな\n手段にうったえてでも\n手に入れたい彼女ですが、\nなにしろ相手のロイドン\nはそういうやり方が\n大嫌い。\n彼に嫌われたくない\nベイリットは、別の方法\nを考えるより\nありませんでした。		
+DATA_MAT2_ENDING.PAC_4.32.3	ending		\n[000A]\n[000A]\n[000A]\n[000A]\nそこで彼女は、現在語学\nの勉強と読書に精を\nだしています。		
+DATA_MAT2_ENDING.PAC_4.32.4	ending		\n[000A]\n[000A]\n[000A]\n［ベイリット］\n少しでもロイドンに\n近づいてみせるわ‼\n……でもこれ、\n難しいのよねえ……。		
+DATA_MAT2_ENDING.PAC_4.33.0	ending		\n[000A]\n[000A]\n[000A]\n［ベイリット］\nロイドン……あたしを\n置いて、どうして\n死んじゃったのよ……。		
+DATA_MAT2_ENDING.PAC_4.33.1	ending		\n[000A]\n[000A]\n[000A]\n魔界の女性である\nベイリットは、\nロイドンの面影を\n忘れることができません。		
+DATA_MAT2_ENDING.PAC_4.33.2	ending		\n[000A]\nすでに魔界に戻ることも\nできない彼女にとっては、\nロイドンの思い出は、\nたった一つの心の\nよりどころなのです。\nそこで彼女は、少しでも\n彼に近づきたいと、\n現在語学の勉強と読書に\n精をだしています。		
+DATA_MAT2_ENDING.PAC_4.33.3	ending		\n[000A]\n[000A]\n[000A]\n［ベイリット］\nこうしているとロイドン\nのことばかり思いだすの。\n……おかげでないよう\nなんて頭に入らないわ。		
+DATA_MAT2_ENDING.PAC_4.34.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［マリアン］\nもう、ライナスちゃんは\nいけない子ですね。		
+DATA_MAT2_ENDING.PAC_4.34.1	ending		\n[000A]\n[000A]\n[000A]\n［ライナス］\nへっへっ、もう少し\nこのままで\nいさしてくれよう。		
+DATA_MAT2_ENDING.PAC_4.34.2	ending		\n[000A]\n[000A]\n[000A]\nセイルとマリアンに\n連れられてソニアの街に\n戻ったライナスは、\n以前よりだいぶましに\nなったようです。		
+DATA_MAT2_ENDING.PAC_4.34.3	ending		\n[000A]\n[000A]\nマリアンの家にも子供達\nが戻ってきていますが、\n彼らに対しても以前の\nような冗談では済まない\nいたずらはしないように\nなりました。		
+DATA_MAT2_ENDING.PAC_4.34.4	ending		\n[000A]\n[000A]\n街の女の子達のおしりを\n触ったり、下着を盗む\nこともなくなりましたし、\nバーンの言うことも\n素直に聞くように\nなりました。		
+DATA_MAT2_ENDING.PAC_4.34.5	ending		\n[000A]\n[000A]\n[000A]\n［ライナス］\nだってよ、セイルが僕を\n脅すんだ。\nいたずらをすると、\nカケルを呼ぶぞって。		
+DATA_MAT2_ENDING.PAC_4.35.0	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［セイル］\nて、点に増しマス\n和れらが……		
+DATA_MAT2_ENDING.PAC_4.35.1	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［サラ］\n……ほほう⁉		
+DATA_MAT2_ENDING.PAC_4.35.2	ending		\n[000A]\n[000A]\nもともとバーンのもとで\nセイルの教育係を\nつとめていたサラは、\n冒険の後ソニアに戻り、\nそのままセイルの教育係\nをつづけています。		
+DATA_MAT2_ENDING.PAC_4.35.3	ending		\n[000A]\n彼女の信じる正義は、\n冒険中にあった二人の\n魔族の女性によって\n少し少し変わって\nきていますが、\n正義を守ろうとする\n気持ちの強さは以前の\nままです。		
+DATA_MAT2_ENDING.PAC_4.35.4	ending		\n[000A]\n[000A]\nもしまた邪悪な影が\nさしてくれば、彼女は\nためらわず、再び冒険の\n旅に出ることでしょう。\nもちろんそのときは、\nセイルも一緒です。		
+DATA_MAT2_ENDING.PAC_4.35.5	ending		\n[000A]\n[000A]\n［サラ］\nその日がくるまでに、\nもう少しセイルさんを\nきたえておかないとね。\n……あ、また間違えてる\n……セイルさぁん⁉		
+DATA_MAT2_ENDING.PAC_4.35.6	ending		\n[000A]\n[000A]\n[000A]\n[000A]\n［セイル］\nひええええええっ！		
+DATA_MAT2_ENDING.PAC_4.36.0	ending		\n[000A][000A][000A]そして、そのセイルは……。\n[AC3C][A8FD][A303][A0CD][B3E6][B381]［セイル］\nて、天にましましまし……。		
+DATA_MAT2_ENDING.PAC_4.36.1	ending	バーン	まします、だぞ。		Just "who art in heaven."
+DATA_MAT2_ENDING.PAC_4.36.2	ending	セイル	ま、まします……えーと。		W-who art in heaven... um.
+DATA_MAT2_ENDING.PAC_4.36.3	ending	バーン	我らが神よ。		
+DATA_MAT2_ENDING.PAC_4.36.4	ending	セイル	我々が神よ。		We are God.
+DATA_MAT2_ENDING.PAC_4.36.5	ending	バーン	我々が神になってどうするんだ？		And what good would it do for us to become God?
+DATA_MAT2_ENDING.PAC_4.36.7	ending	バーン	平和な世の中に戻ったんだ、しっかりと\n神父の勉強をしてもらうからな。		
+DATA_MAT2_ENDING.PAC_4.36.8	ending	セイル	ちぇっ……勝手なんだから。		Tch... you always decide everything yourself.
+DATA_MAT2_ENDING.PAC_4.36.9	ending	バーン	うるさい、早く続きを読め。		Quiet. Hurry up and read the rest.
+DATA_MAT2_ENDING.PAC_4.36.10	ending	セイル	お父さん、マルレーネさんは？		Dad, where's Marlene?
+DATA_MAT2_ENDING.PAC_4.36.11	ending	バーン	彼女には買い物に行ってもらった。		I had her go do some shopping.
+DATA_MAT2_ENDING.PAC_4.36.12	ending	セイル	なんだ……家にいないのか。		Aww... so she's not home.
+DATA_MAT2_ENDING.PAC_4.36.13	ending	バーン	お前があの子を連れて帰ってきた時は\nびっくりしたぞ。		
+DATA_MAT2_ENDING.PAC_4.36.14	ending	バーン	ちょっと耳は長いが、あんな美人は\n見たことがないな。		Her ears are a bit long, but I've never seen such a beauty.
+DATA_MAT2_ENDING.PAC_4.36.15	ending	セイル	……彼女は帰る場所がないから\nここにきたんじゃないよ、		
+DATA_MAT2_ENDING.PAC_4.36.16	ending	セイル	僕が頼み込んで一緒に帰ってもらったんだ。		
+DATA_MAT2_ENDING.PAC_4.36.17	ending	バーン	そのことはもう耳にタコとイカができる\nくらい聞いたぞ。		I've heard that so many times my ears could recite it in their sleep.
+DATA_MAT2_ENDING.PAC_4.36.18	ending	セイル	だったら買い物なんかさせないでよ。		Then don't make her go shopping.
+DATA_MAT2_ENDING.PAC_4.36.19	ending	バーン	だからあ、彼女から言ってきたんだ。\n……何かすることはありませんかって。		
+DATA_MAT2_ENDING.PAC_4.36.20	ending	セイル	そういう時は、ありませんって言えば\nいいじゃないか。		So when she asks that, you just say there isn't!
+DATA_MAT2_ENDING.PAC_4.36.21	ending	バーン	セイル、いーかげんにしろ……\nとっとと続きを読めっ。		Seil, that's enough out of you... Get on with your reading.
+DATA_MAT2_ENDING.PAC_4.36.22	ending	セイル	あーあ……マルレーネさん、\n早く帰ってこないかなあ。		Haaah... Marlene, I wish you'd hurry home.
+DATA_MAT2_ENDING.PAC_4.36.23	ending	サラ	セイルさぁん？\nまじめにお勉強しましょうねえ。		
+DATA_MAT2_ENDING.PAC_4.36.24	ending	セイル	ひっ！さ、サラっ！		
+DATA_MAT2_ENDING.PAC_4.36.25	ending	サラ	……お返事は？		
+DATA_MAT2_ENDING.PAC_4.36.26	ending	セイル	は、はひひっ！		
+DATA_MAT2_ENDING.PAC_4.36.27	ending	サラ	よろしい‼（にっこり）		
+DATA_MAT2_ENDING.PAC_4.36.28	ending	サラ	\n[000A][000A][000A]そして、そのマルレーネは……。		And as for Marlene herself...
+DATA_MAT2_ENDING.PAC_4.38.0	ending	セイル	マルレーネさん、ご飯だよ。		Marlene, dinner's ready.
+DATA_MAT2_ENDING.PAC_4.39.1	ending	マルレーネ	星が……きれい。		The stars... are beautiful.
+DATA_MAT2_ENDING.PAC_4.40.0	ending	セイル	はあはあはあ。\nどうしたのマルレーネさん。		
+DATA_MAT2_ENDING.PAC_4.40.1	ending	マルレーネ	い、いえ……すぐに行きますから。		N-nothing... I'll be right there.
+DATA_MAT2_ENDING.PAC_4.40.3	ending	セイル	僕と一緒に、ここにきたことを\n後悔してるんじゃない？		
+DATA_MAT2_ENDING.PAC_4.40.4	ending	マルレーネ	いいえ、そんなことはありません。		No, not at all.
+DATA_MAT2_ENDING.PAC_4.40.6	ending	マルレーネ	私は帰る場所がありませんから、\nセイルさんには本当に\n感謝しています。		I have nowhere to return to, so I'm truly grateful to you, Seil.
+DATA_MAT2_ENDING.PAC_4.40.7	ending	セイル	本当はカケルと一緒に\nいたいんじゃない？		
+DATA_MAT2_ENDING.PAC_4.40.9	ending	マルレーネ	カケルさんには、ナターシャさん\nがいます。		Kakeru has Natasha.
+DATA_MAT2_ENDING.PAC_4.40.10	ending	セイル	そ、そうだよね……そして僕には\n誰もいないんだもの。		
+DATA_MAT2_ENDING.PAC_4.40.12	ending	セイル	お父さんがね、マルレーネさんは\n美人だって。		You know, my dad says you're a real beauty, Marlene.
+DATA_MAT2_ENDING.PAC_4.40.13	ending	マルレーネ	ありがとう、セイルさん。		Thank you, Seil.
+DATA_MAT2_ENDING.PAC_4.40.14	ending	セイル	早くおいでよ。\n……僕、マルレーネさんがくる\nまで食べないで待ってるからね。		
+DATA_MAT2_ENDING.PAC_4.41.1	ending	マルレーネ	ごめんなさい、セイルさん。		I'm sorry, Seil.
+DATA_MAT2_ENDING.PAC_4.43.0	ending	マルレーネ	私は……あなた達と一緒に生活するわけには\nいきません。		
+DATA_MAT2_ENDING.PAC_4.43.1	ending	マルレーネ	エトに対する愛情を心の中に\nそっとしまい込み、マルレーネはソニアの街\nから出ることを決心した。		
+DATA_MAT2_ENDING.PAC_4.43.2	ending	マルレーネ	もちろん地上界に彼女の行くあてなど\nあるはずもない。		Of course, there was nowhere in the surface world for her to go.
+DATA_MAT2_ENDING.PAC_4.43.3	ending	マルレーネ	しかしここでおだやかな日々を過ごすことが\n彼女にはたえられなかった。		
+DATA_MAT2_ENDING.PAC_4.43.4	ending	マルレーネ	もちろんそれは、自らをぎせいにして\n消え去ったエトに対する負目なのかも\n知れない。		
+DATA_MAT2_ENDING.PAC_4.43.6	ending	マルレーネ	時間の流れとはざんこくなものだ。\nたとえ魔族でもこれを止めることは\nできないだろう。		
+DATA_MAT2_ENDING.PAC_4.43.7	ending	マルレーネ	若き者は老い、そして老いた者は\nしかばねとなる。\nそう、彼女は恐れていたのだ。		
+DATA_MAT2_ENDING.PAC_4.43.8	ending	マルレーネ	カケルがエトの姿になり、再びマルレーネの\n前に現れることを。		
+DATA_MAT2_ENDING.PAC_4.43.9	ending	マルレーネ	セイルのそばにいれば、きっとその時が\nくることを彼女は予感していた。		She sensed that if she stayed by Seil's side, that day would surely come.
+DATA_MAT2_ENDING.PAC_4.43.10	ending	マルレーネ	彼女にとってのエトは消え去っていったエト\nだけであり、それ以外の何者でもなかった。		To her, Eto was only the Eto who had vanished, and no one else.
+DATA_MAT2_ENDING.PAC_4.43.11	ending	マルレーネ	しかしカケルが成長し、エトの姿となり\n自分の前に現れた時、はたして自分は冷静で\nいられるだろうか？		
+DATA_MAT2_ENDING.PAC_4.43.12	ending	マルレーネ	エトさんは……もういません。		
+DATA_MAT2_ENDING.PAC_4.43.13	ending	マルレーネ	彼女は独り言のようにつぶやく。		
+DATA_MAT2_ENDING.PAC_4.43.14	ending	マルレーネ	未来の魔界に帰ることもできなければ、\n消え去ることすらできない悲しみの女\nマルレーネ。		Unable to return to the future Demon World, unable even to vanish, Marlene is a woman of sorrow.
+DATA_MAT2_ENDING.PAC_4.43.15	ending	マルレーネ	彼女は一体どこに行くのだろうか……。		
+DATA_MAT2_ENDING.PAC_4.44.0	ending		\n[000A][000A][000A]そしてカケルは……。		And as for Kakeru...
+DATA_MAT2_ENDING.PAC_4.44.1	ending	ルナ	カケル、またそんな格好をして\nどこに行くの‼		
+DATA_MAT2_ENDING.PAC_4.44.2	ending	カケル	あはは……どこにも行かないよ、母さん。		Ahaha... I'm not going anywhere, Mom.
+DATA_MAT2_ENDING.PAC_4.44.3	ending	ルナ	まったく誰に似たのかしら、目を離すと\nすぐにいなくなっちゃうんだから。		
+DATA_MAT2_ENDING.PAC_4.44.4	ending	タケル	ん？……私を呼んだか？		
+DATA_MAT2_ENDING.PAC_4.44.5	ending	カケル	ちょっと散歩に行くだけだよ。\nね、いいでしょ、父さん。		
+DATA_MAT2_ENDING.PAC_4.44.6	ending	タケル	うむ、私はかまわんが……その剣は置いて\nいったらどうだ？		Well, I don't mind... but why not leave that sword behind?
+DATA_MAT2_ENDING.PAC_4.44.7	ending	ルナ	カケル、散歩に剣は必要ないでしょ⁉		
+DATA_MAT2_ENDING.PAC_4.44.8	ending	カケル	はーい。		Oka-ay.
+DATA_MAT2_ENDING.PAC_4.44.9	ending	ルナ	カケル、サインをねだられても断るんですよ。		Kakeru, if anyone asks for your autograph, you say no.
+DATA_MAT2_ENDING.PAC_4.44.11	ending	ルナ	ルシフォンの話をして、人にじまんするん\nじゃありませんよ。		
+DATA_MAT2_ENDING.PAC_4.44.13	ending	タケル	おいおい、カケルはもう大人なんだ。		Now, now, Kakeru is a grown man already.
+DATA_MAT2_ENDING.PAC_4.44.14	ending	ルナ	私にとってはまだまだ子供です‼		
+DATA_MAT2_ENDING.PAC_4.44.15	ending	カケル	じゃあ行ってくるよ、母さん。		Well, I'm off, Mom.
+DATA_MAT2_ENDING.PAC_4.44.16	ending	ルナ	ご飯の時間には、ちゃんと帰って\nくるんですよ‼		
+DATA_MAT2_ENDING.PAC_4.45.0	ending	カケル	剣を持ってきちゃった。		I brought the sword anyway.
+DATA_MAT2_ENDING.PAC_4.46.0	ending		みんな……何をしてるのかなあ？		
+DATA_MAT2_ENDING.PAC_4.47.0	ending		この道をまっすぐに行って、森を\n抜けるとソニアの街があるんだ。		If I go straight down this road and through the forest, there's the town of Sonia.
+DATA_MAT2_ENDING.PAC_4.48.0	ending		ソニアの街には、マルレーネが\nいるんだよな。		Marlene's in the town of Sonia, right...
+DATA_MAT2_ENDING.PAC_4.49.0	ending		あと少しだけ……\n行ってみようっと。		Just a little farther... I'll go take a look.
+DATA_MAT2_ENDING.PAC_4.50.0	ending		ぼー……。		*daze*...
+DATA_MAT2_ENDING.PAC_4.51.0	ending		ばあっ‼		
+DATA_MAT2_ENDING.PAC_4.52.0	ending	カケル	う、うわっ‼		
+DATA_MAT2_ENDING.PAC_4.53.0	ending	ナターシャ	あははっ、驚いたでしょ？		Ahaha, I scared you, didn't I?
+DATA_MAT2_ENDING.PAC_4.53.1	ending	ナターシャ	……カケルの家に行ったら、\n散歩に出かけたって言うから\n追いかけてきちゃった。		...I went to your house, Kakeru, and they said you'd gone for a walk, so I came after you.
+DATA_MAT2_ENDING.PAC_4.53.2	ending	カケル	びっくりしたあ。		
+DATA_MAT2_ENDING.PAC_4.53.3	ending	ナターシャ	たまにはいいじゃない……いつも私が\nカケルにおどかされるばっかりなんだから。		
+DATA_MAT2_ENDING.PAC_4.53.4	ending	カケル	おどかすって、\n最近はなんにもしてないと思うけど？		
+DATA_MAT2_ENDING.PAC_4.53.5	ending	ナターシャ	……そうよね\n……帰ってきてからのカケルは変だもの。		...That's right... Ever since you came back, you've been strange, Kakeru.
+DATA_MAT2_ENDING.PAC_4.53.7	ending	ナターシャ	そう、前みたいに私のスカートは\nまくらないし……いつもぼーっとしてる感じ。		
+DATA_MAT2_ENDING.PAC_4.53.8	ending	カケル	そうかなあ。		You think so?
+DATA_MAT2_ENDING.PAC_4.53.9	ending	ナターシャ	私、カケルにはあまり変わって欲しくないな。		I don't really want you to change much, Kakeru.
+DATA_MAT2_ENDING.PAC_4.53.10	ending	カケル	え？……何か言った？		
+DATA_MAT2_ENDING.PAC_4.53.11	ending	ナターシャ	う、ううん、何でもないわ……		
+DATA_MAT2_ENDING.PAC_4.53.12	ending	ナターシャ	それよりこの場所をおぼえてる？		
+DATA_MAT2_ENDING.PAC_4.53.13	ending	カケル	この場所？		This place?
+DATA_MAT2_ENDING.PAC_4.53.14	ending	ナターシャ	やだ、忘れちゃったの？		No way, you forgot?
+DATA_MAT2_ENDING.PAC_4.53.15	ending	ナターシャ	……ほら、ここで私がカケルにお守りを\n渡したのよ。		...Look, this is where I gave you the charm, Kakeru.
+DATA_MAT2_ENDING.PAC_4.53.17	ending	ナターシャ	私のお守り、まだ持ってる？		Do you still have my charm?
+DATA_MAT2_ENDING.PAC_4.53.18	ending	カケル	捨てちゃった。		I threw it away.
+DATA_MAT2_ENDING.PAC_4.54.0	ending	ナターシャ	う、ウソ⁉		
+DATA_MAT2_ENDING.PAC_4.54.1	ending	カケル	うん、ウソ。		Yep, I'm lying.
+DATA_MAT2_ENDING.PAC_4.54.3	ending	カケル	そ、そんな恐い顔でにらむなよ。		D-don't glare at me with such a scary face.
+DATA_MAT2_ENDING.PAC_4.54.4	ending	ナターシャ	どーせ私の顔は恐いですよ。ところでカケル、\nどうして剣を持ってるのかしら？		
+DATA_MAT2_ENDING.PAC_4.54.5	ending	カケル	剣を持ってないと落ち着かないんだ。		I can't relax without a sword on me.
+DATA_MAT2_ENDING.PAC_4.54.6	ending	ナターシャ	散歩する時でも？		Even when you're out for a walk?
+DATA_MAT2_ENDING.PAC_4.54.8	ending	ナターシャ	さあて質問です。この道をまっすぐに行くと、\nどこにたどり着くんでしょう？		
+DATA_MAT2_ENDING.PAC_4.54.9	ending	カケル	さあ……プラムの村だったっけ？		Hmm... the village of Plum, was it?
+DATA_MAT2_ENDING.PAC_4.54.10	ending	ナターシャ	カケル……私の目を見て。		Kakeru... look me in the eye.
+DATA_MAT2_ENDING.PAC_4.54.12	ending	ナターシャ	マルレーネさんに……会いに行くんでしょ？		You're going to see Marlene... aren't you?
+DATA_MAT2_ENDING.PAC_4.54.13	ending	カケル	まさか……僕は散歩をしてるだけだい。		No way... I'm just taking a walk.
+DATA_MAT2_ENDING.PAC_4.54.14	ending	ナターシャ	だめよ、マルレーネさんに会っちゃ。		You can't. You can't go see Marlene.
+DATA_MAT2_ENDING.PAC_4.54.17	ending	カケル	僕が誰に会おうと関係ないでしょ？		
+DATA_MAT2_ENDING.PAC_4.54.18	ending	ナターシャ	あるのよ。		Yes, it does.
+DATA_MAT2_ENDING.PAC_4.54.19	ending	カケル	どうしてえ？		Why-y?
+DATA_MAT2_ENDING.PAC_4.54.20	ending	ナターシャ	どうしてもなのっ。		It just does!
+DATA_MAT2_ENDING.PAC_4.54.21	ending	カケル	ナターシャと話をしてると、僕までおかしく\nなりそうだ。		Talking with you, Natasha, I feel like I'm going crazy too.
+DATA_MAT2_ENDING.PAC_4.54.22	ending	ナターシャ	エトが最後に言った言葉を忘れたの？		Did you forget the last thing Eto said?
+DATA_MAT2_ENDING.PAC_4.54.23	ending	ナターシャ	……私とカケルは仲良くしないと\nいけないんだから。		...You and I are supposed to get along, Kakeru.
+DATA_MAT2_ENDING.PAC_4.54.24	ending	カケル	エトは僕なんでしょ？		But Eto is me, isn't he?
+DATA_MAT2_ENDING.PAC_4.54.25	ending	ナターシャ	エトはエトよ。		Eto is Eto.
+DATA_MAT2_ENDING.PAC_4.54.26	ending	カケル	僕だよ。		He's me.
+DATA_MAT2_ENDING.PAC_4.54.28	ending	ナターシャ	カケルなんて、大っ嫌い。		Kakeru, I hate you.
+DATA_MAT2_ENDING.PAC_4.54.29	ending	カケル	そう。		Okay.
+DATA_MAT2_ENDING.PAC_4.54.30	ending	ナターシャ	カケルの馬鹿。		Kakeru, you idiot.
+DATA_MAT2_ENDING.PAC_4.54.32	ending	ナターシャ	馬鹿じゃないなら、大馬鹿だわ。		If you're not stupid, then you're super stupid.
+DATA_MAT2_ENDING.PAC_4.54.33	ending	カケル	お、大馬鹿あ⁉\n……いいかげんにしないと怒るぞ。		
+DATA_MAT2_ENDING.PAC_4.54.34	ending	ナターシャ	怒ったって恐くないわ。		You don't scare me even when you're mad.
+DATA_MAT2_ENDING.PAC_4.54.35	ending	カケル	アホらしくてやってられないや、\nせっかく気持ちよく散歩してたのに。		This is too dumb to put up with. And I was having such a nice walk, too.
+DATA_MAT2_ENDING.PAC_4.54.36	ending	ナターシャ	私と話をするのがアホらしいって言うの？		Are you saying talking to me is dumb?
+DATA_MAT2_ENDING.PAC_4.54.37	ending	カケル	僕はもう行くよ。そこをどいてよ。		I'm going now. Get outta my way.
+DATA_MAT2_ENDING.PAC_4.54.38	ending	ナターシャ	だめ‼		
+DATA_MAT2_ENDING.PAC_4.56.0	ending	カケル	どわわわわわわわぁぁ～～～っ⁉		
+DATA_MAT2_ENDING.PAC_4.56.1	ending	ナターシャ	私のこと、嫌いでもいい……\nでも、カケルには変わって欲しくないの‼		
+DATA_MAT2_ENDING.PAC_4.56.2	ending	カケル	は、は、はなせぇ‼		
+DATA_MAT2_ENDING.PAC_4.56.3	ending	ナターシャ	カケルが変わっちゃうぐらいなら、毎日\nスカートをまくられてたほうがましだわ‼		
+DATA_MAT2_ENDING.PAC_4.56.4	ending	カケル	は、はなせっ‼		
+DATA_MAT2_ENDING.PAC_4.56.5	ending	ナターシャ	いやっ、はなしたらカケルはどっかに\n行っちゃうもの‼		
+DATA_MAT2_ENDING.PAC_4.56.6	ending	カケル	い、いや……そうじゃなくて……\nぐ、ぐるじいっ。		
+DATA_MAT2_ENDING.PAC_4.56.7	ending	ナターシャ	私が知ってるカケルはいつも子供で、\nいたずらっぽい目をしたカケルなの。		
+DATA_MAT2_ENDING.PAC_4.56.8	ending	ナターシャ	……だから大人になんかなっちゃだめ‼		
+DATA_MAT2_ENDING.PAC_4.56.9	ending	カケル	ぼ、僕はもう大人だい‼		
+DATA_MAT2_ENDING.PAC_4.56.10	ending	ナターシャ	マルレーネさんに会っちゃだめ‼\n会わないって言って‼		
+DATA_MAT2_ENDING.PAC_4.56.11	ending	カケル	誰が言うもんかぁ‼		
+DATA_MAT2_ENDING.PAC_4.56.12	ending	ナターシャ	言って、言って、言って、言って‼		
+DATA_MAT2_ENDING.PAC_4.56.13	ending	カケル	やだやだやだやだ、いやだっ‼		
+DATA_MAT2_ENDING.PAC_4.56.14	ending	カケル	カケルとナターシャ……		
+DATA_MAT2_ENDING.PAC_4.56.15	ending	カケル	さてさて、これからこの二人の未来には\nどんなできごとが待ち受けてるのでしょうか？		
+DATA_MAT2_ENDING.PAC_4.56.16	ending	カケル	それを知ることができるのは、\nこの物語の始まりを知っている\nあなただけなのです。		The only one who can know that is you, who knows how this story began.
+DATA_MAT2_ENDING.PAC_4.56.17	ending	カケル	そう、カケルとナターシャの物語は\n始まったばかりなのですから……。		For yes, the story of Kakeru and Natasha has only just begun...
+DATA_MAT2_ENDING.PAC_4.57.0	ending	女の声	あれ……またケンカしてるの？\nもう……相変わらずなんだから。		
+DATA_MAT2_ENDING.PAC_4.57.2	ending	ナターシャ	その声……		
+DATA_MAT2_ENDING.PAC_4.57.3	ending	カケル・ナターシャ	ジーナ⁉		
+DATA_MAT2_ENDING.PAC_4.58.0	ending	ジーナ	ふふ……きちゃった。		
+DATA_MAT2_ENDING.PAC_4.58.1	ending	カケル	ど……どうしたの、ジーナ……。		
+DATA_MAT2_ENDING.PAC_4.58.2	ending	ジーナ	うっ……どうしたのは\nないでしょう⁉		
+DATA_MAT2_ENDING.PAC_4.58.3	ending	ジーナ	カケルに会いたくて\n来たにきまってるじゃない‼		
+DATA_MAT2_ENDING.PAC_4.58.5	ending	ジーナ	ほんとは……		
+DATA_MAT2_ENDING.PAC_4.58.6	ending	ジーナ	カケルにはナターシャがいること、\n知ってたから……やめようって思ってたの。		
+DATA_MAT2_ENDING.PAC_4.58.8	ending	ジーナ	カケルが私を忘れちゃっても……		
+DATA_MAT2_ENDING.PAC_4.58.9	ending	ジーナ	私がカケルを好きならそれで\nいいって思ってたけど……。		
+DATA_MAT2_ENDING.PAC_4.58.10	ending	ジーナ	でも……だめ。		
+DATA_MAT2_ENDING.PAC_4.58.11	ending	ジーナ	カケルに会いたい……\n抱きしめられたい……って、いう\n気持ちが押さえられなくって……		
+DATA_MAT2_ENDING.PAC_4.58.12	ending	ジーナ	気がついたら、ミネルバ大陸に\nいく船に乗ってたの。		
+DATA_MAT2_ENDING.PAC_4.59.0	ending	ジーナ	ナターシャより私のこと\n好きになって、なんて言わない。		
+DATA_MAT2_ENDING.PAC_4.59.1	ending	ジーナ	カケルのそばにいさせて……\nいてもいいって言って‼		
+DATA_MAT2_ENDING.PAC_4.60.0	ending	女の声	またナターシャさんとケンカをなさって\nますのね……カケルさん。		
+DATA_MAT2_ENDING.PAC_4.61.0	ending	ビアンカ	久しぶりですわね……カケルさん。\nそれからナターシャさん。		
+DATA_MAT2_ENDING.PAC_4.61.1	ending	カケル	ビアンカ……ロンボニ王国の\n王女様が、どうしてここに⁉		
+DATA_MAT2_ENDING.PAC_4.61.2	ending	ビアンカ	どうして……とは心外ですわ。\n私、カケルさんに会いに来ましたのに。		
+DATA_MAT2_ENDING.PAC_4.61.3	ending	カケル	ぼ、僕に？		
+DATA_MAT2_ENDING.PAC_4.61.4	ending	ビアンカ	正確には会いに……ではなく\n迎えに……ですけれど。		
+DATA_MAT2_ENDING.PAC_4.62.0	ending	ナターシャ	む、迎えにですって⁉		
+DATA_MAT2_ENDING.PAC_4.62.1	ending	ビアンカ	ルシフォンを倒して国に\n戻ったのはいいのですけれど……		
+DATA_MAT2_ENDING.PAC_4.62.2	ending	ビアンカ	お父様が私とレイモンド王国の\n王族との結婚を進めようとしていますの。		
+DATA_MAT2_ENDING.PAC_4.62.3	ending	ビアンカ	でも……私は、王室育ちの王族や\n貴族の男性と結ばれるなんていや。		
+DATA_MAT2_ENDING.PAC_4.62.4	ending	ビアンカ	私の心の中にはあの人以外の\n男性が入りこむ余地はありません。		
+DATA_MAT2_ENDING.PAC_4.62.5	ending	カケル	……エトのこと？		
+DATA_MAT2_ENDING.PAC_4.62.6	ending	ビアンカ	そうです……そして、\n気づきましたの。		
+DATA_MAT2_ENDING.PAC_4.62.7	ending	ビアンカ	エトさんは消えてしまったけれど……\nカケルさん、あなたはここにいます。		
+DATA_MAT2_ENDING.PAC_4.62.8	ending	ナターシャ	……そ、そんな‼		
+DATA_MAT2_ENDING.PAC_4.62.9	ending	ナターシャ	カケルは……\nエトの代わりじゃないわ‼		
+DATA_MAT2_ENDING.PAC_4.62.10	ending	ビアンカ	いまから5年間、あなたには\n私の国で過ごしていただいて、		
+DATA_MAT2_ENDING.PAC_4.62.11	ending	ビアンカ	王族として必要な教養や礼法を\n身につけていただきたいのです。		
+DATA_MAT2_ENDING.PAC_4.62.12	ending	ビアンカ	そうすればお父様だって\nなにも言いませんわ……		
+DATA_MAT2_ENDING.PAC_4.62.13	ending	ビアンカ	だって、あなたはルシフォンを\n倒した英雄なんですもの。		
+DATA_MAT2_ENDING.PAC_4.63.0	ending	カケル	えええええっ⁉		
+DATA_MAT2_ENDING.PAC_4.63.1	ending	ビアンカ	ほんとうは、カケルさんが大人になるのを\nゆっくり待とうと思っていたのですけれど。		
+DATA_MAT2_ENDING.PAC_4.63.3	ending	ビアンカ	カケルさんの性格だと、その間に他の女性に\n取られてしまいかねないと思ったもので、		
+DATA_MAT2_ENDING.PAC_4.63.4	ending	ビアンカ	こんな強引な形になってしまいました……\nごめんなさい。		
+DATA_MAT2_ENDING.PAC_4.63.6	ending	ビアンカ	私の国へ……\n来ていただけますね？		
+DATA_MAT2_ENDING.PAC_4.64.0	ending	女の声	あはははっ‼またケンカなの、\nお二人さん……仲がいいのね。		
+DATA_MAT2_ENDING.PAC_4.64.3	ending	カケル・ナターシャ	パンドラ⁉		
+DATA_MAT2_ENDING.PAC_4.65.0	ending	パンドラ	ひさしぶりね……二人とも。		
+DATA_MAT2_ENDING.PAC_4.65.1	ending	カケル	パンドラ……どうしてここに？		
+DATA_MAT2_ENDING.PAC_4.65.2	ending	パンドラ	あら、つれないのね……\nせっかく会いに来たのに。		
+DATA_MAT2_ENDING.PAC_4.65.3	ending	カケル	ほ、ほんとに⁉		
+DATA_MAT2_ENDING.PAC_4.65.4	ending	パンドラ	ほんとは、故郷のミシエルに\n帰って静かに暮らそうと思ってたのよ。		
+DATA_MAT2_ENDING.PAC_4.65.5	ending	パンドラ	でも……そうもいかなく\nなっちゃったのよ。		
+DATA_MAT2_ENDING.PAC_4.65.6	ending	パンドラ	あっちじゃ私は、いちおう\nルシフォンを倒した英雄ってこと\nになってるし……。		
+DATA_MAT2_ENDING.PAC_4.65.7	ending	パンドラ	酒場をプレゼントなんて話も\nあったんだけどね。\n断っちゃったの。		
+DATA_MAT2_ENDING.PAC_4.65.8	ending	カケル	ああ、パンドラって、\nそういうのきらいだったもんね。		
+DATA_MAT2_ENDING.PAC_4.65.9	ending	パンドラ	あは……おぼえててくれたのね。\nだから好きよ、カケル。		
+DATA_MAT2_ENDING.PAC_4.66.1	ending	パンドラ	それで、故郷にいるのが\nわずらわしくなっちゃって……		
+DATA_MAT2_ENDING.PAC_4.66.2	ending	パンドラ	最初はシーボーズの酒場に\n戻ってはたらこうかな、\nなんて思ってたんだけど……。		
+DATA_MAT2_ENDING.PAC_4.66.3	ending	カケル	僕とパンドラがあった場所だ‼		
+DATA_MAT2_ENDING.PAC_4.66.4	ending	パンドラ	あはは、ご名答‼		
+DATA_MAT2_ENDING.PAC_4.66.5	ending	パンドラ	でもね……\nそれならいっそ、カケルのところに直接\n行っちゃった方がいいかなあ、なんて思って。		
+DATA_MAT2_ENDING.PAC_4.66.7	ending	パンドラ	他の女を見るな、なんてわがまま\n言うつもりはないの……		
+DATA_MAT2_ENDING.PAC_4.66.8	ending	パンドラ	私は、カケルに愛されたいだけ。\nねえ……いいでしょ？		
+DATA_MAT2_ENDING.PAC_4.67.0	ending	女の声	またケンカですか？\n二人とも……変わりませんね。		
+DATA_MAT2_ENDING.PAC_4.67.3	ending	カケル・ナターシャ	レア⁉		
+DATA_MAT2_ENDING.PAC_4.68.0	ending	レア	ひさしぶりね……二人とも、\n元気でしたか？		
+DATA_MAT2_ENDING.PAC_4.68.1	ending	カケル	うん、元気だよ。\nレアも元気そうだね。		
+DATA_MAT2_ENDING.PAC_4.69.0	ending	ナターシャ	私達は大丈夫だけど……\nレア、ヘレネはどうしたの？		
+DATA_MAT2_ENDING.PAC_4.69.1	ending	レア	あの娘は……もう大丈夫。\n私なしでもやっていけます。		
+DATA_MAT2_ENDING.PAC_4.69.2	ending	レア	あんなに強くなったんですもの。		
+DATA_MAT2_ENDING.PAC_4.69.3	ending	カケル	へえ……レアも妹離れしたんだ。		
+DATA_MAT2_ENDING.PAC_4.69.4	ending	レア	ええ……これもカケルさん達の\nおかげです。		
+DATA_MAT2_ENDING.PAC_4.69.5	ending	レア	あの冒険がなかったら、\nあの娘も私も、今みたいに幸せにはなって\nいなかったでしょう。		
+DATA_MAT2_ENDING.PAC_4.70.0	ending	ナターシャ	私達は大丈夫だけど……\nヘレネのことは……残念だったわね……。		
+DATA_MAT2_ENDING.PAC_4.70.1	ending	レア	ええ……でも、しかたがなかったんです。\nあの娘のような人達がいたからこそ、		
+DATA_MAT2_ENDING.PAC_4.70.2	ending	レア	ルシフォンを倒すことが\nできたんですもの……。		
+DATA_MAT2_ENDING.PAC_4.70.3	ending	レア	もちろん、一番大きかったのは\nカケルさんとエトさんの存在ですけれど。		
+DATA_MAT2_ENDING.PAC_4.71.0	ending	レア	それで、とりあえずロンボニ王国\nを離れてみることにしたんです。		
+DATA_MAT2_ENDING.PAC_4.71.1	ending	ナターシャ	……どうして？		
+DATA_MAT2_ENDING.PAC_4.71.2	ending	レア	ふふ……私も一応は、ルシフォンを倒した\n英雄の一人っていうことになっているんです。		
+DATA_MAT2_ENDING.PAC_4.71.3	ending	レア	それで、まわりがうるさくなって……\n特に男性が急に近づいてくるように\nなったんです。		
+DATA_MAT2_ENDING.PAC_4.71.4	ending	カケル	あはははっ‼よかったね、レア。\n以前はなかなか女の子扱いされないって		
+DATA_MAT2_ENDING.PAC_4.71.5	ending	カケル	悔しがってたのにね。		
+DATA_MAT2_ENDING.PAC_4.71.6	ending	レア	いいえ……あの男達はみんな、		
+DATA_MAT2_ENDING.PAC_4.71.7	ending	レア	「ルシフォンを倒した女英雄」に\n近づきたがってるんです。		
+DATA_MAT2_ENDING.PAC_4.71.8	ending	レア	私自身を見てくれる人は\n誰もいません……。		
+DATA_MAT2_ENDING.PAC_4.71.9	ending	レア	それに……冒険の間、\n私は本当に男らしい男がどういうものか\n知ってしまいました。		
+DATA_MAT2_ENDING.PAC_4.71.10	ending	レア	その人達にくらべたら……。		
+DATA_MAT2_ENDING.PAC_4.71.11	ending	ナターシャ	それ……ひょっとして。		
+DATA_MAT2_ENDING.PAC_4.71.12	ending	レア	はい。\nエトさんやカケルさんのことです。		
+DATA_MAT2_ENDING.PAC_4.71.13	ending	カケル	ぼ、僕？		
+DATA_MAT2_ENDING.PAC_4.71.14	ending	レア	それに……		
+DATA_MAT2_ENDING.PAC_4.71.15	ending	レア	あなたのそばにいると、\nまたなにか大きな冒険が\n始まりそうな気がするんです。		
+DATA_MAT2_ENDING.PAC_4.71.16	ending	レア	私はそれを見逃したくない‼\nこんな退屈な生活、\nたえられないんです‼		
+DATA_MAT2_ENDING.PAC_4.71.17	ending	カケル	レアって……こんなに\nアクティブな性格だったんだ……。		
+DATA_MAT2_ENDING.PAC_4.71.18	ending	レア	お願いです。私をあなたのそばに\nいさせてください……。		
+DATA_MAT2_ENDING.PAC_4.72.0	ending	女の声	またケンカ？\n二人とも……変わらないわね。		
+DATA_MAT2_ENDING.PAC_4.73.0	ending	ネプチューン	はあい。二人とも、\n元気そうでなによりね。		
+DATA_MAT2_ENDING.PAC_4.73.1	ending	カケル	ネプチューン……\nどうしてここに？		
+DATA_MAT2_ENDING.PAC_4.73.2	ending	ネプチューン	あら、つめたいじゃない。\nせっかく会いに来たのに。		
+DATA_MAT2_ENDING.PAC_4.73.3	ending	カケル	ぼ、僕に⁉		
+DATA_MAT2_ENDING.PAC_4.73.6	ending	ネプチューン	うん……ほら、あたしさあ。\nあの後故郷に帰ったでしょ？		
+DATA_MAT2_ENDING.PAC_4.73.7	ending	ナターシャ	ネプチューンは……シーボーズの\n生まれだったかしら？		
+DATA_MAT2_ENDING.PAC_4.73.8	ending	ネプチューン	そうそう。それでさ、故郷で\n漁師に戻って魚とってくらそうかなって……		
+DATA_MAT2_ENDING.PAC_4.73.9	ending	ネプチューン	しばらくはそういう生活に満足してたの。\nああ、魚はやっぱりこうでなくっちゃね‼\nなんて……。		
+DATA_MAT2_ENDING.PAC_4.73.10	ending	カケル	ネプチューン……あの無人島の\n魚のこと、まだ怒ってるの？		
+DATA_MAT2_ENDING.PAC_4.73.11	ending	ネプチューン	そうよ。魚のことだけじゃないわ。		
+DATA_MAT2_ENDING.PAC_4.73.12	ending	ネプチューン	あの冒険のなかでおこったことで、\n忘れたことなんて一つもないわ。		
+DATA_MAT2_ENDING.PAC_4.73.13	ending	ネプチューン	だって、毎日思い返して\nいるんだもの。		
+DATA_MAT2_ENDING.PAC_4.73.14	ending	ネプチューン	そうしたら……なんか胸の中に\nぽっかり穴があいたみたいに\nなっちゃって……。		
+DATA_MAT2_ENDING.PAC_4.73.15	ending	ネプチューン	それで思ったの。カケルなら、\nこの穴をうめてくれるんじゃ\nないか……って。		
+DATA_MAT2_ENDING.PAC_4.74.1	ending	ネプチューン	カケルってなんだか弟みたいで\n放っておけない魅力があるし……		
+DATA_MAT2_ENDING.PAC_4.74.2	ending	ネプチューン	それに、あと何年かすれば\nすっごくいい男になるって、\nエトが保証してくれたしね。		
+DATA_MAT2_ENDING.PAC_4.74.3	ending	カケル	ネプチューン……。		
+DATA_MAT2_ENDING.PAC_4.74.4	ending	ネプチューン	お願い。そばにいさせて……\nカケルのそばにいたいの。		
+DATA_MAT2_ENDING.PAC_4.75.0	ending	女の声	またケンカかぁ？\n変わらないねぇ、二人とも……。		
+DATA_MAT2_ENDING.PAC_4.75.3	ending	カケル・ナターシャ	クラリス⁉		
+DATA_MAT2_ENDING.PAC_4.76.0	ending	クラリス	よ、お二人さん……\n元気だったか？		
+DATA_MAT2_ENDING.PAC_4.76.1	ending	カケル	クラリスこそ……でも、\nどうしてここに？		
+DATA_MAT2_ENDING.PAC_4.76.2	ending	ナターシャ	クラリス……あなた、お姉さんの\nメイフェアと一緒に、		
+DATA_MAT2_ENDING.PAC_4.76.3	ending	ナターシャ	トリアノンの復興に\n取り組んでたんじゃないの？		
+DATA_MAT2_ENDING.PAC_4.76.4	ending	クラリス	う、うん……まあ……		
+DATA_MAT2_ENDING.PAC_4.76.5	ending	クラリス	今日ここに来たのは、\n実はその一件もからんでるんだ……		
+DATA_MAT2_ENDING.PAC_4.76.6	ending	クラリス	私の個人的な用件も\nあるんだけどさ。		
+DATA_MAT2_ENDING.PAC_4.76.7	ending	ナターシャ	個人的な……用件？		
+DATA_MAT2_ENDING.PAC_4.76.8	ending	クラリス	簡潔にいうよ……カケル、		
+DATA_MAT2_ENDING.PAC_4.76.9	ending	クラリス	ト、トリアノンに来ないか？\nいや……き、来てください‼		
+DATA_MAT2_ENDING.PAC_4.77.0	ending	カケル	ええええっ‼		
+DATA_MAT2_ENDING.PAC_4.77.1	ending	ナターシャ	な、なんですってえ⁉		
+DATA_MAT2_ENDING.PAC_4.77.3	ending	クラリス	うん……実は……		
+DATA_MAT2_ENDING.PAC_4.77.4	ending	クラリス	私達がトリアノンの復興を\n手伝ってるって話は出たよな？		
+DATA_MAT2_ENDING.PAC_4.77.5	ending	クラリス	私は一応ルシフォンを倒したっていう\n肩書きがあるから、\nその中心的な位置にいるんだ。		
+DATA_MAT2_ENDING.PAC_4.77.6	ending	クラリス	でも……重いんだ。\n重すぎるんだよ。ただ孤児の\n世話をしたり、家を立て直したり、		
+DATA_MAT2_ENDING.PAC_4.77.7	ending	クラリス	食物の調達をするなんて\n日々の仕事はいくらでもやれる。		
+DATA_MAT2_ENDING.PAC_4.77.8	ending	クラリス	でも、集まってきてくれた\n村人達の将来に責任をもつなんて、\n私にはとても……。		
+DATA_MAT2_ENDING.PAC_4.77.9	ending	カケル	クラリス……\nそんなにくろうしてたのか……。		
+DATA_MAT2_ENDING.PAC_4.77.10	ending	クラリス	それで、思い出したんだ……\nカケルのことを。		
+DATA_MAT2_ENDING.PAC_4.77.12	ending	クラリス	ルシフォンがまだのさばっていやがったころ、\nあの苦しい状況の中で私達をまとめて、		
+DATA_MAT2_ENDING.PAC_4.77.13	ending	クラリス	闘いを指導してたのは、\nカケルとエトだったよな。		
+DATA_MAT2_ENDING.PAC_4.77.14	ending	クラリス	私達は、二人がいたから闘い、\n勝ち抜くことができたんだ。		
+DATA_MAT2_ENDING.PAC_4.77.15	ending	クラリス	今度は……その力を私達の\n村のために使ってほしいんだ。\n頼む‼		
+DATA_MAT2_ENDING.PAC_4.77.16	ending	カケル	で、でも……		
+DATA_MAT2_ENDING.PAC_4.77.17	ending	カケル	あの時はエトがいて……\n僕だってエトに頼ってたんだ。		
+DATA_MAT2_ENDING.PAC_4.77.18	ending	カケル	それに、僕に村長なんて\nできないよ。		
+DATA_MAT2_ENDING.PAC_4.77.19	ending	クラリス	はは……大丈夫さ。		
+DATA_MAT2_ENDING.PAC_4.77.20	ending	クラリス	当面村のまとめ役は私ってことに\nなると思う。		
+DATA_MAT2_ENDING.PAC_4.77.21	ending	クラリス	エルフの村なんだから、\nまとめ役はエルフじゃないと、		
+DATA_MAT2_ENDING.PAC_4.77.22	ending	クラリス	いろいろトラブルもおこるかも\nしれないからな。		
+DATA_MAT2_ENDING.PAC_4.77.23	ending	クラリス	カケルは私の支えに\nなってくれればいいんだ。		
+DATA_MAT2_ENDING.PAC_4.77.26	ending	クラリス	カケルはやがてエトになるんだろう？\nそれまで待つよ。		
+DATA_MAT2_ENDING.PAC_4.77.27	ending	クラリス	私達エルフにとって、\n三年や五年なんてすぐさ。		
+DATA_MAT2_ENDING.PAC_4.77.28	ending	クラリス	そ、それに……		
+DATA_MAT2_ENDING.PAC_4.77.29	ending	クラリス	将来の村長はハーフ・エルフなんて\nいいかな……\nなんて思ってるんだよな、私は……。		
+DATA_MAT2_ENDING.PAC_4.78.0	ending	ナターシャ	なっ……なんですって⁉		
+DATA_MAT2_ENDING.PAC_4.78.1	ending	カケル	クラリス……それってまさか⁉		
+DATA_MAT2_ENDING.PAC_4.78.2	ending	クラリス	……頼む‼いや……お願いします‼\nトリアノンへ……来て、カケル‼		
+DATA_MAT2_ENDING.PAC_4.79.0	ending	女の声	またケンカですか？\n変わりませんね、二人とも……。		
+DATA_MAT2_ENDING.PAC_4.79.3	ending	カケル・ナターシャ	メイフェア⁉		
+DATA_MAT2_ENDING.PAC_4.80.0	ending	メイフェア	二人とも……お元気でしたか？		
+DATA_MAT2_ENDING.PAC_4.80.1	ending	カケル	メイフェアこそ……でも、\nどうしてここに？		
+DATA_MAT2_ENDING.PAC_4.80.2	ending	ナターシャ	……あなた、		
+DATA_MAT2_ENDING.PAC_4.80.3	ending	ナターシャ	妹のクラリスと一緒に、トリアノンの\n復興に取り組んでたんじゃないの？		
+DATA_MAT2_ENDING.PAC_4.80.4	ending	メイフェア	え、ええ……実は……今日ここに来たのは、\nその件もあってのことなんです……		
+DATA_MAT2_ENDING.PAC_4.80.5	ending	メイフェア	私の個人的な用件も\nあることはあるんですけど……。		
+DATA_MAT2_ENDING.PAC_4.80.7	ending	メイフェア	あ……あの……カケルさん……。		
+DATA_MAT2_ENDING.PAC_4.80.8	ending	カケル	……なに？		
+DATA_MAT2_ENDING.PAC_4.80.9	ending	メイフェア	……カケルさん……\nト、トリアノンに来ませんか？		
+DATA_MAT2_ENDING.PAC_4.80.10	ending	メイフェア	いえ……き、来てください‼		
+DATA_MAT2_ENDING.PAC_4.81.3	ending	メイフェア	……実は……私達がトリアノンの復興を\n手伝ってるって話は出ましたよね？		
+DATA_MAT2_ENDING.PAC_4.81.4	ending	メイフェア	私は一応ルシフォンを倒した英雄\nということになっているので、\nその中心的な位置にいるんです。		
+DATA_MAT2_ENDING.PAC_4.81.5	ending	メイフェア	でも……私には重すぎるんです。\nただ孤児の世話をしたり、\n家を立て直したり、		
+DATA_MAT2_ENDING.PAC_4.81.6	ending	メイフェア	食物の調達をするなんて\n日々の仕事はいくらでもできます。		
+DATA_MAT2_ENDING.PAC_4.81.8	ending	カケル	メイフェア……\nそんなにくろうしてたのか……。		
+DATA_MAT2_ENDING.PAC_4.81.9	ending	メイフェア	それで、思い出したんです……\nカケルさんのことを。		
+DATA_MAT2_ENDING.PAC_4.81.11	ending	メイフェア	ルシフォンがまだ生きていたころ、\nあの苦しい状況の中で私達をまとめて、		
+DATA_MAT2_ENDING.PAC_4.81.12	ending	メイフェア	闘いを指導してたのは、\nカケルさんとエトさんでした。		
+DATA_MAT2_ENDING.PAC_4.81.13	ending	メイフェア	私達は、二人がいたから闘い、\n勝ち抜くことができたんです。		
+DATA_MAT2_ENDING.PAC_4.81.14	ending	メイフェア	今度は……その力を私達の村の\nために使ってほしいんです。\nお願いします‼		
+DATA_MAT2_ENDING.PAC_4.81.15	ending	カケル	で、でも……あの時はエトがいて……\n僕だってエトに頼ってたんだ。		
+DATA_MAT2_ENDING.PAC_4.81.16	ending	カケル	それに、僕に\n村長なんてできないよ。		
+DATA_MAT2_ENDING.PAC_4.81.17	ending	メイフェア	それは……大丈夫です。		
+DATA_MAT2_ENDING.PAC_4.81.18	ending	メイフェア	当面村のまとめ役は私ということ\nになると思います。		
+DATA_MAT2_ENDING.PAC_4.81.19	ending	メイフェア	トリアノンはエルフの村ですから、\nまとめ役はエルフじゃないと、		
+DATA_MAT2_ENDING.PAC_4.81.20	ending	メイフェア	いろいろトラブルもおこるかも\nしれませんから。		
+DATA_MAT2_ENDING.PAC_4.81.21	ending	メイフェア	カケルさんには私個人の支えに\nなってほしいんです。		
+DATA_MAT2_ENDING.PAC_4.81.24	ending	メイフェア	カケルさんはエトさんになるんでしょう？\nそれまで……待ちます。		
+DATA_MAT2_ENDING.PAC_4.81.25	ending	メイフェア	私達エルフにとって、\n三年や五年はすぐですもの……。		
+DATA_MAT2_ENDING.PAC_4.81.26	ending	メイフェア	そ、それに……将来の村長は\nハーフ・エルフがいいかな……\nなんて思っているんです、私……。		
+DATA_MAT2_ENDING.PAC_4.82.1	ending	カケル	……それってまさか⁉		
+DATA_MAT2_ENDING.PAC_4.82.2	ending	メイフェア	……お願いします‼\nトリアノンへ……来て、カケル‼		
+DATA_MAT2_ENDING.PAC_4.83.3	ending	カケル・ナターシャ	ヘレネ⁉		
+DATA_MAT2_ENDING.PAC_4.84.0	ending	ヘレネ	久しぶりですね……カケルさん、\nナターシャさん。		
+DATA_MAT2_ENDING.PAC_4.84.1	ending	カケル	ほんとうに久しぶりだね。\nでも……どうしてここへ？		
+DATA_MAT2_ENDING.PAC_4.84.2	ending	ヘレネ	ええ、それなんですけど……。		
+DATA_MAT2_ENDING.PAC_4.85.0	ending	ナターシャ	お姉さんは……\nレアはどうしたの？		
+DATA_MAT2_ENDING.PAC_4.85.1	ending	ヘレネ	あ、レアは元気です。\nただ、退屈してるみたいで……。		
+DATA_MAT2_ENDING.PAC_4.85.2	ending	カケル	退屈……？		
+DATA_MAT2_ENDING.PAC_4.85.3	ending	ヘレネ	ええ。今度のことで、周りの人達がレアを		
+DATA_MAT2_ENDING.PAC_4.85.4	ending	ヘレネ	女の子扱いしてくれる様になったのは\nいいんですけど、		
+DATA_MAT2_ENDING.PAC_4.85.5	ending	ヘレネ	レアの方はそういうの\nなれてないものですから……。		
+DATA_MAT2_ENDING.PAC_4.85.6	ending	ヘレネ	花や本の話なんかきいても\n退屈で仕方ないって言って。		
+DATA_MAT2_ENDING.PAC_4.85.7	ending	カケル	あはははっ‼\nなんだかレアらしいや。		
+DATA_MAT2_ENDING.PAC_4.85.8	ending	ヘレネ	でも……退屈なのは\n私も同じなんです。		
+DATA_MAT2_ENDING.PAC_4.86.0	ending	ナターシャ	お姉さん……\nレアのこと、残念だったわね。		
+DATA_MAT2_ENDING.PAC_4.86.1	ending	ヘレネ	ええ……でも、いいんです。		
+DATA_MAT2_ENDING.PAC_4.86.2	ending	ヘレネ	みなさんのおかげで、\n1度別れ別れになったレアと、\n少しだけでも一緒に暮らせたんですもの……。		
+DATA_MAT2_ENDING.PAC_4.86.3	ending	カケル	それで……\nヘレネはいまどうしてるの？		
+DATA_MAT2_ENDING.PAC_4.86.4	ending	ヘレネ	それが……何をしても退屈で……。		
+DATA_MAT2_ENDING.PAC_4.87.0	ending	カケル	退屈……って？		
+DATA_MAT2_ENDING.PAC_4.87.1	ending	ヘレネ	私は……あの闘いが始まるまでは、\nただの女の子でした。		
+DATA_MAT2_ENDING.PAC_4.87.2	ending	ヘレネ	それが、カケルさん達との冒険を経験したら、\n周りの物が急にありきたりの、		
+DATA_MAT2_ENDING.PAC_4.87.3	ending	ヘレネ	つまらない物に見えるように\nなっちゃったんです。		
+DATA_MAT2_ENDING.PAC_4.87.4	ending	カケル	うんうん。わかるよ、その気持ち。		
+DATA_MAT2_ENDING.PAC_4.87.5	ending	ヘレネ	それと……		
+DATA_MAT2_ENDING.PAC_4.87.6	ending	ヘレネ	故郷のロンボニ王国では\n私も一応はルシフォン退治の英雄って事に\nなっているので、		
+DATA_MAT2_ENDING.PAC_4.87.7	ending	ヘレネ	周りにいろいろな男の人が\n寄ってくるようになったんです。		
+DATA_MAT2_ENDING.PAC_4.87.8	ending	カケル	それはちがうんじゃない？\nヘレネはもともともてるんだよ……		
+DATA_MAT2_ENDING.PAC_4.87.9	ending	カケル	そんなにかわいいんだから。		
+DATA_MAT2_ENDING.PAC_4.87.10	ending	ナターシャ	ぴくっ。		
+DATA_MAT2_ENDING.PAC_4.87.11	ending	ヘレネ	いいえ……あの男達はみんな		
+DATA_MAT2_ENDING.PAC_4.87.13	ending	ヘレネ	ほんとうの私自身を見てくれる\n人は誰もいません……。		
+DATA_MAT2_ENDING.PAC_4.87.14	ending	ヘレネ	それに……冒険の間、\n私は本当にすばらしい男というのが\nどういうものか知ってしまいました。		
+DATA_MAT2_ENDING.PAC_4.87.17	ending	ヘレネ	はい。エトさんやカケルさんのことです。		
+DATA_MAT2_ENDING.PAC_4.87.19	ending	ヘレネ	それに……あなたのそばにいると、\nまたなにか大きな冒険が\n始まりそうな気がするんです。		
+DATA_MAT2_ENDING.PAC_4.87.20	ending	ヘレネ	私はそれを見逃したくない‼\nこんな退屈な生活、たえられないんです‼		
+DATA_MAT2_ENDING.PAC_4.87.21	ending	カケル	ヘレネって……こんなに\nアクティブな性格だったんだ……。		
+DATA_MAT2_ENDING.PAC_4.88.0	ending	女の声	またケンカですか？\n変わらないですね、二人とも……。		
+DATA_MAT2_ENDING.PAC_4.88.3	ending	カケル・ナターシャ	ネレイド⁉		
+DATA_MAT2_ENDING.PAC_4.89.0	ending	ネレイド	ほんとうにひさしぶりですね。\nカケルさん……ナターシャさん。		
+DATA_MAT2_ENDING.PAC_4.89.1	ending	カケル	ネレイド……久しぶりだね。		
+DATA_MAT2_ENDING.PAC_4.89.2	ending	ネレイド	ええ……カケルさんも、\n元気そうで……。		
+DATA_MAT2_ENDING.PAC_4.89.3	ending	カケル	僕はいつだって元気だよ……\nネレイドは何をしてたの？		
+DATA_MAT2_ENDING.PAC_4.89.4	ending	ネレイド	私は……ルシフォンのことが\nあったので、		
+DATA_MAT2_ENDING.PAC_4.89.5	ending	ネレイド	ユリシーズに帰ってすぐ、\n魔法学こうは無条件でそつぎょう\n資格をいただいたんです。		
+DATA_MAT2_ENDING.PAC_4.89.6	ending	カケル	へえ……すごいなあ。		
+DATA_MAT2_ENDING.PAC_4.89.7	ending	ネレイド	それで……先生がおっしゃって\nくださったんです。		
+DATA_MAT2_ENDING.PAC_4.89.8	ending	ネレイド	魔法教室を開いてみたらどうか、\nきっとせいとが集まるだろう、		
+DATA_MAT2_ENDING.PAC_4.89.9	ending	ネレイド	なんといってもキミは\nルシフォンを倒した\n英雄だから……って。		
+DATA_MAT2_ENDING.PAC_4.89.10	ending	ネレイド	でも……私は、\n私が英雄なんかじゃないことを\n知ってます。		
+DATA_MAT2_ENDING.PAC_4.89.11	ending	ネレイド	私にとって英雄は、\nエトさんだけですもの……。		
+DATA_MAT2_ENDING.PAC_4.89.12	ending	ネレイド	だから、そのお話は\nお断りしたんです。		
+DATA_MAT2_ENDING.PAC_4.89.13	ending	ナターシャ	……それで……どうして、\nこの村に来たの？		
+DATA_MAT2_ENDING.PAC_4.89.14	ending	ネレイド	……言ったでしょう？\n私の英雄はエトさんだけって。		
+DATA_MAT2_ENDING.PAC_4.89.16	ending	ネレイド	エトさんは消えてしまった\nけれど……カケルさんがいる。		
+DATA_MAT2_ENDING.PAC_4.89.17	ending	ネレイド	カケルさんと一緒に暮らしていれば、\nエトさんに再会できるんだって\n気づいて……あとはもう無我夢中。		
+DATA_MAT2_ENDING.PAC_4.90.0	ending	カケル	え……ええっ⁉		
+DATA_MAT2_ENDING.PAC_4.90.1	ending	ネレイド	お願い……カケルさん、\n私をあなたのそばに置いて……。		
+DATA_MAT2_ENDING.PAC_4.90.2	ending	ネレイド	すいじ、洗濯、掃除、\nなんでもします。だから……。		
+DATA_MAT2_ENDING.PAC_4.91.0	ending	女の声	またケンカ？\n相変わらず仲がいいわね。		
+DATA_MAT2_ENDING.PAC_4.91.3	ending	カケル・ナターシャ	セイラ⁉		
+DATA_MAT2_ENDING.PAC_4.92.0	ending	セイラ	本当にひさしぶりね、二人とも。\n私の知的な顔を忘れてはいないわよね？		
+DATA_MAT2_ENDING.PAC_4.92.1	ending	カケル	あはははっ‼もちろんだよ。\nセイラも変わってないね。		
+DATA_MAT2_ENDING.PAC_4.93.0	ending	ナターシャ	セイラ……あなた、ロイドンと\nつきあってるっていう話だったけど……		
+DATA_MAT2_ENDING.PAC_4.93.1	ending	ナターシャ	彼はどうしたの？		
+DATA_MAT2_ENDING.PAC_4.93.2	ending	セイラ	え？ああ……別れちゃったのよ、\n彼とは。		
+DATA_MAT2_ENDING.PAC_4.93.3	ending	ナターシャ	ええ‼ど、どうして……⁉		
+DATA_MAT2_ENDING.PAC_4.93.4	ending	セイラ	だって……こんなに愁いをおびた\n瞳の美しい私がすぐそばにいるのに、		
+DATA_MAT2_ENDING.PAC_4.93.5	ending	セイラ	手も握ってくれないのよ、あの人。\nつまらないから、\n私の方から捨てちゃった。		
+DATA_MAT2_ENDING.PAC_4.93.6	ending	カケル	やるなあ……。		
+DATA_MAT2_ENDING.PAC_4.94.0	ending	ナターシャ	セイラ……ロイドンのこと……\n残念だったわね。		
+DATA_MAT2_ENDING.PAC_4.94.1	ending	セイラ	え？ああ……いいのよ。\n私はもう忘れたから。		
+DATA_MAT2_ENDING.PAC_4.94.3	ending	セイラ	死んだ人にいつまでも義理立てしたって\nしょうがないでしょ？		
+DATA_MAT2_ENDING.PAC_4.94.4	ending	カケル	うーん……さすがだなあ。		
+DATA_MAT2_ENDING.PAC_4.95.0	ending		それで、セイラはこんなとこまで\n何しに来たの？		
+DATA_MAT2_ENDING.PAC_4.95.1	ending	セイラ	え？ちょっとカケルを\n口説いてみようかと思って。		
+DATA_MAT2_ENDING.PAC_4.96.0	ending	ナターシャ	な、なんですって⁉		
+DATA_MAT2_ENDING.PAC_4.96.2	ending	セイラ	カケルも私のうわさくらいは\n聞いてるでしょ？		
+DATA_MAT2_ENDING.PAC_4.96.3	ending	セイラ	私はこのカモシカのような\nすばらしい脚の速さを世界中に知られた、\nチャンピオン・ランナーなの。		
+DATA_MAT2_ENDING.PAC_4.96.4	ending	セイラ	おかげで言い寄ってくる男には\nことかかないんだけど……\nみんなつまらない男ばかりで、もう‼		
+DATA_MAT2_ENDING.PAC_4.96.5	ending	セイラ	ライムリンの王子様とも\nちょっとつきあってみたけど……\nやっぱりぼっちゃん育ちはだめね。		
+DATA_MAT2_ENDING.PAC_4.96.6	ending	セイラ	そうすると、この知的でゆうがで、\n世界一速く美しい脚をした\n私の相手って……		
+DATA_MAT2_ENDING.PAC_4.96.7	ending	セイラ	ルシフォンを倒した\n英雄以外に考えられないじゃない。		
+DATA_MAT2_ENDING.PAC_4.96.8	ending	カケル	うーん……久しぶりに\n聞いたけど……		
+DATA_MAT2_ENDING.PAC_4.96.9	ending	カケル	セイラのじまんグセって\nみがきがかかってるなあ。		
+DATA_MAT2_ENDING.PAC_4.96.10	ending	セイラ	どう？カケル、優美でかれいな\n私とつきあってみない？		
+DATA_MAT2_ENDING.PAC_4.97.0	ending	女の声	またケンカ？相変わらずねえ……\nぜんぜん進歩してないじゃない、あなた達。		
+DATA_MAT2_ENDING.PAC_4.97.3	ending	カケル・ナターシャ	ロザリンド⁉		
+DATA_MAT2_ENDING.PAC_4.98.0	ending	ロザリンド	ひさしぶりね、カケル……\nそれからナターシャ。		
+DATA_MAT2_ENDING.PAC_4.98.1	ending	カケル	ど、どうしたの？急に……。		
+DATA_MAT2_ENDING.PAC_4.98.2	ending	カケル	たしかおじいちゃんの後を継いで、\nミシエルの街の長になったんじゃ……。		
+DATA_MAT2_ENDING.PAC_4.98.3	ending	ロザリンド	えへへ……抜け出してきちゃった。		
+DATA_MAT2_ENDING.PAC_4.98.4	ending	ナターシャ	……なんですって⁉		
+DATA_MAT2_ENDING.PAC_4.98.5	ending	ロザリンド	あ、大丈夫。ちゃんと\n手紙置いてきたから。		
+DATA_MAT2_ENDING.PAC_4.98.6	ending	カケル	それにしても……\nどうしてそんなこと？		
+DATA_MAT2_ENDING.PAC_4.98.7	ending	ロザリンド	あら、決まってるじゃない、\nカケルに会いに来たのよ。		
+DATA_MAT2_ENDING.PAC_4.99.0	ending	カケル	えええっ‼		
+DATA_MAT2_ENDING.PAC_4.99.1	ending	ナターシャ	ちょ、ちょっとロザリンド‼\nセイルはどうしたのよ‼		
+DATA_MAT2_ENDING.PAC_4.99.2	ending	ロザリンド	あら、それを見限ったからこそ\nこっちにきたって気づかない？		
+DATA_MAT2_ENDING.PAC_4.99.3	ending	ナターシャ	な、なによそれ⁉		
+DATA_MAT2_ENDING.PAC_4.99.4	ending	ロザリンド	だって、セイルよりも\nカケルのほうが頼りになりそうだし……		
+DATA_MAT2_ENDING.PAC_4.99.5	ending	ロザリンド	それにあちらは神官のご家庭でしょ？\n結婚したらいろいろと\n厳しいんじゃないかと思って。		
+DATA_MAT2_ENDING.PAC_4.100.0	ending	ナターシャ	け、結婚⁉カケル‼		
+DATA_MAT2_ENDING.PAC_4.100.1	ending	カケル	ちょ、ちょっと待ってナターシャ。\n僕だって初耳だよ‼		
+DATA_MAT2_ENDING.PAC_4.100.2	ending	ロザリンド	その点、カケルのお父様は、\n神の血をひく英雄とはいえ……		
+DATA_MAT2_ENDING.PAC_4.100.3	ending	ロザリンド	元々は旅の剣士だった人でしょ？		
+DATA_MAT2_ENDING.PAC_4.100.4	ending	ロザリンド	カケルを見ても、\nきっとたのしそうなご家庭だと\n思ったから……。		
+DATA_MAT2_ENDING.PAC_4.100.5	ending	カケル	うん。そのとおりだけど。		
+DATA_MAT2_ENDING.PAC_4.101.0	ending	ナターシャ	カケルっ‼そこでロザリンドに\n合わせてどうするのよっ‼		
+DATA_MAT2_ENDING.PAC_4.101.1	ending	ロザリンド	さあ、それじゃお父様とお母様に\nごあいさつしなくっちゃ。		
+DATA_MAT2_ENDING.PAC_4.101.2	ending	ロザリンド	カケル、あんないして\nちょうだいよ。		
+DATA_MAT2_ENDING.PAC_4.102.0	ending	女の声	またケンカ？相変わらずねえ……\nぜんぜん進歩してないじゃないの、あなた達。		
+DATA_MAT2_ENDING.PAC_4.102.3	ending	カケル・ナターシャ	べ、ベイリット⁉		
+DATA_MAT2_ENDING.PAC_4.103.1	ending	ナターシャ	ベイリット……あなた、魔界に\n帰ったんじゃ……？		
+DATA_MAT2_ENDING.PAC_4.103.2	ending	ベイリット	……黒い石もないのに、\nどうやって魔界に帰れっていうのよ。		
+DATA_MAT2_ENDING.PAC_4.103.3	ending	カケル	ベイリット……ロイドンのこと、\n残念だったね……。		
+DATA_MAT2_ENDING.PAC_4.103.4	ending	ベイリット	お願い……それは言わないで……。		
+DATA_MAT2_ENDING.PAC_4.103.6	ending	ベイリット	……あいかわらず、優しいのね。		
+DATA_MAT2_ENDING.PAC_4.103.7	ending	ベイリット	その優しさがあったからこそ、\n私はルシフォンを裏切ったのだけど……。		
+DATA_MAT2_ENDING.PAC_4.103.8	ending	カケル	それで……きょうは何しに来たの？		
+DATA_MAT2_ENDING.PAC_4.103.9	ending	ベイリット	え？うん……。		
+DATA_MAT2_ENDING.PAC_4.103.10	ending	カケル	なんだよ……はっきり言って\nくれなくちゃわかんないよ。		
+DATA_MAT2_ENDING.PAC_4.103.11	ending	ベイリット	あーその……つまり……\nあのね……。		
+DATA_MAT2_ENDING.PAC_4.103.12	ending	ナターシャ	……ベイリット……まさか‼		
+DATA_MAT2_ENDING.PAC_4.103.13	ending	ベイリット	つまりっ‼私を……しばらく\nカケルのとこに置いてもらえないかしらっ‼		
+DATA_MAT2_ENDING.PAC_4.103.15	ending	ベイリット	要するに……いくとこないのよ、あたし。\n……はは。		
+DATA_MAT2_ENDING.PAC_4.103.16	ending	ベイリット	ロイドンは死んじゃったし、\n他に頼る当てもないし……。\nだって、あたしは魔族だもの。		
+DATA_MAT2_ENDING.PAC_4.103.17	ending	カケル	そんな……そんなこと関係ない\nじゃないか‼		
+DATA_MAT2_ENDING.PAC_4.103.18	ending	カケル	ベイリットだって、ルシフォンを\n倒した英雄の一人だろ？		
+DATA_MAT2_ENDING.PAC_4.103.19	ending	ベイリット	……やさしいわね、カケル。\n……だからあたしはあなたのところに来たの。		
+DATA_MAT2_ENDING.PAC_4.103.21	ending	ベイリット	世間は、カケルのようにあたしを\n優しく受入れてはくれない。		
+DATA_MAT2_ENDING.PAC_4.103.22	ending	ベイリット	……ルシフォンの部下、\nそれも最後に裏切って自分の主人\nを殺したような女なんて……。		
+DATA_MAT2_ENDING.PAC_4.103.24	ending	ベイリット	だから……お願い。\nあたしをそばに置いてちょうだい。		
+DATA_MAT2_ENDING.PAC_4.103.25	ending	ベイリット	いまは……あなたしか頼る人が\nいないの……。		
+DATA_MAT2_ENDING.PAC_4.103.26	ending	ナターシャ	……ベイリット。\n隠しごとはよくないわね……。		
+DATA_MAT2_ENDING.PAC_4.103.27	ending	ベイリット	な、なによ……ナターシャ。\nあたしは……隠しごとなんて……。		
+DATA_MAT2_ENDING.PAC_4.103.28	ending	ナターシャ	あなた‼\nカケルのこと好きなんでしょ‼		
+DATA_MAT2_ENDING.PAC_4.103.29	ending	ベイリット	（ギクッ）		
+DATA_MAT2_ENDING.PAC_4.103.30	ending	ナターシャ	あなたが言っていることは\nうそじゃない。		
+DATA_MAT2_ENDING.PAC_4.103.31	ending	ナターシャ	……でもほんとうは……ここに\n来た一番の理由は、カケルの\n優しさにひかれたからでしょう⁉		
+DATA_MAT2_ENDING.PAC_4.103.32	ending	ベイリット	うっ……⁉		
+DATA_MAT2_ENDING.PAC_4.103.33	ending	カケル	……ほんとなの？ベイリット……。		
+DATA_MAT2_ENDING.PAC_4.103.34	ending	ベイリット	あ……あたし……ほんとうは……\nカケルのこと……		
+DATA_MAT2_ENDING.PAC_4.104.0	ending	女の声	またケンカ？相変わらずねえ……		
+DATA_MAT2_ENDING.PAC_4.104.1	ending	女の声	ぜんぜん進歩してないじゃないの、\nアンタ達。		
+DATA_MAT2_ENDING.PAC_4.104.4	ending	カケル・ナターシャ	さ、サラ⁉		
+DATA_MAT2_ENDING.PAC_4.105.0	ending	サラ	おひさしぶりね……二人とも。		
+DATA_MAT2_ENDING.PAC_4.105.1	ending	ナターシャ	サラ……あなた、セイル達と一緒に\nソニアの街に帰ったんじゃなかったの？		
+DATA_MAT2_ENDING.PAC_4.105.2	ending	サラ	帰ったわよ。		
+DATA_MAT2_ENDING.PAC_4.105.3	ending	ナターシャ	じゃあ……なんでここにいるわけ？		
+DATA_MAT2_ENDING.PAC_4.105.4	ending	サラ	……アタシがここにいちゃ\nいけないってゆーの？		
+DATA_MAT2_ENDING.PAC_4.105.5	ending	カケル	よしなよ、ナターシャ。		
+DATA_MAT2_ENDING.PAC_4.105.6	ending	ナターシャ	だって……		
+DATA_MAT2_ENDING.PAC_4.105.7	ending	カケル	サラ、セイルはどうしたのさ？		
+DATA_MAT2_ENDING.PAC_4.105.8	ending	サラ	セイルさんなら、教育の\nかいあってだいぶしっかりしてきたわ。		
+DATA_MAT2_ENDING.PAC_4.105.9	ending	サラ	あとはアタシなしでも\nなんとかなるでしょう。\n……マルレーネもいることだしね。		
+DATA_MAT2_ENDING.PAC_4.105.10	ending	サラ	で、アタシはとりあえずバーン様\nからおひまをちょうだいして、		
+DATA_MAT2_ENDING.PAC_4.105.11	ending	サラ	世界にひそむ悪をつぶすために\nソニアを去ったのよ。		
+DATA_MAT2_ENDING.PAC_4.105.12	ending	カケル	そのサラが、なんでここに\nいるわけ？		
+DATA_MAT2_ENDING.PAC_4.105.13	ending	サラ	え⁉それは……まあ……ほら……\nなんてゆーかその……。		
+DATA_MAT2_ENDING.PAC_4.105.16	ending	サラ	……カケル‼アンタ、アタシを\n家庭教師に雇いなさい‼		
+DATA_MAT2_ENDING.PAC_4.105.17	ending	カケル	……はあああああ？		
+DATA_MAT2_ENDING.PAC_4.105.18	ending	サラ	いまならキャンペーン期間中で\n格安にしとくわよ‼		
+DATA_MAT2_ENDING.PAC_4.105.19	ending	サラ	住み込みで三食つきなら料金は\nなんとタダ‼		
+DATA_MAT2_ENDING.PAC_4.105.20	ending	カケル	ち、ちょっとサラ……‼		
+DATA_MAT2_ENDING.PAC_4.105.21	ending	サラ	はっきり言うわ。		
+DATA_MAT2_ENDING.PAC_4.105.22	ending	サラ	ワタシの目的、それは……次に\n世界を襲う危機に備えて、		
+DATA_MAT2_ENDING.PAC_4.105.23	ending	サラ	勇者たるアナタをもう少し\nきたえ上げておくことよ‼		
+DATA_MAT2_ENDING.PAC_4.105.24	ending	カケル	でええええっ‼		
+DATA_MAT2_ENDING.PAC_4.105.25	ending	サラ	あなたにもう少しレベルアップ\nしておいてもらわないと、		
+DATA_MAT2_ENDING.PAC_4.105.26	ending	サラ	世界が危うくなるわ‼		
+DATA_MAT2_ENDING.PAC_4.105.27	ending	サラ	私には神官として、それを未然に\n防ぐ義務があるのよ‼		
+DATA_MAT2_ENDING.PAC_4.105.28	ending	カケル	世界の危機って……くるの？		
+DATA_MAT2_ENDING.PAC_4.105.29	ending	サラ	くるわ……「ドラゴンナイト5」\nとかいう名前の試練が。		
+DATA_MAT2_ENDING.PAC_4.105.30	ending	カケル	……ホントに？		
+DATA_MAT2_ENDING.PAC_4.105.31	ending	サラ	……予定は未定よっ‼		
+DATA_MAT2_ENDING.PAC_4.105.32	ending	カケル	そ、そんな無茶な‼		
+DATA_MAT2_ENDING.PAC_4.105.33	ending	サラ	うるさいわね……とっととアタシ\nをアンタの家まであんないしなさい‼		
+DATA_MAT2_ENDING.PAC_4.105.34	ending	ナターシャ	待ちなさい、サラ‼		
+DATA_MAT2_ENDING.PAC_4.105.36	ending	ナターシャ	あなた……重要な事実を隠してるわね？		
+DATA_MAT2_ENDING.PAC_4.105.37	ending	サラ	あ……アタシが何を\n隠してると……。		
+DATA_MAT2_ENDING.PAC_4.105.38	ending	ナターシャ	なら……		
+DATA_MAT2_ENDING.PAC_4.105.39	ending	ナターシャ	「神かけて隠し事などしておりません」と、\nここでちかってごらんなさい‼		
+DATA_MAT2_ENDING.PAC_4.105.40	ending	サラ	うっ……‼そ、それは……。		
+DATA_MAT2_ENDING.PAC_4.105.41	ending	ナターシャ	できないでしょう？そうよね。		
+DATA_MAT2_ENDING.PAC_4.105.42	ending	ナターシャ	神官のあなたが、偽りのちかいを\n立てるわけにはいかないものね。		
+DATA_MAT2_ENDING.PAC_4.105.43	ending	カケル	ナターシャ……どういうこと？		
+DATA_MAT2_ENDING.PAC_4.105.44	ending	ナターシャ	つまり‼\nサラもあなたが好きなのよ‼		
+DATA_MAT2_ENDING.PAC_4.105.45	ending	カケル	……えええええっ⁉		
+DATA_MAT2_ENDING.PAC_4.105.46	ending	ナターシャ	なんだかんだ言ってたけど、		
+DATA_MAT2_ENDING.PAC_4.105.47	ending	ナターシャ	ほんとうはカケルのそばにいたいって\nいうのが一番の本心なのよ、		
+DATA_MAT2_ENDING.PAC_4.105.48	ending	ナターシャ	このひとは‼		
+DATA_MAT2_ENDING.PAC_4.105.49	ending	サラ	……ならこっちも言わせてもらうけど……\nいまアンタ「サラも」って言ったわね‼		
+DATA_MAT2_ENDING.PAC_4.105.51	ending	サラ	サラ「も」っていうからには……		
+DATA_MAT2_ENDING.PAC_4.105.52	ending	サラ	もう一人カケルのことを\n好きなひとがいるわけよね？		
+DATA_MAT2_ENDING.PAC_4.105.53	ending	サラ	誰のことかしらねぇ……\nナターシャさぁん？		
+DATA_MAT2_ENDING.PAC_4.105.54	ending	ナターシャ	そ、それは……\nま、マルレーネよ‼		
+DATA_MAT2_ENDING.PAC_4.105.55	ending	カケル	ナターシャ……\nいくらなんでもそれは……。		
+DATA_MAT2_ENDING.PAC_4.105.56	ending	ナターシャ	いいえ‼マルレーネはエトが\n好きだった……だから‼		
+DATA_MAT2_ENDING.PAC_4.105.57	ending	ナターシャ	将来エトになるカケルも\n好きなのよ‼そうにちがいないわ‼		
+DATA_MAT2_ENDING.PAC_4.105.58	ending	サラ	ほほう……？		
+DATA_MAT2_ENDING.PAC_4.105.59	ending	サラ	それじゃあ、アタシの前で\nちかってもらいましょうか。		
+DATA_MAT2_ENDING.PAC_4.105.60	ending	サラ	「神かけて、アタシはカケル\nなんか好きじゃない」って。		
+DATA_MAT2_ENDING.PAC_4.105.61	ending	ナターシャ	な……なんでそんなこと\nしなくちゃいけないのよっ‼		
+DATA_MAT2_ENDING.PAC_4.105.62	ending	サラ	あら、別に問題ないでしょ？		
+DATA_MAT2_ENDING.PAC_4.105.63	ending	サラ	神官たるこのアタシに\n真実のちかいをたてたって\nどうってことないわよね？		
+DATA_MAT2_ENDING.PAC_4.105.64	ending	サラ	あなたがうそをついてるんじゃ\nなかったら、の話だけど。		
+DATA_MAT2_ENDING.PAC_4.105.65	ending	ナターシャ	ついてたら……どうなるの？		
+DATA_MAT2_ENDING.PAC_4.105.66	ending	サラ	ふっ。たちどころにアンタは\n次元の間にでも放り出されるわね、きっと。		
+DATA_MAT2_ENDING.PAC_4.105.68	ending	サラ	さあカケル、		
+DATA_MAT2_ENDING.PAC_4.105.69	ending	サラ	こんなややこしー女は放っておいて、\nとっととアタシをあんないしなさい。		
+DATA_MAT2_ENDING.PAC_4.106.0	ending	女の声	またケンカしてるにゃん？\n二人とも相変わらずだにゃん。		
+DATA_MAT2_ENDING.PAC_4.106.2	ending	ナターシャ	その声……話し方……		
+DATA_MAT2_ENDING.PAC_4.106.3	ending	カケル・ナターシャ	ターニャン⁉		
+DATA_MAT2_ENDING.PAC_4.107.0	ending	ターニャン	カケル、ナターシャ、\nおひさしぶりだにゃん。		
+DATA_MAT2_ENDING.PAC_4.107.1	ending	カケル	ターニャン、あの後どこにいってたの？\nさがしてたんだよ。		
+DATA_MAT2_ENDING.PAC_4.107.2	ending	ターニャン	へへえ。私はやっぱり一人になれてるから、\n一人で故郷に帰ろうと思ってたんだにゃん。		
+DATA_MAT2_ENDING.PAC_4.107.3	ending	ナターシャ	……ターニャンの故郷って、\n……どこなの？		
+DATA_MAT2_ENDING.PAC_4.107.4	ending	ターニャン	秘密だにゃん。		
+DATA_MAT2_ENDING.PAC_4.107.5	ending	ナターシャ	……そう……。		
+DATA_MAT2_ENDING.PAC_4.107.6	ending	ターニャン	カケルにはいっぱいやさしさを\nもらったにゃん。		
+DATA_MAT2_ENDING.PAC_4.107.7	ending	ターニャン	それを宝物に、一人であちこち\nまわろうと思ってたにゃん。けど……。		
+DATA_MAT2_ENDING.PAC_4.107.8	ending	カケル	けど……？		
+DATA_MAT2_ENDING.PAC_4.107.9	ending	ターニャン	カケルがいないと、\nなんだか胸の奥の奥の方に、		
+DATA_MAT2_ENDING.PAC_4.107.10	ending	ターニャン	ぽっかり穴があいたみたいに\nなるんだにゃん。		
+DATA_MAT2_ENDING.PAC_4.107.11	ending	ターニャン	私はもうカケルなしでは\n暮らせなくなったみたいなんだにゃん。		
+DATA_MAT2_ENDING.PAC_4.107.12	ending	ターニャン	だから、お言葉に甘えて、\nお世話になりにきたんだにゃん。		
+DATA_MAT2_ENDING.PAC_4.107.13	ending	カケル	そうかあ……よくきたねぇ。\n父さんや母さんも喜ぶよ、きっと。		
+DATA_MAT2_ENDING.PAC_4.107.15	ending	ターニャン	にゃん。		
+DATA_MAT2_ENDING.PAC_4.107.16	ending	ターニャン	私はカケルが好きだにゃん。\nそばにおいてほしいんだにゃん。		
+DATA_MAT2_ENDING.PAC_4.107.17	ending	ターニャン	それでカケルの子供が\n生みたいにゃん。		
+DATA_MAT2_ENDING.PAC_4.107.18	ending	カケル	こ、子供ぉ？		
+DATA_MAT2_ENDING.PAC_4.109.0	ending	カケル	どわわわわわわわぁぁ～～～っ‼		
+DATA_MAT2_ENDING.PAC_4.109.1	ending	ナターシャ	カケルは……カケルのことは誰にも\n渡さないんだから‼		
+DATA_MAT2_ENDING.PAC_4.109.2	ending	カケル	は、は、離せぇ‼		
+DATA_MAT2_ENDING.PAC_4.109.3	ending	ナターシャ	カケルが他の女の子のものになるなんて、\n絶対いや‼		
+DATA_MAT2_ENDING.PAC_4.109.4	ending	カケル	は、離せっ‼		
+DATA_MAT2_ENDING.PAC_4.109.5	ending	ナターシャ	いやっ、離したらカケルはどこかに\n行っちゃうもの‼		
+DATA_MAT2_ENDING.PAC_4.109.6	ending	カケル	ぐ、ぐるじいっっ。		
+DATA_MAT2_ENDING.PAC_4.109.7	ending	ナターシャ	カケルのことは、\n私がいちばんよく知ってる。		
+DATA_MAT2_ENDING.PAC_4.109.8	ending	ナターシャ	知ってるんだから‼		
+DATA_MAT2_ENDING.PAC_4.109.9	ending	ナターシャ	子供の頃からずっと……\nずっと一緒だったんだから‼		
+DATA_MAT2_ENDING.PAC_4.109.10	ending	カケル	な、ナターシャ……離してよ‼		
+DATA_MAT2_ENDING.PAC_4.110.0	ending	ネレイド	あーっ‼ナターシャさん、ずるいっ‼		
+DATA_MAT2_ENDING.PAC_4.112.0	ending	ネプチューン	こらっ‼ずるいわよ、ナターシャ‼		
+DATA_MAT2_ENDING.PAC_4.113.0	ending	メイフェア	ああっ‼ナターシャさん、ずるいです‼		
+DATA_MAT2_ENDING.PAC_4.114.0	ending	クラリス	あーっ‼ナターシャ、ずるいぞっ‼		
+DATA_MAT2_ENDING.PAC_4.115.0	ending	パンドラ	あっ‼ずるいわよ、ナターシャ‼		
+DATA_MAT2_ENDING.PAC_4.116.0	ending	ビアンカ	ず、ずるいですわ、ナターシャさん。\n手を離しなさい‼		
+DATA_MAT2_ENDING.PAC_4.117.0	ending	セイラ	あっ‼ナターシャ、ずるいわよっ‼		
+DATA_MAT2_ENDING.PAC_4.118.0	ending	ロザリンド	あーっ‼ナターシャ、ずるいっ‼		
+DATA_MAT2_ENDING.PAC_4.120.0	ending	レア	ああっ‼ナターシャさん、ひきょうです‼		
+DATA_MAT2_ENDING.PAC_4.121.0	ending	ターニャン	にゃんにゃん‼ナターシャずるいにゃん‼		
+DATA_MAT2_ENDING.PAC_4.122.0	ending	サラ	こらっ‼ナターシャ、ひきょうよ‼		
+DATA_MAT2_ENDING.PAC_4.123.0	ending	ベイリット	あーっ‼ナターシャ、ずるいわよっ‼		
+DATA_MAT2_ENDING.PAC_4.125.0	ending		あっ‼ナターシャさん、ずるいです‼		
+DATA_MAT2_ENDING.PAC_4.126.0	ending	ナターシャ	他の女の子とつきあっちゃだめ‼\nつきあわないって言って‼		
+DATA_MAT2_ENDING.PAC_4.126.1	ending	カケル	だ、誰が言うもんかぁ‼		
+DATA_MAT2_ENDING.PAC_4.126.4	ending	カケル	さてさて、これからこの三人の未来には\nどんなできごとが\n待ち受けてるのでしょうか？		
+DATA_MAT2_ENDING.PAC_4.126.6	ending	カケル	そう、カケル達の物語は、\nまだ始まったばかりなのですから……。		

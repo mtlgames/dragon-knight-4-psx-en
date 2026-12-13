@@ -1,0 +1,618 @@
+id	box	speaker	jp	en	snes
+DATA_MAT1_MAT19_A.PAC_3.0.0	town	エト	よーし、ここがドワラルの村だ。\n……みんなに歓迎してもらって、\n身体をゆっくり休めよう‼		
+DATA_MAT1_MAT19_A.PAC_3.0.1	town	カケル	エト、みんなに歓迎してもらって\nって……誰もいないみたいだよ。		
+DATA_MAT1_MAT19_A.PAC_3.0.2	town	エト	わっはっはっ‼そんな事は\nわかってる……わざと言って\nみたんだ。		
+DATA_MAT1_MAT19_A.PAC_3.0.3	town	エト	みんな、ここの村は私達の\n貸し切りみたいだ。\n……それぞれ好きな場所で身体を\n休めてくれ‼		
+DATA_MAT1_MAT19_A.PAC_3.1.0	town	セイル	げろげろっ……ドラゴン酔いを\nして、気持ちが悪いんだ。		
+DATA_MAT1_MAT19_A.PAC_3.1.2	town	カケル	セイルって……本当にドラゴン\nナイトの血を引いてるのかな？		Seil... are you really descended from a Dragon Knight?
+DATA_MAT1_MAT19_A.PAC_3.3.0	town	セイル	カケル……ロザリンドを\n知らない？		Kakeru... have you seen Rosalind?
+DATA_MAT1_MAT19_A.PAC_3.3.1	town	カケル	へえ、セイルがロザリンドを\nさがしてるなんて……めずらしい\n事もあるなあ。		
+DATA_MAT1_MAT19_A.PAC_3.4.0	town	セイル	カケル……僕ね、ロザリンドを\n傷つけちゃったかも知れないんだ。		Kakeru... you know, I think I might have hurt Rosalind's feelings.
+DATA_MAT1_MAT19_A.PAC_3.5.0	town	セイル	はあ……僕って女の子の扱い方を\n知らないんだなあ、きっと。		Sigh... I guess I just don't know how to treat girls.
+DATA_MAT1_MAT19_A.PAC_3.6.0	town	セイル	げろげろ……ドラゴン酔いで\n吐きそうなんだ。		Blehhh... I'm so dragonsick I'm gonna throw up.
+DATA_MAT1_MAT19_A.PAC_3.6.1	town	ロザリンド	もう、セイルったら……さっき\nからそればっかり。		
+DATA_MAT1_MAT19_A.PAC_3.6.2	town	セイル	ぼ、僕に話しかけないで……\nしゃべると出ちゃいそう。		
+DATA_MAT1_MAT19_A.PAC_3.8.0	town	カケル	エト……何やってるの？		
+DATA_MAT1_MAT19_A.PAC_3.8.1	town	エト	ふん。		Hmph.
+DATA_MAT1_MAT19_A.PAC_3.8.3	town	エト	いや……なんでもない。		
+DATA_MAT1_MAT19_A.PAC_3.9.0	town	エト	私はちょっと機嫌が悪い。\n……あっちに行ってくれ。		
+DATA_MAT1_MAT19_A.PAC_3.10.0	town	カケル	（あ……マルレーネだ）		(Oh... it's Marlene.)
+DATA_MAT1_MAT19_A.PAC_3.10.2	town	カケル	（なんか……寂しそうだなあ）		
+DATA_MAT1_MAT19_A.PAC_3.11.0	town	マルレーネ	カケルさん……そこで何をしてるんですか？		
+DATA_MAT1_MAT19_A.PAC_3.11.1	town	カケル	マルレーネ……なんだか寂しそうな顔を\nしてるね。		
+DATA_MAT1_MAT19_A.PAC_3.11.2	town	マルレーネ	そ、そうですか？		D-do I?
+DATA_MAT1_MAT19_A.PAC_3.11.3	town	カケル	うん、何を考えてたの？		
+DATA_MAT1_MAT19_A.PAC_3.11.5	town	マルレーネ	カケルさん……ドラゴニア大陸の東には、\nライムリン大陸があるそうです。		Kakeru... they say that east of the Dragonia continent lies the Limerin continent.
+DATA_MAT1_MAT19_A.PAC_3.11.6	town	カケル	うん……色々とあったけど、とうとう\nライムリン大陸に行くことができるんだね。		Yeah... a lot has happened, but we're finally gonna make it to the Limerin continent.
+DATA_MAT1_MAT19_A.PAC_3.11.7	town	マルレーネ	そんなにうれしいですか？		
+DATA_MAT1_MAT19_A.PAC_3.11.8	town	カケル	もちろんだよ……マルレーネはうれしく\nないの？		
+DATA_MAT1_MAT19_A.PAC_3.11.9	town	マルレーネ	もちろんうれしいです……。		
+DATA_MAT1_MAT19_A.PAC_3.11.10	town	マルレーネ	でも、ルシフォンに会って……彼と闘うの\nですよね？		
+DATA_MAT1_MAT19_A.PAC_3.11.11	town	カケル	それが目的で、みんながんばってきたんだ。		
+DATA_MAT1_MAT19_A.PAC_3.11.13	town	カケル	ど、どうしたの？……思い詰めた顔を\nしちゃって。		
+DATA_MAT1_MAT19_A.PAC_3.11.14	town	マルレーネ	な、何でも……ありません。		
+DATA_MAT1_MAT19_A.PAC_3.11.15	town	カケル	僕に相談してよ。		You can talk to me about it.
+DATA_MAT1_MAT19_A.PAC_3.11.16	town	マルレーネ	何でもありませんっ‼		
+DATA_MAT1_MAT19_A.PAC_3.12.0	town	カケル	マルレーネは……\nどうしちゃったんだろ？		
+DATA_MAT1_MAT19_A.PAC_3.13.1	town	カケル	マルレーネ……なんか変だよ。		Marlene... is acting kinda weird.
+DATA_MAT1_MAT19_A.PAC_3.13.2	town	マルレーネ	さっきはごめんなさい……大きな声を\n出したりして。		I'm sorry about earlier... for raising my voice.
+DATA_MAT1_MAT19_A.PAC_3.13.3	town	カケル	ううん、僕は気にしてないけど。		Nah, I don't mind.
+DATA_MAT1_MAT19_A.PAC_3.13.5	town	マルレーネ	エトさんは……どこにいるんですか？		Where... is Eto?
+DATA_MAT1_MAT19_A.PAC_3.13.6	town	カケル	さあ、誰か女の子と一緒じゃないの？		
+DATA_MAT1_MAT19_A.PAC_3.13.7	town	マルレーネ	話でもしてるのかしら？		Talking, perhaps?
+DATA_MAT1_MAT19_A.PAC_3.13.8	town	カケル	きっとエッチな事をしてるんだよ。		
+DATA_MAT1_MAT19_A.PAC_3.13.9	town	マルレーネ	ウソ……ですよね？		That's... not true, is it?
+DATA_MAT1_MAT19_A.PAC_3.13.12	town	マルレーネ	カケルさん……抱いて下さい……。		Kakeru... please hold me...
+DATA_MAT1_MAT19_A.PAC_3.13.14	town	マルレーネ	私を……しっかり抱きしめて……お願い……。		
+DATA_MAT1_MAT19_A.PAC_3.13.15	town	マルレーネ	キスする\nキスしない		
+DATA_MAT1_MAT19_A.PAC_3.14.0	town	カケル	うん……マルレーネの事が\n好きだから……いいよ。		
+DATA_MAT1_MAT19_A.PAC_3.14.1	town	マルレーネ	カケルさん……私の目を見て。		
+DATA_MAT1_MAT19_A.PAC_3.14.3	town	マルレーネ	抱いてください……何もかも\n忘れられるくらいに。		
+DATA_MAT1_MAT19_A.PAC_3.14.4	town	カケル	マルレーネ……\n一体どうしちゃったの？		
+DATA_MAT1_MAT19_A.PAC_3.14.5	town	マルレーネ	強く……強く抱きしめて下さい。		
+DATA_MAT1_MAT19_A.PAC_3.14.6	town	カケル	マルレーネ……身体が\n震えているよ。		Marlene... you're trembling.
+DATA_MAT1_MAT19_A.PAC_3.14.10	town	マルレーネ	私の事……恥じらいのない女だと思った\nでしょうね。		
+DATA_MAT1_MAT19_A.PAC_3.14.11	town	マルレーネ	もちろん思った\nそんなことはない		
+DATA_MAT1_MAT19_A.PAC_3.15.0	town	カケル	もちろんだよ、マルレーネ。		Of course I do, Marlene.
+DATA_MAT1_MAT19_A.PAC_3.15.2	town	マルレーネ	そうですよね……私から、あんな事をお願い\nしてしまったんですもの。		
+DATA_MAT1_MAT19_A.PAC_3.15.4	town	マルレーネ	でも私は後悔してません……カケルさんが\nどう思おうと、すごく幸せでした。		But I don't regret it... Whatever you may think, Kakeru, I was very happy.
+DATA_MAT1_MAT19_A.PAC_3.16.0	town	カケル	そんな事はないよ……マルレーネ。		
+DATA_MAT1_MAT19_A.PAC_3.16.1	town	マルレーネ	いいんです、私からあんな事をお願いして\nしまったのですから。		
+DATA_MAT1_MAT19_A.PAC_3.16.2	town	マルレーネ	……カケルさんに変な女だと思われても\n仕方ありません。		
+DATA_MAT1_MAT19_A.PAC_3.16.6	town	マルレーネ	ありがとう、カケルさん……あなたは優しい\n人ですね。		Thank you, Kakeru... You're a kind person.
+DATA_MAT1_MAT19_A.PAC_3.17.0	town	カケル	ううん、今のマルレーネを抱きしめる事は\nできないよ。		
+DATA_MAT1_MAT19_A.PAC_3.17.1	town	カケル	……だって、マルレーネの事が\nよくわからないんだもの。		
+DATA_MAT1_MAT19_A.PAC_3.17.3	town	マルレーネ	そうでしょうね……自分でもよくわからない\nのですから。		I suppose not... I don't really understand myself, either.
+DATA_MAT1_MAT19_A.PAC_3.18.0	town	マルレーネ	私……自分の気持ちが\nわからないんです。		
+DATA_MAT1_MAT19_A.PAC_3.18.1	town	マルレーネ	本当は気づいているのに……\nもう一人の私が、それを信じ\nさせないようにしています。		
+DATA_MAT1_MAT19_A.PAC_3.18.3	town	マルレーネ	ごめんなさい……わけの\nわからない事を言ってますね。		
+DATA_MAT1_MAT19_A.PAC_3.19.0	town	マルレーネ	自分でも驚くほど、冷静で\nいられないのです。		Even I'm surprised at how hard it is to stay calm.
+DATA_MAT1_MAT19_A.PAC_3.19.1	town	マルレーネ	……あの人の話を他の人から聞く\nたびに、心の高鳴りを押さえる事\nができないのです。		
+DATA_MAT1_MAT19_A.PAC_3.20.0	town	ネレイド	カケルさん……この村には、\nどんな人達が住んでいたんで\nしょうね。		
+DATA_MAT1_MAT19_A.PAC_3.20.1	town	カケル	うん……誰もいないから\nわからないよね。		
+DATA_MAT1_MAT19_A.PAC_3.20.2	town	ネレイド	この村にいた人達も、ルシフォン\n軍に連れ去られたんでしょうか？		
+DATA_MAT1_MAT19_A.PAC_3.20.3	town	カケル	たぶん……そうだと思う。		Probably... I think so.
+DATA_MAT1_MAT19_A.PAC_3.21.0	town	ネレイド	私達がルシフォンを倒せば……\nこの村だって元に戻るんですよね。		
+DATA_MAT1_MAT19_A.PAC_3.22.0	town	カルタス	ようカケル……この村の住人達は、\nルシフォン軍に連れ去られ\nちまったようだな。		
+DATA_MAT1_MAT19_A.PAC_3.22.1	town	カケル	うん……僕達が孤島にいる間、\nルシフォンは軍隊を増強させてた\nみたいだし。		
+DATA_MAT1_MAT19_A.PAC_3.22.2	town	カルタス	ようするに、俺達を倒すための\n準備をしてたってことだろ？		
+DATA_MAT1_MAT19_A.PAC_3.22.3	town	カルタス	……考えてみればおかしな\n話だよな。		
+DATA_MAT1_MAT19_A.PAC_3.22.4	town	カルタス	そんな事をする時間があるなら、\n……孤島にいる俺達に石の雨を\n降らした方が手っとり早いじゃ\nないか。		
+DATA_MAT1_MAT19_A.PAC_3.22.6	town	カルタス	まさかルシフォンの野郎。\n……楽しみながら俺達を倒そうと\nしてるわけじゃないだろうな？		
+DATA_MAT1_MAT19_A.PAC_3.23.0	town	カルタス	ふん、ルシフォンが楽しみながら\n俺達を倒すなら、		
+DATA_MAT1_MAT19_A.PAC_3.23.1	town	カルタス	……俺達だって楽しみながら\nルシフォンを倒してやるさ。		
+DATA_MAT1_MAT19_A.PAC_3.24.0	town	カロン	ぐうぐうぐう……カケル殿、\n好きだあ。		Snore, snore, snore... Master Kakeru, I love you...
+DATA_MAT1_MAT19_A.PAC_3.25.0	town	カケル	カロンは寝ているんだ……そっと\nしておこう。		
+DATA_MAT1_MAT19_A.PAC_3.26.0	town	ネプチューン	カケル……ドワラルの村の東には、\nポーの港街があるんですって。		Kakeru... they say there's a port town called Poe east of Dwaral.
+DATA_MAT1_MAT19_A.PAC_3.26.1	town	カケル	港街ってことは……。		
+DATA_MAT1_MAT19_A.PAC_3.26.2	town	ネプチューン	そうよカケル……この大陸から、\nさらに東にある大陸に渡る事に\nなるわね。		
+DATA_MAT1_MAT19_A.PAC_3.27.0	town	ネプチューン	カケル……ライムリン大陸には、\n私達が目指すライムリン王国が\nあるはずよ。		
+DATA_MAT1_MAT19_A.PAC_3.28.0	town	ゴロンゴン	……街や村をルシフォン軍から\n奪い返しても、住んでるやつらは\n一人もいやしない。		
+DATA_MAT1_MAT19_A.PAC_3.28.1	town	ゴロンゴン	私のかわいいバナナちゃんを、\n誰に売ればいいと言うんだ？		
+DATA_MAT1_MAT19_A.PAC_3.29.0	town	ゴロンゴン	カケル……バナナが世界の主食に\nなる日がくればいいよなあ。		Kakeru... wouldn't it be great if one day bananas became the world's staple food?
+DATA_MAT1_MAT19_A.PAC_3.29.1	town	カケル	そう思ってるのは、たぶん\nゴロンゴンだけだよ。		
+DATA_MAT1_MAT19_A.PAC_3.30.0	town	ゴロンゴン	みんなバナナのすばらしさを\n知らなすぎるよ。		
+DATA_MAT1_MAT19_A.PAC_3.30.1	town	ゴロンゴン	……バナナ屋さんを開く前に、\n布教活動をしないといけないな。		
+DATA_MAT1_MAT19_A.PAC_3.31.0	town	パンドラ	うーん、お客さぁん……だめよ、\nそんな所さわっちゃあ。		
+DATA_MAT1_MAT19_A.PAC_3.33.0	town	メイフェア	カケルさん、この村の家って\n変ですよね……地面よりひくい\n位置にゆかがあるんですもの。		
+DATA_MAT1_MAT19_A.PAC_3.33.1	town	カケル	そう言われてみればそうだよね。		Now that you mention it, you're right.
+DATA_MAT1_MAT19_A.PAC_3.33.2	town	メイフェア	じめじめしてて、住みやすいとは\n思えませんけど……。		
+DATA_MAT1_MAT19_A.PAC_3.33.3	town	メイフェア	きっと、じめじめしてるのが\n好きな人達だったんでしょうね。		
+DATA_MAT1_MAT19_A.PAC_3.33.5	town	カケル	じめじめしてるのが好きって、\n……どんな人達なんだ？		
+DATA_MAT1_MAT19_A.PAC_3.34.0	town	メイフェア	カケルさん、家の中にカビが\n生えてます。		
+DATA_MAT1_MAT19_A.PAC_3.34.1	town	カケル	うん、このままだと僕達まで\nカビだらけになっちゃうかもね。		
+DATA_MAT1_MAT19_A.PAC_3.34.3	town	メイフェア	カケルさん、変な事を考えないで\n下さい……。		
+DATA_MAT1_MAT19_A.PAC_3.35.0	town	メイフェア	カケルさん。\n……今日もいい天気ですね。		
+DATA_MAT1_MAT19_A.PAC_3.36.0	town	クラリス	カケル……エトとナターシャって\nさあ。		Kakeru... about Eto and Natasha...
+DATA_MAT1_MAT19_A.PAC_3.36.1	town	カケル	そうだよ、恋人同士だよ。		Yep, they're lovers.
+DATA_MAT1_MAT19_A.PAC_3.36.3	town	クラリス	聞き終ってないのに、先に答えを\n言うなよ……もう。		
+DATA_MAT1_MAT19_A.PAC_3.37.0	town	クラリス	あーあ……エトなんか、好きに\nなるんじゃなかったよ。		Aaah... I never should've fallen for someone like Eto.
+DATA_MAT1_MAT19_A.PAC_3.37.1	town	カケル	クラリス、僕なんかどう？		
+DATA_MAT1_MAT19_A.PAC_3.37.3	town	クラリス	あっはっはっ‼冗談は顔だけに\nしてくれ。		
+DATA_MAT1_MAT19_A.PAC_3.38.0	town	クラリス	この闘いが終ったら……普通の\n女の子に戻って、格好いい彼氏を\nつくって。		
+DATA_MAT1_MAT19_A.PAC_3.38.1	town	カケル	うんうん、それで？		
+DATA_MAT1_MAT19_A.PAC_3.38.3	town	クラリス	何を言わせるんだよ……\n恥ずかしくなっちまったじゃ\nねぇか。		
+DATA_MAT1_MAT19_A.PAC_3.39.0	town	クラリス	カケルさあ……早くルシフォンを\n倒して、カタギに戻ろうぜ。		
+DATA_MAT1_MAT19_A.PAC_3.40.0	town	サントス	いやあ、今回は特に激しい闘い\nだったな……もう身体が\nボロボロだよ。		
+DATA_MAT1_MAT19_A.PAC_3.40.1	town	カケル	うん……だんだんルシフォン軍も\n強くなってくるね。		Yeah... Lushifon's army keeps getting stronger.
+DATA_MAT1_MAT19_A.PAC_3.40.2	town	サントス	それだけ俺達が、ルシフォンが\nいる場所に近づいているって事さ。		
+DATA_MAT1_MAT19_A.PAC_3.40.3	town	サントス	……やつらも必死なんだぜ、\nきっと。		
+DATA_MAT1_MAT19_A.PAC_3.40.4	town	カケル	ルシフォン以外は必死だろうけど、\n……ルシフォンはどうか\nわからないよ。		
+DATA_MAT1_MAT19_A.PAC_3.40.5	town	サントス	何言ってるんだい……ルシフォン\nにだって、よゆうなんかないさ。		
+DATA_MAT1_MAT19_A.PAC_3.40.6	town	サントス	なんたって俺達は、この世界で\n最強の軍隊だからな。\n……はっはっはっ‼		
+DATA_MAT1_MAT19_A.PAC_3.41.0	town	サントス	ここはドワラルの村だろ？\n……この村の東には、ポーの港街\nがあるそうだぜ。		
+DATA_MAT1_MAT19_A.PAC_3.42.0	town	ガリバン	カケル殿……先ほどの闘いは、\n今までになく激しいもので\nあったぞい。		Master Kakeru... that last battle was fiercer than any before it, I tell ye.
+DATA_MAT1_MAT19_A.PAC_3.42.1	town	カケル	うん……ルシフォン軍も、\nだんだん強くなってくるね。		Yeah... Lushifon's army keeps getting stronger.
+DATA_MAT1_MAT19_A.PAC_3.42.2	town	ガリバン	なーに、我々の軍隊は史上最強だ\nぞい。		
+DATA_MAT1_MAT19_A.PAC_3.42.3	town	ガリバン	……やつらがいくら軍隊を増強\nしようと、我々にかなうわけが\nないぞい。		
+DATA_MAT1_MAT19_A.PAC_3.43.0	town	ガリバン	カケル殿、ドワラルの村の東には\nポーの港街があるそうだぞい。		Master Kakeru, I hear there's a port town called Poe east of Dwaral, I tell ye.
+DATA_MAT1_MAT19_A.PAC_3.44.0	town	ビアンカ	カケルさん……ドラゴンが味方に\nついてくれると、やはり心強い\nですね。		
+DATA_MAT1_MAT19_A.PAC_3.44.1	town	カケル	うん、ルシフォン軍もびっくり\nしてるよ。		
+DATA_MAT1_MAT19_A.PAC_3.44.2	town	カケル	……まさかホワイトドラゴンが、\n僕達の味方につくなんて思っても\nみなかっただろうから。		
+DATA_MAT1_MAT19_A.PAC_3.44.3	town	ビアンカ	思ってもみなかったと言えば……\nエトさんとナターシャさん\nですよね。		Speaking of never dreaming... there's Eto and Natasha, isn't there?
+DATA_MAT1_MAT19_A.PAC_3.44.4	town	カケル	いきなり話題を変えないでよ、\nビアンカ。		Don't change the subject out of nowhere, Bianca.
+DATA_MAT1_MAT19_A.PAC_3.44.5	town	ビアンカ	カケルさんは悔しくないの\nですか？……おさななじみ\nであるナターシャさんを取られて。		
+DATA_MAT1_MAT19_A.PAC_3.44.7	town	カケル	ビアンカ……もうその話は\nやめよう。僕は今ナターシャを\n助けだすことに集中したいんだ。		
+DATA_MAT1_MAT19_A.PAC_3.44.8	town	ビアンカ	……そうですね……ごめんなさい。		...You're right... I'm sorry.
+DATA_MAT1_MAT19_A.PAC_3.45.0	town	ビアンカ	ナターシャさんって……かわいい\nですよね。		
+DATA_MAT1_MAT19_A.PAC_3.45.1	town	カケル	ビアンカだってかわいいよ。		
+DATA_MAT1_MAT19_A.PAC_3.45.2	town	ビアンカ	私はかわいいのではなく、\n美しいのです。		
+DATA_MAT1_MAT19_A.PAC_3.45.4	town	ビアンカ	……なんてことでも言わないと、\n気持ちがおさまりませんわ。		
+DATA_MAT1_MAT19_A.PAC_3.45.5	town	ビアンカ	……こんな気持ちになるなんて、\n生まれて初めての事ですもの。		
+DATA_MAT1_MAT19_A.PAC_3.46.0	town	ビアンカ	正直に言うと……私、今でも\nエトさんが好きです。		
+DATA_MAT1_MAT19_A.PAC_3.47.0	town	ネクラマンサー	ど、どうすればいいのだ。		
+DATA_MAT1_MAT19_A.PAC_3.47.1	town	カケル	ネクラマンサーって、いつも\n悩んでいるね。		Necromancer, you're always worrying about something.
+DATA_MAT1_MAT19_A.PAC_3.47.2	town	ネクラマンサー	今度の悩みは特別なのだ。\n……生まれて初めて、恋をして\nしまった。		
+DATA_MAT1_MAT19_A.PAC_3.47.3	town	カケル	へえ……相手は誰なの？		
+DATA_MAT1_MAT19_A.PAC_3.47.4	town	ネクラマンサー	実は……私自身にだ。		The truth is... with myself.
+DATA_MAT1_MAT19_A.PAC_3.47.5	town	ネクラマンサー	……私は、私のこの暗く\nいじましい性格にほれてしまった\nのだ。		
+DATA_MAT1_MAT19_A.PAC_3.47.6	town	カケル	じゃあね、ネクラマンサー。\n……ふられないように\nがんばってね。		
+DATA_MAT1_MAT19_A.PAC_3.47.7	town	ネクラマンサー	ああ……自分の事を考えただけで、\n心臓がドキドキする。		
+DATA_MAT1_MAT19_A.PAC_3.48.0	town	ネクラマンサー	ああ、私の顔、私の性格、\n私の身体……全てがいとおしい。		
+DATA_MAT1_MAT19_A.PAC_3.49.0	town	セイラ	カケル……このすらりと伸びた\n脚を見て。		Kakeru... look at these long, slender legs.
+DATA_MAT1_MAT19_A.PAC_3.49.1	town	カケル	じいいいいい。		
+DATA_MAT1_MAT19_A.PAC_3.49.2	town	セイラ	きれいな脚でしょ？		Pretty legs, aren't they?
+DATA_MAT1_MAT19_A.PAC_3.49.3	town	カケル	確かにきれいだけど……\nどうして脚にばかりこだわるの？		
+DATA_MAT1_MAT19_A.PAC_3.49.4	town	セイラ	……誰にも言わない？		
+DATA_MAT1_MAT19_A.PAC_3.49.5	town	セイラ	誰にも言わない\nみんなに言っちゃう		
+DATA_MAT1_MAT19_A.PAC_3.50.0	town	カケル	うん、言わない。		Okay, I won't tell.
+DATA_MAT1_MAT19_A.PAC_3.50.1	town	セイラ	実はね……私、子供の頃……、\nふとってたの。		
+DATA_MAT1_MAT19_A.PAC_3.50.2	town	カケル	えーっ⁉セ、セイラが⁉		
+DATA_MAT1_MAT19_A.PAC_3.50.3	town	セイラ	しーーーーっ‼声が大きいわよっ。		
+DATA_MAT1_MAT19_A.PAC_3.50.4	town	カケル	信じられないなあ。		
+DATA_MAT1_MAT19_A.PAC_3.50.5	town	セイラ	特に脚なんか、ひょうたん\nみたいな形をしてて……こう、\nぷくぷくっと。		
+DATA_MAT1_MAT19_A.PAC_3.50.6	town	カケル	なんだ……かわいいじゃない。		Aw... that sounds cute.
+DATA_MAT1_MAT19_A.PAC_3.50.8	town	セイラ	本当にかわいいと思う？		You really think it's cute?
+DATA_MAT1_MAT19_A.PAC_3.50.11	town	セイラ	カケル……あんたって優しいね。		Kakeru... you're sweet, you know that?
+DATA_MAT1_MAT19_A.PAC_3.51.0	town	カケル	ううん、僕はおしゃべりだから\nみんなに言っちゃうよ。		
+DATA_MAT1_MAT19_A.PAC_3.51.2	town	セイラ	じゃあ……教えてあげないわ。		Then... I'm not telling you.
+DATA_MAT1_MAT19_A.PAC_3.52.0	town	セイラ	カケル……私って、もう少し\nふとった方がいいかしら？		
+DATA_MAT1_MAT19_A.PAC_3.52.1	town	カケル	ううん、今よりふとらない方が\nいいよ……きっとみにくくなる\nもの。		
+DATA_MAT1_MAT19_A.PAC_3.52.3	town	セイラ	なぐるわよ、カケル。		
+DATA_MAT1_MAT19_A.PAC_3.53.0	town	セイラ	ああ、早くルシフォンに……\nこの脚を見てもらいたいわあ。		Ahh, I can't wait for Lushifon... to see these legs.
+DATA_MAT1_MAT19_A.PAC_3.54.0	town	ロザリンド	カケルう……セイルを普通の剣士\nに戻してよ。		Kakeruuu... turn Seil back into a regular swordsman.
+DATA_MAT1_MAT19_A.PAC_3.54.1	town	カケル	そんなことはできないよ……空を\n飛べる部隊がいないと、これから\nの闘いが苦しくなるからね。		
+DATA_MAT1_MAT19_A.PAC_3.54.2	town	ロザリンド	だって、だって……セイルったら\nドラゴン酔いで、私とロクに話も\nしてくれないのよ。		
+DATA_MAT1_MAT19_A.PAC_3.55.0	town	ロザリンド	ドラゴンナイトなんだから、\nドラゴンの背中に乗って酔わない\nでほしいわあ。		He's a Dragon Knight, so I wish he wouldn't get sick riding on a dragon's back.
+DATA_MAT1_MAT19_A.PAC_3.56.0	town	ロザリンド	あ……カケル。		Ah... Kakeru.
+DATA_MAT1_MAT19_A.PAC_3.56.1	town	カケル	ロザリンド、今日はセイルと一緒じゃ\nないの？		
+DATA_MAT1_MAT19_A.PAC_3.56.3	town	ロザリンド	カケルは……好きな人から嫌いって\n言われた事がある？		
+DATA_MAT1_MAT19_A.PAC_3.56.5	town	カケル	あるよ……。		Yeah... they have.
+DATA_MAT1_MAT19_A.PAC_3.56.6	town	ロザリンド	それって……すっごく悲しいわよね。		It's... really sad, isn't it.
+DATA_MAT1_MAT19_A.PAC_3.56.7	town	カケル	うん……悲しいね。		
+DATA_MAT1_MAT19_A.PAC_3.56.8	town	ロザリンド	あーあ……どうしてこうなっちゃうのかしら。		
+DATA_MAT1_MAT19_A.PAC_3.56.11	town	ロザリンド	ううん、なんでもない……もういいの、\n済んだことなんだから。		
+DATA_MAT1_MAT19_A.PAC_3.57.0	town	ロザリンド	なんか……誰でもよくなって\nきちゃった。		
+DATA_MAT1_MAT19_A.PAC_3.57.2	town	ロザリンド	誰にでもいいから……\nめちゃめちゃにされたい\n気持ちだわ。		
+DATA_MAT1_MAT19_A.PAC_3.59.0	town	ピエール	ふう……もうくたくただよ。		Phew... I'm totally beat.
+DATA_MAT1_MAT19_A.PAC_3.59.1	town	ピエール	なあカケル、俺達はいつまで\n闘い続ければいいんだ？\n……このままずっと闘ってたら、\nそのうちに倒れちゃうぜ。		
+DATA_MAT1_MAT19_A.PAC_3.59.2	town	カケル	倒れるんだったら、ルシフォンを\n倒した後にしてね。		
+DATA_MAT1_MAT19_A.PAC_3.59.4	town	ピエール	お前……鬼のような事を言うなあ。		
+DATA_MAT1_MAT19_A.PAC_3.60.0	town	ピエール	他のみんなだって疲れてるんだ。\n……この村でゆっくりと\n休もうぜ。		
+DATA_MAT1_MAT19_A.PAC_3.60.1	town	カケル	僕達がゆっくりしてたら……\nきっとまた黒い霧が動き出すよ。		
+DATA_MAT1_MAT19_A.PAC_3.60.2	town	ピエール	どうして黒い霧が動き出すって\nわかるんだよ……。		
+DATA_MAT1_MAT19_A.PAC_3.60.3	town	カケル	ルシフォンが退屈するからだよ。\n……きっと。		
+DATA_MAT1_MAT19_A.PAC_3.60.5	town	ピエール	そうだな……カケルの言う通り\nかも知れないな。		
+DATA_MAT1_MAT19_A.PAC_3.61.0	town	ピエール	ルシフォンさえ倒せば、俺達は\nヒーローになれるんだ。		
+DATA_MAT1_MAT19_A.PAC_3.61.1	town	ピエール	……疲れてるけど、がんばって\nみるかな。		
+DATA_MAT1_MAT19_A.PAC_3.62.0	town	ジーナ	あ……カケルさん。		Ah... Kakeru.
+DATA_MAT1_MAT19_A.PAC_3.62.1	town	カケル	やあジーナ、昨日の夜は\n眠れたの？		Hi, Gina. Did you sleep okay last night?
+DATA_MAT1_MAT19_A.PAC_3.62.3	town	ジーナ	好きな男の子の事を考えてたら、\n……朝になっちゃったの。		
+DATA_MAT1_MAT19_A.PAC_3.63.0	town	ジーナ	彼の事を考えると、身体が\n熱くなってくるの……私って\n変なのかしら？		
+DATA_MAT1_MAT19_A.PAC_3.63.1	town	カケル	ううん、変じゃないと思うよ。\n……ジーナには好きな人が\nいるんだね。		
+DATA_MAT1_MAT19_A.PAC_3.63.2	town	ジーナ	好きよ……大好き。		
+DATA_MAT1_MAT19_A.PAC_3.64.0	town	ジーナ	ルシフォンを倒したら……あの人\nとデートがしたい。		Once we defeat Lushifon... I want to go on a date with him.
+DATA_MAT1_MAT19_A.PAC_3.65.0	town	ジーナ	カケルさん……私、恥ずかしい。\n私ね……カケルさんの事が大好き。		
+DATA_MAT1_MAT19_A.PAC_3.65.1	town	カケル	僕もジーナが好きだよ……爆弾の\n使い方もうまいし。		I like you too, Gina... and you're great with bombs, too.
+DATA_MAT1_MAT19_A.PAC_3.65.3	town	ジーナ	私が普通の女の子だったら、\n……嫌い？		
+DATA_MAT1_MAT19_A.PAC_3.65.4	town	カケル	好きだよ……だって、仲間だもの。		
+DATA_MAT1_MAT19_A.PAC_3.65.6	town	ジーナ	私が仲間じゃなかったら、\n……嫌い？		
+DATA_MAT1_MAT19_A.PAC_3.65.7	town	カケル	好きだよ……だってジーナは\nかわいいもの。		I'd still like you... 'cause you're cute, Gina.
+DATA_MAT1_MAT19_A.PAC_3.65.9	town	ジーナ	うふふっ……その言葉が聞きた\nかったの。		Ehehe... that's what I wanted to hear.
+DATA_MAT1_MAT19_A.PAC_3.66.0	town	ジーナ	ねえカケルさん。\n……ナターシャさんの事、\nどう思う？		
+DATA_MAT1_MAT19_A.PAC_3.66.1	town	カケル	どう思うって……。		What do I think...?
+DATA_MAT1_MAT19_A.PAC_3.66.2	town	ジーナ	ナターシャさんって、カケルさん\nの事が好きなんじゃないかしら？		
+DATA_MAT1_MAT19_A.PAC_3.66.4	town	カケル	ジーナ、どうしてそんな事を\n言うの？		
+DATA_MAT1_MAT19_A.PAC_3.66.5	town	ジーナ	あのね、私がどうしてそう\n思ったかと言うと……		
+DATA_MAT1_MAT19_A.PAC_3.66.6	town	ジーナ	ナターシャさんがカケルさんを\n見る時のしせんなの。		
+DATA_MAT1_MAT19_A.PAC_3.66.7	town	カケル	しせん？		
+DATA_MAT1_MAT19_A.PAC_3.66.8	town	ジーナ	同じ女の子だからわかるけど、\n……あのしせんは、好きな人を\n見る時の目だわ。		
+DATA_MAT1_MAT19_A.PAC_3.67.0	town	ジーナ	私ね……カケルさんと一緒に\nいれればいいの。		
+DATA_MAT1_MAT19_A.PAC_3.68.0	town	ラビット	にょにょにょにょ。\n……カケルだにょ。		
+DATA_MAT1_MAT19_A.PAC_3.68.1	town	カケル	やあラビット。\n……だいぶ活躍してるよね。		
+DATA_MAT1_MAT19_A.PAC_3.68.2	town	ラビット	そう言われるとうれしいにょ。\n……カケルみたいに、みんなから\n尊敬されたいにょ。		
+DATA_MAT1_MAT19_A.PAC_3.68.4	town	カケル	僕って……尊敬されてるの？		Me...? People respect me?
+DATA_MAT1_MAT19_A.PAC_3.68.5	town	ラビット	口に出して言わないけど、みんな\nカケルがいるからここまでこれた\nって思ってるにょ。		
+DATA_MAT1_MAT19_A.PAC_3.68.6	town	ラビット	……僕も同感だにょ。		
+DATA_MAT1_MAT19_A.PAC_3.69.0	town	ラビット	僕もがんばるにょ……これからも\nよろしくだにょ。		
+DATA_MAT1_MAT19_A.PAC_3.70.0	town	パウエル	カケル殿、激しい闘いで\nござったな……拙者も、何度か\n危ない目にあってたでござる。		
+DATA_MAT1_MAT19_A.PAC_3.70.1	town	パウエル	しかしカケル殿は強いでござるな。\n……ほとほと感心したでござるよ。		
+DATA_MAT1_MAT19_A.PAC_3.71.0	town	パウエル	この村を東に行けば、港街がある\nといううわさでござる……また\n船旅でござるな、カケル殿。		They say there is a port town east of this village... Another voyage, Master Kakeru.
+DATA_MAT1_MAT19_A.PAC_3.72.0	town	ターニャン	にゃんにゃん、さすがに疲れた\nんだにゃん。		
+DATA_MAT1_MAT19_A.PAC_3.72.1	town	ターニャン	カケルは、私よりずーっと前から\n闘い続けてるにゃん。\n……すごい体力だと思うにゃん。		
+DATA_MAT1_MAT19_A.PAC_3.73.0	town	ターニャン	にゃんにゃん、私は強い男が\n好きだにゃん。\n……カケルにほれそうだにゃん。		
+DATA_MAT1_MAT19_A.PAC_3.74.0	town	バルカン	カケル、さっきマルレーネに\n話しかけたんだが……彼女は\nロクに返事もしないのだ。		
+DATA_MAT1_MAT19_A.PAC_3.74.1	town	バルカン	……まったく、美人というものは\n扱いにくいものだ。		
+DATA_MAT1_MAT19_A.PAC_3.74.2	town	カケル	そうかなあ……マルレーネは、\n自分で自分の事を美人だなんて\n思ってないよ。		
+DATA_MAT1_MAT19_A.PAC_3.74.3	town	バルカン	ふん、ならばいいことを教えて\nやろう。		
+DATA_MAT1_MAT19_A.PAC_3.74.4	town	バルカン	……マルレーネとまともに話を\nしたことがあるのは、エトと\nお前ぐらいのもんだぞ。		
+DATA_MAT1_MAT19_A.PAC_3.74.6	town	バルカン	そうだとも……あの女は、なぜか\nエトとお前しか相手にしないのだ。		
+DATA_MAT1_MAT19_A.PAC_3.75.0	town	バルカン	マルレーネめ……今度こそ話を\nしてやるぞ。		Marlene... this time I'll get a conversation out of you for sure.
+DATA_MAT1_MAT19_A.PAC_3.76.0	town	カケル	やあ、トルル……やっぱり\nドラゴンがいるとすごいね。		Hi, Torul... having a dragon around really is amazing.
+DATA_MAT1_MAT19_A.PAC_3.76.1	town	トルル	ちぇっ、何を言ってるんだい。\n……僕はおじーちゃんに言われた\nから、仕方なく闘ってるんだい。		
+DATA_MAT1_MAT19_A.PAC_3.77.0	town	トルル	早くドラゴンの砦に\n戻りたいなあ……。		
+DATA_MAT1_MAT19_A.PAC_3.77.1	town	カケル	ルシフォンを倒せば、ドラゴンの\n砦に戻れるよ……きっと。		
+DATA_MAT1_MAT19_A.PAC_3.77.3	town	トルル	だめだよ、きっと……\nおじーちゃんは、僕を人間の\n世界に戻そうとするもの。		
+DATA_MAT1_MAT19_A.PAC_3.78.0	town	トルル	僕の背中にも、はねが生えて\nこないかな……ふう。		
+DATA_MAT1_MAT19_A.PAC_3.79.0	town	カケル	あ、ロイドンと……ベイリット？\nめずらしい組合わせだなあ。		
+DATA_MAT1_MAT19_A.PAC_3.79.1	town	ベイリット	何よ、その態度は！		
+DATA_MAT1_MAT19_A.PAC_3.79.2	town	ロイドン	何……って言われても……。		
+DATA_MAT1_MAT19_A.PAC_3.79.3	town	ベイリット	気に入らない事があるんなら\nかかってきなさいよ。		
+DATA_MAT1_MAT19_A.PAC_3.79.4	town	ベイリット	それとも女のあたし相手に\n勝つ自信もないわけ？		
+DATA_MAT1_MAT19_A.PAC_3.79.5	town	ロイドン	でも……仲間同士があらそう必要\nなんてないだろう？		
+DATA_MAT1_MAT19_A.PAC_3.79.6	town	ベイリット	誰が……！		
+DATA_MAT1_MAT19_A.PAC_3.79.7	town	カケル	やあ、ロイドンにベイリット。		
+DATA_MAT1_MAT19_A.PAC_3.79.8	town	ベイリット	きゃあああっ！\n突然出て来ないでってばっ！\n何回言ったらわかるのよ、もう！		
+DATA_MAT1_MAT19_A.PAC_3.79.9	town	カケル	何してたの？		
+DATA_MAT1_MAT19_A.PAC_3.79.10	town	ロイドン	いや……なんでもないよ。		
+DATA_MAT1_MAT19_A.PAC_3.79.11	town	ロイドン	ちょっと小説を書くための\n謎解きにつきあってもらって\nいただけだから。		
+DATA_MAT1_MAT19_A.PAC_3.79.12	town	カケル	謎解き？		
+DATA_MAT1_MAT19_A.PAC_3.79.13	town	ロイドン	うん……なぜルシフォンは\n僕達に一気にとどめをささないの\nかってね。		
+DATA_MAT1_MAT19_A.PAC_3.79.14	town	ロイドン	彼がその気なら、僕達が難破して\nいた時期は絶好のチャンスだった。\nなのに、彼はそうしなかった。\nなぜだい？		
+DATA_MAT1_MAT19_A.PAC_3.79.15	town	カケル	さあ……僕にはわかんないよ。		
+DATA_MAT1_MAT19_A.PAC_3.79.16	town	ロイドン	僕だってそうさ。だからこそ、\nこの謎を解いておきたいんだよ。		
+DATA_MAT1_MAT19_A.PAC_3.79.17	town	ロイドン	誰にも解けない謎が放って\nおかれたままの小説なんて\nおかしいだろう？		
+DATA_MAT1_MAT19_A.PAC_3.79.18	town	カケル	……それでどうしてベイリットが\n怒るのさ？		
+DATA_MAT1_MAT19_A.PAC_3.79.19	town	ベイリット	う……あ、あたしは、わかんない\n事を聞かれるのは嫌いなのよ！		
+DATA_MAT1_MAT19_A.PAC_3.79.20	town	カケル	……だってさ、ロイドン。		
+DATA_MAT1_MAT19_A.PAC_3.79.21	town	ロイドン	うん、僕が無神経だったみたい\nだね……ごめん。		
+DATA_MAT1_MAT19_A.PAC_3.79.22	town	ベイリット	わ、わかればいーのよ。\n……わかれば……じゃあね。		
+DATA_MAT1_MAT19_A.PAC_3.80.0	town	ベイリット	何よ……人の心の中を見すかした\nような事言ってくれちゃってさ。		
+DATA_MAT1_MAT19_A.PAC_3.80.1	town	ベイリット	あーもう、イラつくったらありゃ\nしない！なんなのよ、あいつは！		
+DATA_MAT1_MAT19_A.PAC_3.81.0	town	ロイドン	やあカケル君……さっきの闘いはさらに\nすごかったね。		
+DATA_MAT1_MAT19_A.PAC_3.81.1	town	ロイドン	……僕は離れて見てたけど、血が逆流するか\nと思えるほど興奮したよ。		
+DATA_MAT1_MAT19_A.PAC_3.81.2	town	カケル	ロイドンも一緒に闘えばいいのに、\n……きっと楽しいと思うよ。		
+DATA_MAT1_MAT19_A.PAC_3.81.3	town	ロイドン	確かに一緒に闘えばすばらしい文章が書ける\nだろうけど……僕にはその勇気がないんだ。		
+DATA_MAT1_MAT19_A.PAC_3.81.5	town	ロイドン	カケル君に誘われると、ついついその気に\nなっちゃいそうだね。		
+DATA_MAT1_MAT19_A.PAC_3.81.6	town	ロイドン	……でもやっぱり僕は、カケル君の話を\n聞いて想像力をふくらませる事にするよ。		
+DATA_MAT1_MAT19_A.PAC_3.81.7	town	ロイドン	さあカケル君、今日は何色のノートがいい？\n……もちろん話はしてくれるんだろ？		
+DATA_MAT1_MAT19_A.PAC_3.82.0	town	ロイドン	やあ、カケル君。\nまた僕に話をしてくれるのかい？		
+DATA_MAT1_MAT19_A.PAC_3.83.0	town	ラスカス	こら人間……私に気安く話し\nかけるな。		
+DATA_MAT1_MAT19_A.PAC_3.83.2	town	ラスカス	ふん、一つだけいい事を教えて\nやるぞ……空を飛んでいる時に\n見えたんだが、この村の東には\n港街があるようだな。		
+DATA_MAT1_MAT19_A.PAC_3.84.0	town	ラスカス	私は誇り高きホワイトドラゴンだ。\n……人間などと話をする気はない。		
+DATA_MAT1_MAT19_A.PAC_3.85.0	town	サイレス	しっしっしっ、あっちに行ってろ。\n……私に触っていいのは、\nトルルとセイル様だけだ。		
+DATA_MAT1_MAT19_A.PAC_3.86.0	town	サイレス	しっしっしっ、あっちに行けと\n言うのがわからんのか。		
+DATA_MAT1_MAT19_A.PAC_3.87.0	town	ライナス	はあはあはあ……ちくしょう、\nやっとドラゴンの砦から逃げ\n出せた。		Huff, huff, huff... Dwat it, I finally got away fwom the Dragon Fortress.
+DATA_MAT1_MAT19_A.PAC_3.87.1	town	ライナス	……あいつらときたら、\nこの俺様をルシフォンの仲間と\nかん違いしやがって……		
+DATA_MAT1_MAT19_A.PAC_3.87.2	town	カケル	ライナスっ‼		
+DATA_MAT1_MAT19_A.PAC_3.87.3	town	ライナス	ぎゃあああああっ‼\nドラゴンのやつらが追っかけて\nきたあ……って、なんだお前か。		
+DATA_MAT1_MAT19_A.PAC_3.87.4	town	カケル	ねえ、ライナスも僕達と一緒に\n闘おうよ。		
+DATA_MAT1_MAT19_A.PAC_3.87.5	town	カケル	相手がライナスだったら、\nルシフォン軍も逃げ出したくなる\nこと間違いなしだよ。		
+DATA_MAT1_MAT19_A.PAC_3.87.6	town	カケル	……いろんな意味で。		
+DATA_MAT1_MAT19_A.PAC_3.87.7	town	ライナス	そ、そうか。		
+DATA_MAT1_MAT19_A.PAC_3.87.8	town	ライナス	ふっ、カケル。お前もなかなか人\nを見る目が出来てきたじゃねえか。\n……で、俺様は闘いの役に立つと\n思うか？		
+DATA_MAT1_MAT19_A.PAC_3.87.9	town	ライナス	役に立つ\n役に立たない		
+DATA_MAT1_MAT19_A.PAC_3.88.0	town	カケル	聞くまでもないさ。十分役に\n立つに決まっているよ！		
+DATA_MAT1_MAT19_A.PAC_3.88.1	town	ライナス	そうか……そこまで言われちゃ\nしょうがねえ。		
+DATA_MAT1_MAT19_A.PAC_3.88.2	town	ライナス	お前達がピンチになったら\nそのうち闘いに加わってやるぜ。		
+DATA_MAT1_MAT19_A.PAC_3.89.0	town	カケル	……うす気味悪い笑いを\nうかべながら……行っちゃった。		
+DATA_MAT1_MAT19_A.PAC_3.90.0	town	カケル	あはは、きっと全然役に\n立たないよ。		
+DATA_MAT1_MAT19_A.PAC_3.90.3	town	カケル	だって闘いってきびしいもの\nなんだよ？		
+DATA_MAT1_MAT19_A.PAC_3.90.4	town	カケル	軟弱で弱虫でスケベで\n見栄っ張りで……ついでに心の\n底まで腐りきってる君が役に\n立つと思う？		
+DATA_MAT1_MAT19_A.PAC_3.90.5	town	ライナス	うおうっ⁉		
+DATA_MAT1_MAT19_A.PAC_3.90.6	town	カケル	ついでに10歳になるまで、\n夜中に一人でおしっこにも\n行けなかったという君が……。		
+DATA_MAT1_MAT19_A.PAC_3.90.7	town	ライナス	おおおお……！\n俺様のトップ・シークレットまで、\n……なぜ知っているんだ⁉		
+DATA_MAT1_MAT19_A.PAC_3.90.8	town	ライナス	ち、ちきしょう！\nおぼえてろよおおおおぉぉ！		
+DATA_MAT1_MAT19_A.PAC_3.91.0	town	カケル	あはは、泣きながら走って\n行っちゃったよ。		
+DATA_MAT1_MAT19_A.PAC_3.91.2	town	カケル	あ。10歳まで夜中に一人で\nトイレに行けなかったのは\nセイルだった。		
+DATA_MAT1_MAT19_A.PAC_3.92.1	town	カケル	ここを出るとドラゴンの砦に戻る\n事になるな。\n……つまり戻るって事だ。		
+DATA_MAT1_MAT19_A.PAC_3.93.0	town	カケル	あれれ……また間違えちゃった。		
+DATA_MAT1_MAT19_A.PAC_3.95.0	town	カケル	そろそろ出発したいなあ。		I kinda want to get going soon.
+DATA_MAT1_MAT19_A.PAC_3.96.0	town	マルレーネ	カケルさん、エトさんが出発する\nって言ってました。		Kakeru, Eto said we're setting out.
+DATA_MAT1_MAT19_A.PAC_3.96.1	town	カケル	よーし、がんばるぞお。		All right, time to give it my all!
+DATA_MAT1_MAT19_A.PAC_3.96.2	town	マルレーネ	カケルさん……ケガをしない\nように、気をつけて下さいね。		
+DATA_MAT1_MAT19_A.PAC_3.96.3	town	カケル	うん、平気だよ。		
+DATA_MAT1_MAT19_A.PAC_3.96.4	town	カケル	エトお‼早く行こうよお‼		
+DATA_MAT1_MAT19_A.PAC_3.96.5	town	エト	ち、ちょっと待ってくれ。\n……すぐに行くから。		
+DATA_MAT1_MAT19_A.PAC_3.96.6	town	カケル	マルレーネ、僕達だけで\n行っちゃおう。		
+DATA_MAT1_MAT19_A.PAC_3.96.7	town	エト	こらっ‼聞こえたぞっ‼		
+DATA_MAT1_MAT19_A.PAC_3.97.0	town		みんな‼東に向けて出発だあ‼\n……東にはポーの港街があるぞ‼		
+DATA_MAT1_MAT19_A.PAC_3.97.1	town		そこをルシフォン軍から奪って\n船に乗れば、今度こそ\nライムリン大陸だぞ‼		
+DATA_MAT1_MAT19_A.PAC_3.97.2	town	カケル	わくわくするなあ、ついに\nライムリン大陸に行けるんだ。		
+DATA_MAT1_MAT19_A.PAC_3.97.3	town	エト	よーし、みんな出発だあ‼		
+DATA_MAT1_MAT19_A.PAC_3.98.0	town	カケル	僕はもう十分に休んだよ……早く\n東に行きたいなあ。		I've had plenty of rest already... I really want to head east soon.
+DATA_MAT1_MAT19_A.PAC_3.99.0	town	マルレーネ	はあはあはあ……だめですよ、\n一人で外に出たら。		
+DATA_MAT1_MAT19_A.PAC_3.99.1	town	カケル	うん……マルレーネが\nそう言うんだったら、外に\n出るのはやめるよ。		
+DATA_MAT1_MAT19_A.PAC_3.99.2	town	マルレーネ	行く時は一緒ですから、\n……忘れないで下さいね。		
+DATA_MAT1_MAT19_A.PAC_3.100.1	town	カケル	もう一度、外に出ようと\nすると……。		
+DATA_MAT1_MAT19_A.PAC_3.101.0	town	マルレーネ	はあはあはあ……どうして外に\n出ようとするんですか？		
+DATA_MAT1_MAT19_A.PAC_3.101.1	town	カケル	だって……外に出ようとすれば、\nマルレーネが来てくれるかと\n思って。		
+DATA_MAT1_MAT19_A.PAC_3.102.0	town	カケル	『ドラゴンナイトの歴史』\n『バーンは元々商人だった⁉』\n『ソフィアって誰？』……。		
+DATA_MAT1_MAT19_A.PAC_3.102.1	town	カケル	みんなお父さん達に関する本だ。		
+DATA_MAT1_MAT19_A.PAC_3.103.0	town		カケルは力の種を7個見つけた‼		
+DATA_MAT1_MAT19_A.PAC_3.105.0	town		カケルは守りの種を7個見つけた‼		
+DATA_MAT1_MAT19_A.PAC_3.107.0	town	カケル	あ……ハートみっけ。\nえへへへっ‼\nさあデートだあっ‼		
+DATA_MAT1_MAT19_A.PAC_3.109.0	town	カケル	ねえ、ベイリット……\nどうしてそんなに強いの？		
+DATA_MAT1_MAT19_A.PAC_3.109.1	town	ベイリット	あたしはただ強くなりたくて、\n認められたくて……		
+DATA_MAT1_MAT19_A.PAC_3.109.2	town	ベイリット	それで小さい頃からずっと練習してたわ。		
+DATA_MAT1_MAT19_A.PAC_3.109.3	town	カケル	へえ……そうなんだ。\n誰かに習ってたの？		
+DATA_MAT1_MAT19_A.PAC_3.109.4	town	ベイリット	え、ええ……まあね。		
+DATA_MAT1_MAT19_A.PAC_3.109.5	town	ベイリット	（そういえばあたしの師は\n魔界一の格闘士……）		
+DATA_MAT1_MAT19_A.PAC_3.109.6	town	ベイリット	（あたしのただ一人のライバル……\nそしてあたしの父さんだった……。）		
+DATA_MAT1_MAT19_A.PAC_3.109.7	town	カケル	どうしたの？急にだまっちゃって……。		
+DATA_MAT1_MAT19_A.PAC_3.109.8	town	ベイリット	う、ううん……昔の事を思い出してただけ。		
+DATA_MAT1_MAT19_A.PAC_3.109.9	town	カケル	ねえベイリット……格闘を教えてよ。		
+DATA_MAT1_MAT19_A.PAC_3.109.10	town	ベイリット	……だめっ‼		
+DATA_MAT1_MAT19_A.PAC_3.109.11	town	カケル	どうしたの？僕ヘンな事言った⁉		
+DATA_MAT1_MAT19_A.PAC_3.109.12	town	ベイリット	ご、ごめん……急にどなっちゃって……。		
+DATA_MAT1_MAT19_A.PAC_3.109.13	town	カケル	……きっと厳しい修行なんだろうね。\n僕……軽く考えてたから……。		
+DATA_MAT1_MAT19_A.PAC_3.109.14	town	ベイリット	そうじゃないんだけど……。\nまた教えるから……ね？		
+DATA_MAT1_MAT19_A.PAC_3.109.15	town	カケル	うんっ‼じゃあまたねっ‼		
+DATA_MAT1_MAT19_A.PAC_3.109.16	town	ベイリット	（カケルに格闘を教える……⁉\n殺る相手に何をしているんだあたしはっ‼）		
+DATA_MAT1_MAT19_A.PAC_3.109.17	town	ベイリット	（父さんの事まで思い出させるなんて……\nカケルもロイドンと同じでイラつく‼\nこのイラつきは……何⁉）		
+DATA_MAT1_MAT19_A.PAC_3.110.0	town	カケル	マルレーネ、食べたい物ある？		
+DATA_MAT1_MAT19_A.PAC_3.110.1	town	マルレーネ	い、いいえ……今は別に……。		
+DATA_MAT1_MAT19_A.PAC_3.110.2	town	カケル	じゃあ……疲れてない？		
+DATA_MAT1_MAT19_A.PAC_3.110.3	town	マルレーネ	大丈夫です……どうしたんですか？\nカケルさん。		
+DATA_MAT1_MAT19_A.PAC_3.110.4	town	カケル	どうもしないけどさ……僕はマルレーネに\n何かしてあげたいんだ。		
+DATA_MAT1_MAT19_A.PAC_3.110.6	town	カケル	だって……マルレーネ、\nこのごろ元気ないから……。		
+DATA_MAT1_MAT19_A.PAC_3.110.7	town	マルレーネ	……ありがとう、カケルさん。\nその気持ちだけで十分です。		
+DATA_MAT1_MAT19_A.PAC_3.110.8	town	マルレーネ	最近の私、どうかしてるんです。\n自分でもよく分からないくらいに……。		
+DATA_MAT1_MAT19_A.PAC_3.110.10	town	マルレーネ	カケルさんは優しいんですね。		
+DATA_MAT1_MAT19_A.PAC_3.110.11	town	カケル	そんな事ないよ。		
+DATA_MAT1_MAT19_A.PAC_3.110.12	town	カケル	僕はマルレーネが好きだから\n何かしてあげたいって思っただけだよ。		
+DATA_MAT1_MAT19_A.PAC_3.110.13	town	マルレーネ	カケルさん……。\nあ……ひとつお願いがあります。		
+DATA_MAT1_MAT19_A.PAC_3.110.14	town	カケル	えっ⁉なになに⁉		
+DATA_MAT1_MAT19_A.PAC_3.110.15	town	マルレーネ	私とずっと一緒にいる事……これが\n私のお願いです。		
+DATA_MAT1_MAT19_A.PAC_3.110.16	town	カケル	そんな事簡単さ‼\n僕とマルレーネはずっと一緒だよ。		
+DATA_MAT1_MAT19_A.PAC_3.110.17	town	マルレーネ	一緒にいたいです……いつまでも……\nずっと……。		
+DATA_MAT1_MAT19_A.PAC_3.110.18	town	カケル	うん、大丈夫だって‼\nだって僕、マルレーネの事好きだもの。		
+DATA_MAT1_MAT19_A.PAC_3.110.19	town	マルレーネ	……ありがとうカケルさん……。		
+DATA_MAT1_MAT19_A.PAC_3.111.0	town	カケル	ねえ、お腹すいてない？		
+DATA_MAT1_MAT19_A.PAC_3.111.1	town	ビアンカ	はい？そういえば少し……。		
+DATA_MAT1_MAT19_A.PAC_3.111.2	town	カケル	さっきご飯が食べられそうな所を\n見つけたんだ。食べに行こうよ。		
+DATA_MAT1_MAT19_A.PAC_3.111.3	town	ビアンカ	え、ええ……。		Y-yes...
+DATA_MAT1_MAT19_A.PAC_3.111.4	town	カケル	どうしたの？\nあんまり乗り気そうじゃないね。		
+DATA_MAT1_MAT19_A.PAC_3.111.5	town	ビアンカ	決してそんな事は……ただ、今ひとつ\n下々の食べ物は口にあわないもので……。		
+DATA_MAT1_MAT19_A.PAC_3.111.6	town	カケル	し、下々……。そっか、ビアンカはお姫さま\nだもんね。とっても美食家なんだ。		
+DATA_MAT1_MAT19_A.PAC_3.111.7	town	ビアンカ	そういうわけでは……ないですけど。		
+DATA_MAT1_MAT19_A.PAC_3.111.8	town	カケル	ねえねえ、お城ではどんな料理が出たの？		
+DATA_MAT1_MAT19_A.PAC_3.111.9	town	ビアンカ	そうですね……私が特に好きでしたのは、		
+DATA_MAT1_MAT19_A.PAC_3.111.10	town	ビアンカ	ウェイリス海でだけとれる\n雷魚・ヴェルラッチオのリヨン風\nクリームソース煮とか……		
+DATA_MAT1_MAT19_A.PAC_3.111.11	town	ビアンカ	ボン・ソラージュのヴェイトセン風味とか、\n初秋にとったクシュリの実なんてのも\nはずすわけにはまいりませんわね。ほほほ。		
+DATA_MAT1_MAT19_A.PAC_3.111.12	town	カケル	な、何それ。全部食べ物の名前？		
+DATA_MAT1_MAT19_A.PAC_3.111.13	town	カケル	さすがに王族ともなると食べている物が\n違うなあ。僕だったら食べる前にまず\n自分のしたをかみそうだよ。		
+DATA_MAT1_MAT19_A.PAC_3.112.0	town	ビアンカ	ふふふ……闘いが終わったらロンボニ王国に\nいらっしゃい。ごちそうしてあげますわ。		
+DATA_MAT1_MAT19_A.PAC_3.112.1	town	カケル	ほんと⁉お父さんとお母さんも\n連れて行っていい？		
+DATA_MAT1_MAT19_A.PAC_3.112.2	town	ビアンカ	まあ、タケル様も？ええ、大歓迎ですわ。\n私も両親を紹介して差し上げます。		
+DATA_MAT1_MAT19_A.PAC_3.112.3	town	カケル	闘いが終わったら魔法も解けて\n石化から戻れるしね‼		
+DATA_MAT1_MAT19_A.PAC_3.112.4	town	カケル	両家の顔合わせだね……あはは‼		
+DATA_MAT1_MAT19_A.PAC_3.112.5	town	ビアンカ	……やだ、何を考えているのかしら、私は。		
+DATA_MAT1_MAT19_A.PAC_3.113.1	town	ビアンカ	そんなに王族王族って言わないでください。\n私だって好きで王女に\n生まれたわけではないのですよ。		
+DATA_MAT1_MAT19_A.PAC_3.113.2	town	カケル	ご、ごめん……そんな意味で言ったわけじゃ\nないんだ。		
+DATA_MAT1_MAT19_A.PAC_3.113.3	town	ビアンカ	……いえ、いいんです。そういう言い方を\nされるのは、なれていますから。		
+DATA_MAT1_MAT19_A.PAC_3.114.0	town	カケル	クラリスってかわいいね。		
+DATA_MAT1_MAT19_A.PAC_3.114.1	town	クラリス	え……ええ⁉\nど、どうしたんだよ？急に……。		
+DATA_MAT1_MAT19_A.PAC_3.114.3	town	クラリス	そ、そんな……本当のことを言うなよ。		
+DATA_MAT1_MAT19_A.PAC_3.114.4	town	カケル	ルシフォン軍と闘う時は、とても強くて、\nその上、こんなにかわいいんだもん。		
+DATA_MAT1_MAT19_A.PAC_3.114.5	town	カケル	もう……いうことないよね。		
+DATA_MAT1_MAT19_A.PAC_3.114.6	town	クラリス	……そんなに誉めるなよ。照れるぞ‼		
+DATA_MAT1_MAT19_A.PAC_3.114.7	town	カケル	（クラリスって……のりやすいなあ）		
+DATA_MAT1_MAT19_A.PAC_3.114.8	town	クラリス	何だって？		
+DATA_MAT1_MAT19_A.PAC_3.114.9	town	カケル	な、何も言ってないじゃないか。\n（聞こえるハズないし……。）		
+DATA_MAT1_MAT19_A.PAC_3.114.10	town	クラリス	そう……ふーん……。\n私がきれいねえ……ふーん……。		
+DATA_MAT1_MAT19_A.PAC_3.114.11	town	カケル	クラリス……目が笑ってるよ。		
+DATA_MAT1_MAT19_A.PAC_3.114.12	town	クラリス	ふーん……。\nうふ、うふふふふふ。		
+DATA_MAT1_MAT19_A.PAC_3.114.13	town	カケル	笑いながら行っちゃった……。		
+DATA_MAT1_MAT19_A.PAC_3.115.0	town	カケル	メイフェアって可愛いね。		
+DATA_MAT1_MAT19_A.PAC_3.115.1	town	メイフェア	え……ええ⁉\nど、どうしたんです？急に……。		
+DATA_MAT1_MAT19_A.PAC_3.115.4	town	カケル	ルシフォン軍と闘う時はとても強くて、\nその上こんなに可愛いんだもん。		
+DATA_MAT1_MAT19_A.PAC_3.115.5	town	カケル	もう……言うことないよね。		
+DATA_MAT1_MAT19_A.PAC_3.115.6	town	メイフェア	……そんなに誉めないで下さい。		
+DATA_MAT1_MAT19_A.PAC_3.115.7	town	カケル	（メイフェアって……のりやすいなあ）		
+DATA_MAT1_MAT19_A.PAC_3.115.8	town	メイフェア	何か言いました？		
+DATA_MAT1_MAT19_A.PAC_3.115.10	town	メイフェア	そうですか……ふーん……。\nうふ、うふふふ。		
+DATA_MAT1_MAT19_A.PAC_3.115.11	town	カケル	メイフェア……目が笑ってるよ。		
+DATA_MAT1_MAT19_A.PAC_3.115.12	town	メイフェア	うふ、うふふふふふ。		
+DATA_MAT1_MAT19_A.PAC_3.116.0	town	カケル	この闘いが終わったら、\nのんびり遊びにでも行きたいね。		
+DATA_MAT1_MAT19_A.PAC_3.116.1	town	ジーナ	それいいなあ……遊びに行きたいよお！		
+DATA_MAT1_MAT19_A.PAC_3.116.2	town	カケル	あはは。なんか切実なさけびだったね。		
+DATA_MAT1_MAT19_A.PAC_3.116.3	town	ジーナ	ねえ、カケル……その時何して遊ぼうか？		
+DATA_MAT1_MAT19_A.PAC_3.116.4	town	ジーナ	A：エッチな事\nB：ピクニック\nC：しらないっ‼		
+DATA_MAT1_MAT19_A.PAC_3.117.0	town	カケル	エッチなことして遊ぶってのは？		
+DATA_MAT1_MAT19_A.PAC_3.117.1	town	ジーナ	もう……カケルってやっぱりエッチなのね‼\nナターシャに聞いた通りだわ。		
+DATA_MAT1_MAT19_A.PAC_3.117.3	town	ジーナ	男の人ってみんな\nカケルみたいなのかなあ……？		
+DATA_MAT1_MAT19_A.PAC_3.117.4	town	カケル	そんな風に言わなくたっていいでしょ⁉\n冗談で言ったのにさ……。		
+DATA_MAT1_MAT19_A.PAC_3.117.6	town	カケル	だからあ、本気でとらないでよ。		
+DATA_MAT1_MAT19_A.PAC_3.117.7	town	ジーナ	どうかな……。\nもう帰ろ……っと。		
+DATA_MAT1_MAT19_A.PAC_3.117.8	town	カケル	女の子ってすぐ怒るんだから……。		
+DATA_MAT1_MAT19_A.PAC_3.118.0	town	カケル	ピクニックとかハイキングとか……\nあっちこっちにいってみたいね。		
+DATA_MAT1_MAT19_A.PAC_3.118.1	town	ジーナ	そうなの！春の丘や夏の野原、秋の山……\nみんな素敵なんだから。		
+DATA_MAT1_MAT19_A.PAC_3.118.2	town	カケル	あはは。なんかホントに楽しそうだね。		
+DATA_MAT1_MAT19_A.PAC_3.118.3	town	ジーナ	……いつか、一緒に行きたいなあ。		
+DATA_MAT1_MAT19_A.PAC_3.118.4	town	カケル	え？誰と？		
+DATA_MAT1_MAT19_A.PAC_3.118.5	town	ジーナ	……もう‼		
+DATA_MAT1_MAT19_A.PAC_3.118.6	town	カケル	なんで怒っちゃうの？		
+DATA_MAT1_MAT19_A.PAC_3.118.7	town	ジーナ	カケルって結構にぶいのね。		
+DATA_MAT1_MAT19_A.PAC_3.118.8	town	カケル	にぶくないやいっ‼		
+DATA_MAT1_MAT19_A.PAC_3.118.9	town	ジーナ	うふふふふっ‼\nカケルって……子供なんだ。		
+DATA_MAT1_MAT19_A.PAC_3.118.10	town	ジーナ	素直で……とってもステキね。\nそういうのって。		
+DATA_MAT1_MAT19_A.PAC_3.118.11	town	カケル	（ほめられてるの……かな？）		
+DATA_MAT1_MAT19_A.PAC_3.119.0	town	カケル	知らないよ、そんなこと……\n今はルシフォンを倒すほうが先だもの。		
+DATA_MAT1_MAT19_A.PAC_3.119.1	town	ジーナ	……そんな……そんな風に\n言わなくたって……ぐすん……。		
+DATA_MAT1_MAT19_A.PAC_3.119.2	town	カケル	あれれ？\nジーナ……どうして泣いてるの？		
+DATA_MAT1_MAT19_A.PAC_3.119.3	town	ジーナ	バカ……しらない‼\nカケルなんて……さいていねっ‼		
+DATA_MAT1_MAT19_A.PAC_3.119.4	town	カケル	なんで……泣いてるの？		
+DATA_MAT1_MAT19_A.PAC_3.120.0	town	カケル	……あれれ？寝てるのかな？		
+DATA_MAT1_MAT19_A.PAC_3.120.1	town	カケル	つかれてるんだ……\nそっとしておいてあげよう。		
+DATA_MAT1_MAT19_A.PAC_3.121.0	town	カケル	ねえ、セイラ……。		
+DATA_MAT1_MAT19_A.PAC_3.121.2	town	カケル	セイラってどんな人が好きなの？		
+DATA_MAT1_MAT19_A.PAC_3.121.3	town	セイラ	うーん……そうねえ……私のじまんって\n脚だから脚以外のじまんを持った人がいいの。		
+DATA_MAT1_MAT19_A.PAC_3.121.4	town	カケル	剣が強くてじまん出来る人……ていうのは？		
+DATA_MAT1_MAT19_A.PAC_3.121.5	town	セイラ	闘う事がじまんの人は嫌よ。		
+DATA_MAT1_MAT19_A.PAC_3.121.6	town	カケル	じゃあ……んと……\nよく勉強が出来る人とか？		
+DATA_MAT1_MAT19_A.PAC_3.121.7	town	セイラ	本を一杯読んでる人がいいの。		
+DATA_MAT1_MAT19_A.PAC_3.121.8	town	セイラ	でね、私の知らない事を一杯知ってて、\n色々教えてくれる様な人がいいわあ。		
+DATA_MAT1_MAT19_A.PAC_3.121.9	town	セイラ	A：ねえ……だあれ？\nB：そんな人いないよ。\nC：まさか……ロイドンじゃあ……？		
+DATA_MAT1_MAT19_A.PAC_3.122.0	town	カケル	ねえ……だあれ？		
+DATA_MAT1_MAT19_A.PAC_3.122.2	town	カケル	もちろん僕達の仲間の内の誰か……\nだよね？		
+DATA_MAT1_MAT19_A.PAC_3.122.3	town	セイラ	ええ、そうよ。		
+DATA_MAT1_MAT19_A.PAC_3.122.4	town	カケル	うーん……誰だろう……\n本をよく読む人ねえ……。		
+DATA_MAT1_MAT19_A.PAC_3.122.5	town	カケル	まさかロイドンじゃあ……？		
+DATA_MAT1_MAT19_A.PAC_3.122.6	town	セイラ	何か言った？		
+DATA_MAT1_MAT19_A.PAC_3.122.7	town	カケル	（ロイドンがタイプとも思えないしなあ）\nう、ううん……何でもないよ。		
+DATA_MAT1_MAT19_A.PAC_3.123.0	town	カケル	そんな人……僕達の仲間にいないよ。		
+DATA_MAT1_MAT19_A.PAC_3.123.1	town	セイラ	いるじゃない‼\nいつも本読んでばっかりの人っ‼		
+DATA_MAT1_MAT19_A.PAC_3.123.2	town	カケル	本ねえ……僕読まないし……\nまさかセイルじゃあ……。		
+DATA_MAT1_MAT19_A.PAC_3.123.3	town	セイラ	私……あんな子供はイヤよ。		
+DATA_MAT1_MAT19_A.PAC_3.123.4	town	カケル	違うか……じゃあエトかな？		
+DATA_MAT1_MAT19_A.PAC_3.123.5	town	セイラ	エトが本読んでる所なんて……\n見たことないわよ。		
+DATA_MAT1_MAT19_A.PAC_3.123.6	town	カケル	うーん……やっぱりいないや。		
+DATA_MAT1_MAT19_A.PAC_3.123.7	town	セイラ	……ここまで言っても分かんないなんて\n……カケルって相当鈍いわね‼		
+DATA_MAT1_MAT19_A.PAC_3.123.8	town	カケル	あ……待ってよセイラ‼\n一体誰なのー⁉		
+DATA_MAT1_MAT19_A.PAC_3.124.0	town	カケル	まさか……ロイドンじゃあ……？		
+DATA_MAT1_MAT19_A.PAC_3.124.1	town	カケル	まさかね……だってセイラのそのきれいな\n脚に相応しい人っていったら……\n強くてたくましくて……		
+DATA_MAT1_MAT19_A.PAC_3.124.2	town	カケル	かっこいい人でなくっちゃ似合わないもの。		
+DATA_MAT1_MAT19_A.PAC_3.124.4	town	カケル	ねえねえ、誰なの？		
+DATA_MAT1_MAT19_A.PAC_3.124.5	town	セイラ	……だから本……じゃなくて剣が強い人よ‼		
+DATA_MAT1_MAT19_A.PAC_3.124.6	town	カケル	なあんだ、やっぱりそうか。\nエトならエトって言えばいいのに……。		
+DATA_MAT1_MAT19_A.PAC_3.124.7	town	カケル	でもエトってすぐ他の女の子の所に\nちょっかい出したりしてるんだ、\nほんと……落ち着きないよね。		
+DATA_MAT1_MAT19_A.PAC_3.124.8	town	セイラ	そ、そうね……。\n本……。		
+DATA_MAT1_MAT19_A.PAC_3.124.9	town	カケル	何？本？		
+DATA_MAT1_MAT19_A.PAC_3.124.10	town	セイラ	……何でもないわ。		
+DATA_MAT1_MAT19_A.PAC_3.125.0	town	カケル	ターニャン。最近悪い事はしてない？		
+DATA_MAT1_MAT19_A.PAC_3.125.1	town	ターニャン	わ、悪い事ってなんだにゃん？		
+DATA_MAT1_MAT19_A.PAC_3.125.2	town	カケル	人の物を取るとか、人の物をスるとか、\n人の物を盗むとか……。		
+DATA_MAT1_MAT19_A.PAC_3.125.3	town	ターニャン	……人を何だと思ってるにゃん。\nそんな目で見られていたなんて心外だにゃん。		
+DATA_MAT1_MAT19_A.PAC_3.125.4	town	カケル	……ごめん。		
+DATA_MAT1_MAT19_A.PAC_3.125.5	town	ターニャン	それに、盗むような物をもってる仲間は\nいないにゃん。		
+DATA_MAT1_MAT19_A.PAC_3.125.6	town	カケル	……結局、物色してるんじゃないか……。		
+DATA_MAT1_MAT19_A.PAC_3.125.7	town	ターニャン	し、しまったにゃん。		
+DATA_MAT1_MAT19_A.PAC_3.125.8	town	カケル	なんか、ターニャンってよくそういうボロを\nだすね。		
+DATA_MAT1_MAT19_A.PAC_3.125.9	town	ターニャン	そうかにゃん？		
+DATA_MAT1_MAT19_A.PAC_3.125.10	town	カケル	だって、僕の時もそうだったじゃないか。		
+DATA_MAT1_MAT19_A.PAC_3.125.11	town	カケル	「それはもう持っているから違う物がいい」\nって、あれがなかったらだまし通せたかも\nしれないのに。		
+DATA_MAT1_MAT19_A.PAC_3.125.12	town	ターニャン	そ、そんなこともあったかにゃん。\nもう私は忘れたにゃん。		
+DATA_MAT1_MAT19_A.PAC_3.125.13	town	カケル	ま、とにかくもう悪いことをしたらだめだよ。\n盗むとしてもルシフォン軍からにしてね。		
+DATA_MAT1_MAT19_A.PAC_3.125.14	town	ターニャン	あいつらはろくな物を持っていないから\n盗んでもつまらないにゃん。		
+DATA_MAT1_MAT19_A.PAC_3.125.15	town	カケル	あらら、こちらもすでに\n物色済みだったのか……。		
+DATA_MAT1_MAT19_A.PAC_3.126.0	town	カケル	ネレイドもずいぶん強くなったよね。\n頼もしいなあ。		
+DATA_MAT1_MAT19_A.PAC_3.126.2	town	カケル	ん……なに？		
+DATA_MAT1_MAT19_A.PAC_3.126.3	town	ネレイド	私、そんなに強いんでしょうか？		
+DATA_MAT1_MAT19_A.PAC_3.126.4	town	ネレイド	A：うん、もちろんだよ。\nB：強くなっただけじゃないよ。\nC：僕の方が強いけどね。		
+DATA_MAT1_MAT19_A.PAC_3.127.1	town	カケル	ネレイドみたいに\n強力な魔術師はルシフォン軍にもいないよ。		
+DATA_MAT1_MAT19_A.PAC_3.127.2	town	ネレイド	でも……。		But...
+DATA_MAT1_MAT19_A.PAC_3.127.4	town	ネレイド	……強いだけの女の子になるのは\nいやなんです。		
+DATA_MAT1_MAT19_A.PAC_3.127.6	town	ネレイド	それよりも……好きな人に愛される、\n可愛い女の子になりたいのに……。		
+DATA_MAT1_MAT19_A.PAC_3.127.7	town	カケル	そっか……そうだよね……。		
+DATA_MAT1_MAT19_A.PAC_3.127.8	town	ネレイド	あーあ……早く終わらないかしら？		
+DATA_MAT1_MAT19_A.PAC_3.127.9	town	カケル	強い女の子って言われるのって\n嫌なんだな。悪い事言っちゃったな。		
+DATA_MAT1_MAT19_A.PAC_3.128.0	town	カケル	強くなっただけじゃないよ。\nすごくきれいになったよ。		
+DATA_MAT1_MAT19_A.PAC_3.128.1	town	ネレイド	ほ、ほんとですか？		
+DATA_MAT1_MAT19_A.PAC_3.128.3	town	ネレイド	カケルさんから見ても……\n私、きれいですか？		
+DATA_MAT1_MAT19_A.PAC_3.128.4	town	カケル	うん。とってもかわいくて\n素敵な女の子だと思うよ。		
+DATA_MAT1_MAT19_A.PAC_3.128.5	town	ネレイド	……私、とってもうれしいです‼		
+DATA_MAT1_MAT19_A.PAC_3.128.6	town	カケル	（よかった……ネレイドはやっぱり\n笑った顔の方がかわいいな。）		
+DATA_MAT1_MAT19_A.PAC_3.129.0	town	カケル	僕の方が強いけどね。		
+DATA_MAT1_MAT19_A.PAC_3.129.1	town	カケル	でも僕は剣士だから魔法の攻撃って\nすごいなあって思うよ。		
+DATA_MAT1_MAT19_A.PAC_3.129.2	town	ネレイド	……ふーん。そうですか？		
+DATA_MAT1_MAT19_A.PAC_3.129.3	town	カケル	な、なんだよ……なに怒ってるの？		
+DATA_MAT1_MAT19_A.PAC_3.129.4	town	ネレイド	別に……だってカケルさんったら\n僕の方が強い……なんて……		
+DATA_MAT1_MAT19_A.PAC_3.129.5	town	カケル	あれれ、もしかしてネレイドって\n負けず嫌いなんでしょ？		
+DATA_MAT1_MAT19_A.PAC_3.129.6	town	ネレイド	ち、違います‼\n私、そんな子供じゃありません‼		
+DATA_MAT1_MAT19_A.PAC_3.129.7	town	カケル	じーーーーーっ。		
+DATA_MAT1_MAT19_A.PAC_3.129.8	town	ネレイド	た、ただ私の方が強いかもしれないって\n言いたかったんですっ‼		
+DATA_MAT1_MAT19_A.PAC_3.129.9	town	カケル	あははは‼やっぱりバーンおじさんと同じ\n負けず嫌いなんだ。		
+DATA_MAT1_MAT19_A.PAC_3.129.10	town	カケル	……って事は、ネレイドは大人って\n事なのかな？\nうーん……よくわかんないや。		
+DATA_MAT1_MAT19_A.PAC_3.130.0	town	カケル	ネプチューンもずいぶん強くなったよね。\n頼もしいなあ。		
+DATA_MAT1_MAT19_A.PAC_3.130.1	town	ネプチューン	……ほんとう？		
+DATA_MAT1_MAT19_A.PAC_3.130.3	town	ネプチューン	……私、ほんとに強くなったのかなあ？		
+DATA_MAT1_MAT19_A.PAC_3.130.4	town	ネプチューン	A：うん、もちろんだよ。\nB：うん。でもそれだけじゃないよ。\nC：闘いはまだ続くんだし……		
+DATA_MAT1_MAT19_A.PAC_3.131.1	town	ネプチューン	ありがとう……。		
+DATA_MAT1_MAT19_A.PAC_3.131.2	town	カケル	やだなあ。\nお礼言われるほどのことは、言ってないよ。		
+DATA_MAT1_MAT19_A.PAC_3.131.3	town	ネプチューン	そんなことないわ。カケルみたいな剣士に\nそう言ってもらえると心強いもの。		
+DATA_MAT1_MAT19_A.PAC_3.131.4	town	ネプチューン	実はね、ここんところ自信なくしてたのよ。\n私って本当に強いのか……\nカケルの役に立ってるのかな……って。		
+DATA_MAT1_MAT19_A.PAC_3.131.5	town	カケル	そんな事ないよ。ネプチューンは十分強いし、\n頼りにしているもの。		
+DATA_MAT1_MAT19_A.PAC_3.131.6	town	ネプチューン	……うん、またがんばろっと。\nカケル、ありがと‼		
+DATA_MAT1_MAT19_A.PAC_3.131.7	town	カケル	お話してみるものだな……\n元気のないネプチューンなんて嫌だもの。		
+DATA_MAT1_MAT19_A.PAC_3.132.0	town	カケル	うん。それだけじゃないよ。\nすごくきれいになったよ。		
+DATA_MAT1_MAT19_A.PAC_3.132.3	town	ネプチューン	誉めてもらって、\nとてもうれしいんだけど……		
+DATA_MAT1_MAT19_A.PAC_3.132.4	town	ネプチューン	いま、そんなこと言ってていいのかしら？		
+DATA_MAT1_MAT19_A.PAC_3.132.5	town	カケル	……確かに、ちょっと\n気がゆるんでたかもしれないね。		
+DATA_MAT1_MAT19_A.PAC_3.132.6	town	ネプチューン	一日一日が大切な時よ。\n油断は大敵……ってね。		
+DATA_MAT1_MAT19_A.PAC_3.132.7	town	ネプチューン	カケル……しっかりしてよ。		
+DATA_MAT1_MAT19_A.PAC_3.132.8	town	カケル	（ちえっ……せっかく呼んで\nデートしてるのにそれはないよね……）		
+DATA_MAT1_MAT19_A.PAC_3.133.0	town	カケル	まだ闘いはまだ続くんだし……\nもっとがんばろうね。		
+DATA_MAT1_MAT19_A.PAC_3.133.1	town	ネプチューン	もちろん、がんばるわよ。		
+DATA_MAT1_MAT19_A.PAC_3.133.2	town	カケル	あはは。その意気だよネプチューン。		
+DATA_MAT1_MAT19_A.PAC_3.133.3	town	ネプチューン	絶対にルシフォンを倒して……\nみんなの敵を討たなくっちゃね。		
+DATA_MAT1_MAT19_A.PAC_3.133.4	town	カケル	ネプチューンはルシフォンを倒したら\nどうするの？		
+DATA_MAT1_MAT19_A.PAC_3.133.5	town	ネプチューン	そうねえ……どうしようかな？\nカケルはどうする？		
+DATA_MAT1_MAT19_A.PAC_3.133.6	town	カケル	僕？わかんないや。		
+DATA_MAT1_MAT19_A.PAC_3.133.7	town	ネプチューン	……そうよね、\nとにかく今の方が大切だもんね。		
+DATA_MAT1_MAT19_A.PAC_3.133.9	town	カケル	（でも……みんなバラバラに\nなっちゃうのか……な。）		
+DATA_MAT1_MAT19_A.PAC_3.134.0	town	カケル	ロザリンド、さっきの闘いではがんばったね。		
+DATA_MAT1_MAT19_A.PAC_3.134.1	town	ロザリンド	ほんと？うふふ。うれしいな。		
+DATA_MAT1_MAT19_A.PAC_3.134.2	town	カケル	ここのところ、ずいぶん張り切っている様に\n見えるけど。		
+DATA_MAT1_MAT19_A.PAC_3.134.3	town	ロザリンド	うふふ。目的を持った女は強いのよ。		
+DATA_MAT1_MAT19_A.PAC_3.134.4	town	カケル	ねえ、ロザリンド。\nロザリンドの闘う目的って……。		
+DATA_MAT1_MAT19_A.PAC_3.134.5	town	カケル	A：おじいちゃんの敵を討ちたいんだね。\nB：やっぱりセイルの事かな？\nC：敵と闘う事？		
+DATA_MAT1_MAT19_A.PAC_3.135.0	town	カケル	やっぱり、おじいちゃんの敵を\n早く討ちたいんだね。		
+DATA_MAT1_MAT19_A.PAC_3.135.1	town	ロザリンド	うん……もちろんそれもあるんだけど……ね。		
+DATA_MAT1_MAT19_A.PAC_3.135.2	town	カケル	あれえ、違うの？		
+DATA_MAT1_MAT19_A.PAC_3.135.3	town	ロザリンド	うふふ……色々と……ね。		
+DATA_MAT1_MAT19_A.PAC_3.135.4	town	カケル	うーん、教えて欲しいなあ。		
+DATA_MAT1_MAT19_A.PAC_3.135.5	town	ロザリンド	カ、カケル……それ、本気で言ってるの？		
+DATA_MAT1_MAT19_A.PAC_3.135.6	town	カケル	うん、ロザリンドの目的ってなあに？		
+DATA_MAT1_MAT19_A.PAC_3.135.7	town	ロザリンド	……あきれた……前にも話したじゃない。		
+DATA_MAT1_MAT19_A.PAC_3.135.8	town	ロザリンド	確かカケルの方からあの話題を\n出してきたはずよ。		
+DATA_MAT1_MAT19_A.PAC_3.135.9	town	カケル	そうだったっけ？		
+DATA_MAT1_MAT19_A.PAC_3.135.10	town	ロザリンド	そうよ。\n全く……何も覚えちゃいないんだから。		
+DATA_MAT1_MAT19_A.PAC_3.135.11	town	カケル	あはははっ、セイルとの事でしょ？		
+DATA_MAT1_MAT19_A.PAC_3.135.12	town	ロザリンド	あーっ‼\n覚えてるんじゃない、だましたわね‼		
+DATA_MAT1_MAT19_A.PAC_3.135.13	town	カケル	あはははっ、ここまでおいでー‼		
+DATA_MAT1_MAT19_A.PAC_3.135.14	town	ロザリンド	待ちなさいっ、カケル‼		
+DATA_MAT1_MAT19_A.PAC_3.136.0	town	カケル	やっぱり……セイルの事？		
+DATA_MAT1_MAT19_A.PAC_3.136.1	town	ロザリンド	そうよ！早くルシフォンを倒して、\nセイルと結婚するんだから！		
+DATA_MAT1_MAT19_A.PAC_3.136.2	town	カケル	そ、そう……がんばってね。		
+DATA_MAT1_MAT19_A.PAC_3.136.3	town	ロザリンド	カケルに言われなくってもがんばっちゃうわ。\n待っててね、セイル！		
+DATA_MAT1_MAT19_A.PAC_3.136.4	town	カケル	（セイル……大変だなあ）		
+DATA_MAT1_MAT19_A.PAC_3.136.5	town	カケル	で、でもそんなに一気に詰め寄ったら\nセイル逃げちゃうんじゃない？		
+DATA_MAT1_MAT19_A.PAC_3.136.6	town	ロザリンド	大丈夫、絶対に逃がしはしないわ。\nおぢいちゃんの形見の大砲にかけて。		
+DATA_MAT1_MAT19_A.PAC_3.136.7	town	カケル	あ、そう……が、がんばってね。\n一応、応援するよ。		
+DATA_MAT1_MAT19_A.PAC_3.136.8	town	ロザリンド	何よ、その一応ってのは……。		
+DATA_MAT1_MAT19_A.PAC_3.136.9	town	カケル	えっ、いや……応援するよ‼\n全面的に。		
+DATA_MAT1_MAT19_A.PAC_3.136.10	town	ロザリンド	そうよね、カケルは私の味方よね。		
+DATA_MAT1_MAT19_A.PAC_3.136.11	town	カケル	う……うん。もちろんだよ。		
+DATA_MAT1_MAT19_A.PAC_3.136.12	town	カケル	（セイル……ごめん。\n……僕も命はおしいんだ……）		
+DATA_MAT1_MAT19_A.PAC_3.137.0	town	カケル	敵と戦う事？		
+DATA_MAT1_MAT19_A.PAC_3.137.2	town	カケル	やっぱり、敵と闘うのって血が騒ぐよね。		
+DATA_MAT1_MAT19_A.PAC_3.137.3	town	ロザリンド	……やあね、やばんだわ。		
+DATA_MAT1_MAT19_A.PAC_3.137.4	town	カケル	や……やばん？		
+DATA_MAT1_MAT19_A.PAC_3.137.5	town	ロザリンド	そうよ。女の子はそんな事を\n楽しんだりしないものよ。		
+DATA_MAT1_MAT19_A.PAC_3.137.7	town	ロザリンド	そうよ、カケルもセイルを\n見習ったらいいんだわ。		
+DATA_MAT1_MAT19_A.PAC_3.137.8	town	カケル	セイルを？		
+DATA_MAT1_MAT19_A.PAC_3.137.9	town	ロザリンド	セイルは敵に止めを刺す時にだって、		
+DATA_MAT1_MAT19_A.PAC_3.137.10	town	ロザリンド	ごめんってあやまってから止めを\n刺すんだから。		
+DATA_MAT1_MAT19_A.PAC_3.137.11	town	カケル	あ、危ないなあ。そんな事をいちいち\nしていたら敵にやられちゃうよ。		
+DATA_MAT1_MAT19_A.PAC_3.137.12	town	ロザリンド	と、とにかく。私の闘う目的は血が\n騒ぐとかそんなんじゃないんだからね。		
+DATA_MAT1_MAT19_A.PAC_3.137.13	town	カケル	うん、わかったよ。		Yeah, okay.
+DATA_MAT1_MAT19_A.PAC_3.138.0	town	カケル	どうしたの？ドラゴンの砦を\n出てから元気がないよ。		
+DATA_MAT1_MAT19_A.PAC_3.138.1	town	ロザリンド	ううん。そんな事はないわ。		
+DATA_MAT1_MAT19_A.PAC_3.138.2	town	カケル	ロザリンドがそんなに元気がないと僕まで\n元気がなくなっちゃうよ。		
+DATA_MAT1_MAT19_A.PAC_3.138.3	town	カケル	だから元気を出してよ。\nね？ロザリンド。		
+DATA_MAT1_MAT19_A.PAC_3.138.4	town	ロザリンド	……あーあ……セイルもカケルくらい\n優しかったらなあ……。		
+DATA_MAT1_MAT19_A.PAC_3.138.6	town	ロザリンド	ううん、何でもない。\n気にしないで……。		
+DATA_MAT1_MAT19_A.PAC_3.138.8	town	カケル	悩んでる事があるんなら、\n相談にのるからさ。		
+DATA_MAT1_MAT19_A.PAC_3.138.9	town	ロザリンド	ううん、いいの……その悩みは\nもう終わったの。		
+DATA_MAT1_MAT19_A.PAC_3.138.10	town	ロザリンド	……はあ……。		
+DATA_MAT1_MAT19_A.PAC_3.138.11	town	カケル	すごく大きいため息をつきながら\n行っちゃった……。		
+DATA_MAT1_MAT19_A.PAC_3.139.0	town	カケル	あれれ？ソニアの街にいた……マリアン⁉\n一体どうしたの？		
+DATA_MAT1_MAT19_A.PAC_3.139.1	town	マリアン	黒い霧が迫ってきたので、逃げて来たんです。		
+DATA_MAT1_MAT19_A.PAC_3.139.2	town	マリアン	そしたらいつの間にか\nライナスちゃんがどこかに行っちゃって……。		
+DATA_MAT1_MAT19_A.PAC_3.139.3	town	カケル	ライナスだったらいつも僕に\nついて来ているから、		
+DATA_MAT1_MAT19_A.PAC_3.139.4	town	カケル	きっとこの村のどこかにいると思うよ？		
+DATA_MAT1_MAT19_A.PAC_3.139.5	town	マリアン	まあ、そうでしたの……\nカケルさん、ありがとう。		
+DATA_MAT1_MAT19_A.PAC_3.139.6	town	マリアン	あっ、そうだわ、ライナスちゃんの事を\n教えてくれた……ほんのお礼です。\n受け取って下さいね。		
+DATA_MAT1_MAT19_A.PAC_3.139.7	town	カケル	わあ、力の種だあっ‼\nありがとう、マリアン。気を付けてね。		
+DATA_MAT1_MAT19_A.PAC_3.139.8	town	マリアン	カケルさんも母の愛を忘れないようにね。\n……ライナスちゃ～んっ‼		

@@ -1,0 +1,202 @@
+id	box	speaker	jp	en	snes
+DATA_MAT2_MAT18_A2.PAC_3.0.2	town	エト	これで私達にも、空から\n攻撃できる部隊が加わったわけだ。		
+DATA_MAT2_MAT18_A2.PAC_3.0.4	town	カケル	いいなあ、うらやましいなあ……\nセイルはドラゴンの背中に\n乗れるんだ。		Lucky... I'm so jealous... Seil gets to ride on a dragon's back.
+DATA_MAT2_MAT18_A2.PAC_3.0.6	town	エト	カケル、セイルは\n完全に自失状態だ……		
+DATA_MAT2_MAT18_A2.PAC_3.0.7	town	エト	しばらく側についててやったら\nどうだ？		
+DATA_MAT2_MAT18_A2.PAC_3.0.9	town	カケル	わかったよ、エト……このまま\nほっといて、首をつられたら\n大変だからね。		
+DATA_MAT2_MAT18_A2.PAC_3.1.1	town	エト	まだこんな状態か……\n仕方がないな。		
+DATA_MAT2_MAT18_A2.PAC_3.3.0	town	セイル	ぐうぐう……ぐうぐう……。		Snore, snore... snore, snore...
+DATA_MAT2_MAT18_A2.PAC_3.3.1	town	エト	あれれ……立ったまま寝てるぞ。		Huh?... He's asleep standing up.
+DATA_MAT2_MAT18_A2.PAC_3.4.0	town	セイル	ぐうぐう……すうすう……。		
+DATA_MAT2_MAT18_A2.PAC_3.5.0	town	エト	カケル……セイルの様子は\nどうだ？		Kakeru... how's Seil doing?
+DATA_MAT2_MAT18_A2.PAC_3.5.1	town	カケル	見てのとおりだよエト……ぼーっ\nとしたままなんだ。		
+DATA_MAT2_MAT18_A2.PAC_3.5.2	town	エト	うーん……このままだと、\nこの砦から出ることができないな。		
+DATA_MAT2_MAT18_A2.PAC_3.6.0	town	エト	カケル、しばらくすればセイルも\n元に戻るんじゃないか？\n……このままそっとしておこう。		
+DATA_MAT2_MAT18_A2.PAC_3.6.1	town	カケル	わかったよエト、セイルの顔に\nいたずら書きなんかしないよ。		
+DATA_MAT2_MAT18_A2.PAC_3.7.0	town	カケル	ふあああ……エト、なんだか眠く\nなっちゃった。		
+DATA_MAT2_MAT18_A2.PAC_3.7.1	town	エト	カケルもそろそろ寝た方がいいな。\n……明日の朝には出発しなければ\nならないんだ。		
+DATA_MAT2_MAT18_A2.PAC_3.7.2	town	カケル	セイルはどうするの？		What about Seil?
+DATA_MAT2_MAT18_A2.PAC_3.7.3	town	エト	……そのうちに疲れて寝るだろう。\nこのまま放っておこう。		
+DATA_MAT2_MAT18_A2.PAC_3.7.4	town	カケル	わかったよ、エト。\nじゃあ……おやすみ。		
+DATA_MAT2_MAT18_A2.PAC_3.7.5	town	エト	ああ……おやすみ、カケル。		Yes... good night, Kakeru.
+DATA_MAT2_MAT18_A2.PAC_3.8.0	town	ナターシャ	すうすうすう……\nうーん、カケルぅ。		Zzz... mmm, Kakeruuu.
+DATA_MAT2_MAT18_A2.PAC_3.8.1	town	エト	……なんか……寂しい気持ちに\nなってしまったぞ。		
+DATA_MAT2_MAT18_A2.PAC_3.10.1	town	エト	……マルレーネ……君の瞳の色が、\nあの時の瞳の色にどんどん\n近づいているような気がする。		
+DATA_MAT2_MAT18_A2.PAC_3.10.4	town	エト	君に何か変化があったのだろうか\n……それとも、君に対する\n私の感情が変わり始めているの\nだろうか？		
+DATA_MAT2_MAT18_A2.PAC_3.10.6	town	エト	わからないな……いくら考えても\nわかりそうにない。		
+DATA_MAT2_MAT18_A2.PAC_3.19.0	town	メイフェア	すうすうすう……\nうーん、クラリスぅ。		Zzz... mmm, Clariiice.
+DATA_MAT2_MAT18_A2.PAC_3.21.0	town	クラリス	すうすうすう……\nうーん、メイフェアぁ。		Zzz... mmm, Mayfaiiir.
+DATA_MAT2_MAT18_A2.PAC_3.29.0	town	ロザリンド	セイルぅ……\nうーん、むにゃむにゃ。		Seiiil... mmm, mumble mumble.
+DATA_MAT2_MAT18_A2.PAC_3.32.0	town	エト	ジーナ、眠れないのか？		Gina, can't sleep?
+DATA_MAT2_MAT18_A2.PAC_3.32.1	town	ジーナ	うん……なんか色々と考えちゃって。		Yeah... I've just got a lot on my mind.
+DATA_MAT2_MAT18_A2.PAC_3.32.2	town	エト	何を考えてるんだ？\n……よかったら、私が相談にのろう。		
+DATA_MAT2_MAT18_A2.PAC_3.32.4	town	ジーナ	ううん、いいの……もう平気だから。		No, it's fine... I'm all right now.
+DATA_MAT2_MAT18_A2.PAC_3.33.0	town	ジーナ	エト、私は平気よ……。		Eto, I'm fine...
+DATA_MAT2_MAT18_A2.PAC_3.34.0	town	エト	（あれれ⁉）		
+DATA_MAT2_MAT18_A2.PAC_3.34.3	town	エト	（そうだ……あの時もこの砦で\nジーナと……。）		
+DATA_MAT2_MAT18_A2.PAC_3.34.4	town	カケル	ジーナの唇って……\nあたたかい……。		
+DATA_MAT2_MAT18_A2.PAC_3.34.5	town	ジーナ	ああ……お願い……。		
+DATA_MAT2_MAT18_A2.PAC_3.34.6	town	カケル	うん……ん……。		
+DATA_MAT2_MAT18_A2.PAC_3.34.9	town	ジーナ	……うん……素敵だった。		...Yeah... it was wonderful.
+DATA_MAT2_MAT18_A2.PAC_3.34.10	town	エト	（ジーナは、私の……カケルの\n事が好きだったんだろうか？）		
+DATA_MAT2_MAT18_A2.PAC_3.35.0	town	ジーナ	カケルさん……もう一度……。		
+DATA_MAT2_MAT18_A2.PAC_3.35.2	town	ジーナ	あ……む……。		
+DATA_MAT2_MAT18_A2.PAC_3.35.3	town	エト	（お前達、いつまでキスしている\nつもりだ？）		
+DATA_MAT2_MAT18_A2.PAC_3.36.0	town	カケル	エト、僕はここで寝るよ。		Eto, I'll sleep here.
+DATA_MAT2_MAT18_A2.PAC_3.36.1	town	エト	遠慮しないで、ナターシャの横で\n寝ればいいじゃないか。		Don't be shy. Why not sleep next to Natasha?
+DATA_MAT2_MAT18_A2.PAC_3.37.0	town	カケル	ふぁぁぁ……明日の朝に\n出発するんだよね。		Yaaawn... We set out tomorrow morning, right?
+DATA_MAT2_MAT18_A2.PAC_3.38.0	town	ラビット	にょにょにょにょ……\nにょにょにょにょ。		Nyonyonyonyo... nyonyonyonyo.
+DATA_MAT2_MAT18_A2.PAC_3.39.0	town	パウエル	ぐうぐう……ぐうぐう……\nでござる。		Snore, snore... snore, snore... good sir.
+DATA_MAT2_MAT18_A2.PAC_3.40.0	town	ターニャン	にゃにゃにゃにゃ……\nごろごろごろ。		
+DATA_MAT2_MAT18_A2.PAC_3.42.0	town	トルル	うーん……おじいちゃん……\n別れたくないよぉ。		
+DATA_MAT2_MAT18_A2.PAC_3.42.1	town	トルル	……すうすう……すうすう。		
+DATA_MAT2_MAT18_A2.PAC_3.44.0	town	エト	……おや、レアとヘレネだ。		
+DATA_MAT2_MAT18_A2.PAC_3.44.1	town	エト	感動の再会をしたばかりだからな。\n……つもる話もあるだろう。		
+DATA_MAT2_MAT18_A2.PAC_3.45.0	town	レア	何を言うの、ヘレネ！\n戦場がどんなに怖い所だか\n知っているの⁉		
+DATA_MAT2_MAT18_A2.PAC_3.45.1	town	ヘレネ	知ってる……私だってあの人達に\nついてルシフォンの軍隊の中を\nくぐりぬけてきたのよ。		
+DATA_MAT2_MAT18_A2.PAC_3.45.2	town	レア	そ、それでも闘いに参加するって\nいうの？剣も弓も馬も、\n何もできないあなたが……。		
+DATA_MAT2_MAT18_A2.PAC_3.45.3	town	ヘレネ	……レアの言うとおり、私には\n闘うことはできないわ。		
+DATA_MAT2_MAT18_A2.PAC_3.45.4	town	ヘレネ	……でも、傷ついた人を\n手当てしたり、闘っている人を\n応援することくらいはできると\n思うの。		
+DATA_MAT2_MAT18_A2.PAC_3.45.5	town	レア	どうして、そこまでして……？		Why go that far...?
+DATA_MAT2_MAT18_A2.PAC_3.45.6	town	ヘレネ	レア……私を闘いにまきこみたく\nないっていう気持ちは、\nとてもうれしいの。		
+DATA_MAT2_MAT18_A2.PAC_3.45.7	town	ヘレネ	……でも、私はレアに闘って\nもらいたいの……。		
+DATA_MAT2_MAT18_A2.PAC_3.45.8	town	ヘレネ	レアはロンボニ王国一の弓使い\nですもの。		
+DATA_MAT2_MAT18_A2.PAC_3.45.9	town	ヘレネ	きっと貴重な戦力になる……\n私も私のやりかたでがんばるから、\nレアもがんばって！		
+DATA_MAT2_MAT18_A2.PAC_3.45.10	town	レア	ヘレネ……あなたが……こんなに\n強くなっていたなんて……。		
+DATA_MAT2_MAT18_A2.PAC_3.45.11	town	ヘレネ	お姉ちゃん……。		
+DATA_MAT2_MAT18_A2.PAC_3.46.1	town	レア	いいの、もう何も言わないで……。		
+DATA_MAT2_MAT18_A2.PAC_3.46.2	town	レア	ロンボニ王国にはまだ帰れない\nけど、しばらくはタスタの港街で、\n二人で静かに暮らしましょうね。		
+DATA_MAT2_MAT18_A2.PAC_3.47.0	town	レア	ヘレネ……。		
+DATA_MAT2_MAT18_A2.PAC_3.48.0	town	サラ	……ぐうぐう。\n……いけえ聖こーばくれーつ……\nぐうぐう……。		
+DATA_MAT2_MAT18_A2.PAC_3.48.1	town	サラ	……すやすや……エト……\n思い知ったか……すやすや……。		
+DATA_MAT2_MAT18_A2.PAC_3.48.2	town	エト	……人を勝手に夢の中で\n倒さないでほしいぞ。		
+DATA_MAT2_MAT18_A2.PAC_3.49.0	town	ベイリット	……すうすう。\n……ルシフォンさまぁ……。		
+DATA_MAT2_MAT18_A2.PAC_3.49.1	town	ベイリット	……あ、そんな、いけませんわぁ。\n……すうすう……。		
+DATA_MAT2_MAT18_A2.PAC_3.49.2	town	エト	……なんとゆー夢をみてるんだ、\nこいつは……。		
+DATA_MAT2_MAT18_A2.PAC_3.50.0	town	ロイドン	やあエト君、まだ寝ないのかい？		Hey, Eto, not asleep yet?
+DATA_MAT2_MAT18_A2.PAC_3.50.1	town	エト	ロイドンこそ……\nまだ起きてるのか？		I could say the same to you, Roydon... You're still up?
+DATA_MAT2_MAT18_A2.PAC_3.50.3	town	エト	こんな岩場で、よく文章が\n書けるな。		
+DATA_MAT2_MAT18_A2.PAC_3.50.4	town	ロイドン	……そんなことよりエト君、\nまだ寝ないなら話をして\nくれないかな？		
+DATA_MAT2_MAT18_A2.PAC_3.51.0	town	ロイドン	エト君、まだ寝ないのかい？\nだったら、僕に話をして\nくれないか？		
+DATA_MAT2_MAT18_A2.PAC_3.51.1	town	ロイドン	さてと、今度は何色のノートに\n書くかなあ……\nエト君、何色がいい？		Now then, what color notebook should I write in next... Eto, what color do you like?
+DATA_MAT2_MAT18_A2.PAC_3.62.0	town	エト	ここを出れば、デスバレーの村に\n行くことになる。		
+DATA_MAT2_MAT18_A2.PAC_3.62.1	town	エト	……出発するのは明日の朝で、\nついでに出口もここではない。		
+DATA_MAT2_MAT18_A2.PAC_3.63.0	town	エト	西に戻れば、それだけ\nルシフォンに会う時が\n遅くなる……。		
+DATA_MAT2_MAT18_A2.PAC_3.63.1	town	エト	明日の朝、東に向かって\n出発しよう。		
+DATA_MAT2_MAT18_A2.PAC_3.64.0	town	エト	ふう……そろそろ寝るかな。\n[A8FF][A820]ここで寝ますか？		
+DATA_MAT2_MAT18_A2.PAC_3.65.0	town	レア	エトさんっ！		
+DATA_MAT2_MAT18_A2.PAC_3.65.2	town	レア	ヘレネにはげまされて……\n決心したんです。私を仲間にして\nくれないでしょうか？		
+DATA_MAT2_MAT18_A2.PAC_3.65.3	town	レア	エトさん、お願いです……私達を\nあなた達の仲間にしてください。		
+DATA_MAT2_MAT18_A2.PAC_3.65.4	town	エト	君はロンボニ王国一の弓使いだ。\n……私達は大歓迎さ。		
+DATA_MAT2_MAT18_A2.PAC_3.65.5	town	エト	レアが仲間に加わった‼\n[AC96][A8FD][A820]ヘレネが仲間に加わった‼\n[AC96][A8FD][A3FF][A801][A907]［エト］\n共にがんばろう。レア、ヘレネ。		
+DATA_MAT2_MAT18_A2.PAC_3.66.0	town	レア	エトさん、いろいろお世話に\nなりました。		Eto, thank you for everything.
+DATA_MAT2_MAT18_A2.PAC_3.66.1	town	レア	私達はとりあえずタスタの港街に\n帰ります。\nそこで……しばらく姉妹二人で\n静かに暮らしていこうと思います。		
+DATA_MAT2_MAT18_A2.PAC_3.66.2	town	ヘレネ	エトさん、いろいろと本当に\nありがとうございました。		Eto, thank you so much for everything.
+DATA_MAT2_MAT18_A2.PAC_3.67.1	town	エト	……ふあああっ……よく寝たな。		
+DATA_MAT2_MAT18_A2.PAC_3.68.0	town	カケル	はあはあはあ、おはようエト。\n……みんなまだ寝てるよ。		
+DATA_MAT2_MAT18_A2.PAC_3.68.1	town	エト	もう朝だぞ……カケル、みんなを\n起こしてきてくれ。		It's already morning... Kakeru, go wake everyone up.
+DATA_MAT2_MAT18_A2.PAC_3.68.2	town	カケル	そうこなくっちゃ‼……実は僕、\n出発したくって\nうずうずしてたんだ。		
+DATA_MAT2_MAT18_A2.PAC_3.68.3	town	エト	くんくんくん……カケル、なんか\nナターシャの匂いがするな。		
+DATA_MAT2_MAT18_A2.PAC_3.68.5	town	エト	ふっふっ、カケルぅ……お前、\nナターシャの横で寝たんじゃ\nないのか？		Heh heh, Kakeruuu... Didn't you sleep next to Natasha?
+DATA_MAT2_MAT18_A2.PAC_3.68.6	town	カケル	ち、違うよっ……僕は寝相が\n悪いから、気がついたら\nナターシャの横にいただけだい。		
+DATA_MAT2_MAT18_A2.PAC_3.68.7	town	エト	まあいい……それよりカケル、\n東にはドワラルの村があるそうだ。		
+DATA_MAT2_MAT18_A2.PAC_3.68.8	town	エト	そこを占領している\nルシフォン軍をやっつけるぞ‼		
+DATA_MAT2_MAT18_A2.PAC_3.69.0	town	ネプチューン	エト、ちょっと待ってくれない？		
+DATA_MAT2_MAT18_A2.PAC_3.69.1	town	エト	ん？どうした、ネプチューン。		
+DATA_MAT2_MAT18_A2.PAC_3.69.2	town	ネプチューン	ゆうべ考えたんだけど……\n正直、今の私はこれから先の\n戦力にならないわ。		
+DATA_MAT2_MAT18_A2.PAC_3.69.3	town	ネプチューン	……他のみんなとくらべると、\n腕に差がありすぎるの。		
+DATA_MAT2_MAT18_A2.PAC_3.69.4	town	ネプチューン	だから、この砦の近くで、すこし\n腕をみがいていこうと思うのよ。		
+DATA_MAT2_MAT18_A2.PAC_3.69.5	town	ネプチューン	ここなら訓練する場所には\nこまらないし……\n何よりルシフォンの軍隊が\n近づかないから……。		
+DATA_MAT2_MAT18_A2.PAC_3.69.6	town	ネプチューン	十分訓練をつんで、戦力になって\nみんなの役に立ちたいのよ……\nお願い、エト。		
+DATA_MAT2_MAT18_A2.PAC_3.69.7	town	エト	……わかったよ、\nネプチューン。		
+DATA_MAT2_MAT18_A2.PAC_3.70.0	town	パンドラ	エト、ちょっとまってくれない？		Eto, could you wait a moment?
+DATA_MAT2_MAT18_A2.PAC_3.70.1	town	エト	ん？どうした、パンドラ。		
+DATA_MAT2_MAT18_A2.PAC_3.70.2	town	パンドラ	ゆうべ考えたの……今の私は\nこれから先の闘いでは戦力に\nなれないわ……。		
+DATA_MAT2_MAT18_A2.PAC_3.70.3	town	パンドラ	ほかのみんなとくらべると、\n力に差がありすぎるのよ。		
+DATA_MAT2_MAT18_A2.PAC_3.70.4	town	パンドラ	だから、この砦の近くで、\n少し腕をみがいていこうと思うの。		
+DATA_MAT2_MAT18_A2.PAC_3.70.5	town	パンドラ	ここなら訓練する場所には\nこまらないし……\n何よりルシフォンの軍隊が\n近づきっこないし……。		
+DATA_MAT2_MAT18_A2.PAC_3.70.6	town	パンドラ	十分訓練をつんで、戦力になって\nみんなの役に立ちたいのよ。\n……お願い、エト。		
+DATA_MAT2_MAT18_A2.PAC_3.70.7	town	エト	……わかったよ、パンドラ。		
+DATA_MAT2_MAT18_A2.PAC_3.71.0	town	カルタス	エト、ちょっとまって\nくれないか？		Eto, could you wait a moment?
+DATA_MAT2_MAT18_A2.PAC_3.71.1	town	エト	ん？どうした、カルタス。		
+DATA_MAT2_MAT18_A2.PAC_3.71.2	town	カルタス	ゆうべ考えたんだが……今の俺は\nこれから先の闘いでは\n戦力にならない。		
+DATA_MAT2_MAT18_A2.PAC_3.71.3	town	カルタス	……ほかのみんなとくらべると、\n力に差がありすぎるんだ。		
+DATA_MAT2_MAT18_A2.PAC_3.71.4	town	カルタス	だから、この砦の近くで、\n少し腕をみがいていこうと\n思うんだ。		
+DATA_MAT2_MAT18_A2.PAC_3.71.5	town	カルタス	ここなら訓練する場所には\nこまらないし、何よりここなら\nルシフォンの軍隊が\n近づきっこない。		
+DATA_MAT2_MAT18_A2.PAC_3.71.6	town	カルタス	十分に訓練をつんで、戦力に\nなってみんなの役に立ちたいんだ。\n……頼む、エト。		
+DATA_MAT2_MAT18_A2.PAC_3.71.7	town	エト	……わかったよ、カルタス。		
+DATA_MAT2_MAT18_A2.PAC_3.72.0	town		ほかに、ここで修業していきたい\nという者はいるか？		
+DATA_MAT2_MAT18_A2.PAC_3.74.0	town		最大三人まで、修業させることが\nできます。（あと二人）		
+DATA_MAT2_MAT18_A2.PAC_3.75.0	town	エト	……しっかりきたえて\n力をつけて帰ってきてくれよ。\n期待してるからな。		
+DATA_MAT2_MAT18_A2.PAC_3.75.1	town	エト	それよりカケル、\n東にはドワラルの村があるそうだ。\nそこを占領してるルシフォン軍を\nたたきのめすぞ‼		
+DATA_MAT2_MAT18_A2.PAC_3.76.1	town	エト	出発するのは明日の朝だったな。\n……もう少し、散歩でもするか。		
+DATA_MAT2_MAT18_A2.PAC_3.77.0	town	エト	出発するのは、明日の朝だぞ。\n……今はまだ夜じゃないか。		
+DATA_MAT2_MAT18_A2.PAC_3.77.1	town	エト	……マルレーネは……どこで\n寝てるんだろ？		
+DATA_MAT2_MAT18_A2.PAC_3.78.0	town	エト	こんな所にこんなにきれいな場所\nがあるとは……。		
+DATA_MAT2_MAT18_A2.PAC_3.78.1	town	エト	……誰かを呼んで、話でもしたい\nところだな。		
+DATA_MAT2_MAT18_A2.PAC_3.81.0	town	ベイリット	んん……な、何なの……\nこんな夜中に……。		
+DATA_MAT2_MAT18_A2.PAC_3.81.1	town	エト	やあ、ベイリット‼		
+DATA_MAT2_MAT18_A2.PAC_3.81.2	town	ベイリット	……げ、元気ねえ……エト。\n今何時……。		
+DATA_MAT2_MAT18_A2.PAC_3.81.3	town	ベイリット	こ、こんな時間⁉		
+DATA_MAT2_MAT18_A2.PAC_3.81.4	town	エト	ほらごらん……夜空がきれいじゃないか。		
+DATA_MAT2_MAT18_A2.PAC_3.81.5	town	エト	ばきっ‼		
+DATA_MAT2_MAT18_A2.PAC_3.81.6	town	エト	いててて……何をするんだ⁉\nいきなりハイキックをするんじゃないっ‼		
+DATA_MAT2_MAT18_A2.PAC_3.81.7	town	ベイリット	あたしは機嫌悪いんだ、寝起きはね……。		
+DATA_MAT2_MAT18_A2.PAC_3.81.8	town	エト	あ、ゆ、ゆっくり寝てくれ……。		
+DATA_MAT2_MAT18_A2.PAC_3.81.9	town	ベイリット	ったく……じゃあな。		
+DATA_MAT2_MAT18_A2.PAC_3.81.10	town	エト	（ものすごく寝起きが悪いな……\nベイリットは……）		
+DATA_MAT2_MAT18_A2.PAC_3.82.0	town	エト	来ないか……こんな夜中では無理もない。\n誰の夢を見ているのだろう……。		
+DATA_MAT2_MAT18_A2.PAC_3.82.1	town	エト	……また今度にしよう。		
+DATA_MAT2_MAT18_A2.PAC_3.83.1	town	エト	すまない……こんな時に\n呼び出して……。		
+DATA_MAT2_MAT18_A2.PAC_3.83.5	town	エト	ふむ……いきなり難しい事を聞くな。		
+DATA_MAT2_MAT18_A2.PAC_3.83.6	town	ビアンカ	……エトさんは何をしてほしいのですの？		
+DATA_MAT2_MAT18_A2.PAC_3.83.7	town	エト	私がビアンカに……か？		
+DATA_MAT2_MAT18_A2.PAC_3.83.9	town	エト	そうだな……何をしてほしいより、\n何をしてあげれるかを考える方が		
+DATA_MAT2_MAT18_A2.PAC_3.83.10	town	エト	大切なのではないかと思うのだが……。		
+DATA_MAT2_MAT18_A2.PAC_3.83.12	town	エト	まあ……あくまで私個人の意見だが……\nん、どうした？		
+DATA_MAT2_MAT18_A2.PAC_3.83.14	town	エト	何かあったのか？		
+DATA_MAT2_MAT18_A2.PAC_3.83.15	town	ビアンカ	エトさ……ん……んが……。		
+DATA_MAT2_MAT18_A2.PAC_3.83.18	town	エト	……これはいびきなのか……\nいや……それはちが……。		
+DATA_MAT2_MAT18_A2.PAC_3.83.20	town	エト	ほぼ間違いない様だ。		
+DATA_MAT2_MAT18_A2.PAC_3.83.22	town	エト	さ、さて……帰るか。\nビアンカ、かぜひくぞ。		
+DATA_MAT2_MAT18_A2.PAC_3.84.0	town	エト	……やっぱり来ない……か。\nこんな時間では仕方がないな。		
+DATA_MAT2_MAT18_A2.PAC_3.84.1	town	エト	またの機会にするか。		
+DATA_MAT2_MAT18_A2.PAC_3.86.1	town	ジーナ	私ね、空を飛ぶ事にあこがれてたの。		
+DATA_MAT2_MAT18_A2.PAC_3.86.2	town	エト	ほう……どうして？		
+DATA_MAT2_MAT18_A2.PAC_3.86.5	town	エト	ああ……その気持ちはわかるな。		
+DATA_MAT2_MAT18_A2.PAC_3.86.6	town	エト	私もドラゴンの背に乗ってみたいと\n思った事は、何度となくあったからな。		
+DATA_MAT2_MAT18_A2.PAC_3.86.7	town	ジーナ	でもね……。		
+DATA_MAT2_MAT18_A2.PAC_3.86.8	town	エト	ん？……どうした？		
+DATA_MAT2_MAT18_A2.PAC_3.86.9	town	ジーナ	最近あんまりそんなふうに思わなくなったの。\nなぜかなあ？		
+DATA_MAT2_MAT18_A2.PAC_3.86.10	town	エト	空よりもあこがれるものを見つけたからじゃ\nないのか？		
+DATA_MAT2_MAT18_A2.PAC_3.86.11	town	ジーナ	そうか！……きっとそうよね。		
+DATA_MAT2_MAT18_A2.PAC_3.87.0	town	パンドラ	うーん……誰？\nあらやだ、エトじゃない……。		
+DATA_MAT2_MAT18_A2.PAC_3.87.1	town	エト	寝ていたのか？		
+DATA_MAT2_MAT18_A2.PAC_3.87.2	town	パンドラ	え、ええ……まあね。でもいいわ。\nもう起きたから。		
+DATA_MAT2_MAT18_A2.PAC_3.87.3	town	エト	そうか……すまないな。		
+DATA_MAT2_MAT18_A2.PAC_3.87.4	town	パンドラ	あ……もしかして、\nカケルちゃんみたいに一人では寝れない……		
+DATA_MAT2_MAT18_A2.PAC_3.87.5	town	パンドラ	なんて言うんじゃないでしようね？		
+DATA_MAT2_MAT18_A2.PAC_3.87.6	town	エト	だ、誰が‼		
+DATA_MAT2_MAT18_A2.PAC_3.87.7	town	パンドラ	あはははは‼ふ、ふわぁ～。		
+DATA_MAT2_MAT18_A2.PAC_3.87.8	town	エト	……もう帰るか。		
+DATA_MAT2_MAT18_A2.PAC_3.87.9	town	パンドラ	……一緒に寝る？		
+DATA_MAT2_MAT18_A2.PAC_3.87.10	town	エト	あ、あのな、私とパンドラが一緒に\n寝ていたらしゃれにならないだろ⁉		
+DATA_MAT2_MAT18_A2.PAC_3.87.12	town	パンドラ	……ねえエト、もし私が遠くに\n行っちゃったら……寂しい？		
+DATA_MAT2_MAT18_A2.PAC_3.87.13	town	エト	どうしたんだ急に……\nもちろん寂しいさ。		
+DATA_MAT2_MAT18_A2.PAC_3.87.14	town	パンドラ	本当？心配してくれるの？		
+DATA_MAT2_MAT18_A2.PAC_3.87.15	town	エト	ああ……なあ、一体どうしたんだ？		
+DATA_MAT2_MAT18_A2.PAC_3.87.16	town	パンドラ	ううん……何でもないわ。\n……エト、おやすみ……。		
+DATA_MAT2_MAT18_A2.PAC_3.87.17	town	エト	おやすみパンドラ……。		
+DATA_MAT2_MAT18_A2.PAC_3.88.0	town	エト	さすがのサラも寝ているのかな？\nふむ……今回はあきらめるか……。		
+DATA_MAT2_MAT18_A2.PAC_3.88.1	town	エト	……。\n一人ってさみしいなあ。		
+DATA_MAT2_MAT18_A2.PAC_3.89.0	town	エト	さすがのセイラも寝ているのかな？\nふむ……今回はあきらめるか……。		
+DATA_MAT2_MAT18_A2.PAC_3.89.1	town	エト	……。\nロイドンの夢でも見ているのだろうか……？		
+DATA_MAT2_MAT18_A2.PAC_3.90.0	town	エト	おや……ターニャンが来ない……。\n寝ているのか……やはり……。		
+DATA_MAT2_MAT18_A2.PAC_3.90.1	town	エト	あったかくしてもらおうと思ったのに……。		
+DATA_MAT2_MAT18_A2.PAC_3.91.0	town	エト	ナターシャが来てくれないとは……\nめずらしいな。		
+DATA_MAT2_MAT18_A2.PAC_3.91.1	town	エト	つかれているんだろうな……\n寝かしておいてあげよう。		
+DATA_MAT2_MAT18_A2.PAC_3.92.0	town	エト	おーい……ネレイドーっ‼\nこんな夜中では無理もない……。		
+DATA_MAT2_MAT18_A2.PAC_3.92.1	town	エト	また今度にするとしよう。		
+DATA_MAT2_MAT18_A2.PAC_3.93.0	town	エト	おーい……ネプチューン‼\nこんな夜中では無理もない……。		
+DATA_MAT2_MAT18_A2.PAC_3.94.0	town	エト	おーい……ロザリンドー‼\n……来ない……か。		
+DATA_MAT2_MAT18_A2.PAC_3.94.1	town	エト	セイルと一緒に寝てたりして……。\nま、また機会があったら。		

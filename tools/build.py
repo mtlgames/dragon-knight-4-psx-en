@@ -75,13 +75,14 @@ def identity():
     print(f"identity build: {image.stat().st_size} bytes identical to the dump ({got})")
 
 
-def build(fresh):
-    """The English image: extract (unless work/build holds a tree), then repack as build/dk4_en.*"""
+def build(fresh, marker=False):
+    """The English image (--marker: id markers instead of the English): extract (unless work/build holds a
+    tree), then repack as build/dk4_en.*"""
     check_rom.check()
     work = ROOT / "work" / "build"
     if fresh or not (work / "layout.xml").is_file():
         extract(work)
-    insert.apply(str(work / "files"))
+    insert.apply(str(work / "files"), marker)
     image, cue = ROOT / "build" / "dk4_en.bin", ROOT / "build" / "dk4_en.cue"
     repack(work / "layout.xml", image, cue)
     print(f"built {rel(image)} + {rel(cue)}: {image.stat().st_size} bytes")
@@ -89,9 +90,9 @@ def build(fresh):
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    if args and args[0] not in ("--identity", "--fresh"):
+    if any(a not in ("--identity", "--fresh", "--marker") for a in args):
         sys.exit(__doc__)
     if "--identity" in args:
         identity()
     else:
-        build("--fresh" in args)
+        build("--fresh" in args, "--marker" in args)

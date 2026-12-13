@@ -1,0 +1,224 @@
+id	box	speaker	jp	en	snes
+DATA_ETC_OPEN.DAT.0.0	opening	マノ	はあ……。		Sigh...
+DATA_ETC_OPEN.DAT.0.1	opening	ルシフォン	マノ……。		Mano...
+DATA_ETC_OPEN.DAT.0.2	opening	マノ	ルシフォン……もっと強く抱きしめて……。		
+DATA_ETC_OPEN.DAT.0.3	opening	ルシフォン	マノ、どうしたんだ？		
+DATA_ETC_OPEN.DAT.0.4	opening	ルシフォン	なぜ……そんな切ない、\n悲しそうな顔をする？		
+DATA_ETC_OPEN.DAT.0.5	opening	マノ	だって……私達のこと、お父様が\n許してくれるはずがない。		
+DATA_ETC_OPEN.DAT.0.6	opening	ルシフォン	大丈夫だ。ミナクス様には私から話そう。\n私とて魔界の四天王の一人、		
+DATA_ETC_OPEN.DAT.0.7	opening	ルシフォン	ミナクス様だってわかってくれる。		
+DATA_ETC_OPEN.DAT.0.8	opening	マノ	だめ……今話をしたら、\nきっと反対される……。		
+DATA_ETC_OPEN.DAT.0.9	opening	マノ	私はあなたを失いたくないの……。\nあなたを失うくらいなら、\nこのまま黙っていた方がいい。		
+DATA_ETC_OPEN.DAT.0.10	opening	ルシフォン	しかし……それではミナクス様を\n裏切る事になる。		
+DATA_ETC_OPEN.DAT.0.11	opening	マノ	ルシフォン、私があなたを失えば、\nあなたも私を失うことになるのよ。		
+DATA_ETC_OPEN.DAT.0.13	opening	マノ	お父様には私から話すわ。\nでも今はその時じゃ……ない。		
+DATA_ETC_OPEN.DAT.0.14	opening	ルシフォン	……わかった。		...Very well.
+DATA_ETC_OPEN.DAT.0.15	opening	マノ	……そんな顔しないでルシフォン。		
+DATA_ETC_OPEN.DAT.0.16	opening	マノ	……大丈夫、いつの日か、お父様もきっと\nわかってくれるわ。		...It's all right. Someday Father will surely understand.
+DATA_ETC_OPEN.DAT.0.17	opening	イノ	ルシフォン様……。		Lord Lushifon...
+DATA_ETC_OPEN.DAT.0.18	opening	マノ	もういちど……キスして……。		
+DATA_ETC_OPEN.DAT.0.19	opening	マノ	そして私を……抱きしめて……。		
+DATA_ETC_OPEN.DAT.0.21	opening	カケル	ちゅうちゅうちゅう。		Suckle, suckle, suckle.
+DATA_ETC_OPEN.DAT.0.22	opening	ルナ	はーい、カケルちゃん……いっぱい飲んで\n早く大きくなるんでちゅよ。		Ye-es, Kakeru sweetie... Drinky lots and lots so you gwow up big and stwong!
+DATA_ETC_OPEN.DAT.0.23	opening	カケル	ちゅうちゅう……むしゃむしゃ。		Suckle, suckle... chomp chomp.
+DATA_ETC_OPEN.DAT.0.24	opening	ルナ	……む、むしゃむしゃっ⁉ひっ⁉		
+DATA_ETC_OPEN.DAT.0.25	opening	ルナ	あーん‼タケルうっ‼\nこの子絶対に変だわあ‼		
+DATA_ETC_OPEN.DAT.0.26	opening	タケル	わっはっはっ‼\nあたり前だ……俺の息子だぜっ‼		
+DATA_ETC_OPEN.DAT.1.1	opening	ナターシャ	きゃああん‼カケルちゃんなんて大っ嫌い‼		
+DATA_ETC_OPEN.DAT.1.2	opening	カケル	わーいっ‼見えたじょぉー‼		
+DATA_ETC_OPEN.DAT.1.3	opening	ナターシャ	ママに言いつけてやるからあっ‼		
+DATA_ETC_OPEN.DAT.1.4	opening	ナターシャ	うちのママは、すっごい魔法使い\nなんだからねっ……		
+DATA_ETC_OPEN.DAT.1.5	opening	ナターシャ	カケルちゃんなんて、\nカエルにされちゃうんだからあっ‼		
+DATA_ETC_OPEN.DAT.2.0	opening	ミナクス	四天王の一人であるお前が、\n私に隠れて娘とちぎりを結ぶとは……な。		
+DATA_ETC_OPEN.DAT.2.1	opening	ルシフォン	お言葉ですがミナクス様。遅かれ早かれ、\n私とマノはこうなったのでは？		With respect, Lord Minax, would Mano and I not have come to this sooner or later?
+DATA_ETC_OPEN.DAT.2.2	opening	マノ	やめて、ルシフォン。お父様、ルシフォンは\n悪くない……私が彼を誘ったの。		
+DATA_ETC_OPEN.DAT.2.3	opening	ミナクス	お前は黙っておれ……我が娘であるマノと\nちぎりを結ぶのは、		
+DATA_ETC_OPEN.DAT.2.4	opening	ミナクス	この魔界の跡を継ぐ者だぞ……\nそれはわかっておるな？		
+DATA_ETC_OPEN.DAT.2.5	opening	ルシフォン	はい、ミナクス様……\nそれが魔界に伝わる儀式です。		
+DATA_ETC_OPEN.DAT.2.6	opening	ミナクス	では聞こう……私がいつ、\nお前を跡継ぎだと命じた？		
+DATA_ETC_OPEN.DAT.2.8	opening	マノ	お父様……私、ルシフォンを愛してるの。		Father... I love Lushifon.
+DATA_ETC_OPEN.DAT.2.9	opening	ミナクス	愛などはいらん……必要なのは、\n強大な魔力を持つ子孫なのだ……		
+DATA_ETC_OPEN.DAT.2.10	opening	ミナクス	それでなければ、今の状態を\nくつがえす事ができん。		
+DATA_ETC_OPEN.DAT.2.11	opening	ミナクス	……ルシフォンよ、\nお前は私を裏切ったのだぞ。		
+DATA_ETC_OPEN.DAT.2.12	opening	ミナクス	……このつぐないはしてもらう。		
+DATA_ETC_OPEN.DAT.2.13	opening	マノ	い、いや……。		N-no...
+DATA_ETC_OPEN.DAT.2.14	opening	ミナクス	お前を次元の狭間に送り込んでやる……		I shall cast you into the rift between dimensions...
+DATA_ETC_OPEN.DAT.2.15	opening	ミナクス	次元の狭間で、私が許すまで\nじっとしておるのだ‼		
+DATA_ETC_OPEN.DAT.2.16	opening	マノ	お父様っ‼私も一緒に……\nルシフォンと一緒に行かせて‼		
+DATA_ETC_OPEN.DAT.2.17	opening	ミナクス	マノよ、私にこのことを告げたイノを\n恨むでないぞ……		
+DATA_ETC_OPEN.DAT.2.18	opening	ミナクス	お前の妹は、姉であるお前を思えばこそ\nそうしたのだ。		
+DATA_ETC_OPEN.DAT.2.20	opening	マノ	ルシフォンと離れるくらいなら、\n生きていても仕方ありません‼		
+DATA_ETC_OPEN.DAT.2.21	opening	ミナクス	ええい、いいかげんにするのだ‼\nルシフォンよ、次元の狭間におちよっ‼		
+DATA_ETC_OPEN.DAT.2.22	opening	マノ	や、やめてえっ‼お父様っ‼		
+DATA_ETC_OPEN.DAT.2.24	opening	ルナ	まあ‼またケンカしてきたのね‼		
+DATA_ETC_OPEN.DAT.2.25	opening	カケル	へっへっへっ……完勝だい‼		
+DATA_ETC_OPEN.DAT.2.26	opening	ルナ	今度は誰なの⁉……隣のマノクスちゃん？\nそれとも……ロバーツちゃん⁉		
+DATA_ETC_OPEN.DAT.2.27	opening	タケル	カケル、またケンカしたのか？		
+DATA_ETC_OPEN.DAT.2.28	opening	カケル	うん、お父さん……今日も勝ったよ。		Yeah, Dad... and I won again today.
+DATA_ETC_OPEN.DAT.2.29	opening	タケル	そうか、そうか、わっはっはっ‼		
+DATA_ETC_OPEN.DAT.2.30	opening	タケル	カケル、ケンカをする時は勝つことが\n一番大事だぞ。		
+DATA_ETC_OPEN.DAT.2.31	opening	カケル	わかってるよ、お父さん。		I know, Dad.
+DATA_ETC_OPEN.DAT.2.32	opening	タケル	でもな、ケンカにはルールがあるんだ……\n相手が降参したら、もうなぐっちゃだめだ。		
+DATA_ETC_OPEN.DAT.2.33	opening	カケル	うん、僕はなぐらなかったよ。		
+DATA_ETC_OPEN.DAT.2.34	opening	タケル	そうか、そうか。カケルはえらいな。		
+DATA_ETC_OPEN.DAT.2.35	opening	ルナ	あなたあっ‼後で文句を言われる\n私の身にもなってください‼		
+DATA_ETC_OPEN.DAT.2.36	opening	ルナ	ルシフォン……		
+DATA_ETC_OPEN.DAT.2.38	opening	ルナ	ルシフォン……。		Lushifon...
+DATA_ETC_OPEN.DAT.3.0	opening	ミナクス	ルシフォンよ。私の声が聞こえるか？		
+DATA_ETC_OPEN.DAT.3.1	opening	ルシフォン	その声は……ミナクス様。		That voice... Lord Minax.
+DATA_ETC_OPEN.DAT.3.2	opening	ミナクス	指一本動かすことのできない、哀れな悪魔よ。\n……お前が魔界に戻れる機会を与えよう。		
+DATA_ETC_OPEN.DAT.3.3	opening	ミナクス	……これから言うことをよく聞くのだ。		
+DATA_ETC_OPEN.DAT.3.4	opening	ミナクス	ルシフォンよ……次元を超え、\nある男を殺してくるのだ。		Lushifon... cross the dimensions and kill a certain man.
+DATA_ETC_OPEN.DAT.3.5	opening	ルシフォン	ある男を……殺す？		Kill... a certain man?
+DATA_ETC_OPEN.DAT.3.6	opening	ミナクス	遠い遠い過去に、神の血を受け継いでるにも\nかかわらず、		
+DATA_ETC_OPEN.DAT.3.7	opening	ミナクス	地上に住んでいた人間がいたのは\n知っておるな？		
+DATA_ETC_OPEN.DAT.3.8	opening	ルシフォン	知っております。神の血を受け継いだ人間と\n言えば、人間界の歴史の中でもただ一人……		
+DATA_ETC_OPEN.DAT.3.9	opening	ルシフォン	闇界の王・ディードを倒した伝説の剣士、\nヤマト・タケルのみです。		The legendary swordsman who defeated Deed, King of the Dark Realm... Yamato Takeru.
+DATA_ETC_OPEN.DAT.3.10	opening	ミナクス	タケルの命がつきたあとも、人間達は\nやつの示した方向に導かれ続けた……		
+DATA_ETC_OPEN.DAT.3.11	opening	ミナクス	つまり、逆にタケルさえいなければ、\n今の人間どもに天界の入り込むすき間など\nなくなっていたであろう。		
+DATA_ETC_OPEN.DAT.3.12	opening	ルシフォン	次元を超えタケルを殺せば、人間界は魔界に\n近い存在となる……。その役目をこの私に？		If I cross the dimensions and kill Takeru, the human world will draw closer to the Demon World... And you give that task to me?
+DATA_ETC_OPEN.DAT.3.13	opening	ミナクス	そうだ。よいか、ルシフォンよ……\n私はもちろんのこと、我々高位魔族は、		
+DATA_ETC_OPEN.DAT.3.14	opening	ミナクス	常に天界の神に監視されている。\n天界の住人に我々がやろうとすることを\n気づかれるわけにはいかぬ。		
+DATA_ETC_OPEN.DAT.3.15	opening	ミナクス	しかしお前は三千年もの間、\n次元の狭間にとじ込められていた。		
+DATA_ETC_OPEN.DAT.3.16	opening	ミナクス	……天界のやつらも、\nお前の存在は見落としている。		
+DATA_ETC_OPEN.DAT.3.18	opening	ミナクス	相手はディードを倒したタケルだ……		Your opponent is Takeru, the one who defeated Deed...
+DATA_ETC_OPEN.DAT.3.19	opening	ミナクス	誇り高きお前にとっても、\n不足のある相手ではなかろう。		Even for one as proud as you, he should be no unworthy foe.
+DATA_ETC_OPEN.DAT.3.20	opening	ルシフォン	はい……遊ぶ相手としては\nちょうどいいかもしれません。		Yes... He may be just right as a plaything.
+DATA_ETC_OPEN.DAT.5.0	opening	ミナクス	くっくっくっ……ルシフォンよ、\n手を開くがよい。		
+DATA_ETC_OPEN.DAT.6.0	opening	ミナクス	それが……何だかわかるか？		
+DATA_ETC_OPEN.DAT.6.1	opening	ルシフォン	これは魔族に伝わる……\n次元を超えるための石ですね。		This is the stone handed down among demons... a stone for crossing dimensions.
+DATA_ETC_OPEN.DAT.6.2	opening	ミナクス	そうだ。一つはタケルがいた過去の世界へ\n行くために……		
+DATA_ETC_OPEN.DAT.6.3	opening	ミナクス	もう一つは元の世界に戻るために使うのだ。		
+DATA_ETC_OPEN.DAT.6.4	opening	ミナクス	次元を超える石は魔族の女を儀式にかけ、\nその子宮から取り出すことは知っておるな？		You know that the dimension-crossing stones are taken from the womb of a demon woman put through a ritual, do you not?
+DATA_ETC_OPEN.DAT.6.5	opening	ルシフォン	知っております。		
+DATA_ETC_OPEN.DAT.6.6	opening	ミナクス	そして今、お前が握っているその石は……\n我が娘マノの子宮から取り出した物だ。		And the stone you are holding now... was taken from the womb of my daughter, Mano.
+DATA_ETC_OPEN.DAT.6.8	opening	ミナクス	マノは自分から願い出たのだぞ。		
+DATA_ETC_OPEN.DAT.6.9	opening	ミナクス	お前を助けるために……そして自分達の事を\n認めてもらうために、だ。		
+DATA_ETC_OPEN.DAT.6.10	opening	ルシフォン	な、なんということを……。		Wh-what has she done...
+DATA_ETC_OPEN.DAT.6.11	opening	ミナクス	その石に込められた願いを解放しなければ、\nマノの傷は永遠にいえることはない。		
+DATA_ETC_OPEN.DAT.6.12	opening	ミナクス	そしてその石に込められたマノの願いとは、\n神の血を人間界から消し去ることだ。		
+DATA_ETC_OPEN.DAT.6.14	opening	ルシフォン	ミナクス様、魔族の女には三つの子宮が\nあります……残りの一つの石は？		
+DATA_ETC_OPEN.DAT.6.15	opening	ミナクス	残りの一つは……\n最後の時に私が使わせてもらおう。		
+DATA_ETC_OPEN.DAT.6.16	opening	ルシフォン	最後の時？		The final moment?
+DATA_ETC_OPEN.DAT.6.17	opening	ミナクス	私がこの石を使うのは、\nお前が失敗した時だけだ。		
+DATA_ETC_OPEN.DAT.6.18	opening	ミナクス	まさか私に使わせるつもりではあるまい？		
+DATA_ETC_OPEN.DAT.6.19	opening	ルシフォン	ミナクス様、相手は人間いっぴきです……\n遊びながらでも殺すことができるでしょう。		
+DATA_ETC_OPEN.DAT.6.20	opening	ミナクス	よいかルシフォンよ……お前はディードが\n倒された直後の時代に行くのだ。		
+DATA_ETC_OPEN.DAT.6.21	opening	ルシフォン	ディード亡き後、神は自ら人間界に\nつながるとびらを閉めたと聞いております。		
+DATA_ETC_OPEN.DAT.6.22	opening	ミナクス	マノに感謝することだ……		You should be grateful to Mano...
+DATA_ETC_OPEN.DAT.6.23	opening	ミナクス	お前がすべてうまくやれば、\n私もマノとのことを認めてやろう。		
+DATA_ETC_OPEN.DAT.6.24	opening	ルシフォン	ほ、本当ですか、ミナクス様⁉		
+DATA_ETC_OPEN.DAT.6.25	opening	ミナクス	くっくっくっ……次元を超え、\nまずはタケルを捜し出すのだ。		Heh heh heh... Cross the dimensions, and first find Takeru.
+DATA_ETC_OPEN.DAT.6.26	opening	ミナクス	やつを見つける方法もお前にまかせるぞ。		
+DATA_ETC_OPEN.DAT.6.27	opening	ルシフォン	お、お任せくださいミナクス様。		L-leave it to me, Lord Minax.
+DATA_ETC_OPEN.DAT.6.28	opening	ミナクス	ところでルシフォン……		By the way, Lushifon...
+DATA_ETC_OPEN.DAT.6.29	opening	ミナクス	その石の力を使うにあたって、\nやってはならぬ事は知っておろうな？		
+DATA_ETC_OPEN.DAT.6.30	opening	ルシフォン	もちろんです……過去の世界で自分の正体を\n自分自身に明かさぬこと。		
+DATA_ETC_OPEN.DAT.6.31	opening	ルシフォン	しかしミナクス様、タケルのいる時代には\n我が魔界へのとびらも閉じられているはず。\n私自身と出会う可能性などはありません。		
+DATA_ETC_OPEN.DAT.6.32	opening	ミナクス	うむ、お前は我が四天王の一人だ……		
+DATA_ETC_OPEN.DAT.6.33	opening	ミナクス	闇界を利用し、おろかな人間達を利用すれば\n造作のないことであろう。ディードのいない\n闇界など恐れることはない。		
+DATA_ETC_OPEN.DAT.6.34	opening	ルシフォン	闇界が閉じ込められている、\n次元の狭間を解放するのですね。		
+DATA_ETC_OPEN.DAT.6.35	opening	ルシフォン	……やつらを利用すれば、\nタケルの方から私の元にやってくるでしょう。		
+DATA_ETC_OPEN.DAT.6.36	opening	ミナクス	くっくっくっ、お前が戻ってきた時、\n人間界は我が魔族が支配しているだろう……		
+DATA_ETC_OPEN.DAT.6.37	opening	ミナクス	楽しみにしているぞ、ルシフォン。		
+DATA_ETC_OPEN.DAT.7.0	opening	ルシフォン	おまかせ下さい……ミナクス様。		
+DATA_ETC_OPEN.DAT.7.1	opening	ルナ	……あなた、［ソニアの街］から\n手紙がきてるわよ。		
+DATA_ETC_OPEN.DAT.7.2	opening	タケル	手紙……一体誰からだろ？		
+DATA_ETC_OPEN.DAT.7.3	opening	ルナ	やだ、ソニアの街って言ったら\nバーンが住んでいる街じゃない……		
+DATA_ETC_OPEN.DAT.7.4	opening	タケル	バーンかあ……懐かしい名前だな。		Bahn, huh... Now there's a name I haven't heard in a while.
+DATA_ETC_OPEN.DAT.7.6	opening	タケル	カケルよ……バーンの名前は知ってるな？		Kakeru... You know the name Bahn, don't you?
+DATA_ETC_OPEN.DAT.7.7	opening	カケル	うん、お父さん……バーンおじさんの話は\n何度も聞いてるよ。		Yeah, Dad... I've heard stories about Uncle Bahn tons of times.
+DATA_ETC_OPEN.DAT.7.8	opening	タケル	そのバーンおじさんから手紙がきた……		
+DATA_ETC_OPEN.DAT.7.9	opening	タケル	悪いやつが［ドラゴンナイト一族］だと\n名乗り、街を占領し、\n悪事の限りを尽くしているそうだ。		
+DATA_ETC_OPEN.DAT.7.10	opening	カケル	悪いやつは退治しないといけないよ……\nそうだよね、お父さん。		Bad guys have to be beaten... Right, Dad?
+DATA_ETC_OPEN.DAT.7.11	opening	タケル	バーンも同じ事を書いている。		
+DATA_ETC_OPEN.DAT.7.12	opening	タケル	……その悪いやつを退治するために、\n手伝ってくれと書いてあるんだ。		
+DATA_ETC_OPEN.DAT.7.13	opening	カケル	うわあ、お父さん……また冒険の旅に\n出かけるんだね‼		
+DATA_ETC_OPEN.DAT.7.14	opening	タケル	いいや、私は行かない。		No, I'm not going.
+DATA_ETC_OPEN.DAT.7.15	opening	タケル	私がお前位の歳の時、すでに一人で旅を\nしたもんだ……。		
+DATA_ETC_OPEN.DAT.7.16	opening	タケル	お前は私の息子だ、\n強くならなくてはならない。		
+DATA_ETC_OPEN.DAT.7.17	opening	カケル	わーい‼僕もお父さんみたいに\n冒険ができるんだ、うれしいなっ‼		
+DATA_ETC_OPEN.DAT.7.18	opening	カケル	そうだ、お願いがあるんだ……お父さんが\n使っていた剣を持っていってもいいでしょ？		
+DATA_ETC_OPEN.DAT.7.19	opening	タケル	持っていっていいって……\nお前の後ろにある剣はなんだ？		
+DATA_ETC_OPEN.DAT.7.20	opening	カケル	あははは……バレた？		
+DATA_ETC_OPEN.DAT.7.21	opening	タケル	カケル……全然不安そうじゃないな。		Kakeru... You don't look worried at all.
+DATA_ETC_OPEN.DAT.7.22	opening	カケル	うん、全然不安なんかないよ。		
+DATA_ETC_OPEN.DAT.7.23	opening	カケル	……だってお父さんが冒険してた時と\nちがって、モンスターもいないし。		
+DATA_ETC_OPEN.DAT.7.24	opening	タケル	確かにモンスターはいないが、\n悪い人間に襲われるかもしれないぞ。		
+DATA_ETC_OPEN.DAT.7.25	opening	カケル	楽しみだなあ‼どんなやつかなあ⁉		
+DATA_ETC_OPEN.DAT.7.26	opening	タケル	……まだお母さんに話をしてないな。		
+DATA_ETC_OPEN.DAT.7.27	opening	カケル	楽しみだなあ‼わくわくするなあ‼		
+DATA_ETC_OPEN.DAT.7.29	opening	カケル	どきどきどき、わくわくわく……\n明日出かけたいなあ。		Thump thump thump, tingle tingle tingle... I wanna leave tomorrow.
+DATA_ETC_OPEN.DAT.7.30	opening	タケル	とにかく今日はもう寝なさい。		
+DATA_ETC_OPEN.DAT.7.31	opening	タケル	そして数日後……。		And a few days later...
+DATA_ETC_OPEN.DAT.7.32	opening	タケル	なんとかルナを説得したタケルは、\nルナと共にカケルを冒険の旅へと\n送り出すのであった。		
+DATA_ETC_OPEN.DAT.7.33	opening	ルナ	カケルちゃーん‼気をつけて行くんですよ‼\n恐い目に会ったら、すぐ戻るんですよお‼		
+DATA_ETC_OPEN.DAT.7.34	opening	タケル	あいつは俺以上の大物かも知れない……\nそう思わないか、ルナ？		He might turn out to be an even bigger deal than me... Don't you think, Luna?
+DATA_ETC_OPEN.DAT.7.35	opening	カケル	ずんちゃ、ずんちゃ……行ってきまーす‼		
+DATA_ETC_OPEN.DAT.7.37	opening	カケル	あれれ、ナターシャじゃないか……\nずいぶんと早起きだね。		Huh? Isn't that Natasha... You're up awfully early.
+DATA_ETC_OPEN.DAT.7.38	opening	ナターシャ	ふん……。		Hmph...
+DATA_ETC_OPEN.DAT.7.39	opening	カケル	あれれ……\nもしかして見送りにきてくれたの⁉		
+DATA_ETC_OPEN.DAT.8.0	opening	ナターシャ	冗談じゃないわ‼\nぐうぜんここで考え事をしてただけ。		
+DATA_ETC_OPEN.DAT.8.1	opening	カケル	こんな朝早くに？		
+DATA_ETC_OPEN.DAT.8.2	opening	ナターシャ	う、うるさいわね。		
+DATA_ETC_OPEN.DAT.8.3	opening	カケル	僕がいなくなると、寂しいでしょ？		
+DATA_ETC_OPEN.DAT.8.4	opening	ナターシャ	ふん‼だれが寂しくなるのよっ‼		
+DATA_ETC_OPEN.DAT.8.5	opening	カケル	そうだよね、僕がいなくても寂しくないよね。		
+DATA_ETC_OPEN.DAT.8.6	opening	ナターシャ	カケルなんて、どっかに行っちゃえば\nいいんだわ……いじわるされないですむし。		I wish you'd just go away, Kakeru... Then nobody would pick on me.
+DATA_ETC_OPEN.DAT.8.7	opening	カケル	ははは……よかったねナターシャ。		Hahaha... Good for you, Natasha.
+DATA_ETC_OPEN.DAT.8.9	opening	カケル	ばいばい、ナターシャ‼		
+DATA_ETC_OPEN.DAT.8.10	opening	ナターシャ	ばいばいって……も、もう行っちゃうの⁉		
+DATA_ETC_OPEN.DAT.8.11	opening	カケル	ずんちゃ、ずんちゃ……。		Dum-da, dum-da...
+DATA_ETC_OPEN.DAT.8.12	opening	ナターシャ	カケルっ……\nこ、これを持っていきなさいよ‼		
+DATA_ETC_OPEN.DAT.8.13	opening	カケル	……なに、これ？		...What's this?
+DATA_ETC_OPEN.DAT.8.14	opening	ナターシャ	私が作った……不幸のお守りよ。		
+DATA_ETC_OPEN.DAT.8.15	opening	カケル	ふ、不幸のお守りぃ⁉		
+DATA_ETC_OPEN.DAT.8.16	opening	ナターシャ	そ、そう、不幸のお守り……。		Y-yes, a bad-luck charm...
+DATA_ETC_OPEN.DAT.8.17	opening	カケル	ふーん。		Hmm.
+DATA_ETC_OPEN.DAT.8.18	opening	ナターシャ	な、なによ……。		Wh-what...?
+DATA_ETC_OPEN.DAT.8.19	opening	カケル	ありがとう、せっかくだからもらっておくよ。\n元気でね、ナターシャ‼		
+DATA_ETC_OPEN.DAT.8.20	opening	ナターシャ	あ……。		Ah...
+DATA_ETC_OPEN.DAT.8.21	opening	ルシフォン	みな、そろっているようだな？		
+DATA_ETC_OPEN.DAT.8.22	opening	ハーディス	はっ‼ハーディス、すでに参っております。		
+DATA_ETC_OPEN.DAT.8.23	opening	ベイリット	はいっ！ベイリット、お召しを受け\n参上いたしました、ルシフォン様‼		
+DATA_ETC_OPEN.DAT.8.24	opening	リディア	はっ、リディア、おそばに……。		
+DATA_ETC_OPEN.DAT.8.25	opening	ルシフォン	……うむ。わが信頼する三魔将よ、\nよく集まってくれた。		
+DATA_ETC_OPEN.DAT.8.26	opening	ルシフォン	知っての通り、私はミナクス様から大任を\nおおせつかった。そこで諸将の力を借りたい。		
+DATA_ETC_OPEN.DAT.8.27	opening	ルシフォン	これより再び、私のために……\nそしてマノのために我が力となるのだ。\nよいな？		
+DATA_ETC_OPEN.DAT.8.28	opening	ベイリット	当然でございます……。		
+DATA_ETC_OPEN.DAT.8.29	opening	ベイリット	我ら三人、この三千年の間、\nルシフォン様のお帰りを\n心からお待ちいたしておりました。		
+DATA_ETC_OPEN.DAT.8.30	opening	ベイリット	もっとも……ハーディスだけはちょっと\nフクザツなお顔をしていたようですけど、\nね？		
+DATA_ETC_OPEN.DAT.8.31	opening	ハーディス	な……なんだと、ベイリット‼\n何が言いたいっ‼		
+DATA_ETC_OPEN.DAT.8.32	opening	ベイリット	べーつーにー。……あなた、昔から\nマノ様にあこがれていたものねえ？		
+DATA_ETC_OPEN.DAT.8.33	opening	ハーディス	ルシフォン様に対する我が忠誠心を……\n冒とくする気か貴様っ‼		
+DATA_ETC_OPEN.DAT.8.34	opening	ベイリット	……あ～ら？あたし、\nそんなこと言ったかしらあ？		
+DATA_ETC_OPEN.DAT.8.35	opening	ハーディス	……き、貴様っ……‼		
+DATA_ETC_OPEN.DAT.8.36	opening	リディア	おやめなさい二人とも‼\nルシフォン様の御前ですよ。		
+DATA_ETC_OPEN.DAT.8.37	opening	ハーディス	……は……っ。		
+DATA_ETC_OPEN.DAT.8.39	opening	ルシフォン	フ……まあよい。任務とは神の血を引く者\nヤマト・タケルをまっ殺すること。		
+DATA_ETC_OPEN.DAT.8.40	opening	ルシフォン	たかが人間一人、ひねりつぶしてやるだけ\nなら造作もないこと……。		
+DATA_ETC_OPEN.DAT.8.41	opening	ルシフォン	しかしそれでは任務の真の目的、すなわち\n人間界を魔界の勢力内にすることは成し得ぬ。		
+DATA_ETC_OPEN.DAT.8.42	opening	ルシフォン	人間どもに最大の恐怖と絶望を与え、\nその魂に我々への服従をすりこんでこそ、\nことは成る。		
+DATA_ETC_OPEN.DAT.8.43	opening	ルシフォン	そのためにはヤマト・タケルを簡単に\n殺してしまうわけにはいかん。		
+DATA_ETC_OPEN.DAT.8.44	opening	ルシフォン	なぜならば、やつの存在こそが\n人間どもの希望と勇気の象徴だからだ‼		
+DATA_ETC_OPEN.DAT.8.45	opening	ルシフォン	やつを殺しても、\n第二、第三のヤマト・タケルが出てきては\n意味がない。		
+DATA_ETC_OPEN.DAT.8.46	opening	ルシフォン	……やつにはもっとも\nくつじょく的で絶望的な死に方を\nしてもらわなければならんのだ。		
+DATA_ETC_OPEN.DAT.8.47	opening	ルシフォン	そこでだ……ベイリット‼		
+DATA_ETC_OPEN.DAT.8.48	opening	ベイリット	は、はいっ‼		
+DATA_ETC_OPEN.DAT.8.49	opening	ルシフォン	私はタケルをテレスの村からいぶりだす。\n小手調べにお前の配下に遊ばせてみるがいい。		
+DATA_ETC_OPEN.DAT.8.50	opening	ベイリット	はっ‼さっそくにもわが部隊をひきいて\nやつの息の根を……‼		
+DATA_ETC_OPEN.DAT.8.51	opening	ルシフォン	いや、お前自身が出るにはおよばぬ……		
+DATA_ETC_OPEN.DAT.8.52	opening	ルシフォン	これはあくまで小手調べなのだからな。\n寄せ集めの小部隊でよい。		
+DATA_ETC_OPEN.DAT.8.53	opening	ベイリット	は……はい……。		
+DATA_ETC_OPEN.DAT.8.54	opening	ルシフォン	その程度の相手にはばまれて\nロンボニ大陸にさえたどりつけぬとあらば、		
+DATA_ETC_OPEN.DAT.8.55	opening	ルシフォン	私が遊んでやるにも値しない相手よ……。		
+DATA_ETC_OPEN.DAT.8.56	opening	ハーディス	……ならば、やつがそのザコどもを\n切り抜けたあとしまつは、		
+DATA_ETC_OPEN.DAT.8.57	opening	ハーディス	このハーディスにお任せください。		
+DATA_ETC_OPEN.DAT.8.58	opening	ベイリット	ちょ、ちょっとまちなさいよハーディス‼		
+DATA_ETC_OPEN.DAT.8.59	opening	ベイリット	これはあたしがルシフォン様から\nおおせつかった任務よ！\n横からちょっかい出さないで‼		
+DATA_ETC_OPEN.DAT.8.60	opening	ルシフォン	フ……まあよい。では、やつがベイリットの\n部隊を退けたら、後はハーディスに任せる。		
+DATA_ETC_OPEN.DAT.8.61	opening	ルシフォン	今から部隊を選抜しておくのだな。		
+DATA_ETC_OPEN.DAT.8.62	opening	ハーディス	はっ‼		
+DATA_ETC_OPEN.DAT.8.63	opening	ベイリット	（ハーディス……余計な事を……\nおぼえてらっしゃい‼）		
+DATA_ETC_OPEN.DAT.8.64	opening	ハーディス	（ふん、ルシフォンにしっぽを振るだけが\n能のメス犬め……‼）		
+DATA_ETC_OPEN.DAT.8.65	opening	ハーディス	（どれほどできるか見せてもらうぞ‼）		

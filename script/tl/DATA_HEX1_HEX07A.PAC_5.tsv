@@ -1,140 +1,140 @@
 id	box	speaker	jp	en	snes
-DATA_HEX1_HEX07A.PAC_5.0.0	battle	レア	ああ……闘いたくない。		
-DATA_HEX1_HEX07A.PAC_5.1.0	battle	マーベラス	レア、闘わないと\n妹の命はないぞ‼		
-DATA_HEX1_HEX07A.PAC_5.2.0	battle	ハーディス	こういうやり方は好まぬが……\n勝つためだ、\nいたしかたあるまい……。		
-DATA_HEX1_HEX07A.PAC_5.3.0	battle	ジャン	ハーディス様、\nこ、こいつらがうわさの\n軍隊ですか⁉		
-DATA_HEX1_HEX07A.PAC_5.4.0	battle	ハーディス	勝つためさ……\nなんだってしてやる‼		
-DATA_HEX1_HEX07A.PAC_5.5.0	battle	エト	よーし、みんな行くぞ‼		
-DATA_HEX1_HEX07A.PAC_5.6.0	battle	ジーナ	な、なんか恐いなあ。		
-DATA_HEX1_HEX07A.PAC_5.7.0	battle	ピエール	よーし、ここから俺様の物語が\n始まるんだ。		
-DATA_HEX1_HEX07A.PAC_5.8.0	battle	セイル	マルレーネさん、\n僕が守ってあげますからね。		
-DATA_HEX1_HEX07A.PAC_5.9.0	battle	カケル	セイルには無理だよ……\nマルレーネを守るなんて。		
-DATA_HEX1_HEX07A.PAC_5.10.0	battle	セイル	ま、守れるもんっ‼		
-DATA_HEX1_HEX07A.PAC_5.11.0	battle	エト	お、おいおい……。		
-DATA_HEX1_HEX07A.PAC_5.18.0	battle	カルタス	やったあ‼ブレイズの港街を\n奪い返したぞ‼		
-DATA_HEX1_HEX07A.PAC_5.19.0	battle	ネプチューン	やったわ、ブレイズの港街を\n取り返したわよ‼		
-DATA_HEX1_HEX07A.PAC_5.20.0	battle	ゴロンゴン	やったあ、ブレイズの港街を\n解放したぞ‼		
-DATA_HEX1_HEX07A.PAC_5.22.0	battle	パンドラ	やったわ、ブレイズの港街を\n奪い返したわよ‼		
-DATA_HEX1_HEX07A.PAC_5.31.0	battle	ジーナ	やったあ‼ブレイズの港街を\n取り返したんだから‼		
-DATA_HEX1_HEX07A.PAC_5.32.0	battle	ピエール	ふっふっ、俺様が一番乗りだぜ。		Heh heh, yours truly got here first.
-DATA_HEX1_HEX07A.PAC_5.33.0	battle	ビアンカ	さあ、私のかれいなる\nランスさばきを\n見せてあげますわ。		
-DATA_HEX1_HEX07A.PAC_5.34.0	battle	カケル	マルレーネはどこにいるのかな？		
-DATA_HEX1_HEX07A.PAC_5.35.0	battle	ネレイド	エトさん、\nどこに行っちゃったの？		
-DATA_HEX1_HEX07A.PAC_5.36.0	battle	ゴロンゴン	あ、バナナを一本\n落としてしまった。		
-DATA_HEX1_HEX07A.PAC_5.37.0	battle	サントス	ルシフォン軍をやっつけろ‼		
-DATA_HEX1_HEX07A.PAC_5.38.0	battle	ガリバン	ルシフォン軍をやっつけるぞい‼		
-DATA_HEX1_HEX07A.PAC_5.39.0	battle	ジーナ	私の爆弾は、岩だって\nふき飛ばしちゃうんだから。		
-DATA_HEX1_HEX07A.PAC_5.40.0	battle	ピエール	うおおっ‼\n興奮してきたぞ‼		
-DATA_HEX1_HEX07A.PAC_5.41.0	battle	ヘレネ	あっ、あなた達は⁉		
-DATA_HEX1_HEX07A.PAC_5.41.1	battle	ヘレネ	お願い、助けて下さい‼\nルシフォン軍の人達って\nひどい事するんです‼		
-DATA_HEX1_HEX07A.PAC_5.41.2	battle	ヘレネ	ロープでこんなにしばられて\nしまって……\n身動き出来ないんです。		
-DATA_HEX1_HEX07A.PAC_5.42.0	battle	カケル	うわあ……\nぐるぐるだあ……。\n待ってね、今取ってあげる。		
-DATA_HEX1_HEX07A.PAC_5.43.0	battle	セイル	ロープでしばられてるの？\n待ってね、今取ってあげるよ。		
-DATA_HEX1_HEX07A.PAC_5.44.0	battle	エト	おや、君はロンボニで会った……\nちょっと待ってろ、\n今ほどいてやるからな。		
-DATA_HEX1_HEX07A.PAC_5.45.0	battle	ナターシャ	まあ……ひどい……\n待って、今ほどくわ。		
-DATA_HEX1_HEX07A.PAC_5.46.0	battle	カロン	うーむ、女の子にこんな事をして\n何が面白いのだろう？\nまあ……ほどいてやろう。		
-DATA_HEX1_HEX07A.PAC_5.47.0	battle	ネレイド	私もルシフォン軍にあなたと\n同じ目にあわされた事があるので\n分かります……		
-DATA_HEX1_HEX07A.PAC_5.47.1	battle	ネレイド	ちょっと待って下さい。\n今ほどきます。		
-DATA_HEX1_HEX07A.PAC_5.48.0	battle	カルタス	これはひどい……待ってろ、\n今助けてやるからな。		
-DATA_HEX1_HEX07A.PAC_5.49.0	battle	ネプチューン	あらら、これはひどいわ。\nちょっと待って、\n今ほどいてあげるわ。		
-DATA_HEX1_HEX07A.PAC_5.50.0	battle	ゴロンゴン	今……ほどいてやろう。\nさあバナナを食べて元気をだしな。		
-DATA_HEX1_HEX07A.PAC_5.51.0	battle	マルレーネ	まあ、かわいそうに……。\n今ほどきますわ。		
-DATA_HEX1_HEX07A.PAC_5.52.0	battle	パンドラ	まあまあかわいそうに……。\nちょっと待ってね、\n今ほどいてあげるわ。		
-DATA_HEX1_HEX07A.PAC_5.53.0	battle	メイフェア	ひ……ひどいわ……。\nちょっと待ってて下さい、\nロープをほどきますから。		
-DATA_HEX1_HEX07A.PAC_5.54.0	battle	クラリス	ひ……ひどいな……。\nちょっと待ってろ、\n今ほどいてやるからな。		
-DATA_HEX1_HEX07A.PAC_5.55.0	battle	ビアンカ	まあ……ひどすぎますわ。\n少々お待ちを……\n解放してあげますわ。		
-DATA_HEX1_HEX07A.PAC_5.56.0	battle	サントス	こりゃひどい……待ってろ、\n今ほどいてやるからな。		
-DATA_HEX1_HEX07A.PAC_5.57.0	battle	ガリバン	むむむ、ひどい事をするぞい。\nそのロープを\nほどいてやるぞい。		
-DATA_HEX1_HEX07A.PAC_5.58.0	battle	ロザリンド	ひどい……待っててね、\n今ほどいてあげるから。		
-DATA_HEX1_HEX07A.PAC_5.59.0	battle	セイラ	かわいそうに……\n今ほどいてあげるわ。		
-DATA_HEX1_HEX07A.PAC_5.60.0	battle	ネクラマンサー	ぶつぶつぶつ……\nほどいてあげよう……。		
-DATA_HEX1_HEX07A.PAC_5.61.0	battle	ジーナ	か、かわいそうに……\nちょっと待ってて、\nほどいてあげるね。		
-DATA_HEX1_HEX07A.PAC_5.62.0	battle	ピエール	なんてことを……\n待ってろ、すぐにほどいて\nあげるから。		
-DATA_HEX1_HEX07A.PAC_5.63.0	battle	ヘレネ	助かりました……\nありがとうございます。		
-DATA_HEX1_HEX07A.PAC_5.64.0	battle	カケル	はやく安全な場所に\n逃げた方がいいよ。		
-DATA_HEX1_HEX07A.PAC_5.65.0	battle	セイル	で、でも早くどこかに逃げた方が\nいいと思うよ。		
-DATA_HEX1_HEX07A.PAC_5.66.0	battle	エト	ヘレネ、早く逃げるんだ‼\n私達はまだ闘いの\nさいちゅうだからな。		
-DATA_HEX1_HEX07A.PAC_5.67.0	battle	ナターシャ	早く安全な所に逃げた方がいいわ。		
-DATA_HEX1_HEX07A.PAC_5.68.0	battle	カロン	早く安全な場所に\n逃げた方がいいぞ。		
-DATA_HEX1_HEX07A.PAC_5.69.0	battle	ネレイド	さあ早く安全な場所へ‼		
-DATA_HEX1_HEX07A.PAC_5.70.0	battle	カルタス	もたもたしてると\nまたつかまるぞ‼		
-DATA_HEX1_HEX07A.PAC_5.71.0	battle	ネプチューン	早くここを離れた方がいいわよ。		
-DATA_HEX1_HEX07A.PAC_5.72.0	battle	ゴロンゴン	この近くの街に\nひなんした方がいいぞ。		
-DATA_HEX1_HEX07A.PAC_5.73.0	battle	マルレーネ	さあ、早くお逃げなさい‼\n追っ手が来るかもしれません。		
-DATA_HEX1_HEX07A.PAC_5.74.0	battle	パンドラ	早く逃げた方がいいわ。		
-DATA_HEX1_HEX07A.PAC_5.75.0	battle	メイフェア	さあ早く安全な所へ‼		
-DATA_HEX1_HEX07A.PAC_5.76.0	battle	クラリス	早く安全な場所に\n逃げた方がいいぜ。		
-DATA_HEX1_HEX07A.PAC_5.77.0	battle	ビアンカ	さあ、早く安全な場所へ\nお逃げなさい‼		
-DATA_HEX1_HEX07A.PAC_5.78.0	battle	サントス	どこかに逃げた方がいいぞ。		
-DATA_HEX1_HEX07A.PAC_5.79.0	battle	ガリバン	もしかしたら追っ手が\n来るかもしれないぞい。		
-DATA_HEX1_HEX07A.PAC_5.80.0	battle	ロザリンド	早くどこかに逃げた方がいいわ‼		
-DATA_HEX1_HEX07A.PAC_5.81.0	battle	セイラ	私の脚よりは遅いと思うけど、\n早く逃げた方がいいんじゃない？		
-DATA_HEX1_HEX07A.PAC_5.82.0	battle	ネクラマンサー	ぶつぶつぶつ……\n逃げた方がいい……。		
-DATA_HEX1_HEX07A.PAC_5.83.0	battle	ジーナ	安心するなら早くここを\n逃げた方がいいよ。		
-DATA_HEX1_HEX07A.PAC_5.84.0	battle	ピエール	とりあえずここから\n逃げた方がいいぜ。		
-DATA_HEX1_HEX07A.PAC_5.85.0	battle	ヘレネ	わかりました‼		
-DATA_HEX1_HEX07A.PAC_5.90.0	battle	ザック	ここであったが何とやらだ‼\n覚悟しろ‼		
-DATA_HEX1_HEX07A.PAC_5.92.0	battle	ザック	貴様らとは経験が違う‼\nこの状態からでも勝てるからな‼		
-DATA_HEX1_HEX07A.PAC_5.93.0	battle	ザック	とうりゃあああああっ‼\nすて身の攻撃っ‼		
-DATA_HEX1_HEX07A.PAC_5.94.0	battle	カエデマル	先刻のお礼をいたす！		
-DATA_HEX1_HEX07A.PAC_5.98.0	battle	ハンゾウ	もう失敗はせぬぞ！		
-DATA_HEX1_HEX07A.PAC_5.102.0	battle	フュージオン	さあて、相手をしてもらおうかな。		
-DATA_HEX1_HEX07A.PAC_5.103.0	battle	フュージオン	俺が不利？\nとんでもない‼		
-DATA_HEX1_HEX07A.PAC_5.104.0	battle	フュージオン	こりゃ勝てんかな……？		
-DATA_HEX1_HEX07A.PAC_5.108.0	battle	ラルク	ふふ……僕が倒せるかな？		
-DATA_HEX1_HEX07A.PAC_5.109.0	battle	ラルク	これしきの事で僕を\nなめてもらっちゃ困るな。		
-DATA_HEX1_HEX07A.PAC_5.110.0	battle	ラルク	ははは……これで勝てたら\nラッキーだよな。		
-DATA_HEX1_HEX07A.PAC_5.111.0	battle	ジャン	こうやって目にあて布を\nしておくと、\nよくねらえるんだぜ‼		
-DATA_HEX1_HEX07A.PAC_5.112.0	battle	ジャン	ねらったエモノは\n逃がさない主義でね。		
-DATA_HEX1_HEX07A.PAC_5.113.0	battle	ジャン	あんたら……俺らが人数\n少ないから安心してない？		
-DATA_HEX1_HEX07A.PAC_5.114.0	battle	マーベラス	私の心に火を付けるヤツは誰だ⁉		
-DATA_HEX1_HEX07A.PAC_5.115.0	battle	マーベラス	生きるとは同時に悲しい事だな。\n死ぬ方が楽できるぞ‼		
-DATA_HEX1_HEX07A.PAC_5.116.0	battle	マーベラス	花は散るから美しい……。\nえっ？散るのはお前達っ‼		
-DATA_HEX1_HEX07A.PAC_5.126.0	battle	ティキ	あたし達は負けやしないわ‼		
-DATA_HEX1_HEX07A.PAC_5.127.0	battle	ティキ	見てて、おにいちゃん！		
-DATA_HEX1_HEX07A.PAC_5.128.0	battle	ティキ	私は強いから絶対勝つの‼\n絶対負けないんだから……‼		
-DATA_HEX1_HEX07A.PAC_5.129.0	battle	ユング	フン、ザコめ。		
-DATA_HEX1_HEX07A.PAC_5.130.0	battle	ユング	しょせんは人だ‼		
-DATA_HEX1_HEX07A.PAC_5.131.0	battle	ユング	私が負ける？\nじょうだん言うな。		
-DATA_HEX1_HEX07A.PAC_5.132.0	battle	レア	くっ……ヘレネさえ人質に\n取られていなければ‼		
-DATA_HEX1_HEX07A.PAC_5.133.0	battle	レア	ごめんなさい‼		
-DATA_HEX1_HEX07A.PAC_5.134.0	battle	レア	あなたたちとは\n闘いたくないのに‼		
-DATA_HEX1_HEX07A.PAC_5.135.0	battle	レア	お願いです。\n軍を引いて下さい‼		
-DATA_HEX1_HEX07A.PAC_5.136.0	battle	ラディン	お久しぶりですね。		
-DATA_HEX1_HEX07A.PAC_5.140.0	battle	ザック	お前達を倒さぬと\n夜も眠れんわ。		
-DATA_HEX1_HEX07A.PAC_5.143.0	battle	ザック	そう簡単にやられるか‼		
-DATA_HEX1_HEX07A.PAC_5.144.0	battle	カエデマル	お前達を絶対倒す‼		
-DATA_HEX1_HEX07A.PAC_5.145.0	battle	カエデマル	勝負！		
-DATA_HEX1_HEX07A.PAC_5.146.0	battle	カエデマル	まだやられないっ‼		
-DATA_HEX1_HEX07A.PAC_5.147.0	battle	カエデマル	ひ、ひきょうだぞ‼		
-DATA_HEX1_HEX07A.PAC_5.148.0	battle	ハンゾウ	今度は負けぬぞ‼		
-DATA_HEX1_HEX07A.PAC_5.158.0	battle	ラルク	おっと、そう簡単に\nやられはしないぜ‼		
-DATA_HEX1_HEX07A.PAC_5.159.0	battle	ラルク	ちっ……回復が\n間に合わなかったか……。		
-DATA_HEX1_HEX07A.PAC_5.160.0	battle	ラルク	やめてくれぇぇぇ‼		
-DATA_HEX1_HEX07A.PAC_5.161.0	battle	ジャン	俺には待ってる彼女がいるんだ‼\n簡単には死ねないぜ‼		
-DATA_HEX1_HEX07A.PAC_5.162.0	battle	ジャン	このぐらいの人数の方が\nスリルがあって楽しいもんさ。		
-DATA_HEX1_HEX07A.PAC_5.163.0	battle	ジャン	回復が間に合わなかったか……。		
-DATA_HEX1_HEX07A.PAC_5.164.0	battle	マーベラス	俺の顔に傷は付けるな。		
-DATA_HEX1_HEX07A.PAC_5.165.0	battle	マーベラス	顔の傷どころじゃ\nないだろ？\nちょっとは手かげんしてくれよ。		
-DATA_HEX1_HEX07A.PAC_5.166.0	battle	マーベラス	おいおい……\nシャレにならないよ‼		
-DATA_HEX1_HEX07A.PAC_5.174.0	battle	ヒンレック	ねらわれてる……？\nじ、じょうだんやめてよ。		
-DATA_HEX1_HEX07A.PAC_5.175.0	battle	ヒンレック	……こんな目にあってまで\nルシフォン軍にいたくない……。		
-DATA_HEX1_HEX07A.PAC_5.176.0	battle	ティキ	ばかね、あたしとやるの？		
-DATA_HEX1_HEX07A.PAC_5.177.0	battle	ティキ	ふん、勝てると思ってるんでしょ？\nあまいあまい‼		
-DATA_HEX1_HEX07A.PAC_5.178.0	battle	ティキ	ひっく……\n絶対負けないんだからっ‼		
-DATA_HEX1_HEX07A.PAC_5.179.0	battle	ユング	1分もつか？		
-DATA_HEX1_HEX07A.PAC_5.180.0	battle	ユング	私は負けた事がないからな。		
-DATA_HEX1_HEX07A.PAC_5.181.0	battle	ユング	ふっ……人数の差が何になる‼		
-DATA_HEX1_HEX07A.PAC_5.183.0	battle	レア	放っておいて‼		
-DATA_HEX1_HEX07A.PAC_5.184.0	battle	レア	ヘレネ……どこなの？		
-DATA_HEX1_HEX07A.PAC_5.185.0	battle	ラディン	ノオーーーーッ‼		
-DATA_HEX1_HEX07A.PAC_5.186.0	battle	ザック	くそおう‼		
-DATA_HEX1_HEX07A.PAC_5.188.0	battle	ハンゾウ	うむむ、足をくじいた……。		
-DATA_HEX1_HEX07A.PAC_5.190.0	battle	ファンス	僕は不死身なんだって……‼		
-DATA_HEX1_HEX07A.PAC_5.192.0	battle	ジャン	ちくしょーっ‼		
-DATA_HEX1_HEX07A.PAC_5.193.0	battle	マーベラス	死にたくないんだあ‼		
-DATA_HEX1_HEX07A.PAC_5.194.0	battle	キリサメ	……また相見えよう‼		
-DATA_HEX1_HEX07A.PAC_5.196.0	battle	ヒンレック	し、死ぬうぅぅぅ‼		
-DATA_HEX1_HEX07A.PAC_5.197.0	battle	ティキ	やだ、こんな……逃げるわよ‼		
-DATA_HEX1_HEX07A.PAC_5.198.0	battle	ユング	予想外だな。退くぞ！		
-DATA_HEX1_HEX07A.PAC_5.199.0	battle	レア	ヘレネに……ヘレネに会うまでは\n死ねない‼\n……逃げるわよ‼		
+DATA_HEX1_HEX07A.PAC_5.0.0	battle	レア	ああ……闘いたくない。	Ah... I don't want to fight.	
+DATA_HEX1_HEX07A.PAC_5.1.0	battle	マーベラス	レア、闘わないと\n妹の命はないぞ‼	Rhea, if you don't fight, your sister's life is forfeit!!	
+DATA_HEX1_HEX07A.PAC_5.2.0	battle	ハーディス	こういうやり方は好まぬが……\n勝つためだ、\nいたしかたあるまい……。	I do not care for methods like this... but it is for victory. It cannot be helped...	
+DATA_HEX1_HEX07A.PAC_5.3.0	battle	ジャン	ハーディス様、\nこ、こいつらがうわさの\n軍隊ですか⁉	Hardis-sama, a-are these the troops everyone's talking about?!	
+DATA_HEX1_HEX07A.PAC_5.4.0	battle	ハーディス	勝つためさ……\nなんだってしてやる‼	It's for victory... I'll do whatever it takes!!	
+DATA_HEX1_HEX07A.PAC_5.5.0	battle	エト	よーし、みんな行くぞ‼	Alright, everyone, let's go!!	
+DATA_HEX1_HEX07A.PAC_5.6.0	battle	ジーナ	な、なんか恐いなあ。	Th-this is kinda scary.	
+DATA_HEX1_HEX07A.PAC_5.7.0	battle	ピエール	よーし、ここから俺様の物語が\n始まるんだ。	Alright, this is where the great me's story begins.	
+DATA_HEX1_HEX07A.PAC_5.8.0	battle	セイル	マルレーネさん、\n僕が守ってあげますからね。	Marlene-san, I'll protect you, okay?	
+DATA_HEX1_HEX07A.PAC_5.9.0	battle	カケル	セイルには無理だよ……\nマルレーネを守るなんて。	No way you could do it, Seil... protecting Marlene, I mean.	
+DATA_HEX1_HEX07A.PAC_5.10.0	battle	セイル	ま、守れるもんっ‼	I-I can so protect her!!	
+DATA_HEX1_HEX07A.PAC_5.11.0	battle	エト	お、おいおい……。	H-hey now...	
+DATA_HEX1_HEX07A.PAC_5.18.0	battle	カルタス	やったあ‼ブレイズの港街を\n奪い返したぞ‼	Alright!! We've taken back Blaze!!	
+DATA_HEX1_HEX07A.PAC_5.19.0	battle	ネプチューン	やったわ、ブレイズの港街を\n取り返したわよ‼	We did it! We took back Blaze!!	
+DATA_HEX1_HEX07A.PAC_5.20.0	battle	ゴロンゴン	やったあ、ブレイズの港街を\n解放したぞ‼	Hooray, we've liberated Blaze!!	
+DATA_HEX1_HEX07A.PAC_5.22.0	battle	パンドラ	やったわ、ブレイズの港街を\n奪い返したわよ‼	We did it, we won back Blaze!!	
+DATA_HEX1_HEX07A.PAC_5.31.0	battle	ジーナ	やったあ‼ブレイズの港街を\n取り返したんだから‼	Yay!! We took back Blaze, so there!!	
+DATA_HEX1_HEX07A.PAC_5.32.0	battle	ピエール	ふっふっ、俺様が一番乗りだぜ。	Heh heh, yours truly got here first.	Heh heh, yours truly got here first.
+DATA_HEX1_HEX07A.PAC_5.33.0	battle	ビアンカ	さあ、私のかれいなる\nランスさばきを\n見せてあげますわ。	Now, I shall show you my splendid lancemanship.	
+DATA_HEX1_HEX07A.PAC_5.34.0	battle	カケル	マルレーネはどこにいるのかな？	I wonder where Marlene is?	
+DATA_HEX1_HEX07A.PAC_5.35.0	battle	ネレイド	エトさん、\nどこに行っちゃったの？	Eto-san, where did you go?	
+DATA_HEX1_HEX07A.PAC_5.36.0	battle	ゴロンゴン	あ、バナナを一本\n落としてしまった。	Ah, I dropped one of my bananas.	
+DATA_HEX1_HEX07A.PAC_5.37.0	battle	サントス	ルシフォン軍をやっつけろ‼	Beat Lushifon's army!!	
+DATA_HEX1_HEX07A.PAC_5.38.0	battle	ガリバン	ルシフォン軍をやっつけるぞい‼	We'll beat Lushifon's army, I tell ye!!	
+DATA_HEX1_HEX07A.PAC_5.39.0	battle	ジーナ	私の爆弾は、岩だって\nふき飛ばしちゃうんだから。	My bombs can blow away even rocks, you know.	
+DATA_HEX1_HEX07A.PAC_5.40.0	battle	ピエール	うおおっ‼\n興奮してきたぞ‼	Whoa!! I'm getting fired up!!	
+DATA_HEX1_HEX07A.PAC_5.41.0	battle	ヘレネ	あっ、あなた達は⁉	Ah, you're...?!	
+DATA_HEX1_HEX07A.PAC_5.41.1	battle	ヘレネ	お願い、助けて下さい‼\nルシフォン軍の人達って\nひどい事するんです‼	Please, help me!! The people of Lushifon's army do horrible things!!	
+DATA_HEX1_HEX07A.PAC_5.41.2	battle	ヘレネ	ロープでこんなにしばられて\nしまって……\n身動き出来ないんです。	They tied me up all over with rope... I can't move.	
+DATA_HEX1_HEX07A.PAC_5.42.0	battle	カケル	うわあ……\nぐるぐるだあ……。\n待ってね、今取ってあげる。	Whoa... You're all wrapped up... Hang on, I'll get it off you.	
+DATA_HEX1_HEX07A.PAC_5.43.0	battle	セイル	ロープでしばられてるの？\n待ってね、今取ってあげるよ。	You're tied up with rope? Hang on, I'll get it off you.	
+DATA_HEX1_HEX07A.PAC_5.44.0	battle	エト	おや、君はロンボニで会った……\nちょっと待ってろ、\n今ほどいてやるからな。	Oh, you're the girl I met in Romboni... Wait just a moment, I'll untie you now.	
+DATA_HEX1_HEX07A.PAC_5.45.0	battle	ナターシャ	まあ……ひどい……\n待って、今ほどくわ。	Oh... How cruel... Wait, I'll untie you now.	
+DATA_HEX1_HEX07A.PAC_5.46.0	battle	カロン	うーむ、女の子にこんな事をして\n何が面白いのだろう？\nまあ……ほどいてやろう。	Hmm, what is the fun in doing this to a girl? Well... I shall untie you.	
+DATA_HEX1_HEX07A.PAC_5.47.0	battle	ネレイド	私もルシフォン軍にあなたと\n同じ目にあわされた事があるので\n分かります……	Lushifon's army did the same thing to me once, so I understand...	
+DATA_HEX1_HEX07A.PAC_5.47.1	battle	ネレイド	ちょっと待って下さい。\n今ほどきます。	Please wait a moment. I'll untie you now.	
+DATA_HEX1_HEX07A.PAC_5.48.0	battle	カルタス	これはひどい……待ってろ、\n今助けてやるからな。	This is awful... Hang on, I'll save you right now.	
+DATA_HEX1_HEX07A.PAC_5.49.0	battle	ネプチューン	あらら、これはひどいわ。\nちょっと待って、\n今ほどいてあげるわ。	Oh dear, this is awful. Wait a sec, I'll untie you now.	
+DATA_HEX1_HEX07A.PAC_5.50.0	battle	ゴロンゴン	今……ほどいてやろう。\nさあバナナを食べて元気をだしな。	I'll... untie you now. Here, eat a banana and perk up.	
+DATA_HEX1_HEX07A.PAC_5.51.0	battle	マルレーネ	まあ、かわいそうに……。\n今ほどきますわ。	Oh, you poor thing... I'll untie you now.	
+DATA_HEX1_HEX07A.PAC_5.52.0	battle	パンドラ	まあまあかわいそうに……。\nちょっと待ってね、\n今ほどいてあげるわ。	Oh my, you poor thing... Wait just a sec, I'll untie you now.	
+DATA_HEX1_HEX07A.PAC_5.53.0	battle	メイフェア	ひ……ひどいわ……。\nちょっと待ってて下さい、\nロープをほどきますから。	H... how cruel... Please wait a moment, I'll untie the rope.	
+DATA_HEX1_HEX07A.PAC_5.54.0	battle	クラリス	ひ……ひどいな……。\nちょっと待ってろ、\n今ほどいてやるからな。	Th... that's cruel... Hang on, I'll untie you now.	
+DATA_HEX1_HEX07A.PAC_5.55.0	battle	ビアンカ	まあ……ひどすぎますわ。\n少々お待ちを……\n解放してあげますわ。	Oh my... This is far too cruel. One moment, please... I shall set you free.	
+DATA_HEX1_HEX07A.PAC_5.56.0	battle	サントス	こりゃひどい……待ってろ、\n今ほどいてやるからな。	This is awful... Hang on, I'll untie you now.	
+DATA_HEX1_HEX07A.PAC_5.57.0	battle	ガリバン	むむむ、ひどい事をするぞい。\nそのロープを\nほどいてやるぞい。	Hmm, what a cruel thing to do, I tell ye. I'll untie that rope for ye.	
+DATA_HEX1_HEX07A.PAC_5.58.0	battle	ロザリンド	ひどい……待っててね、\n今ほどいてあげるから。	That's awful... Wait a sec, I'll untie you now.	
+DATA_HEX1_HEX07A.PAC_5.59.0	battle	セイラ	かわいそうに……\n今ほどいてあげるわ。	You poor thing... I'll untie you now.	
+DATA_HEX1_HEX07A.PAC_5.60.0	battle	ネクラマンサー	ぶつぶつぶつ……\nほどいてあげよう……。	Mutter mutter mutter... I'll untie you...	
+DATA_HEX1_HEX07A.PAC_5.61.0	battle	ジーナ	か、かわいそうに……\nちょっと待ってて、\nほどいてあげるね。	Y-you poor thing... Wait a sec, I'll untie you.	
+DATA_HEX1_HEX07A.PAC_5.62.0	battle	ピエール	なんてことを……\n待ってろ、すぐにほどいて\nあげるから。	What a thing to do... Hang on, I'll untie you right away.	
+DATA_HEX1_HEX07A.PAC_5.63.0	battle	ヘレネ	助かりました……\nありがとうございます。	You saved me... Thank you very much.	
+DATA_HEX1_HEX07A.PAC_5.64.0	battle	カケル	はやく安全な場所に\n逃げた方がいいよ。	You'd better hurry and run somewhere safe.	
+DATA_HEX1_HEX07A.PAC_5.65.0	battle	セイル	で、でも早くどこかに逃げた方が\nいいと思うよ。	B-but I think you'd better hurry and run off somewhere.	
+DATA_HEX1_HEX07A.PAC_5.66.0	battle	エト	ヘレネ、早く逃げるんだ‼\n私達はまだ闘いの\nさいちゅうだからな。	Helene, run, quickly!! We are still in the middle of a battle.	
+DATA_HEX1_HEX07A.PAC_5.67.0	battle	ナターシャ	早く安全な所に逃げた方がいいわ。	You'd better hurry and run somewhere safe.	
+DATA_HEX1_HEX07A.PAC_5.68.0	battle	カロン	早く安全な場所に\n逃げた方がいいぞ。	You had best hurry and flee somewhere safe.	
+DATA_HEX1_HEX07A.PAC_5.69.0	battle	ネレイド	さあ早く安全な場所へ‼	Now, quickly, somewhere safe!!	
+DATA_HEX1_HEX07A.PAC_5.70.0	battle	カルタス	もたもたしてると\nまたつかまるぞ‼	If you dawdle, they'll catch you again!!	
+DATA_HEX1_HEX07A.PAC_5.71.0	battle	ネプチューン	早くここを離れた方がいいわよ。	You'd better get away from here quickly.	
+DATA_HEX1_HEX07A.PAC_5.72.0	battle	ゴロンゴン	この近くの街に\nひなんした方がいいぞ。	You'd best take shelter in a town near here.	
+DATA_HEX1_HEX07A.PAC_5.73.0	battle	マルレーネ	さあ、早くお逃げなさい‼\n追っ手が来るかもしれません。	Now, hurry and flee!! Pursuers may be coming.	
+DATA_HEX1_HEX07A.PAC_5.74.0	battle	パンドラ	早く逃げた方がいいわ。	You'd better hurry and run.	
+DATA_HEX1_HEX07A.PAC_5.75.0	battle	メイフェア	さあ早く安全な所へ‼	Now, quickly, somewhere safe!!	
+DATA_HEX1_HEX07A.PAC_5.76.0	battle	クラリス	早く安全な場所に\n逃げた方がいいぜ。	You'd better hurry and run somewhere safe.	
+DATA_HEX1_HEX07A.PAC_5.77.0	battle	ビアンカ	さあ、早く安全な場所へ\nお逃げなさい‼	Now, hurry and flee somewhere safe!!	
+DATA_HEX1_HEX07A.PAC_5.78.0	battle	サントス	どこかに逃げた方がいいぞ。	You'd better run off somewhere.	
+DATA_HEX1_HEX07A.PAC_5.79.0	battle	ガリバン	もしかしたら追っ手が\n来るかもしれないぞい。	Pursuers might be coming after ye, I tell ye.	
+DATA_HEX1_HEX07A.PAC_5.80.0	battle	ロザリンド	早くどこかに逃げた方がいいわ‼	You'd better hurry and run off somewhere!!	
+DATA_HEX1_HEX07A.PAC_5.81.0	battle	セイラ	私の脚よりは遅いと思うけど、\n早く逃げた方がいいんじゃない？	You're probably slower than my legs, but shouldn't you hurry and run?	
+DATA_HEX1_HEX07A.PAC_5.82.0	battle	ネクラマンサー	ぶつぶつぶつ……\n逃げた方がいい……。	Mutter mutter mutter... You'd better run...	
+DATA_HEX1_HEX07A.PAC_5.83.0	battle	ジーナ	安心するなら早くここを\n逃げた方がいいよ。	If you want to be safe, you'd better hurry and get away from here.	
+DATA_HEX1_HEX07A.PAC_5.84.0	battle	ピエール	とりあえずここから\n逃げた方がいいぜ。	For now, you'd better get out of here.	
+DATA_HEX1_HEX07A.PAC_5.85.0	battle	ヘレネ	わかりました‼	I will!!	
+DATA_HEX1_HEX07A.PAC_5.90.0	battle	ザック	ここであったが何とやらだ‼\n覚悟しろ‼	Fancy meeting you here, it must be fate!! Prepare yourself!!	
+DATA_HEX1_HEX07A.PAC_5.92.0	battle	ザック	貴様らとは経験が違う‼\nこの状態からでも勝てるからな‼	I've got far more experience than you lot!! I can win even from this state!!	
+DATA_HEX1_HEX07A.PAC_5.93.0	battle	ザック	とうりゃあああああっ‼\nすて身の攻撃っ‼	Toryaaaaaah!! A do-or-die attack!!	
+DATA_HEX1_HEX07A.PAC_5.94.0	battle	カエデマル	先刻のお礼をいたす！	I shall repay you for earlier!	
+DATA_HEX1_HEX07A.PAC_5.98.0	battle	ハンゾウ	もう失敗はせぬぞ！	I shall not fail again!	
+DATA_HEX1_HEX07A.PAC_5.102.0	battle	フュージオン	さあて、相手をしてもらおうかな。	Well now, how about you give me a match.	
+DATA_HEX1_HEX07A.PAC_5.103.0	battle	フュージオン	俺が不利？\nとんでもない‼	Me, at a disadvantage? No way!!	
+DATA_HEX1_HEX07A.PAC_5.104.0	battle	フュージオン	こりゃ勝てんかな……？	Guess I can't win this one...?	
+DATA_HEX1_HEX07A.PAC_5.108.0	battle	ラルク	ふふ……僕が倒せるかな？	Heh... Think you can beat me?	
+DATA_HEX1_HEX07A.PAC_5.109.0	battle	ラルク	これしきの事で僕を\nなめてもらっちゃ困るな。	Don't underestimate me over a little thing like this.	
+DATA_HEX1_HEX07A.PAC_5.110.0	battle	ラルク	ははは……これで勝てたら\nラッキーだよな。	Hahaha... If I win this, I'll be lucky.	
+DATA_HEX1_HEX07A.PAC_5.111.0	battle	ジャン	こうやって目にあて布を\nしておくと、\nよくねらえるんだぜ‼	See, with a cloth over my eyes like this, I can aim really well!!	
+DATA_HEX1_HEX07A.PAC_5.112.0	battle	ジャン	ねらったエモノは\n逃がさない主義でね。	Once I've got my sights on my prey, I never let it get away.	
+DATA_HEX1_HEX07A.PAC_5.113.0	battle	ジャン	あんたら……俺らが人数\n少ないから安心してない？	You lot... Feeling safe 'cause there's so few of us?	
+DATA_HEX1_HEX07A.PAC_5.114.0	battle	マーベラス	私の心に火を付けるヤツは誰だ⁉	Who is it that lights a fire in my heart?!	
+DATA_HEX1_HEX07A.PAC_5.115.0	battle	マーベラス	生きるとは同時に悲しい事だな。\n死ぬ方が楽できるぞ‼	To live is, at the same time, a sad thing. Dying is easier!!	
+DATA_HEX1_HEX07A.PAC_5.116.0	battle	マーベラス	花は散るから美しい……。\nえっ？散るのはお前達っ‼	Flowers are beautiful because they fall... Huh? YOU'RE the ones who'll fall!!	
+DATA_HEX1_HEX07A.PAC_5.126.0	battle	ティキ	あたし達は負けやしないわ‼	We're not gonna lose!!	
+DATA_HEX1_HEX07A.PAC_5.127.0	battle	ティキ	見てて、おにいちゃん！	Watch me, big brother!	
+DATA_HEX1_HEX07A.PAC_5.128.0	battle	ティキ	私は強いから絶対勝つの‼\n絶対負けないんだから……‼	I'm strong, so I'll win for sure!! I'm never gonna lose...!!	
+DATA_HEX1_HEX07A.PAC_5.129.0	battle	ユング	フン、ザコめ。	Hmph, small fry.	
+DATA_HEX1_HEX07A.PAC_5.130.0	battle	ユング	しょせんは人だ‼	You're only human after all!!	
+DATA_HEX1_HEX07A.PAC_5.131.0	battle	ユング	私が負ける？\nじょうだん言うな。	Me, lose? Don't make me laugh.	
+DATA_HEX1_HEX07A.PAC_5.132.0	battle	レア	くっ……ヘレネさえ人質に\n取られていなければ‼	Ngh... If only they didn't have Helene as a hostage!!	
+DATA_HEX1_HEX07A.PAC_5.133.0	battle	レア	ごめんなさい‼	I'm sorry!!	
+DATA_HEX1_HEX07A.PAC_5.134.0	battle	レア	あなたたちとは\n闘いたくないのに‼	I don't want to fight you people!!	
+DATA_HEX1_HEX07A.PAC_5.135.0	battle	レア	お願いです。\n軍を引いて下さい‼	Please, I'm begging you. Pull your army back!!	
+DATA_HEX1_HEX07A.PAC_5.136.0	battle	ラディン	お久しぶりですね。	Long time no see.	
+DATA_HEX1_HEX07A.PAC_5.140.0	battle	ザック	お前達を倒さぬと\n夜も眠れんわ。	Until I beat you lot, I can't even sleep at night.	
+DATA_HEX1_HEX07A.PAC_5.143.0	battle	ザック	そう簡単にやられるか‼	As if I'd go down that easily!!	
+DATA_HEX1_HEX07A.PAC_5.144.0	battle	カエデマル	お前達を絶対倒す‼	I'll beat you no matter what!!	
+DATA_HEX1_HEX07A.PAC_5.145.0	battle	カエデマル	勝負！	Have at you!	
+DATA_HEX1_HEX07A.PAC_5.146.0	battle	カエデマル	まだやられないっ‼	I'm not done yet!!	
+DATA_HEX1_HEX07A.PAC_5.147.0	battle	カエデマル	ひ、ひきょうだぞ‼	Th-that's dirty!!	
+DATA_HEX1_HEX07A.PAC_5.148.0	battle	ハンゾウ	今度は負けぬぞ‼	This time I won't lose!!	
+DATA_HEX1_HEX07A.PAC_5.158.0	battle	ラルク	おっと、そう簡単に\nやられはしないぜ‼	Whoa there, I won't go down that easily!!	
+DATA_HEX1_HEX07A.PAC_5.159.0	battle	ラルク	ちっ……回復が\n間に合わなかったか……。	Tch... Couldn't heal in time, huh...	
+DATA_HEX1_HEX07A.PAC_5.160.0	battle	ラルク	やめてくれぇぇぇ‼	Stop iiiit!!	
+DATA_HEX1_HEX07A.PAC_5.161.0	battle	ジャン	俺には待ってる彼女がいるんだ‼\n簡単には死ねないぜ‼	I've got a girlfriend waiting for me!! I'm not dying that easily!!	
+DATA_HEX1_HEX07A.PAC_5.162.0	battle	ジャン	このぐらいの人数の方が\nスリルがあって楽しいもんさ。	Odds like these make it more thrilling. More fun that way.	
+DATA_HEX1_HEX07A.PAC_5.163.0	battle	ジャン	回復が間に合わなかったか……。	Couldn't heal in time, huh...	
+DATA_HEX1_HEX07A.PAC_5.164.0	battle	マーベラス	俺の顔に傷は付けるな。	Don't you dare scratch my face.	
+DATA_HEX1_HEX07A.PAC_5.165.0	battle	マーベラス	顔の傷どころじゃ\nないだろ？\nちょっとは手かげんしてくれよ。	This is way past a scratch on my face, isn't it? Go a little easy on me, will you?	
+DATA_HEX1_HEX07A.PAC_5.166.0	battle	マーベラス	おいおい……\nシャレにならないよ‼	Hey, hey... This is no joke!!	
+DATA_HEX1_HEX07A.PAC_5.174.0	battle	ヒンレック	ねらわれてる……？\nじ、じょうだんやめてよ。	They're after me...? Y-you've gotta be kidding.	
+DATA_HEX1_HEX07A.PAC_5.175.0	battle	ヒンレック	……こんな目にあってまで\nルシフォン軍にいたくない……。	...I don't want to stay in Lushifon's army if it means going through this...	
+DATA_HEX1_HEX07A.PAC_5.176.0	battle	ティキ	ばかね、あたしとやるの？	Are you stupid? You want to fight me?	
+DATA_HEX1_HEX07A.PAC_5.177.0	battle	ティキ	ふん、勝てると思ってるんでしょ？\nあまいあまい‼	Hmph, you think you can win, don't you? Dream on, dream on!!	
+DATA_HEX1_HEX07A.PAC_5.178.0	battle	ティキ	ひっく……\n絶対負けないんだからっ‼	*hic*... I'm never gonna lose!!	
+DATA_HEX1_HEX07A.PAC_5.179.0	battle	ユング	1分もつか？	Can you last one minute?	
+DATA_HEX1_HEX07A.PAC_5.180.0	battle	ユング	私は負けた事がないからな。	After all, I have never lost.	
+DATA_HEX1_HEX07A.PAC_5.181.0	battle	ユング	ふっ……人数の差が何になる‼	Heh... What do numbers matter?!	
+DATA_HEX1_HEX07A.PAC_5.183.0	battle	レア	放っておいて‼	Leave me alone!!	
+DATA_HEX1_HEX07A.PAC_5.184.0	battle	レア	ヘレネ……どこなの？	Helene... where are you?	
+DATA_HEX1_HEX07A.PAC_5.185.0	battle	ラディン	ノオーーーーッ‼	Nooooooo!!	
+DATA_HEX1_HEX07A.PAC_5.186.0	battle	ザック	くそおう‼	Daaamn it!!	
+DATA_HEX1_HEX07A.PAC_5.188.0	battle	ハンゾウ	うむむ、足をくじいた……。	Ugh, I've twisted my ankle...	
+DATA_HEX1_HEX07A.PAC_5.190.0	battle	ファンス	僕は不死身なんだって……‼	But I'm supposed to be immortal...!!	
+DATA_HEX1_HEX07A.PAC_5.192.0	battle	ジャン	ちくしょーっ‼	Dammit!!	
+DATA_HEX1_HEX07A.PAC_5.193.0	battle	マーベラス	死にたくないんだあ‼	I don't wanna die!!	
+DATA_HEX1_HEX07A.PAC_5.194.0	battle	キリサメ	……また相見えよう‼	...We shall meet again!!	
+DATA_HEX1_HEX07A.PAC_5.196.0	battle	ヒンレック	し、死ぬうぅぅぅ‼	I-I'm gonna diiie!!	
+DATA_HEX1_HEX07A.PAC_5.197.0	battle	ティキ	やだ、こんな……逃げるわよ‼	No way, this is... We're running away!!	
+DATA_HEX1_HEX07A.PAC_5.198.0	battle	ユング	予想外だな。退くぞ！	I didn't expect this. Fall back!	
+DATA_HEX1_HEX07A.PAC_5.199.0	battle	レア	ヘレネに……ヘレネに会うまでは\n死ねない‼\n……逃げるわよ‼	Until I see Helene... until I see Helene again, I can't die!! ...Retreat!!	

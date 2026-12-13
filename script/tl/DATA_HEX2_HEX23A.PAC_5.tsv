@@ -1,6 +1,6 @@
 id	box	speaker	jp	en	snes
-DATA_HEX2_HEX23A.PAC_5.5.0	battle	エト	（……あれは……レアか⁉）		
-DATA_HEX2_HEX23A.PAC_5.5.1	battle	エト	……よーし、みんな行くぞ‼		
-DATA_HEX2_HEX23A.PAC_5.42.0	battle	カケル	うわあ……\nぐるぐるだあ……。\n待ってね今取ってあげる。		
-DATA_HEX2_HEX23A.PAC_5.200.0	battle	ハーディス	なぜ……なぜ俺のじゃまをする⁉		
-DATA_HEX2_HEX23A.PAC_5.200.1	battle	ハーディス	勝つためにはもっと\n自分のプライドを\n捨て去らなくてはならぬ\nという事か……⁉		
+DATA_HEX2_HEX23A.PAC_5.5.0	battle	エト	（……あれは……レアか⁉）	(...Is that... Rhea?!)	
+DATA_HEX2_HEX23A.PAC_5.5.1	battle	エト	……よーし、みんな行くぞ‼	...All right, everyone, let's go!!	
+DATA_HEX2_HEX23A.PAC_5.42.0	battle	カケル	うわあ……\nぐるぐるだあ……。\n待ってね今取ってあげる。	Whoa... You're all tied up... Hang on, I'll get it off you.	
+DATA_HEX2_HEX23A.PAC_5.200.0	battle	ハーディス	なぜ……なぜ俺のじゃまをする⁉	Why... why do you get in my way?!	
+DATA_HEX2_HEX23A.PAC_5.200.1	battle	ハーディス	勝つためにはもっと\n自分のプライドを\n捨て去らなくてはならぬ\nという事か……⁉	Does winning mean I must throw away even more of my pride...?!	

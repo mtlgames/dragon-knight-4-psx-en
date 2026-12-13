@@ -1,7 +1,7 @@
 id	box	speaker	jp	en	snes
-DATA_HEX2_HEX21A.PAC_5.6.0	battle	エト	（そ、そうだった、\nここを通れば\n戦闘になるんだった‼）		
-DATA_HEX2_HEX21A.PAC_5.6.1	battle	エト	くそっ……\nこの地下神殿の抜け道を通れば\n近道が出来ると聞いたのだが……。		
-DATA_HEX2_HEX21A.PAC_5.28.0	battle	ハーディス	俺は貴様らを絶対倒す‼\n倒さなければ……\nくっ、次こそは必ず‼		
-DATA_HEX2_HEX21A.PAC_5.104.0	battle	ダコー	逃げんべ‼		
-DATA_HEX2_HEX21A.PAC_5.105.0	battle	ヒコック	ひとまず逃げるか。		
-DATA_HEX2_HEX21A.PAC_5.111.0	battle	ヒューイ	仕返ししてやっからな‼		
+DATA_HEX2_HEX21A.PAC_5.6.0	battle	エト	（そ、そうだった、\nここを通れば\n戦闘になるんだった‼）	(Th-that's right, going this way means a battle!!)	
+DATA_HEX2_HEX21A.PAC_5.6.1	battle	エト	くそっ……\nこの地下神殿の抜け道を通れば\n近道が出来ると聞いたのだが……。	Damn... I heard the passage through this underground temple was a shortcut...	
+DATA_HEX2_HEX21A.PAC_5.28.0	battle	ハーディス	俺は貴様らを絶対倒す‼\n倒さなければ……\nくっ、次こそは必ず‼	I swear I will defeat you!! I must... Ngh, next time for certain!!	
+DATA_HEX2_HEX21A.PAC_5.104.0	battle	ダコー	逃げんべ‼	Let's skedaddle!!	
+DATA_HEX2_HEX21A.PAC_5.105.0	battle	ヒコック	ひとまず逃げるか。	Guess I'll run for now.	
+DATA_HEX2_HEX21A.PAC_5.111.0	battle	ヒューイ	仕返ししてやっからな‼	I'll get you back for this!!	

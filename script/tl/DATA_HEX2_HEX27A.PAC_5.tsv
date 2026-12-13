@@ -1,93 +1,93 @@
 id	box	speaker	jp	en	snes
-DATA_HEX2_HEX27A.PAC_5.0.0	battle	ハーディス	この前はよくも好き勝手な事を\n言ってくれたな‼		
-DATA_HEX2_HEX27A.PAC_5.1.0	battle	エト	ハーディス……‼		
-DATA_HEX2_HEX27A.PAC_5.2.0	battle	ハーディス	たかが人間が軽々しく呼ぶな‼		
-DATA_HEX2_HEX27A.PAC_5.3.0	battle	カケル	たかが人間でも\n魔族よりましだいっ‼		
-DATA_HEX2_HEX27A.PAC_5.5.0	battle	サラ	ふん、あんな男……最低だわ。		
-DATA_HEX2_HEX27A.PAC_5.6.0	battle	ラビット	いやな事があったんだにょ。		
-DATA_HEX2_HEX27A.PAC_5.7.0	battle	マサトール	ハーディス様自らが\n御出陣されずとも……。		
-DATA_HEX2_HEX27A.PAC_5.8.0	battle	リオ	そうです、\n私達だけで十分ですわ。		
-DATA_HEX2_HEX27A.PAC_5.9.0	battle	ハーディス	ふふ……私とてメンツが\nあるのでな。ここまで\nバカにされた以上……		
-DATA_HEX2_HEX27A.PAC_5.9.1	battle	ハーディス	売られたケンカは\n買わねばならんだろう‼		
-DATA_HEX2_HEX27A.PAC_5.10.0	battle	エト	みんな、気を付けるんだ‼\n今度の敵は手強いぞ‼		
-DATA_HEX2_HEX27A.PAC_5.11.0	battle	ハーディス	さあ……\n私の本当の力を見せてやる‼		
-DATA_HEX2_HEX27A.PAC_5.18.0	battle	カルタス	やったあ‼ポーの港街を\n奪い返したぞ‼		
-DATA_HEX2_HEX27A.PAC_5.19.0	battle	ネプチューン	やったわ、ポーの港街を\n取り返したわよ‼		
-DATA_HEX2_HEX27A.PAC_5.20.0	battle	ゴロンゴン	やったあ、ポーの港街を\n解放したぞ‼		
-DATA_HEX2_HEX27A.PAC_5.22.0	battle	パンドラ	やったわ、ポーの港街を\n奪い返したわよ‼		
-DATA_HEX2_HEX27A.PAC_5.31.0	battle	ジーナ	やったあ‼ポーの港街を\n取り返したんだから‼		
-DATA_HEX2_HEX27A.PAC_5.36.0	battle	バルカン	ふふふ、私の活躍で\nポーの港街を取り返したぞ‼		
-DATA_HEX2_HEX27A.PAC_5.42.0	battle	カケル	よーし、僕は突っ込むからね‼		
-DATA_HEX2_HEX27A.PAC_5.45.0	battle	ナターシャ	カケル、危ないことしないで‼		
-DATA_HEX2_HEX27A.PAC_5.46.0	battle	サラ	ルシフォン軍‼\n街の人達を解放しなさい‼		
-DATA_HEX2_HEX27A.PAC_5.47.0	battle	カロン	カケル殿、好きだあ‼		
-DATA_HEX2_HEX27A.PAC_5.48.0	battle	ネプチューン	ルシフォン軍なんか、海に\n落としちゃうわ‼		
-DATA_HEX2_HEX27A.PAC_5.49.0	battle	ゴロンゴン	このあたりには、バナナの木が\nないようだな。		
-DATA_HEX2_HEX27A.PAC_5.50.0	battle	パンドラ	さあ、かかってらっしゃい‼		
-DATA_HEX2_HEX27A.PAC_5.52.0	battle	パウエル	拙者はパウエルでござる。\nいざ、勝負でござる。		
-DATA_HEX2_HEX27A.PAC_5.53.0	battle	ターニャン	にゃんっ、やつらの武器を\n盗んでやるにゃん。		
-DATA_HEX2_HEX27A.PAC_5.54.0	battle	トルル	やっほー‼突撃だあ‼		
-DATA_HEX2_HEX27A.PAC_5.70.0	battle	エリオン	私は不死身なのだ‼\nそう簡単にはやられない‼		
-DATA_HEX2_HEX27A.PAC_5.134.0	battle	マサトール	ああ……。		Yeah...
-DATA_HEX2_HEX27A.PAC_5.143.0	battle	ナパトローネ	さらばだ、また会おう‼		
-DATA_HEX2_HEX27A.PAC_5.150.0	battle	ディ・レイ	へっ、こんなケチな戦で死ぬわけ\nにはいかねーな。俺は帰るぜ‼		
-DATA_HEX2_HEX27A.PAC_5.151.0	battle	ハーディス	ぜ……全滅、全滅だと？\nこんなことが……。		
-DATA_HEX2_HEX27A.PAC_5.151.1	battle	カケル	お前の軍隊は全部やっつけたぞっ‼\nもうあきらめろっ！		
-DATA_HEX2_HEX27A.PAC_5.151.2	battle	ハーディス	……うそだっ！俺が……この俺が、\n下とうな人間ふぜいに敗れるはずがない！		
-DATA_HEX2_HEX27A.PAC_5.151.3	battle	ハーディス	そんなことがあっていいはずは……‼		
-DATA_HEX2_HEX27A.PAC_5.151.4	battle	エト	無駄なていこうはやめろ！ルシフォンに\nとって、お前は捨てゴマに過ぎないんだぞ。		
-DATA_HEX2_HEX27A.PAC_5.151.5	battle	エト	これ以上闘う意味はない！		
-DATA_HEX2_HEX27A.PAC_5.151.6	battle	ハーディス	認めん……私は認めん‼この私が人間ごとき\nに敗れるなど……あっていいはずがない‼		
-DATA_HEX2_HEX27A.PAC_5.151.7	battle	エト	ハーディス。お前はなかなかの武人だと\n思っていたが……その程度なのか。		
-DATA_HEX2_HEX27A.PAC_5.151.8	battle	エト	見そこなったぞ。		
-DATA_HEX2_HEX27A.PAC_5.152.0	battle	ハーディス	うるさいっ！何とでも言え！人間ごとき\n相手に敗北を認めてたまるか‼		
-DATA_HEX2_HEX27A.PAC_5.152.1	battle	ハーディス	闘いは勝たねばならんのだ！勝たねば！\nそうさ、マノを救うためには、\n俺には敗北は許されないのだ‼		
-DATA_HEX2_HEX27A.PAC_5.152.3	battle	ハーディス	俺はいつかこの手にマノを抱きしめる‼		
-DATA_HEX2_HEX27A.PAC_5.152.4	battle	ハーディス	邪魔なやつは伝説の勇者タケルだろうと、\nルシフォンだろうと……全て倒す！		
-DATA_HEX2_HEX27A.PAC_5.152.5	battle	エト	……なら、私がこの手でその首を落として、\nそのゆがんだ気持ちを断ち切ってやろう。		
-DATA_HEX2_HEX27A.PAC_5.152.6	battle	カケル	エト⁉		
-DATA_HEX2_HEX27A.PAC_5.152.7	battle	ハーディス	フン……人間ふぜいが！こい‼		
-DATA_HEX2_HEX27A.PAC_5.152.8	battle	エト	しゃああああぁっ！		
-DATA_HEX2_HEX27A.PAC_5.152.9	battle	リディア	『なにっ⁉』		
-DATA_HEX2_HEX27A.PAC_5.153.0	battle	ハーディス	なっ……リディア⁉		
-DATA_HEX2_HEX27A.PAC_5.154.0	battle	ハーディス	リ、リディア⁉		
-DATA_HEX2_HEX27A.PAC_5.154.1	battle	リディア	『……なぜ⁉なぜ読めたのだ、私の動きが⁉\n人間には見切れるはずが……』		
-DATA_HEX2_HEX27A.PAC_5.154.2	battle	エト	おまえの身体を借りているルシフォンに\n伝えておけ。		
-DATA_HEX2_HEX27A.PAC_5.154.3	battle	エト	たとえわずかなじゅ命しか持たぬ、はかない\n運命の人間であっても……いつまでも貴様の\n手のひらで踊ってはいないとな！		
-DATA_HEX2_HEX27A.PAC_5.154.4	battle	リディア	『……そこまで見抜いているのか……\n何者だ、貴様⁉』		
-DATA_HEX2_HEX27A.PAC_5.154.5	battle	ハーディス	そ、その声……ルシフォンっ⁉		
-DATA_HEX2_HEX27A.PAC_5.154.6	battle	リディア	『……どうやら、いささか分が悪いようだな。		
-DATA_HEX2_HEX27A.PAC_5.154.7	battle	リディア	そちらの君には、そのうちあらためて\nごあいさつさせていただこう。\n……リディア、引け。』		
-DATA_HEX2_HEX27A.PAC_5.154.8	battle	ハーディス	ル、ルシフォン……待て！		L-Lushifon... wait!
-DATA_HEX2_HEX27A.PAC_5.155.0	battle	ハーディス	……おい……貴様……。		...Hey... you...
-DATA_HEX2_HEX27A.PAC_5.156.0	battle	エト	……私の名はエトだ。\nおぼえておいていただこう。		
-DATA_HEX2_HEX27A.PAC_5.157.0	battle	ハーディス	……エト。なぜ……\nなぜ私を助けた⁉		
-DATA_HEX2_HEX27A.PAC_5.158.0	battle	エト	理由などない……強いて言えば、\nハーディスという敵を、私は\n好敵手として認めているからだ。		
-DATA_HEX2_HEX27A.PAC_5.158.1	battle	エト	後ろからの攻撃という\nつまらない形で、\n死なせるにはおしい。		
-DATA_HEX2_HEX27A.PAC_5.159.0	battle	ハーディス	こ、殺せ！敵に……それも\n人間ごときに情をかけられて\nおめおめ生きていられるか‼		
-DATA_HEX2_HEX27A.PAC_5.160.0	battle	エト	切ってしまってもいいが……\nおまえが死んだらマノとかいう\n女性はどうなる？		
-DATA_HEX2_HEX27A.PAC_5.161.0	battle	ハーディス	く……っ！		Ngh...!
-DATA_HEX2_HEX27A.PAC_5.162.0	battle	エト	それに、私は敵に情をかけたの\nでは断じてない。		
-DATA_HEX2_HEX27A.PAC_5.162.1	battle	エト	今や我々の共通の敵はルシフォン\nであるはずだ……。少なくとも\n我々には、それ以外の相手と\n闘う意味はない……		
-DATA_HEX2_HEX27A.PAC_5.162.2	battle	エト	それだけのことだ。		
-DATA_HEX2_HEX27A.PAC_5.164.0	battle	カロン	ハーディス殿……私たちの仲間に\nならぬか？		Master Hardis... will you not join us?
-DATA_HEX2_HEX27A.PAC_5.165.0	battle	ハーディス	な、なんだとっ⁉こ、この私に、\n人間と手を組めというのか⁉		
-DATA_HEX2_HEX27A.PAC_5.166.0	battle	カロン	ハーディス殿、\n私の瞳を見てくれ……。		
-DATA_HEX2_HEX27A.PAC_5.167.0	battle	ハーディス	目を見ろ、だと……？\n術にでもかけようというなら\nそうはいかんぞ！		Look into your eyes...? If you mean to cast some spell on me, it won't work!
-DATA_HEX2_HEX27A.PAC_5.168.0	battle	カロン	私は人間の、それも騎士に\n過ぎない……\n魔術など使えんよ。		
-DATA_HEX2_HEX27A.PAC_5.168.1	battle	カロン	君の瞳の中にきらめく光には、\n私と共通の何かを感じるのだ……。		
-DATA_HEX2_HEX27A.PAC_5.169.0	battle	ハーディス	な、何だと？人間ふぜいが……。		
-DATA_HEX2_HEX27A.PAC_5.170.0	battle	カロン	ハーディス殿、\nお主「愛」を知っておるか？		Master Hardis, do you know of "love"?
-DATA_HEX2_HEX27A.PAC_5.171.0	battle	ハーディス	あ、愛……むろん知っている\nとも……それがどうした。\n何の関係がある！		
-DATA_HEX2_HEX27A.PAC_5.172.0	battle	カロン	……今度は我々の愛のために、\nこの手を使ってはくれぬか……？		
-DATA_HEX2_HEX27A.PAC_5.173.0	battle	ハーディス	き、貴様、人間の分際で、\nこ、この俺の手を……。		
-DATA_HEX2_HEX27A.PAC_5.174.0	battle	カロン	ハーディス殿……。		
-DATA_HEX2_HEX27A.PAC_5.175.0	battle	ハーディス	（な、なんだ……この感覚は⁉）		
-DATA_HEX2_HEX27A.PAC_5.176.0	battle	カロン	ハーディス殿……今までのお主は、\nたった今死んだのだ。		
-DATA_HEX2_HEX27A.PAC_5.176.1	battle	カロン	生まれ変わって、新しい愛に\n生きようではないか……。		
-DATA_HEX2_HEX27A.PAC_5.177.0	battle	ハーディス	き……貴様の言い分はさっぱり\nわからぬ。		
-DATA_HEX2_HEX27A.PAC_5.177.1	battle	ハーディス	し、しかし、俺は人間などとは\n手は組まぬ！		
-DATA_HEX2_HEX27A.PAC_5.178.0	battle	カロン	ハーディス殿‼		
-DATA_HEX2_HEX27A.PAC_5.179.0	battle	ハーディス	……貴様らの言い分はわからぬ\nでもない。しかし、俺は\n人間などとは手は組まぬ！		...I do understand somewhat what you say. But I will not join hands with humans!
-DATA_HEX2_HEX27A.PAC_5.180.0	battle	エト	ハーディス‼		
-DATA_HEX2_HEX27A.PAC_5.181.0	battle	ハーディス	……さらばだ、また会おう‼		
+DATA_HEX2_HEX27A.PAC_5.0.0	battle	ハーディス	この前はよくも好き勝手な事を\n言ってくれたな‼	You said whatever you pleased to me last time!!	
+DATA_HEX2_HEX27A.PAC_5.1.0	battle	エト	ハーディス……‼	Hardis...!!	
+DATA_HEX2_HEX27A.PAC_5.2.0	battle	ハーディス	たかが人間が軽々しく呼ぶな‼	Don't speak my name so lightly, mere human!!	
+DATA_HEX2_HEX27A.PAC_5.3.0	battle	カケル	たかが人間でも\n魔族よりましだいっ‼	Mere human or not, I'm better than a demon!!	
+DATA_HEX2_HEX27A.PAC_5.5.0	battle	サラ	ふん、あんな男……最低だわ。	Hmph, that man... he's the worst.	
+DATA_HEX2_HEX27A.PAC_5.6.0	battle	ラビット	いやな事があったんだにょ。	Something nasty happened, nyo.	
+DATA_HEX2_HEX27A.PAC_5.7.0	battle	マサトール	ハーディス様自らが\n御出陣されずとも……。	There's no need for you to take the field yourself, Hardis-sama...	
+DATA_HEX2_HEX27A.PAC_5.8.0	battle	リオ	そうです、\n私達だけで十分ですわ。	Indeed, we alone will be more than enough.	
+DATA_HEX2_HEX27A.PAC_5.9.0	battle	ハーディス	ふふ……私とてメンツが\nあるのでな。ここまで\nバカにされた以上……	Heh... I have my own face to save. After being mocked this much...	
+DATA_HEX2_HEX27A.PAC_5.9.1	battle	ハーディス	売られたケンカは\n買わねばならんだろう‼	I must accept the fight they've picked!!	
+DATA_HEX2_HEX27A.PAC_5.10.0	battle	エト	みんな、気を付けるんだ‼\n今度の敵は手強いぞ‼	Everyone, be careful!! This enemy is tough!!	
+DATA_HEX2_HEX27A.PAC_5.11.0	battle	ハーディス	さあ……\n私の本当の力を見せてやる‼	Now... I'll show you my true power!!	
+DATA_HEX2_HEX27A.PAC_5.18.0	battle	カルタス	やったあ‼ポーの港街を\n奪い返したぞ‼	We did it!! We took back Poe!!	
+DATA_HEX2_HEX27A.PAC_5.19.0	battle	ネプチューン	やったわ、ポーの港街を\n取り返したわよ‼	We did it, we won Poe back!!	
+DATA_HEX2_HEX27A.PAC_5.20.0	battle	ゴロンゴン	やったあ、ポーの港街を\n解放したぞ‼	We did it, we liberated Poe!!	
+DATA_HEX2_HEX27A.PAC_5.22.0	battle	パンドラ	やったわ、ポーの港街を\n奪い返したわよ‼	We did it, we took back Poe!!	
+DATA_HEX2_HEX27A.PAC_5.31.0	battle	ジーナ	やったあ‼ポーの港街を\n取り返したんだから‼	We did it!! We won Poe back, so there!!	
+DATA_HEX2_HEX27A.PAC_5.36.0	battle	バルカン	ふふふ、私の活躍で\nポーの港街を取り返したぞ‼	Hehehe, thanks to my heroics, we've taken Poe back!!	
+DATA_HEX2_HEX27A.PAC_5.42.0	battle	カケル	よーし、僕は突っ込むからね‼	All right, I'm charging in!!	
+DATA_HEX2_HEX27A.PAC_5.45.0	battle	ナターシャ	カケル、危ないことしないで‼	Kakeru, don't do anything dangerous!!	
+DATA_HEX2_HEX27A.PAC_5.46.0	battle	サラ	ルシフォン軍‼\n街の人達を解放しなさい‼	Lushifon's army!! Release the townspeople!!	
+DATA_HEX2_HEX27A.PAC_5.47.0	battle	カロン	カケル殿、好きだあ‼	Kakeru-dono, I love you!!	
+DATA_HEX2_HEX27A.PAC_5.48.0	battle	ネプチューン	ルシフォン軍なんか、海に\n落としちゃうわ‼	I'll knock Lushifon's army into the sea!!	
+DATA_HEX2_HEX27A.PAC_5.49.0	battle	ゴロンゴン	このあたりには、バナナの木が\nないようだな。	There don't seem to be any banana trees around here.	
+DATA_HEX2_HEX27A.PAC_5.50.0	battle	パンドラ	さあ、かかってらっしゃい‼	Come on, bring it!!	
+DATA_HEX2_HEX27A.PAC_5.52.0	battle	パウエル	拙者はパウエルでござる。\nいざ、勝負でござる。	I am Powell, good sir. Have at thee!	
+DATA_HEX2_HEX27A.PAC_5.53.0	battle	ターニャン	にゃんっ、やつらの武器を\n盗んでやるにゃん。	Nyan, I'll steal their weapons, nya.	
+DATA_HEX2_HEX27A.PAC_5.54.0	battle	トルル	やっほー‼突撃だあ‼	Yahoo!! Chaaarge!!	
+DATA_HEX2_HEX27A.PAC_5.70.0	battle	エリオン	私は不死身なのだ‼\nそう簡単にはやられない‼	I am immortal!! I won't go down so easily!!	
+DATA_HEX2_HEX27A.PAC_5.134.0	battle	マサトール	ああ……。	Ahh...	Yeah...
+DATA_HEX2_HEX27A.PAC_5.143.0	battle	ナパトローネ	さらばだ、また会おう‼	Farewell, until we meet again!!	
+DATA_HEX2_HEX27A.PAC_5.150.0	battle	ディ・レイ	へっ、こんなケチな戦で死ぬわけ\nにはいかねーな。俺は帰るぜ‼	Heh, I ain't dying in a cheap little fight like this. I'm going home!!	
+DATA_HEX2_HEX27A.PAC_5.151.0	battle	ハーディス	ぜ……全滅、全滅だと？\nこんなことが……。	A... annihilated? Wiped out? How can this be...	
+DATA_HEX2_HEX27A.PAC_5.151.1	battle	カケル	お前の軍隊は全部やっつけたぞっ‼\nもうあきらめろっ！	We beat your whole army!! Give it up already!	
+DATA_HEX2_HEX27A.PAC_5.151.2	battle	ハーディス	……うそだっ！俺が……この俺が、\n下とうな人間ふぜいに敗れるはずがない！	...Lies! I... I could never lose to lowly humans!	
+DATA_HEX2_HEX27A.PAC_5.151.3	battle	ハーディス	そんなことがあっていいはずは……‼	Such a thing cannot be allowed...!!	
+DATA_HEX2_HEX27A.PAC_5.151.4	battle	エト	無駄なていこうはやめろ！ルシフォンに\nとって、お前は捨てゴマに過ぎないんだぞ。	Stop this pointless resistance! To Lushifon, you're nothing but a disposable pawn.	
+DATA_HEX2_HEX27A.PAC_5.151.5	battle	エト	これ以上闘う意味はない！	There's no point in fighting any longer!	
+DATA_HEX2_HEX27A.PAC_5.151.6	battle	ハーディス	認めん……私は認めん‼この私が人間ごとき\nに敗れるなど……あっていいはずがない‼	I refuse... I refuse to accept it!! That I could lose to mere humans... it cannot be!!	
+DATA_HEX2_HEX27A.PAC_5.151.7	battle	エト	ハーディス。お前はなかなかの武人だと\n思っていたが……その程度なのか。	Hardis. I took you for quite the warrior... Is this all you are?	
+DATA_HEX2_HEX27A.PAC_5.151.8	battle	エト	見そこなったぞ。	I misjudged you.	
+DATA_HEX2_HEX27A.PAC_5.152.0	battle	ハーディス	うるさいっ！何とでも言え！人間ごとき\n相手に敗北を認めてたまるか‼	Shut up! Say what you like! I'll never admit defeat to mere humans!!	
+DATA_HEX2_HEX27A.PAC_5.152.1	battle	ハーディス	闘いは勝たねばならんのだ！勝たねば！\nそうさ、マノを救うためには、\n俺には敗北は許されないのだ‼	A battle must be won! Must be won! Yes, to save Mano, I cannot be allowed to lose!!	
+DATA_HEX2_HEX27A.PAC_5.152.3	battle	ハーディス	俺はいつかこの手にマノを抱きしめる‼	Someday I will hold Mano in these arms!!	
+DATA_HEX2_HEX27A.PAC_5.152.4	battle	ハーディス	邪魔なやつは伝説の勇者タケルだろうと、\nルシフォンだろうと……全て倒す！	Anyone in my way, be it Takeru the legendary hero or Lushifon... I'll defeat them all!	
+DATA_HEX2_HEX27A.PAC_5.152.5	battle	エト	……なら、私がこの手でその首を落として、\nそのゆがんだ気持ちを断ち切ってやろう。	...Then I will take your head with my own hand and cut those twisted feelings off for good.	
+DATA_HEX2_HEX27A.PAC_5.152.6	battle	カケル	エト⁉	Eto?!	
+DATA_HEX2_HEX27A.PAC_5.152.7	battle	ハーディス	フン……人間ふぜいが！こい‼	Hmph... A mere human! Come!!	
+DATA_HEX2_HEX27A.PAC_5.152.8	battle	エト	しゃああああぁっ！	Haaaaaah!	
+DATA_HEX2_HEX27A.PAC_5.152.9	battle	リディア	『なにっ⁉』	'What?!'	
+DATA_HEX2_HEX27A.PAC_5.153.0	battle	ハーディス	なっ……リディア⁉	Wha... Lydia?!	
+DATA_HEX2_HEX27A.PAC_5.154.0	battle	ハーディス	リ、リディア⁉	L-Lydia?!	
+DATA_HEX2_HEX27A.PAC_5.154.1	battle	リディア	『……なぜ⁉なぜ読めたのだ、私の動きが⁉\n人間には見切れるはずが……』	'...How?! How did you read my movements?! No human should be able to see through them...'	
+DATA_HEX2_HEX27A.PAC_5.154.2	battle	エト	おまえの身体を借りているルシフォンに\n伝えておけ。	Give this message to Lushifon, who is borrowing your body.	
+DATA_HEX2_HEX27A.PAC_5.154.3	battle	エト	たとえわずかなじゅ命しか持たぬ、はかない\n運命の人間であっても……いつまでも貴様の\n手のひらで踊ってはいないとな！	Even humans, with our brief lives and fragile fates... will not dance in the palm of your hand forever!	
+DATA_HEX2_HEX27A.PAC_5.154.4	battle	リディア	『……そこまで見抜いているのか……\n何者だ、貴様⁉』	'...You see through even that... Who are you?!'	
+DATA_HEX2_HEX27A.PAC_5.154.5	battle	ハーディス	そ、その声……ルシフォンっ⁉	Th-that voice... Lushifon?!	
+DATA_HEX2_HEX27A.PAC_5.154.6	battle	リディア	『……どうやら、いささか分が悪いようだな。	'...It seems the odds are somewhat against me.	
+DATA_HEX2_HEX27A.PAC_5.154.7	battle	リディア	そちらの君には、そのうちあらためて\nごあいさつさせていただこう。\n……リディア、引け。』	I shall greet you properly another time, my friend. ...Lydia, withdraw.'	
+DATA_HEX2_HEX27A.PAC_5.154.8	battle	ハーディス	ル、ルシフォン……待て！	L-Lushifon... wait!	L-Lushifon... wait!
+DATA_HEX2_HEX27A.PAC_5.155.0	battle	ハーディス	……おい……貴様……。	...Hey... you...	...Hey... you...
+DATA_HEX2_HEX27A.PAC_5.156.0	battle	エト	……私の名はエトだ。\nおぼえておいていただこう。	...My name is Eto. Kindly remember it.	
+DATA_HEX2_HEX27A.PAC_5.157.0	battle	ハーディス	……エト。なぜ……\nなぜ私を助けた⁉	...Eto. Why... why did you save me?!	
+DATA_HEX2_HEX27A.PAC_5.158.0	battle	エト	理由などない……強いて言えば、\nハーディスという敵を、私は\n好敵手として認めているからだ。	There's no reason... If anything, it's because I acknowledge my enemy Hardis as a worthy rival.	
+DATA_HEX2_HEX27A.PAC_5.158.1	battle	エト	後ろからの攻撃という\nつまらない形で、\n死なせるにはおしい。	It would be a waste to let you die so pettily, struck from behind.	
+DATA_HEX2_HEX27A.PAC_5.159.0	battle	ハーディス	こ、殺せ！敵に……それも\n人間ごときに情をかけられて\nおめおめ生きていられるか‼	K-kill me! Shown mercy by an enemy, and a mere human at that... how could I go on living in shame?!	
+DATA_HEX2_HEX27A.PAC_5.160.0	battle	エト	切ってしまってもいいが……\nおまえが死んだらマノとかいう\n女性はどうなる？	I could cut you down... but if you die, what becomes of this woman called Mano?	
+DATA_HEX2_HEX27A.PAC_5.161.0	battle	ハーディス	く……っ！	Ngh...!	Ngh...!
+DATA_HEX2_HEX27A.PAC_5.162.0	battle	エト	それに、私は敵に情をかけたの\nでは断じてない。	Besides, I most certainly did not show mercy to an enemy.	
+DATA_HEX2_HEX27A.PAC_5.162.1	battle	エト	今や我々の共通の敵はルシフォン\nであるはずだ……。少なくとも\n我々には、それ以外の相手と\n闘う意味はない……	By now our common enemy should be Lushifon... At least, there is no point in us fighting anyone else...	
+DATA_HEX2_HEX27A.PAC_5.162.2	battle	エト	それだけのことだ。	That is all.	
+DATA_HEX2_HEX27A.PAC_5.164.0	battle	カロン	ハーディス殿……私たちの仲間に\nならぬか？	Hardis-dono... will you not join us?	Master Hardis... will you not join us?
+DATA_HEX2_HEX27A.PAC_5.165.0	battle	ハーディス	な、なんだとっ⁉こ、この私に、\n人間と手を組めというのか⁉	Wh-what?! You want me to join hands with humans?!	
+DATA_HEX2_HEX27A.PAC_5.166.0	battle	カロン	ハーディス殿、\n私の瞳を見てくれ……。	Hardis-dono, look into my eyes...	
+DATA_HEX2_HEX27A.PAC_5.167.0	battle	ハーディス	目を見ろ、だと……？\n術にでもかけようというなら\nそうはいかんぞ！	Look into your eyes...? If you mean to cast some spell on me, it won't work!	Look into your eyes...? If you mean to cast some spell on me, it won't work!
+DATA_HEX2_HEX27A.PAC_5.168.0	battle	カロン	私は人間の、それも騎士に\n過ぎない……\n魔術など使えんよ。	I am a mere human, and only a knight at that... I can use no magic.	
+DATA_HEX2_HEX27A.PAC_5.168.1	battle	カロン	君の瞳の中にきらめく光には、\n私と共通の何かを感じるのだ……。	In the light that sparkles in your eyes, I sense something we share...	
+DATA_HEX2_HEX27A.PAC_5.169.0	battle	ハーディス	な、何だと？人間ふぜいが……。	Wh-what? A mere human...	
+DATA_HEX2_HEX27A.PAC_5.170.0	battle	カロン	ハーディス殿、\nお主「愛」を知っておるか？	Hardis-dono, do you know of "love"?	Master Hardis, do you know of "love"?
+DATA_HEX2_HEX27A.PAC_5.171.0	battle	ハーディス	あ、愛……むろん知っている\nとも……それがどうした。\n何の関係がある！	L-love... Of course I know of it... What of it? What does that have to do with anything?!	
+DATA_HEX2_HEX27A.PAC_5.172.0	battle	カロン	……今度は我々の愛のために、\nこの手を使ってはくれぬか……？	...Will you not use these hands for our love this time...?	
+DATA_HEX2_HEX27A.PAC_5.173.0	battle	ハーディス	き、貴様、人間の分際で、\nこ、この俺の手を……。	Y-you, a mere human, taking my... m-my hand...	
+DATA_HEX2_HEX27A.PAC_5.174.0	battle	カロン	ハーディス殿……。	Hardis-dono...	
+DATA_HEX2_HEX27A.PAC_5.175.0	battle	ハーディス	（な、なんだ……この感覚は⁉）	(Wh-what is... this feeling?!)	
+DATA_HEX2_HEX27A.PAC_5.176.0	battle	カロン	ハーディス殿……今までのお主は、\nたった今死んだのだ。	Hardis-dono... the man you were has just now died.	
+DATA_HEX2_HEX27A.PAC_5.176.1	battle	カロン	生まれ変わって、新しい愛に\n生きようではないか……。	Shall we not be reborn and live for a new love...?	
+DATA_HEX2_HEX27A.PAC_5.177.0	battle	ハーディス	き……貴様の言い分はさっぱり\nわからぬ。	I... I can't make any sense of what you're saying.	
+DATA_HEX2_HEX27A.PAC_5.177.1	battle	ハーディス	し、しかし、俺は人間などとは\n手は組まぬ！	B-but I will not join hands with humans!	
+DATA_HEX2_HEX27A.PAC_5.178.0	battle	カロン	ハーディス殿‼	Hardis-dono!!	
+DATA_HEX2_HEX27A.PAC_5.179.0	battle	ハーディス	……貴様らの言い分はわからぬ\nでもない。しかし、俺は\n人間などとは手は組まぬ！	...I do somewhat understand what you say. But I will not join hands with humans!	...I do understand somewhat what you say. But I will not join hands with humans!
+DATA_HEX2_HEX27A.PAC_5.180.0	battle	エト	ハーディス‼	Hardis!!	
+DATA_HEX2_HEX27A.PAC_5.181.0	battle	ハーディス	……さらばだ、また会おう‼	...Farewell, until we meet again!!	

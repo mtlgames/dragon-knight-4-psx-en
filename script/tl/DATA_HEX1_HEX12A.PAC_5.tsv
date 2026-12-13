@@ -1,85 +1,85 @@
 id	box	speaker	jp	en	snes
-DATA_HEX1_HEX12A.PAC_5.0.0	battle	ハーディス	はーっはっはっ‼\n待ちかねたぞ‼		
-DATA_HEX1_HEX12A.PAC_5.1.0	battle	カケル	お前は……\nあっ……ナターシャ‼		
-DATA_HEX1_HEX12A.PAC_5.2.0	battle	エト	ナターシャをどうするつもりだ⁉		
-DATA_HEX1_HEX12A.PAC_5.3.0	battle	ハーディス	貴様らをおびき出す道具に\n使ったまでの事だ。		
-DATA_HEX1_HEX12A.PAC_5.4.0	battle	カケル	ナ、ナターシャを返せっ‼		
-DATA_HEX1_HEX12A.PAC_5.5.0	battle	エト	カケル、落ち着け‼		
-DATA_HEX1_HEX12A.PAC_5.5.1	battle	エト	いいかみんな、ハーディスを\n倒さないと\nナターシャが取り返せない。		
-DATA_HEX1_HEX12A.PAC_5.5.2	battle	エト	それにあいつを倒さない限り\nこの先いつまでも我々の行く手を\nはばむだろう。\nここで一気にけりを付けるぞ‼		
-DATA_HEX1_HEX12A.PAC_5.6.0	battle	ハーディス	ふん、そう簡単にいくかな……？\n今度は俺が相手だ‼		
-DATA_HEX1_HEX12A.PAC_5.6.1	battle	ハーディス	今まで受けた数々の\nくつじょく……\nはらさせてもらうぞ‼		
-DATA_HEX1_HEX12A.PAC_5.7.0	battle	カケル	ナターシャ……待っててね‼		
-DATA_HEX1_HEX12A.PAC_5.8.0	battle	セイル	うっぷ、またドラゴン酔い\nしてきちゃった。		
-DATA_HEX1_HEX12A.PAC_5.9.0	battle	エト	カケル、あまり無茶をするなよ‼		
-DATA_HEX1_HEX12A.PAC_5.10.0	battle	カルタス	いくぜえ、ハーディスめ‼		
-DATA_HEX1_HEX12A.PAC_5.11.0	battle	ネプチューン	私がネプチューンよ、文句が\nあるならかかってきなさい‼		
-DATA_HEX1_HEX12A.PAC_5.12.0	battle	カロン	カケル殿、私を見てくれぇ‼		
-DATA_HEX1_HEX12A.PAC_5.13.0	battle	ゴロンゴン	まったく……ハーディスという\nヤツはバナナを食べた事が\nないのか？		
-DATA_HEX1_HEX12A.PAC_5.14.0	battle	パンドラ	らららー、ルシフォン軍なんか\n踊りながらでも倒せるわ。		
-DATA_HEX1_HEX12A.PAC_5.15.0	battle	ビアンカ	人質を取るなどと……\n許せませんわ‼		
-DATA_HEX1_HEX12A.PAC_5.16.0	battle	ジーナ	さあ、爆弾に火をつけたわよ‼		
-DATA_HEX1_HEX12A.PAC_5.17.0	battle	ターニャン	にゃんっ、ハーディスとかいう\nヤツから\nサイフを盗んだにゃん‼		
-DATA_HEX1_HEX12A.PAC_5.17.1	battle	ターニャン	でも……お金が全然\n入ってないにゃん……。		
-DATA_HEX1_HEX12A.PAC_5.18.0	battle	ハーディス	あ……サイフがないっ‼		
-DATA_HEX1_HEX12A.PAC_5.19.0	battle	サイゾウ	お命ちょうだい‼		
-DATA_HEX1_HEX12A.PAC_5.20.0	battle	サイゾウ	まだ、やられはせぬ‼		
-DATA_HEX1_HEX12A.PAC_5.22.0	battle	バッシュ	死ねえ‼		
-DATA_HEX1_HEX12A.PAC_5.25.0	battle	ダリウス	軍を引け、これ以上死者を\n出したくないだろう‼		
-DATA_HEX1_HEX12A.PAC_5.26.0	battle	ダリウス	どうしてもやらねば\nならんようだな‼		
-DATA_HEX1_HEX12A.PAC_5.27.0	battle	エリオン	実は私は魔族だったのだ。\n……本来貴様らなど相手には\nできんのだがな……。		
-DATA_HEX1_HEX12A.PAC_5.28.0	battle	エリオン	わ、私は魔族だぞ‼\n貴様らに勝ち目はないんだぞ‼		
-DATA_HEX1_HEX12A.PAC_5.29.0	battle	デューラ	はっはっはっ。この前のは\n死んだふりだったのだ‼		
-DATA_HEX1_HEX12A.PAC_5.34.0	battle	ヒッチコック	この俺とやるってかあ⁉		
-DATA_HEX1_HEX12A.PAC_5.35.0	battle	ヒッチコック	なんかやべえ状態だが大丈夫だ‼\n……たぶん。		
-DATA_HEX1_HEX12A.PAC_5.36.0	battle	リッチバック	やあぁぁってやるぜ‼		
-DATA_HEX1_HEX12A.PAC_5.37.0	battle	リッチバック	うおぉーっ、つっこめぇーっ‼		
-DATA_HEX1_HEX12A.PAC_5.38.0	battle	クアトロ	こんどは全力でいくぞっ‼		
-DATA_HEX1_HEX12A.PAC_5.41.0	battle	エミリア	あなた達、いいかげんに\nしなさいよ‼		
-DATA_HEX1_HEX12A.PAC_5.44.0	battle	スカーロイ	ふっ、ザコめ……。		
-DATA_HEX1_HEX12A.PAC_5.45.0	battle	スカーロイ	ここからが勝負どころだ‼		
-DATA_HEX1_HEX12A.PAC_5.46.0	battle	ハーディス	この俺に勝てるとでも\n思っているのか⁉\n……笑わせるな‼		
-DATA_HEX1_HEX12A.PAC_5.47.0	battle	ハーディス	人間の分際で……\nこの俺は倒せん‼		
-DATA_HEX1_HEX12A.PAC_5.48.0	battle	ハーディス	また来たか……\n人間とはおろかだな。		
-DATA_HEX1_HEX12A.PAC_5.49.0	battle	ハーディス	人間ごときが……\nつけあがるなぁ‼		
-DATA_HEX1_HEX12A.PAC_5.50.0	battle	ハーディス	……よくも俺の部隊を\n傷つけてくれたなあっ‼\n倍にして返してやる‼		
-DATA_HEX1_HEX12A.PAC_5.51.0	battle	ハーディス	くそっ……\nここまでやるとは……だがな‼		
-DATA_HEX1_HEX12A.PAC_5.52.0	battle	ハーディス	くくく……楽しませてくれる‼		
-DATA_HEX1_HEX12A.PAC_5.53.0	battle	ハーディス	この俺が……負けるわけが……\nないぃぃっ‼		
-DATA_HEX1_HEX12A.PAC_5.54.0	battle	マサトール	私が相手だ‼		
-DATA_HEX1_HEX12A.PAC_5.55.0	battle	マサトール	まだいけるっ‼		
-DATA_HEX1_HEX12A.PAC_5.63.0	battle	ラフキンス	闘うぞ‼\nたとえ一人になっても‼		
-DATA_HEX1_HEX12A.PAC_5.64.0	battle	サイゾウ	ぬ……やる気か‼		
-DATA_HEX1_HEX12A.PAC_5.65.0	battle	サイゾウ	く……たえられるか⁉		
-DATA_HEX1_HEX12A.PAC_5.66.0	battle	バッシュ	笑止‼		
-DATA_HEX1_HEX12A.PAC_5.67.0	battle	バッシュ	……くっ‼		
-DATA_HEX1_HEX12A.PAC_5.70.0	battle	ダリウス	こんな所で死んでたまるか‼		
-DATA_HEX1_HEX12A.PAC_5.72.0	battle	エリオン	いくぞっ‼		
-DATA_HEX1_HEX12A.PAC_5.73.0	battle	エリオン	ちょ、ちょっと待ってくれ‼		
-DATA_HEX1_HEX12A.PAC_5.78.0	battle	ヒッチコック	はは、そんなにマジになるなって。		
-DATA_HEX1_HEX12A.PAC_5.79.0	battle	ヒッチコック	や、やめろよう‼\n俺に近づくんじゃねえ‼		
-DATA_HEX1_HEX12A.PAC_5.80.0	battle	リッチバック	この俺を相手にしようなんざ、\n百年早いんだよ‼		
-DATA_HEX1_HEX12A.PAC_5.81.0	battle	リッチバック	こ、この俺をやろうなんざ、\n百万年早いんだよ‼		
-DATA_HEX1_HEX12A.PAC_5.86.0	battle	スカーロイ	取るに足らない攻撃だな……。		
-DATA_HEX1_HEX12A.PAC_5.87.0	battle	スカーロイ	なかなかやるじゃないか……。		
-DATA_HEX1_HEX12A.PAC_5.88.0	battle	ハーディス	この俺を攻撃するだと……？\nよかろう、相手になってやる‼		
-DATA_HEX1_HEX12A.PAC_5.89.0	battle	ハーディス	人間はおとなしくしていれば\nいいんだ‼		
-DATA_HEX1_HEX12A.PAC_5.90.0	battle	ハーディス	まだまだ闘える‼\nさあ……こいっ‼		
-DATA_HEX1_HEX12A.PAC_5.91.0	battle	ハーディス	……負けるわけには\nいかないんだよ‼		
-DATA_HEX1_HEX12A.PAC_5.92.0	battle	ハーディス	ま、まだまだあっ‼		
-DATA_HEX1_HEX12A.PAC_5.93.0	battle	マサトール	ここで、やられるわけには‼		
-DATA_HEX1_HEX12A.PAC_5.94.0	battle	マサトール	くうっ……ま、まだ‼		
-DATA_HEX1_HEX12A.PAC_5.95.0	battle	シナド	俺の動きが見えるか？		
-DATA_HEX1_HEX12A.PAC_5.96.0	battle	シナド	お、俺の動きが見えるのか？		
-DATA_HEX1_HEX12A.PAC_5.102.0	battle	ラフキンス	じ、じょうだんじゃすまなく\nなってきたぞ‼		
-DATA_HEX1_HEX12A.PAC_5.103.0	battle	サイゾウ	ぬかったわ……。		
-DATA_HEX1_HEX12A.PAC_5.104.0	battle	バッシュ	ば……ばかなぁ‼		
-DATA_HEX1_HEX12A.PAC_5.108.0	battle	デューラ	こ、こんどこそ本当に\nやられた……‼		
-DATA_HEX1_HEX12A.PAC_5.110.0	battle	ヒッチコック	し、死んじゃうぅぅぅ‼		
-DATA_HEX1_HEX12A.PAC_5.111.0	battle	リッチバック	ちっくしょおぉぉぉ‼		
-DATA_HEX1_HEX12A.PAC_5.113.0	battle	エミリア	ま、負けちゃったあ……。		
-DATA_HEX1_HEX12A.PAC_5.114.0	battle	スカーロイ	ふふ……楽しかったよ……。		
-DATA_HEX1_HEX12A.PAC_5.115.0	battle	マサトール	えっ、死んじまう⁉		
-DATA_HEX1_HEX12A.PAC_5.116.0	battle	シナド	お、おぼえてろよーっ‼		
-DATA_HEX1_HEX12A.PAC_5.117.0	battle	アルアリーシェ	つきあってられないわ、またね‼		
-DATA_HEX1_HEX12A.PAC_5.119.0	battle	ラフキンス	ごろごろごろ……\nわしは逃げるぞ。		
+DATA_HEX1_HEX12A.PAC_5.0.0	battle	ハーディス	はーっはっはっ‼\n待ちかねたぞ‼	Hahahaha!! I've been waiting for you!!	
+DATA_HEX1_HEX12A.PAC_5.1.0	battle	カケル	お前は……\nあっ……ナターシャ‼	You're... Ah... Natasha!!	
+DATA_HEX1_HEX12A.PAC_5.2.0	battle	エト	ナターシャをどうするつもりだ⁉	What do you intend to do with Natasha?!	
+DATA_HEX1_HEX12A.PAC_5.3.0	battle	ハーディス	貴様らをおびき出す道具に\n使ったまでの事だ。	I merely used her as bait to lure you out.	
+DATA_HEX1_HEX12A.PAC_5.4.0	battle	カケル	ナ、ナターシャを返せっ‼	G-give Natasha back!!	
+DATA_HEX1_HEX12A.PAC_5.5.0	battle	エト	カケル、落ち着け‼	Kakeru, calm down!!	
+DATA_HEX1_HEX12A.PAC_5.5.1	battle	エト	いいかみんな、ハーディスを\n倒さないと\nナターシャが取り返せない。	Listen, everyone. Unless we beat Hardis, we can't get Natasha back.	
+DATA_HEX1_HEX12A.PAC_5.5.2	battle	エト	それにあいつを倒さない限り\nこの先いつまでも我々の行く手を\nはばむだろう。\nここで一気にけりを付けるぞ‼	Besides, unless we beat him, he'll block our path forever. We settle this here, once and for all!!	
+DATA_HEX1_HEX12A.PAC_5.6.0	battle	ハーディス	ふん、そう簡単にいくかな……？\n今度は俺が相手だ‼	Hmph, will it go that easily...? This time, I'm your opponent!!	
+DATA_HEX1_HEX12A.PAC_5.6.1	battle	ハーディス	今まで受けた数々の\nくつじょく……\nはらさせてもらうぞ‼	All the humiliations I've suffered until now... I'll make you pay for every one!!	
+DATA_HEX1_HEX12A.PAC_5.7.0	battle	カケル	ナターシャ……待っててね‼	Natasha... hang on!!	
+DATA_HEX1_HEX12A.PAC_5.8.0	battle	セイル	うっぷ、またドラゴン酔い\nしてきちゃった。	Urp, I'm getting dragon-sick again.	
+DATA_HEX1_HEX12A.PAC_5.9.0	battle	エト	カケル、あまり無茶をするなよ‼	Kakeru, don't do anything too reckless!!	
+DATA_HEX1_HEX12A.PAC_5.10.0	battle	カルタス	いくぜえ、ハーディスめ‼	Here I come, Hardis!!	
+DATA_HEX1_HEX12A.PAC_5.11.0	battle	ネプチューン	私がネプチューンよ、文句が\nあるならかかってきなさい‼	I'm Neptune! If you've got a problem with that, come and get me!!	
+DATA_HEX1_HEX12A.PAC_5.12.0	battle	カロン	カケル殿、私を見てくれぇ‼	Kakeru-dono, behold me!!	
+DATA_HEX1_HEX12A.PAC_5.13.0	battle	ゴロンゴン	まったく……ハーディスという\nヤツはバナナを食べた事が\nないのか？	Honestly... Has this Hardis fellow never eaten a banana?	
+DATA_HEX1_HEX12A.PAC_5.14.0	battle	パンドラ	らららー、ルシフォン軍なんか\n踊りながらでも倒せるわ。	La la la~ I could beat Lushifon's army while dancing.	
+DATA_HEX1_HEX12A.PAC_5.15.0	battle	ビアンカ	人質を取るなどと……\n許せませんわ‼	Taking a hostage... That is unforgivable!!	
+DATA_HEX1_HEX12A.PAC_5.16.0	battle	ジーナ	さあ、爆弾に火をつけたわよ‼	OK, I've lit the bomb!!	
+DATA_HEX1_HEX12A.PAC_5.17.0	battle	ターニャン	にゃんっ、ハーディスとかいう\nヤツから\nサイフを盗んだにゃん‼	Nya, I stole the wallet of that Hardis guy, nya!!	
+DATA_HEX1_HEX12A.PAC_5.17.1	battle	ターニャン	でも……お金が全然\n入ってないにゃん……。	But... there's no money in it at all, nya...	
+DATA_HEX1_HEX12A.PAC_5.18.0	battle	ハーディス	あ……サイフがないっ‼	Ah... My wallet's gone!!	
+DATA_HEX1_HEX12A.PAC_5.19.0	battle	サイゾウ	お命ちょうだい‼	Your life is mine!!	
+DATA_HEX1_HEX12A.PAC_5.20.0	battle	サイゾウ	まだ、やられはせぬ‼	I shall not fall yet!!	
+DATA_HEX1_HEX12A.PAC_5.22.0	battle	バッシュ	死ねえ‼	Die!!	
+DATA_HEX1_HEX12A.PAC_5.25.0	battle	ダリウス	軍を引け、これ以上死者を\n出したくないだろう‼	Pull back your army. Surely you don't want any more deaths!!	
+DATA_HEX1_HEX12A.PAC_5.26.0	battle	ダリウス	どうしてもやらねば\nならんようだな‼	It seems we must fight no matter what!!	
+DATA_HEX1_HEX12A.PAC_5.27.0	battle	エリオン	実は私は魔族だったのだ。\n……本来貴様らなど相手には\nできんのだがな……。	The truth is, I was a demon all along. ...Normally I would not deign to fight the likes of you...	
+DATA_HEX1_HEX12A.PAC_5.28.0	battle	エリオン	わ、私は魔族だぞ‼\n貴様らに勝ち目はないんだぞ‼	I-I'm a demon, you know!! You have no chance of winning!!	
+DATA_HEX1_HEX12A.PAC_5.29.0	battle	デューラ	はっはっはっ。この前のは\n死んだふりだったのだ‼	Hahaha! Last time I was only playing dead!!	
+DATA_HEX1_HEX12A.PAC_5.34.0	battle	ヒッチコック	この俺とやるってかあ⁉	You wanna fight me?!	
+DATA_HEX1_HEX12A.PAC_5.35.0	battle	ヒッチコック	なんかやべえ状態だが大丈夫だ‼\n……たぶん。	Things look kinda bad, but I'm fine!! ...Probably.	
+DATA_HEX1_HEX12A.PAC_5.36.0	battle	リッチバック	やあぁぁってやるぜ‼	Let's dooo this!!	
+DATA_HEX1_HEX12A.PAC_5.37.0	battle	リッチバック	うおぉーっ、つっこめぇーっ‼	Raaah, chaaarge!!	
+DATA_HEX1_HEX12A.PAC_5.38.0	battle	クアトロ	こんどは全力でいくぞっ‼	This time I'm going all out!!	
+DATA_HEX1_HEX12A.PAC_5.41.0	battle	エミリア	あなた達、いいかげんに\nしなさいよ‼	You people, cut it out already!!	
+DATA_HEX1_HEX12A.PAC_5.44.0	battle	スカーロイ	ふっ、ザコめ……。	Heh, small fry...	
+DATA_HEX1_HEX12A.PAC_5.45.0	battle	スカーロイ	ここからが勝負どころだ‼	Now comes the real fight!!	
+DATA_HEX1_HEX12A.PAC_5.46.0	battle	ハーディス	この俺に勝てるとでも\n思っているのか⁉\n……笑わせるな‼	Do you actually think you can beat me?! ...Don't make me laugh!!	
+DATA_HEX1_HEX12A.PAC_5.47.0	battle	ハーディス	人間の分際で……\nこの俺は倒せん‼	Mere humans... cannot defeat me!!	
+DATA_HEX1_HEX12A.PAC_5.48.0	battle	ハーディス	また来たか……\n人間とはおろかだな。	Back again... Humans are such fools.	
+DATA_HEX1_HEX12A.PAC_5.49.0	battle	ハーディス	人間ごときが……\nつけあがるなぁ‼	Mere humans... Don't get above yourselves!!	
+DATA_HEX1_HEX12A.PAC_5.50.0	battle	ハーディス	……よくも俺の部隊を\n傷つけてくれたなあっ‼\n倍にして返してやる‼	...How dare you hurt my troops!! I'll pay you back double!!	
+DATA_HEX1_HEX12A.PAC_5.51.0	battle	ハーディス	くそっ……\nここまでやるとは……だがな‼	Damn... To think you'd go this far... But!!	
+DATA_HEX1_HEX12A.PAC_5.52.0	battle	ハーディス	くくく……楽しませてくれる‼	Heh heh heh... You amuse me!!	
+DATA_HEX1_HEX12A.PAC_5.53.0	battle	ハーディス	この俺が……負けるわけが……\nないぃぃっ‼	There's no way... I could lose... Nooo!!	
+DATA_HEX1_HEX12A.PAC_5.54.0	battle	マサトール	私が相手だ‼	I'll be your opponent!!	
+DATA_HEX1_HEX12A.PAC_5.55.0	battle	マサトール	まだいけるっ‼	I can still go on!!	
+DATA_HEX1_HEX12A.PAC_5.63.0	battle	ラフキンス	闘うぞ‼\nたとえ一人になっても‼	We fight!! Even if I'm the last one standing!!	
+DATA_HEX1_HEX12A.PAC_5.64.0	battle	サイゾウ	ぬ……やる気か‼	Hmph... You want a fight?!	
+DATA_HEX1_HEX12A.PAC_5.65.0	battle	サイゾウ	く……たえられるか⁉	Ngh... Can I hold out?!	
+DATA_HEX1_HEX12A.PAC_5.66.0	battle	バッシュ	笑止‼	Laughable!!	
+DATA_HEX1_HEX12A.PAC_5.67.0	battle	バッシュ	……くっ‼	...Ngh!!	
+DATA_HEX1_HEX12A.PAC_5.70.0	battle	ダリウス	こんな所で死んでたまるか‼	I won't die in a place like this!!	
+DATA_HEX1_HEX12A.PAC_5.72.0	battle	エリオン	いくぞっ‼	Here I come!!	
+DATA_HEX1_HEX12A.PAC_5.73.0	battle	エリオン	ちょ、ちょっと待ってくれ‼	W-wait a second!!	
+DATA_HEX1_HEX12A.PAC_5.78.0	battle	ヒッチコック	はは、そんなにマジになるなって。	Haha, don't get so serious.	
+DATA_HEX1_HEX12A.PAC_5.79.0	battle	ヒッチコック	や、やめろよう‼\n俺に近づくんじゃねえ‼	S-stop it!! Don't come near me!!	
+DATA_HEX1_HEX12A.PAC_5.80.0	battle	リッチバック	この俺を相手にしようなんざ、\n百年早いんだよ‼	Taking me on? You're a hundred years too early!!	
+DATA_HEX1_HEX12A.PAC_5.81.0	battle	リッチバック	こ、この俺をやろうなんざ、\n百万年早いんだよ‼	T-taking me down? You're a million years too early!!	
+DATA_HEX1_HEX12A.PAC_5.86.0	battle	スカーロイ	取るに足らない攻撃だな……。	A trifling attack...	
+DATA_HEX1_HEX12A.PAC_5.87.0	battle	スカーロイ	なかなかやるじゃないか……。	Not bad at all...	
+DATA_HEX1_HEX12A.PAC_5.88.0	battle	ハーディス	この俺を攻撃するだと……？\nよかろう、相手になってやる‼	You dare attack me...? Very well, I'll take you on!!	
+DATA_HEX1_HEX12A.PAC_5.89.0	battle	ハーディス	人間はおとなしくしていれば\nいいんだ‼	Humans should just keep quiet!!	
+DATA_HEX1_HEX12A.PAC_5.90.0	battle	ハーディス	まだまだ闘える‼\nさあ……こいっ‼	I can still fight!! Come on... bring it!!	
+DATA_HEX1_HEX12A.PAC_5.91.0	battle	ハーディス	……負けるわけには\nいかないんだよ‼	...I can't afford to lose!!	
+DATA_HEX1_HEX12A.PAC_5.92.0	battle	ハーディス	ま、まだまだあっ‼	N-not yet!!	
+DATA_HEX1_HEX12A.PAC_5.93.0	battle	マサトール	ここで、やられるわけには‼	I can't go down here!!	
+DATA_HEX1_HEX12A.PAC_5.94.0	battle	マサトール	くうっ……ま、まだ‼	Ngh... N-not yet!!	
+DATA_HEX1_HEX12A.PAC_5.95.0	battle	シナド	俺の動きが見えるか？	Can you see my movements?	
+DATA_HEX1_HEX12A.PAC_5.96.0	battle	シナド	お、俺の動きが見えるのか？	Y-you can see my movements?	
+DATA_HEX1_HEX12A.PAC_5.102.0	battle	ラフキンス	じ、じょうだんじゃすまなく\nなってきたぞ‼	Th-this is getting past a joke!!	
+DATA_HEX1_HEX12A.PAC_5.103.0	battle	サイゾウ	ぬかったわ……。	I was careless...	
+DATA_HEX1_HEX12A.PAC_5.104.0	battle	バッシュ	ば……ばかなぁ‼	I-impossible!!	
+DATA_HEX1_HEX12A.PAC_5.108.0	battle	デューラ	こ、こんどこそ本当に\nやられた……‼	Th-this time they really got me...!!	
+DATA_HEX1_HEX12A.PAC_5.110.0	battle	ヒッチコック	し、死んじゃうぅぅぅ‼	I-I'm gonna diiie!!	
+DATA_HEX1_HEX12A.PAC_5.111.0	battle	リッチバック	ちっくしょおぉぉぉ‼	Daaammit!!	
+DATA_HEX1_HEX12A.PAC_5.113.0	battle	エミリア	ま、負けちゃったあ……。	I-I lost...	
+DATA_HEX1_HEX12A.PAC_5.114.0	battle	スカーロイ	ふふ……楽しかったよ……。	Heh heh... That was fun...	
+DATA_HEX1_HEX12A.PAC_5.115.0	battle	マサトール	えっ、死んじまう⁉	Huh, I'm gonna die?!	
+DATA_HEX1_HEX12A.PAC_5.116.0	battle	シナド	お、おぼえてろよーっ‼	Y-you'll pay for thiiis!!	
+DATA_HEX1_HEX12A.PAC_5.117.0	battle	アルアリーシェ	つきあってられないわ、またね‼	I can't be bothered with this. See ya!!	
+DATA_HEX1_HEX12A.PAC_5.119.0	battle	ラフキンス	ごろごろごろ……\nわしは逃げるぞ。	Rumble rumble... I'm running away.	

@@ -1,75 +1,75 @@
 id	box	speaker	jp	en	snes
-DATA_HEX1_HEX06A.PAC_5.0.0	battle	ハーディス	なぜいつも勝てないのだ⁉\n貴様らを倒さぬ限り\n我々に明日はないっ‼		
-DATA_HEX1_HEX06A.PAC_5.1.0	battle	ラッセル	は、ははっ……しかし見たところ\n強敵には見えないのですが。		
-DATA_HEX1_HEX06A.PAC_5.2.0	battle	シオン	見かけにだまされては\nいけない様だな……。		
-DATA_HEX1_HEX06A.PAC_5.3.0	battle	ベリンダ	だからと言って\nやってやれない事はないですわ‼		
-DATA_HEX1_HEX06A.PAC_5.4.0	battle	ハーディス	よし、そろそろやつらが来る。\n心してかかれっ‼		
-DATA_HEX1_HEX06A.PAC_5.5.0	battle	エト	みんな、\n目指すはホビットの村だ‼		
-DATA_HEX1_HEX06A.PAC_5.6.0	battle	セイラ	私のすらりと伸びた脚を、\nルシフォン軍に見せてあげるわ。		
-DATA_HEX1_HEX06A.PAC_5.7.0	battle	ネクラマンサー	ぶつぶつぶつ、どうせ私なんか\n役に立たないと思ってるんだろ？		
-DATA_HEX1_HEX06A.PAC_5.8.0	battle	ロザリンド	おぢいちゃんの大砲で、\nルシフォン軍なんか\nやっつけちゃうから。		
-DATA_HEX1_HEX06A.PAC_5.9.0	battle	カケル	よーし、がんばるぞっ‼		
-DATA_HEX1_HEX06A.PAC_5.16.0	battle	カルタス	やったあ‼ホビットの村を\n奪い返したぞ‼		
-DATA_HEX1_HEX06A.PAC_5.17.0	battle	ネプチューン	やったわ、ホビットの村を\n取り返したわよ‼		
-DATA_HEX1_HEX06A.PAC_5.18.0	battle	ゴロンゴン	やったあ、ホビットの村を\n解放したぞ‼		
-DATA_HEX1_HEX06A.PAC_5.20.0	battle	パンドラ	やったわ、ホビットの村を\n奪い返したわよ‼		
-DATA_HEX1_HEX06A.PAC_5.26.0	battle	ロザリンド	やったー‼\n私達の勝ちなんだから‼		
-DATA_HEX1_HEX06A.PAC_5.27.0	battle	セイラ	やったわ、ルシフォン軍って\n意外とだらしないのね。		
-DATA_HEX1_HEX06A.PAC_5.28.0	battle	ネクラマンサー	ぶつぶつぶつ、ルシフォン軍が\nいなくなったぞ。		Mutter mutter mutter... Lushifon's army is gone.
-DATA_HEX1_HEX06A.PAC_5.29.0	battle	マルレーネ	カケルさん、私がついています。		
-DATA_HEX1_HEX06A.PAC_5.30.0	battle	パンドラ	さてと、誰からやっつけよう\nかしら？		
-DATA_HEX1_HEX06A.PAC_5.31.0	battle	カロン	カケル殿、私と一緒に闘おう‼		
-DATA_HEX1_HEX06A.PAC_5.32.0	battle	セイル	も、もうお家に帰りたい……。		
-DATA_HEX1_HEX06A.PAC_5.33.0	battle	ネプチューン	ルシフォン軍なんか、\n大っきらいよ‼		
-DATA_HEX1_HEX06A.PAC_5.34.0	battle	ラッセル	この前は油断しました……\nでも私は生まれ変わったのです‼		
-DATA_HEX1_HEX06A.PAC_5.38.0	battle	アルバーノ	また会ったな。		We meet again.
-DATA_HEX1_HEX06A.PAC_5.51.0	battle	バーク	わしの大砲、受けてみな‼		
-DATA_HEX1_HEX06A.PAC_5.52.0	battle	バーク	まだまだ現役‼		
-DATA_HEX1_HEX06A.PAC_5.53.0	battle	バーク	人数が少なくても\n攻撃ぐらいはできらあ‼		
-DATA_HEX1_HEX06A.PAC_5.54.0	battle	チャン・ジャ	ぷぷぷ……あんた達、\n死ぬあるよ。		
-DATA_HEX1_HEX06A.PAC_5.55.0	battle	チャン・ジャ	私、強引に攻撃するあるね。		
-DATA_HEX1_HEX06A.PAC_5.56.0	battle	チャン・ジャ	ちょと心細いあるけど、\nあんたたち……ゆるせないあるね。		
-DATA_HEX1_HEX06A.PAC_5.57.0	battle	ダモーン	よっしゃ、いったるでえーっ‼		
-DATA_HEX1_HEX06A.PAC_5.58.0	battle	ダモーン	ガキや思ったらあかんで‼		
-DATA_HEX1_HEX06A.PAC_5.59.0	battle	ダモーン	いちかばちか、いったるでぇ‼		
-DATA_HEX1_HEX06A.PAC_5.60.0	battle	クーリエ	行くぞっ‼		
-DATA_HEX1_HEX06A.PAC_5.61.0	battle	クーリエ	この私が苦戦するとは‼		
-DATA_HEX1_HEX06A.PAC_5.62.0	battle	クーリエ	し、失敗だ……\nこれでは闘えんのだが……\nこうなりゃヤケだ‼		
-DATA_HEX1_HEX06A.PAC_5.69.0	battle	カエデマル	参る‼		
-DATA_HEX1_HEX06A.PAC_5.70.0	battle	カエデマル	か……覚悟‼		
-DATA_HEX1_HEX06A.PAC_5.71.0	battle	カエデマル	勝てるかな……\nいや雑念を取り払って……勝負‼		
-DATA_HEX1_HEX06A.PAC_5.72.0	battle	ハンゾウ	む、手裏剣を忘れた……‼		
-DATA_HEX1_HEX06A.PAC_5.73.0	battle	ハンゾウ	やや、クナイを落とした‼		
-DATA_HEX1_HEX06A.PAC_5.74.0	battle	ハンゾウ	ぬう、まきびしを\nふんでしもうた‼		
-DATA_HEX1_HEX06A.PAC_5.78.0	battle	ザック	ふんっ、この斧の破壊力を\n知らんのか？		
-DATA_HEX1_HEX06A.PAC_5.79.0	battle	ザック	貴様らとは経験が違うんだあ‼		
-DATA_HEX1_HEX06A.PAC_5.80.0	battle	ザック	いちかばちか……くらえっ‼		
-DATA_HEX1_HEX06A.PAC_5.96.0	battle	バーク	わっはっはっ‼\n痛くもかゆくもないぜ。		
-DATA_HEX1_HEX06A.PAC_5.97.0	battle	バーク	おいおい……じょうだんだろ？		
-DATA_HEX1_HEX06A.PAC_5.98.0	battle	バーク	こっちに来るなぁぁぁぁ‼		
-DATA_HEX1_HEX06A.PAC_5.99.0	battle	チャン・ジャ	私のつくた飲茶、うまいある。		
-DATA_HEX1_HEX06A.PAC_5.100.0	battle	チャン・ジャ	あなた、ひきょうある。		
-DATA_HEX1_HEX06A.PAC_5.101.0	battle	チャン・ジャ	や、やめるあるよ‼		
-DATA_HEX1_HEX06A.PAC_5.103.0	battle	ダモーン	ち、ちょっとタンマ‼		
-DATA_HEX1_HEX06A.PAC_5.105.0	battle	クーリエ	かかってこいっ‼		
-DATA_HEX1_HEX06A.PAC_5.106.0	battle	クーリエ	さあさあさあ‼		
-DATA_HEX1_HEX06A.PAC_5.107.0	battle	クーリエ	お前らいいヤツだと\n思ってたのに……ひどいっ‼		
-DATA_HEX1_HEX06A.PAC_5.114.0	battle	カエデマル	主ら……甘いな。		
-DATA_HEX1_HEX06A.PAC_5.115.0	battle	カエデマル	負けはせんっ‼		
-DATA_HEX1_HEX06A.PAC_5.116.0	battle	カエデマル	や、やめろ‼		
-DATA_HEX1_HEX06A.PAC_5.117.0	battle	ハンゾウ	さあ来いっ‼		
-DATA_HEX1_HEX06A.PAC_5.118.0	battle	ハンゾウ	なんと、かたながさびとる‼		
-DATA_HEX1_HEX06A.PAC_5.119.0	battle	ハンゾウ	お……おい、ちょっと\n待ってくれ‼心の準備が‼		
-DATA_HEX1_HEX06A.PAC_5.123.0	battle	ザック	やる気かっ‼		
-DATA_HEX1_HEX06A.PAC_5.124.0	battle	ザック	売られたケンカは\n買わなくてはな。		
-DATA_HEX1_HEX06A.PAC_5.125.0	battle	ザック	くっ……‼		
-DATA_HEX1_HEX06A.PAC_5.126.0	battle	ラッセル	死にたくなあいっ‼		
-DATA_HEX1_HEX06A.PAC_5.128.0	battle	ソナタ	うそだあっ‼		
-DATA_HEX1_HEX06A.PAC_5.129.0	battle	ベリンダ	きゃあぁぁぁぁぁぁ‼		
-DATA_HEX1_HEX06A.PAC_5.131.0	battle	バーク	わしの大事な大砲ちゃんが……‼		
-DATA_HEX1_HEX06A.PAC_5.132.0	battle	チャン・ジャ	そ、それはないあるよー‼		
-DATA_HEX1_HEX06A.PAC_5.134.0	battle	クーリエ	逃げろおっ‼		
-DATA_HEX1_HEX06A.PAC_5.137.0	battle	カエデマル	さらばっ‼		
-DATA_HEX1_HEX06A.PAC_5.138.0	battle	ハンゾウ	さらばだ‼		
-DATA_HEX1_HEX06A.PAC_5.139.0	battle	ラディン	退散っ‼		
-DATA_HEX1_HEX06A.PAC_5.140.0	battle	ザック	はっはっはっ、また会おう‼		
+DATA_HEX1_HEX06A.PAC_5.0.0	battle	ハーディス	なぜいつも勝てないのだ⁉\n貴様らを倒さぬ限り\n我々に明日はないっ‼	Why can we never win?! Unless we defeat you wretches, we have no tomorrow!!	
+DATA_HEX1_HEX06A.PAC_5.1.0	battle	ラッセル	は、ははっ……しかし見たところ\n強敵には見えないのですが。	Y-yes, sir... But from the looks of them, they don't seem so strong.	
+DATA_HEX1_HEX06A.PAC_5.2.0	battle	シオン	見かけにだまされては\nいけない様だな……。	It seems we must not be fooled by appearances...	
+DATA_HEX1_HEX06A.PAC_5.3.0	battle	ベリンダ	だからと言って\nやってやれない事はないですわ‼	Even so, it's not as if it can't be done!!	
+DATA_HEX1_HEX06A.PAC_5.4.0	battle	ハーディス	よし、そろそろやつらが来る。\n心してかかれっ‼	Good. They'll be here soon. Steel yourselves!!	
+DATA_HEX1_HEX06A.PAC_5.5.0	battle	エト	みんな、\n目指すはホビットの村だ‼	Everyone, our goal is the Hobbit village!!	
+DATA_HEX1_HEX06A.PAC_5.6.0	battle	セイラ	私のすらりと伸びた脚を、\nルシフォン軍に見せてあげるわ。	I'll show Lushifon's army my long, slender legs.	
+DATA_HEX1_HEX06A.PAC_5.7.0	battle	ネクラマンサー	ぶつぶつぶつ、どうせ私なんか\n役に立たないと思ってるんだろ？	Mutter mutter mutter... You all think I'm useless anyway, don't you?	
+DATA_HEX1_HEX06A.PAC_5.8.0	battle	ロザリンド	おぢいちゃんの大砲で、\nルシフォン軍なんか\nやっつけちゃうから。	I'm gonna beat Lushifon's army with Grandpa's cannon!	
+DATA_HEX1_HEX06A.PAC_5.9.0	battle	カケル	よーし、がんばるぞっ‼	Alright, I'll do my best!!	
+DATA_HEX1_HEX06A.PAC_5.16.0	battle	カルタス	やったあ‼ホビットの村を\n奪い返したぞ‼	Alright!! We've taken back the Hobbit village!!	
+DATA_HEX1_HEX06A.PAC_5.17.0	battle	ネプチューン	やったわ、ホビットの村を\n取り返したわよ‼	We did it! We took back the Hobbit village!!	
+DATA_HEX1_HEX06A.PAC_5.18.0	battle	ゴロンゴン	やったあ、ホビットの村を\n解放したぞ‼	Hooray, we've liberated the Hobbit village!!	
+DATA_HEX1_HEX06A.PAC_5.20.0	battle	パンドラ	やったわ、ホビットの村を\n奪い返したわよ‼	We did it, we won back the Hobbit village!!	
+DATA_HEX1_HEX06A.PAC_5.26.0	battle	ロザリンド	やったー‼\n私達の勝ちなんだから‼	Yaaay!! We won, so there!!	
+DATA_HEX1_HEX06A.PAC_5.27.0	battle	セイラ	やったわ、ルシフォン軍って\n意外とだらしないのね。	We did it. Lushifon's army is surprisingly pathetic, isn't it?	
+DATA_HEX1_HEX06A.PAC_5.28.0	battle	ネクラマンサー	ぶつぶつぶつ、ルシフォン軍が\nいなくなったぞ。	Mutter mutter mutter... Lushifon's army is gone.	Mutter mutter mutter... Lushifon's army is gone.
+DATA_HEX1_HEX06A.PAC_5.29.0	battle	マルレーネ	カケルさん、私がついています。	Kakeru-san, I am right here with you.	
+DATA_HEX1_HEX06A.PAC_5.30.0	battle	パンドラ	さてと、誰からやっつけよう\nかしら？	Now then, who shall I beat up first?	
+DATA_HEX1_HEX06A.PAC_5.31.0	battle	カロン	カケル殿、私と一緒に闘おう‼	Kakeru-dono, let us fight together!!	
+DATA_HEX1_HEX06A.PAC_5.32.0	battle	セイル	も、もうお家に帰りたい……。	I-I already wanna go home...	
+DATA_HEX1_HEX06A.PAC_5.33.0	battle	ネプチューン	ルシフォン軍なんか、\n大っきらいよ‼	I hate Lushifon's army!!	
+DATA_HEX1_HEX06A.PAC_5.34.0	battle	ラッセル	この前は油断しました……\nでも私は生まれ変わったのです‼	Last time I let my guard down... But I have been reborn!!	
+DATA_HEX1_HEX06A.PAC_5.38.0	battle	アルバーノ	また会ったな。	We meet again.	We meet again.
+DATA_HEX1_HEX06A.PAC_5.51.0	battle	バーク	わしの大砲、受けてみな‼	Have a taste of my cannon!!	
+DATA_HEX1_HEX06A.PAC_5.52.0	battle	バーク	まだまだ現役‼	Still in active service!!	
+DATA_HEX1_HEX06A.PAC_5.53.0	battle	バーク	人数が少なくても\n攻撃ぐらいはできらあ‼	Even with this few, I can still fire a shot or two!!	
+DATA_HEX1_HEX06A.PAC_5.54.0	battle	チャン・ジャ	ぷぷぷ……あんた達、\n死ぬあるよ。	Pfft hee hee... You people gonna die, aru.	
+DATA_HEX1_HEX06A.PAC_5.55.0	battle	チャン・ジャ	私、強引に攻撃するあるね。	Me attack by brute force, aru.	
+DATA_HEX1_HEX06A.PAC_5.56.0	battle	チャン・ジャ	ちょと心細いあるけど、\nあんたたち……ゆるせないあるね。	Little bit lonely, aru, but you people... me no forgive, aru.	
+DATA_HEX1_HEX06A.PAC_5.57.0	battle	ダモーン	よっしゃ、いったるでえーっ‼	Alrighty, here I go!!	
+DATA_HEX1_HEX06A.PAC_5.58.0	battle	ダモーン	ガキや思ったらあかんで‼	Don't ya take me for some kid!!	
+DATA_HEX1_HEX06A.PAC_5.59.0	battle	ダモーン	いちかばちか、いったるでぇ‼	All or nothin', here I go!!	
+DATA_HEX1_HEX06A.PAC_5.60.0	battle	クーリエ	行くぞっ‼	Here I come!!	
+DATA_HEX1_HEX06A.PAC_5.61.0	battle	クーリエ	この私が苦戦するとは‼	To think I'd be having a hard time!!	
+DATA_HEX1_HEX06A.PAC_5.62.0	battle	クーリエ	し、失敗だ……\nこれでは闘えんのだが……\nこうなりゃヤケだ‼	A f-failure... I can't fight like this... Fine, I'll go for broke!!	
+DATA_HEX1_HEX06A.PAC_5.69.0	battle	カエデマル	参る‼	Here I come!!	
+DATA_HEX1_HEX06A.PAC_5.70.0	battle	カエデマル	か……覚悟‼	P... prepare yourself!!	
+DATA_HEX1_HEX06A.PAC_5.71.0	battle	カエデマル	勝てるかな……\nいや雑念を取り払って……勝負‼	Can I win...? No, cast aside idle thoughts... Have at you!!	
+DATA_HEX1_HEX06A.PAC_5.72.0	battle	ハンゾウ	む、手裏剣を忘れた……‼	Hm, I forgot my shuriken...!!	
+DATA_HEX1_HEX06A.PAC_5.73.0	battle	ハンゾウ	やや、クナイを落とした‼	Egad, I dropped my kunai!!	
+DATA_HEX1_HEX06A.PAC_5.74.0	battle	ハンゾウ	ぬう、まきびしを\nふんでしもうた‼	Gah, I've stepped on my own caltrops!!	
+DATA_HEX1_HEX06A.PAC_5.78.0	battle	ザック	ふんっ、この斧の破壊力を\n知らんのか？	Hmph, don't you know the destructive power of this axe?	
+DATA_HEX1_HEX06A.PAC_5.79.0	battle	ザック	貴様らとは経験が違うんだあ‼	I've got far more experience than you lot!!	
+DATA_HEX1_HEX06A.PAC_5.80.0	battle	ザック	いちかばちか……くらえっ‼	All or nothing... Take this!!	
+DATA_HEX1_HEX06A.PAC_5.96.0	battle	バーク	わっはっはっ‼\n痛くもかゆくもないぜ。	Wahahaha!! Didn't hurt one bit.	
+DATA_HEX1_HEX06A.PAC_5.97.0	battle	バーク	おいおい……じょうだんだろ？	Hey, hey... You're joking, right?	
+DATA_HEX1_HEX06A.PAC_5.98.0	battle	バーク	こっちに来るなぁぁぁぁ‼	Don't come over heeere!!	
+DATA_HEX1_HEX06A.PAC_5.99.0	battle	チャン・ジャ	私のつくた飲茶、うまいある。	The dim sum I make, very tasty, aru.	
+DATA_HEX1_HEX06A.PAC_5.100.0	battle	チャン・ジャ	あなた、ひきょうある。	You very dirty, aru.	
+DATA_HEX1_HEX06A.PAC_5.101.0	battle	チャン・ジャ	や、やめるあるよ‼	S-stop it, aru!!	
+DATA_HEX1_HEX06A.PAC_5.103.0	battle	ダモーン	ち、ちょっとタンマ‼	H-hold on, time out!!	
+DATA_HEX1_HEX06A.PAC_5.105.0	battle	クーリエ	かかってこいっ‼	Come and get me!!	
+DATA_HEX1_HEX06A.PAC_5.106.0	battle	クーリエ	さあさあさあ‼	Come on, come on, come on!!	
+DATA_HEX1_HEX06A.PAC_5.107.0	battle	クーリエ	お前らいいヤツだと\n思ってたのに……ひどいっ‼	And I thought you were nice guys... How cruel!!	
+DATA_HEX1_HEX06A.PAC_5.114.0	battle	カエデマル	主ら……甘いな。	You lot... are naive.	
+DATA_HEX1_HEX06A.PAC_5.115.0	battle	カエデマル	負けはせんっ‼	I shall not lose!!	
+DATA_HEX1_HEX06A.PAC_5.116.0	battle	カエデマル	や、やめろ‼	S-stop!!	
+DATA_HEX1_HEX06A.PAC_5.117.0	battle	ハンゾウ	さあ来いっ‼	Come on!!	
+DATA_HEX1_HEX06A.PAC_5.118.0	battle	ハンゾウ	なんと、かたながさびとる‼	What?! My sword has gone rusty!!	
+DATA_HEX1_HEX06A.PAC_5.119.0	battle	ハンゾウ	お……おい、ちょっと\n待ってくれ‼心の準備が‼	H... hey, wait a moment!! I'm not ready yet!!	
+DATA_HEX1_HEX06A.PAC_5.123.0	battle	ザック	やる気かっ‼	You want a fight?!	
+DATA_HEX1_HEX06A.PAC_5.124.0	battle	ザック	売られたケンカは\n買わなくてはな。	When someone picks a fight, you have to take it.	
+DATA_HEX1_HEX06A.PAC_5.125.0	battle	ザック	くっ……‼	Ngh...!!	
+DATA_HEX1_HEX06A.PAC_5.126.0	battle	ラッセル	死にたくなあいっ‼	I don't wanna diiie!!	
+DATA_HEX1_HEX06A.PAC_5.128.0	battle	ソナタ	うそだあっ‼	No waaay!!	
+DATA_HEX1_HEX06A.PAC_5.129.0	battle	ベリンダ	きゃあぁぁぁぁぁぁ‼	Kyaaaaaaah!!	
+DATA_HEX1_HEX06A.PAC_5.131.0	battle	バーク	わしの大事な大砲ちゃんが……‼	My precious little cannon...!!	
+DATA_HEX1_HEX06A.PAC_5.132.0	battle	チャン・ジャ	そ、それはないあるよー‼	Th-that not fair, aruuu!!	
+DATA_HEX1_HEX06A.PAC_5.134.0	battle	クーリエ	逃げろおっ‼	Run for it!!	
+DATA_HEX1_HEX06A.PAC_5.137.0	battle	カエデマル	さらばっ‼	Farewell!!	
+DATA_HEX1_HEX06A.PAC_5.138.0	battle	ハンゾウ	さらばだ‼	Farewell!!	
+DATA_HEX1_HEX06A.PAC_5.139.0	battle	ラディン	退散っ‼	Retreat!!	
+DATA_HEX1_HEX06A.PAC_5.140.0	battle	ザック	はっはっはっ、また会おう‼	Hahaha, we'll meet again!!	

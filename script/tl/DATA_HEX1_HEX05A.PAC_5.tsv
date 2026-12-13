@@ -1,72 +1,72 @@
 id	box	speaker	jp	en	snes
-DATA_HEX1_HEX05A.PAC_5.0.0	battle	ハーディス	よいか皆の者‼\nこれ以上俺に恥をかかすな‼		
-DATA_HEX1_HEX05A.PAC_5.1.0	battle	ガリュウ	はっ……\nしかしやつらは一体……。		
-DATA_HEX1_HEX05A.PAC_5.2.0	battle	チャンドラ	とるに足らない相手……\nここで死んでもらいましょう。		
-DATA_HEX1_HEX05A.PAC_5.3.0	battle	ヒューイ	よっしゃ‼いくぜ、相棒‼		
-DATA_HEX1_HEX05A.PAC_5.4.0	battle	リューイ	まかせとけっ‼		
-DATA_HEX1_HEX05A.PAC_5.5.0	battle	ハーディス	よし、ぬかるなよ‼		
-DATA_HEX1_HEX05A.PAC_5.6.0	battle	エト	敵か⁉くそっ……\nこの地下神殿の抜け道を通れば\n近道が出来ると聞いたのだが……。		
-DATA_HEX1_HEX05A.PAC_5.7.0	battle	カケル	こんなじめじめした所、\n早く出ようよ。		
-DATA_HEX1_HEX05A.PAC_5.8.0	battle	ネレイド	なんだか気味が悪い場所……\nエトさんはどこ？		
-DATA_HEX1_HEX05A.PAC_5.9.0	battle	サントス	私の脚の早さを\n見せてやるっ‼		
-DATA_HEX1_HEX05A.PAC_5.10.0	battle	ガリバン	うおおおっ、興奮するぞいっ‼		
-DATA_HEX1_HEX05A.PAC_5.11.0	battle	エト	よーし、一気にここを抜けるぞ‼		
-DATA_HEX1_HEX05A.PAC_5.18.0	battle	カルタス	やったあ‼ミシエルの街を\n奪い返したぞ‼		
-DATA_HEX1_HEX05A.PAC_5.19.0	battle	ネプチューン	やったわ、ミシエルの街を\n取り返したわよ‼		
-DATA_HEX1_HEX05A.PAC_5.20.0	battle	ゴロンゴン	やったあ、ミシエルの街を\n解放したぞ‼		
-DATA_HEX1_HEX05A.PAC_5.22.0	battle	パンドラ	やったわ、ミシエルの街を\n奪い返したわよ‼		
-DATA_HEX1_HEX05A.PAC_5.25.0	battle	ビアンカ	ほほほっ、私が一番乗りですわ。		Ohohoho, I'm the first to arrive.
-DATA_HEX1_HEX05A.PAC_5.26.0	battle	サントス	やったぞ、ルシフォン軍が\n逃げていきやがった‼		
-DATA_HEX1_HEX05A.PAC_5.27.0	battle	ガリバン	やったぞい、ルシフォン軍の\n負けだぞい‼		
-DATA_HEX1_HEX05A.PAC_5.28.0	battle	エト	よーし、一気に攻め込むぞ‼		
-DATA_HEX1_HEX05A.PAC_5.29.0	battle	サントス	ルシフォン軍め、\n俺がサントス様だ‼		
-DATA_HEX1_HEX05A.PAC_5.30.0	battle	ガリバン	大砲の力を、思い知らせて\nやるぞい‼		
-DATA_HEX1_HEX05A.PAC_5.31.0	battle	マルレーネ	カケルさん、あぶないですよ‼		
-DATA_HEX1_HEX05A.PAC_5.33.0	battle	ウィンク	そう簡単に\nやられやしないよ‼		
-DATA_HEX1_HEX05A.PAC_5.37.0	battle	カイリヒ	この間はヘマやっちまったよ。		
-DATA_HEX1_HEX05A.PAC_5.41.0	battle	ダコー	げへへへへ……\nち、血まつりだあっ‼		
-DATA_HEX1_HEX05A.PAC_5.47.0	battle	ガリュウ	スライスしてやるぜ‼		
-DATA_HEX1_HEX05A.PAC_5.48.0	battle	ガリュウ	俺は死なねーんだ……\nかかってきな！		
-DATA_HEX1_HEX05A.PAC_5.49.0	battle	ガリュウ	人数少ないからってなめんなよ‼		
-DATA_HEX1_HEX05A.PAC_5.50.0	battle	キサラ	あっはっは‼おいで‼		
-DATA_HEX1_HEX05A.PAC_5.51.0	battle	キサラ	ちょっと……今回は自信ないねぇ、\n全部一度にはムリかもね……。		
-DATA_HEX1_HEX05A.PAC_5.52.0	battle	キサラ	全滅しない限りは\nまだ闘うってのが筋だよ‼		
-DATA_HEX1_HEX05A.PAC_5.53.0	battle	アルフォン	私は男です。		
-DATA_HEX1_HEX05A.PAC_5.54.0	battle	アルフォン	あせくさい……。		
-DATA_HEX1_HEX05A.PAC_5.55.0	battle	アルフォン	こんな戦力でもあんたたちを\nしとめられるのかな……。		
-DATA_HEX1_HEX05A.PAC_5.56.0	battle	レダ	むだなていこうはおやめなさい。		
-DATA_HEX1_HEX05A.PAC_5.57.0	battle	レダ	ふふ……これでも\nよゆうなのです。		
-DATA_HEX1_HEX05A.PAC_5.58.0	battle	レダ	このくらいの方が\n闘いやすいのですよ‼		
-DATA_HEX1_HEX05A.PAC_5.62.0	battle	ヒューイ	おいおい、やるってかあ⁉		
-DATA_HEX1_HEX05A.PAC_5.63.0	battle	ヒューイ	や、やめろよう‼\nそんなにマジになるなよ‼		
-DATA_HEX1_HEX05A.PAC_5.64.0	battle	ヒューイ	い、行くしかないってかあ⁉		
-DATA_HEX1_HEX05A.PAC_5.65.0	battle	リューイ	空はいいな……おっと、\n闘うのかい？		
-DATA_HEX1_HEX05A.PAC_5.66.0	battle	リューイ	そう熱くなるなって。		
-DATA_HEX1_HEX05A.PAC_5.67.0	battle	リューイ	そこどけよ。\n俺は帰るんだって‼		
-DATA_HEX1_HEX05A.PAC_5.80.0	battle	ガリュウ	調子にのんじゃねえ！		
-DATA_HEX1_HEX05A.PAC_5.81.0	battle	ガリュウ	やれるもんならやってみろ‼		
-DATA_HEX1_HEX05A.PAC_5.82.0	battle	ガリュウ	お前らひきょうだぞ‼		
-DATA_HEX1_HEX05A.PAC_5.83.0	battle	キサラ	あんたじゃ役不足よ‼		
-DATA_HEX1_HEX05A.PAC_5.84.0	battle	キサラ	な、何よ……。		
-DATA_HEX1_HEX05A.PAC_5.85.0	battle	キサラ	や、やめてよ‼		
-DATA_HEX1_HEX05A.PAC_5.86.0	battle	アルフォン	僕は他のヤツとは違うよ。		
-DATA_HEX1_HEX05A.PAC_5.87.0	battle	アルフォン	僕が負ける？\nそんなはずないじゃないか。		
-DATA_HEX1_HEX05A.PAC_5.88.0	battle	アルフォン	絶対そっちの方が有利じゃないか。		
-DATA_HEX1_HEX05A.PAC_5.89.0	battle	レダ	君達……まさか私を倒せると\nでもお思いですか？		
-DATA_HEX1_HEX05A.PAC_5.90.0	battle	レダ	まだ勝敗は決まってませんよ‼		
-DATA_HEX1_HEX05A.PAC_5.91.0	battle	レダ	な、何をするのですか⁉		
-DATA_HEX1_HEX05A.PAC_5.95.0	battle	ヒューイ	ヘイ、カマーン‼		
-DATA_HEX1_HEX05A.PAC_5.96.0	battle	ヒューイ	えっ、闘うって⁉\nち、ちょっと準備がまだ……。		
-DATA_HEX1_HEX05A.PAC_5.97.0	battle	ヒューイ	よ、寄るなあぁぁぁっ‼		
-DATA_HEX1_HEX05A.PAC_5.98.0	battle	リューイ	この前さ……って、あれ？戦闘？		
-DATA_HEX1_HEX05A.PAC_5.99.0	battle	リューイ	俺……ピンチッ‼		
-DATA_HEX1_HEX05A.PAC_5.100.0	battle	リューイ	やべーな……。		
-DATA_HEX1_HEX05A.PAC_5.101.0	battle	ウィンク	きゃあぁぁぁぁぁっ‼		
-DATA_HEX1_HEX05A.PAC_5.103.0	battle	ダコー	ちっ……ドジった‼		
-DATA_HEX1_HEX05A.PAC_5.104.0	battle	ヒコック	や、やられちまっ……た。		
-DATA_HEX1_HEX05A.PAC_5.105.0	battle	ガリュウ	お、俺のつめー！		
-DATA_HEX1_HEX05A.PAC_5.106.0	battle	キサラ	油断したわ……‼		
-DATA_HEX1_HEX05A.PAC_5.107.0	battle	アルフォン	そう簡単に死にはしないよ。		
-DATA_HEX1_HEX05A.PAC_5.108.0	battle	レダ	こいつら……強すぎる‼		
-DATA_HEX1_HEX05A.PAC_5.110.0	battle	ヒューイ	いつか仕返ししてやっからな‼		
-DATA_HEX1_HEX05A.PAC_5.111.0	battle	リューイ	覚えてろよ……って\n絶対覚えてろよな‼		
+DATA_HEX1_HEX05A.PAC_5.0.0	battle	ハーディス	よいか皆の者‼\nこれ以上俺に恥をかかすな‼	Listen, all of you!! Don't you shame me any further!!	
+DATA_HEX1_HEX05A.PAC_5.1.0	battle	ガリュウ	はっ……\nしかしやつらは一体……。	Yes, sir... But just who are those people...	
+DATA_HEX1_HEX05A.PAC_5.2.0	battle	チャンドラ	とるに足らない相手……\nここで死んでもらいましょう。	Opponents not worth a second thought... Let them die here.	
+DATA_HEX1_HEX05A.PAC_5.3.0	battle	ヒューイ	よっしゃ‼いくぜ、相棒‼	Alright!! Let's go, partner!!	
+DATA_HEX1_HEX05A.PAC_5.4.0	battle	リューイ	まかせとけっ‼	Leave it to me!!	
+DATA_HEX1_HEX05A.PAC_5.5.0	battle	ハーディス	よし、ぬかるなよ‼	Good. Don't slip up!!	
+DATA_HEX1_HEX05A.PAC_5.6.0	battle	エト	敵か⁉くそっ……\nこの地下神殿の抜け道を通れば\n近道が出来ると聞いたのだが……。	Enemies?! Damn... I heard this underground temple's secret passage would be a shortcut...	
+DATA_HEX1_HEX05A.PAC_5.7.0	battle	カケル	こんなじめじめした所、\n早く出ようよ。	Let's hurry and get out of this damp place.	
+DATA_HEX1_HEX05A.PAC_5.8.0	battle	ネレイド	なんだか気味が悪い場所……\nエトさんはどこ？	This place is kind of creepy... Where's Eto-san?	
+DATA_HEX1_HEX05A.PAC_5.9.0	battle	サントス	私の脚の早さを\n見せてやるっ‼	I'll show you how fast my legs are!!	
+DATA_HEX1_HEX05A.PAC_5.10.0	battle	ガリバン	うおおおっ、興奮するぞいっ‼	Wooo, this is thrilling, I tell ye!!	
+DATA_HEX1_HEX05A.PAC_5.11.0	battle	エト	よーし、一気にここを抜けるぞ‼	Alright, we break through here in one go!!	
+DATA_HEX1_HEX05A.PAC_5.18.0	battle	カルタス	やったあ‼ミシエルの街を\n奪い返したぞ‼	Alright!! We've taken back Michiel!!	
+DATA_HEX1_HEX05A.PAC_5.19.0	battle	ネプチューン	やったわ、ミシエルの街を\n取り返したわよ‼	We did it! We took back Michiel!!	
+DATA_HEX1_HEX05A.PAC_5.20.0	battle	ゴロンゴン	やったあ、ミシエルの街を\n解放したぞ‼	Hooray, we've liberated Michiel!!	
+DATA_HEX1_HEX05A.PAC_5.22.0	battle	パンドラ	やったわ、ミシエルの街を\n奪い返したわよ‼	We did it, we won back Michiel!!	
+DATA_HEX1_HEX05A.PAC_5.25.0	battle	ビアンカ	ほほほっ、私が一番乗りですわ。	Ohohoho, I'm the first to arrive.	Ohohoho, I'm the first to arrive.
+DATA_HEX1_HEX05A.PAC_5.26.0	battle	サントス	やったぞ、ルシフォン軍が\n逃げていきやがった‼	We did it, Lushifon's army turned tail and ran!!	
+DATA_HEX1_HEX05A.PAC_5.27.0	battle	ガリバン	やったぞい、ルシフォン軍の\n負けだぞい‼	We did it! Lushifon's army is beaten, I tell ye!!	
+DATA_HEX1_HEX05A.PAC_5.28.0	battle	エト	よーし、一気に攻め込むぞ‼	Alright, we charge in all at once!!	
+DATA_HEX1_HEX05A.PAC_5.29.0	battle	サントス	ルシフォン軍め、\n俺がサントス様だ‼	Hey, Lushifon's army! I'm the great Santos!!	
+DATA_HEX1_HEX05A.PAC_5.30.0	battle	ガリバン	大砲の力を、思い知らせて\nやるぞい‼	I'll show ye the power of the cannon, I tell ye!!	
+DATA_HEX1_HEX05A.PAC_5.31.0	battle	マルレーネ	カケルさん、あぶないですよ‼	Kakeru-san, look out!!	
+DATA_HEX1_HEX05A.PAC_5.33.0	battle	ウィンク	そう簡単に\nやられやしないよ‼	I won't go down that easily!!	
+DATA_HEX1_HEX05A.PAC_5.37.0	battle	カイリヒ	この間はヘマやっちまったよ。	I really messed up the other day.	
+DATA_HEX1_HEX05A.PAC_5.41.0	battle	ダコー	げへへへへ……\nち、血まつりだあっ‼	Gehehehe... B-bloodbath time!!	
+DATA_HEX1_HEX05A.PAC_5.47.0	battle	ガリュウ	スライスしてやるぜ‼	I'll slice you up!!	
+DATA_HEX1_HEX05A.PAC_5.48.0	battle	ガリュウ	俺は死なねーんだ……\nかかってきな！	I ain't gonna die... Come and get me!	
+DATA_HEX1_HEX05A.PAC_5.49.0	battle	ガリュウ	人数少ないからってなめんなよ‼	Don't get cocky just 'cause we're short on numbers!!	
+DATA_HEX1_HEX05A.PAC_5.50.0	battle	キサラ	あっはっは‼おいで‼	Ahahaha!! Come on!!	
+DATA_HEX1_HEX05A.PAC_5.51.0	battle	キサラ	ちょっと……今回は自信ないねぇ、\n全部一度にはムリかもね……。	Hmm... Not so confident this time. Taking you all at once might be too much...	
+DATA_HEX1_HEX05A.PAC_5.52.0	battle	キサラ	全滅しない限りは\nまだ闘うってのが筋だよ‼	Until we're wiped out, the right thing is to keep fighting!!	
+DATA_HEX1_HEX05A.PAC_5.53.0	battle	アルフォン	私は男です。	I am a man.	
+DATA_HEX1_HEX05A.PAC_5.54.0	battle	アルフォン	あせくさい……。	It smells of sweat...	
+DATA_HEX1_HEX05A.PAC_5.55.0	battle	アルフォン	こんな戦力でもあんたたちを\nしとめられるのかな……。	I wonder if even a force like this can finish you off...	
+DATA_HEX1_HEX05A.PAC_5.56.0	battle	レダ	むだなていこうはおやめなさい。	Cease your futile resistance.	
+DATA_HEX1_HEX05A.PAC_5.57.0	battle	レダ	ふふ……これでも\nよゆうなのです。	Heh... Even so, I have plenty to spare.	
+DATA_HEX1_HEX05A.PAC_5.58.0	battle	レダ	このくらいの方が\n闘いやすいのですよ‼	It is easier to fight like this!!	
+DATA_HEX1_HEX05A.PAC_5.62.0	battle	ヒューイ	おいおい、やるってかあ⁉	Whoa, whoa, you wanna go?!	
+DATA_HEX1_HEX05A.PAC_5.63.0	battle	ヒューイ	や、やめろよう‼\nそんなにマジになるなよ‼	S-stop it!! Don't get so serious!!	
+DATA_HEX1_HEX05A.PAC_5.64.0	battle	ヒューイ	い、行くしかないってかあ⁉	I-I've got no choice but to go?!	
+DATA_HEX1_HEX05A.PAC_5.65.0	battle	リューイ	空はいいな……おっと、\n闘うのかい？	The sky sure is nice... Oops, we're fighting?	
+DATA_HEX1_HEX05A.PAC_5.66.0	battle	リューイ	そう熱くなるなって。	Don't get so worked up.	
+DATA_HEX1_HEX05A.PAC_5.67.0	battle	リューイ	そこどけよ。\n俺は帰るんだって‼	Outta my way. I said I'm going home!!	
+DATA_HEX1_HEX05A.PAC_5.80.0	battle	ガリュウ	調子にのんじゃねえ！	Don't get cocky!	
+DATA_HEX1_HEX05A.PAC_5.81.0	battle	ガリュウ	やれるもんならやってみろ‼	Go ahead and try it, if you can!!	
+DATA_HEX1_HEX05A.PAC_5.82.0	battle	ガリュウ	お前らひきょうだぞ‼	You guys are dirty cheats!!	
+DATA_HEX1_HEX05A.PAC_5.83.0	battle	キサラ	あんたじゃ役不足よ‼	You're not enough for me!!	
+DATA_HEX1_HEX05A.PAC_5.84.0	battle	キサラ	な、何よ……。	Wh-what...	
+DATA_HEX1_HEX05A.PAC_5.85.0	battle	キサラ	や、やめてよ‼	S-stop it!!	
+DATA_HEX1_HEX05A.PAC_5.86.0	battle	アルフォン	僕は他のヤツとは違うよ。	I'm not like the others.	
+DATA_HEX1_HEX05A.PAC_5.87.0	battle	アルフォン	僕が負ける？\nそんなはずないじゃないか。	Me, lose? That can't be.	
+DATA_HEX1_HEX05A.PAC_5.88.0	battle	アルフォン	絶対そっちの方が有利じゃないか。	You've definitely got the advantage!	
+DATA_HEX1_HEX05A.PAC_5.89.0	battle	レダ	君達……まさか私を倒せると\nでもお思いですか？	You people... Surely you don't think you can defeat me?	
+DATA_HEX1_HEX05A.PAC_5.90.0	battle	レダ	まだ勝敗は決まってませんよ‼	The battle isn't decided yet!!	
+DATA_HEX1_HEX05A.PAC_5.91.0	battle	レダ	な、何をするのですか⁉	Wh-what are you doing?!	
+DATA_HEX1_HEX05A.PAC_5.95.0	battle	ヒューイ	ヘイ、カマーン‼	Hey, c'mon!!	
+DATA_HEX1_HEX05A.PAC_5.96.0	battle	ヒューイ	えっ、闘うって⁉\nち、ちょっと準備がまだ……。	Huh, fight?! W-wait, I'm not ready yet...	
+DATA_HEX1_HEX05A.PAC_5.97.0	battle	ヒューイ	よ、寄るなあぁぁぁっ‼	S-stay baaaack!!	
+DATA_HEX1_HEX05A.PAC_5.98.0	battle	リューイ	この前さ……って、あれ？戦闘？	So the other day... wait, huh? A battle?	
+DATA_HEX1_HEX05A.PAC_5.99.0	battle	リューイ	俺……ピンチッ‼	I'm... in trouble!!	
+DATA_HEX1_HEX05A.PAC_5.100.0	battle	リューイ	やべーな……。	This is bad...	
+DATA_HEX1_HEX05A.PAC_5.101.0	battle	ウィンク	きゃあぁぁぁぁぁっ‼	Kyaaaaaah!!	
+DATA_HEX1_HEX05A.PAC_5.103.0	battle	ダコー	ちっ……ドジった‼	Tch... I screwed up!!	
+DATA_HEX1_HEX05A.PAC_5.104.0	battle	ヒコック	や、やられちまっ……た。	Th-they got... me.	
+DATA_HEX1_HEX05A.PAC_5.105.0	battle	ガリュウ	お、俺のつめー！	M-my claws!	
+DATA_HEX1_HEX05A.PAC_5.106.0	battle	キサラ	油断したわ……‼	I let my guard down...!!	
+DATA_HEX1_HEX05A.PAC_5.107.0	battle	アルフォン	そう簡単に死にはしないよ。	I won't die that easily.	
+DATA_HEX1_HEX05A.PAC_5.108.0	battle	レダ	こいつら……強すぎる‼	These people... are too strong!!	
+DATA_HEX1_HEX05A.PAC_5.110.0	battle	ヒューイ	いつか仕返ししてやっからな‼	Someday I'll pay you back for this!!	
+DATA_HEX1_HEX05A.PAC_5.111.0	battle	リューイ	覚えてろよ……って\n絶対覚えてろよな‼	You'll pay for this... I mean it, you'll pay!!	

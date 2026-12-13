@@ -1,75 +1,75 @@
 id	box	speaker	jp	en	snes
-DATA_HEX1_HEX04A.PAC_5.0.0	battle	ハーディス	……絶対殺せ。\n絶対に殺すんだっ‼		
-DATA_HEX1_HEX04A.PAC_5.1.0	battle	ファンベル	相当お怒りの様ですね。		
-DATA_HEX1_HEX04A.PAC_5.2.0	battle	シャラク	くそっ、またあいつらが\n来やがった。\n今度こそ絶対やってやる‼		
-DATA_HEX1_HEX04A.PAC_5.3.0	battle	ディノス	この前のくつじょく……\nはらしてやるっ‼		
-DATA_HEX1_HEX04A.PAC_5.4.0	battle	ハーディス	ぬかるなよ‼		
-DATA_HEX1_HEX04A.PAC_5.5.0	battle	サヤ	おーっほっほっほっ‼\nよゆうすぎて笑いが出ますわ‼		
-DATA_HEX1_HEX04A.PAC_5.6.0	battle	ハーディス	……まあよい。あやつら\nをしまつさえすれば……な。\n皆の者、行けっ‼		
-DATA_HEX1_HEX04A.PAC_5.7.0	battle	エト	メイフェア、\n弓の準備はいいか⁉		
-DATA_HEX1_HEX04A.PAC_5.8.0	battle	メイフェア	は、はい、大丈夫です。		
-DATA_HEX1_HEX04A.PAC_5.9.0	battle	エト	クラリス、\n弓の準備はいいか⁉		
-DATA_HEX1_HEX04A.PAC_5.10.0	battle	クラリス	あったりまえだ‼		
-DATA_HEX1_HEX04A.PAC_5.11.0	battle	エト	ナターシャ、準備はいいか⁉		
-DATA_HEX1_HEX04A.PAC_5.12.0	battle	ナターシャ	ええ、だいじょうぶよ‼\nまかせておいて‼		
-DATA_HEX1_HEX04A.PAC_5.13.0	battle	カケル	僕が突っ込むから、\n援護を頼むね‼		
-DATA_HEX1_HEX04A.PAC_5.14.0	battle	メイフェア	わかりました、カケルさん。		
-DATA_HEX1_HEX04A.PAC_5.15.0	battle	クラリス	まかせろ、カケル‼		
-DATA_HEX1_HEX04A.PAC_5.16.0	battle	マルレーネ	私がついています。\n安心して下さい。		
-DATA_HEX1_HEX04A.PAC_5.23.0	battle	カルタス	やったあ‼ロンボニ王国を\n奪い返したぞ‼		
-DATA_HEX1_HEX04A.PAC_5.24.0	battle	ネプチューン	やったわ、ロンボニ王国を\n取り返したわよ‼		
-DATA_HEX1_HEX04A.PAC_5.25.0	battle	ゴロンゴン	やったあ、ロンボニ王国を\n解放したぞ‼		
-DATA_HEX1_HEX04A.PAC_5.27.0	battle	パンドラ	やったわ、ロンボニ王国を\n奪い返したわよ‼		
-DATA_HEX1_HEX04A.PAC_5.28.0	battle	メイフェア	やりました‼\nルシフォン軍が逃げていきます‼		
-DATA_HEX1_HEX04A.PAC_5.29.0	battle	クラリス	やったぜ‼\nルシフォン軍の馬鹿野郎っ‼		
-DATA_HEX1_HEX04A.PAC_5.30.0	battle	カルタス	マルレーネさん、\n俺のそばにいれば安全だぜ。		
-DATA_HEX1_HEX04A.PAC_5.31.0	battle	メイフェア	私の弓で、ルシフォン軍なんか\nやっつけてあげます‼		
-DATA_HEX1_HEX04A.PAC_5.32.0	battle	クラリス	ルシフォン軍の馬鹿野郎どもっ‼\n私の矢を受けてみろっ‼		
-DATA_HEX1_HEX04A.PAC_5.33.0	battle	ネレイド	エトさんはどこにいるの？		
-DATA_HEX1_HEX04A.PAC_5.34.0	battle	シン	ふふふ……ふるえているのか？		
-DATA_HEX1_HEX04A.PAC_5.35.0	battle	シン	し、真の武士道を\nみせてやろう‼		
-DATA_HEX1_HEX04A.PAC_5.36.0	battle	シン	今からが本当の闘いだっ‼\n突撃ーーーーっ‼		
-DATA_HEX1_HEX04A.PAC_5.37.0	battle	ライザ	今度はようしゃしないよ‼		
-DATA_HEX1_HEX04A.PAC_5.41.0	battle	ファンベル	今度はうらみっこなしだぜ‼		
-DATA_HEX1_HEX04A.PAC_5.46.0	battle	トービー	さみしくなったなあ……\nとにかく行くぜ‼		
-DATA_HEX1_HEX04A.PAC_5.47.0	battle	トービー	回復しないともたねー‼\nどけよ、そこ。		
-DATA_HEX1_HEX04A.PAC_5.48.0	battle	シャラク	そう簡単にはくたばらんぞ。		
-DATA_HEX1_HEX04A.PAC_5.52.0	battle	ディノス	やあ、久しぶりだな。		
-DATA_HEX1_HEX04A.PAC_5.56.0	battle	サヤ	今すぐ楽にしてあげるわ。		
-DATA_HEX1_HEX04A.PAC_5.57.0	battle	サヤ	覚悟っ‼		
-DATA_HEX1_HEX04A.PAC_5.58.0	battle	サヤ	えーい、こーなりゃヤケよ‼		
-DATA_HEX1_HEX04A.PAC_5.59.0	battle	リコウ	ささるとケガをしますぞ。		
-DATA_HEX1_HEX04A.PAC_5.60.0	battle	リコウ	うりゃあーーーっ‼		
-DATA_HEX1_HEX04A.PAC_5.61.0	battle	リコウ	まだまだあーーっ‼		
-DATA_HEX1_HEX04A.PAC_5.62.0	battle	ジリオラ	私……強い……。		
-DATA_HEX1_HEX04A.PAC_5.63.0	battle	ジリオラ	私のドラゴン……\nまだ大丈夫……。		
-DATA_HEX1_HEX04A.PAC_5.64.0	battle	ジリオラ	不安……でもやるしかない。		
-DATA_HEX1_HEX04A.PAC_5.71.0	battle	マウルヤ	空が泣いている……。		
-DATA_HEX1_HEX04A.PAC_5.72.0	battle	マウルヤ	私達は不利ではない……\n有利なのだ。		
-DATA_HEX1_HEX04A.PAC_5.73.0	battle	マウルヤ	こんな所で死んでたまるか‼\nええい……行くぞっ‼		
-DATA_HEX1_HEX04A.PAC_5.74.0	battle	シン	そう簡単に私はやれぬぞ。		
-DATA_HEX1_HEX04A.PAC_5.75.0	battle	シン	まだ死にはせぬ‼		
-DATA_HEX1_HEX04A.PAC_5.76.0	battle	シン	ただでは死なぬ、\nお前らも道連れだ‼		
-DATA_HEX1_HEX04A.PAC_5.92.0	battle	サヤ	おーっほっほっほっ‼\n私は倒せなくてよ‼		
-DATA_HEX1_HEX04A.PAC_5.93.0	battle	サヤ	あら……ちょっとやばいかも。		
-DATA_HEX1_HEX04A.PAC_5.94.0	battle	サヤ	に、逃げようかしら……。		
-DATA_HEX1_HEX04A.PAC_5.95.0	battle	リコウ	笑わせるなっ‼		
-DATA_HEX1_HEX04A.PAC_5.96.0	battle	リコウ	やられはせんぞ‼		
-DATA_HEX1_HEX04A.PAC_5.97.0	battle	リコウ	人の弱いところばっかり\n攻撃しやがって……このっ‼		
-DATA_HEX1_HEX04A.PAC_5.98.0	battle	ジリオラ	お前達……むだ……。		
-DATA_HEX1_HEX04A.PAC_5.99.0	battle	ジリオラ	私……攻撃全部よける……。		
-DATA_HEX1_HEX04A.PAC_5.100.0	battle	ジリオラ	死にたくない……。		
-DATA_HEX1_HEX04A.PAC_5.107.0	battle	マウルヤ	こんどはお前か……。		
-DATA_HEX1_HEX04A.PAC_5.108.0	battle	マウルヤ	勝った気でいるなよ。		
-DATA_HEX1_HEX04A.PAC_5.109.0	battle	マウルヤ	今攻撃するのは\nひきょうというものだぞ‼		
-DATA_HEX1_HEX04A.PAC_5.110.0	battle	シン	ぬうおぉぉぉぉぉぉっ‼		
-DATA_HEX1_HEX04A.PAC_5.111.0	battle	ライザ	いやーーーーっ‼		
-DATA_HEX1_HEX04A.PAC_5.113.0	battle	トービー	おいおい、まじかいな‼		
-DATA_HEX1_HEX04A.PAC_5.114.0	battle	シャラク	気が遠くなる……。		
-DATA_HEX1_HEX04A.PAC_5.115.0	battle	ディノス	これが……死か……。		
-DATA_HEX1_HEX04A.PAC_5.116.0	battle	サヤ	いたっ……。		
-DATA_HEX1_HEX04A.PAC_5.117.0	battle	リコウ	……死ぬ⁉		
-DATA_HEX1_HEX04A.PAC_5.118.0	battle	ジリオラ	むかえが来たようだ……。		
-DATA_HEX1_HEX04A.PAC_5.119.0	battle	ウィンク	に、逃げるのよ‼		
-DATA_HEX1_HEX04A.PAC_5.120.0	battle	カイリヒ	ドジっちまった……‼		
-DATA_HEX1_HEX04A.PAC_5.121.0	battle	マウルヤ	ここまでか……。		
+DATA_HEX1_HEX04A.PAC_5.0.0	battle	ハーディス	……絶対殺せ。\n絶対に殺すんだっ‼	...Kill them, no matter what. Kill them all!!	
+DATA_HEX1_HEX04A.PAC_5.1.0	battle	ファンベル	相当お怒りの様ですね。	He seems quite furious.	
+DATA_HEX1_HEX04A.PAC_5.2.0	battle	シャラク	くそっ、またあいつらが\n来やがった。\n今度こそ絶対やってやる‼	Damn, those guys are here again. This time I'll get them for sure!!	
+DATA_HEX1_HEX04A.PAC_5.3.0	battle	ディノス	この前のくつじょく……\nはらしてやるっ‼	The humiliation of last time... I'll pay it back!!	
+DATA_HEX1_HEX04A.PAC_5.4.0	battle	ハーディス	ぬかるなよ‼	Don't slip up!!	
+DATA_HEX1_HEX04A.PAC_5.5.0	battle	サヤ	おーっほっほっほっ‼\nよゆうすぎて笑いが出ますわ‼	Ohohohoho!! This is so easy it makes me laugh!!	
+DATA_HEX1_HEX04A.PAC_5.6.0	battle	ハーディス	……まあよい。あやつら\nをしまつさえすれば……な。\n皆の者、行けっ‼	...Very well. So long as those fools are dealt with... All of you, go!!	
+DATA_HEX1_HEX04A.PAC_5.7.0	battle	エト	メイフェア、\n弓の準備はいいか⁉	Mayfair, is your bow ready?!	
+DATA_HEX1_HEX04A.PAC_5.8.0	battle	メイフェア	は、はい、大丈夫です。	Y-yes, I'm ready.	
+DATA_HEX1_HEX04A.PAC_5.9.0	battle	エト	クラリス、\n弓の準備はいいか⁉	Clarice, is your bow ready?!	
+DATA_HEX1_HEX04A.PAC_5.10.0	battle	クラリス	あったりまえだ‼	You bet it is!!	
+DATA_HEX1_HEX04A.PAC_5.11.0	battle	エト	ナターシャ、準備はいいか⁉	Natasha, are you ready?!	
+DATA_HEX1_HEX04A.PAC_5.12.0	battle	ナターシャ	ええ、だいじょうぶよ‼\nまかせておいて‼	Yes, I'm fine!! Leave it to me!!	
+DATA_HEX1_HEX04A.PAC_5.13.0	battle	カケル	僕が突っ込むから、\n援護を頼むね‼	I'll charge in, so cover me, okay?!	
+DATA_HEX1_HEX04A.PAC_5.14.0	battle	メイフェア	わかりました、カケルさん。	Understood, Kakeru-san.	
+DATA_HEX1_HEX04A.PAC_5.15.0	battle	クラリス	まかせろ、カケル‼	Leave it to me, Kakeru!!	
+DATA_HEX1_HEX04A.PAC_5.16.0	battle	マルレーネ	私がついています。\n安心して下さい。	I am right here with you. Please don't worry.	
+DATA_HEX1_HEX04A.PAC_5.23.0	battle	カルタス	やったあ‼ロンボニ王国を\n奪い返したぞ‼	Alright!! We've taken back the Kingdom of Romboni!!	
+DATA_HEX1_HEX04A.PAC_5.24.0	battle	ネプチューン	やったわ、ロンボニ王国を\n取り返したわよ‼	We did it! We took back the Kingdom of Romboni!!	
+DATA_HEX1_HEX04A.PAC_5.25.0	battle	ゴロンゴン	やったあ、ロンボニ王国を\n解放したぞ‼	Hooray, we've liberated the Kingdom of Romboni!!	
+DATA_HEX1_HEX04A.PAC_5.27.0	battle	パンドラ	やったわ、ロンボニ王国を\n奪い返したわよ‼	We did it, we won back the Kingdom of Romboni!!	
+DATA_HEX1_HEX04A.PAC_5.28.0	battle	メイフェア	やりました‼\nルシフォン軍が逃げていきます‼	We did it!! Lushifon's army is running away!!	
+DATA_HEX1_HEX04A.PAC_5.29.0	battle	クラリス	やったぜ‼\nルシフォン軍の馬鹿野郎っ‼	Alright!! Take that, you idiots of Lushifon's army!!	
+DATA_HEX1_HEX04A.PAC_5.30.0	battle	カルタス	マルレーネさん、\n俺のそばにいれば安全だぜ。	Marlene-san, stick by me and you'll be safe.	
+DATA_HEX1_HEX04A.PAC_5.31.0	battle	メイフェア	私の弓で、ルシフォン軍なんか\nやっつけてあげます‼	With my bow, I'll beat Lushifon's army!!	
+DATA_HEX1_HEX04A.PAC_5.32.0	battle	クラリス	ルシフォン軍の馬鹿野郎どもっ‼\n私の矢を受けてみろっ‼	You idiots of Lushifon's army!! Have a taste of my arrows!!	
+DATA_HEX1_HEX04A.PAC_5.33.0	battle	ネレイド	エトさんはどこにいるの？	Where is Eto-san?	
+DATA_HEX1_HEX04A.PAC_5.34.0	battle	シン	ふふふ……ふるえているのか？	Heh heh heh... Are you trembling?	
+DATA_HEX1_HEX04A.PAC_5.35.0	battle	シン	し、真の武士道を\nみせてやろう‼	I-I shall show you the true way of the warrior!!	
+DATA_HEX1_HEX04A.PAC_5.36.0	battle	シン	今からが本当の闘いだっ‼\n突撃ーーーーっ‼	The real battle starts now!! Chaaaaarge!!	
+DATA_HEX1_HEX04A.PAC_5.37.0	battle	ライザ	今度はようしゃしないよ‼	This time I won't show any mercy!!	
+DATA_HEX1_HEX04A.PAC_5.41.0	battle	ファンベル	今度はうらみっこなしだぜ‼	No hard feelings this time!!	
+DATA_HEX1_HEX04A.PAC_5.46.0	battle	トービー	さみしくなったなあ……\nとにかく行くぜ‼	Sure got lonely around here... Anyway, let's go!!	
+DATA_HEX1_HEX04A.PAC_5.47.0	battle	トービー	回復しないともたねー‼\nどけよ、そこ。	If I don't heal up, I won't last!! Outta my way.	
+DATA_HEX1_HEX04A.PAC_5.48.0	battle	シャラク	そう簡単にはくたばらんぞ。	I won't kick the bucket that easily.	
+DATA_HEX1_HEX04A.PAC_5.52.0	battle	ディノス	やあ、久しぶりだな。	Hey, long time no see.	
+DATA_HEX1_HEX04A.PAC_5.56.0	battle	サヤ	今すぐ楽にしてあげるわ。	I'll put you out of your misery right now.	
+DATA_HEX1_HEX04A.PAC_5.57.0	battle	サヤ	覚悟っ‼	Prepare yourself!!	
+DATA_HEX1_HEX04A.PAC_5.58.0	battle	サヤ	えーい、こーなりゃヤケよ‼	Ugh, fine, I'll go for broke!!	
+DATA_HEX1_HEX04A.PAC_5.59.0	battle	リコウ	ささるとケガをしますぞ。	You'll get hurt if these stick in you, you know.	
+DATA_HEX1_HEX04A.PAC_5.60.0	battle	リコウ	うりゃあーーーっ‼	Hyaaaaah!!	
+DATA_HEX1_HEX04A.PAC_5.61.0	battle	リコウ	まだまだあーーっ‼	Not yeeet!!	
+DATA_HEX1_HEX04A.PAC_5.62.0	battle	ジリオラ	私……強い……。	I... am strong...	
+DATA_HEX1_HEX04A.PAC_5.63.0	battle	ジリオラ	私のドラゴン……\nまだ大丈夫……。	My dragon... is still all right...	
+DATA_HEX1_HEX04A.PAC_5.64.0	battle	ジリオラ	不安……でもやるしかない。	Uneasy... but I have no choice.	
+DATA_HEX1_HEX04A.PAC_5.71.0	battle	マウルヤ	空が泣いている……。	The sky is weeping...	
+DATA_HEX1_HEX04A.PAC_5.72.0	battle	マウルヤ	私達は不利ではない……\n有利なのだ。	We are not at a disadvantage... We have the advantage.	
+DATA_HEX1_HEX04A.PAC_5.73.0	battle	マウルヤ	こんな所で死んでたまるか‼\nええい……行くぞっ‼	I refuse to die in a place like this!! Blast it... Here I come!!	
+DATA_HEX1_HEX04A.PAC_5.74.0	battle	シン	そう簡単に私はやれぬぞ。	I will not be taken down so easily.	
+DATA_HEX1_HEX04A.PAC_5.75.0	battle	シン	まだ死にはせぬ‼	I shall not die yet!!	
+DATA_HEX1_HEX04A.PAC_5.76.0	battle	シン	ただでは死なぬ、\nお前らも道連れだ‼	I won't die for nothing. I'm taking you with me!!	
+DATA_HEX1_HEX04A.PAC_5.92.0	battle	サヤ	おーっほっほっほっ‼\n私は倒せなくてよ‼	Ohohohoho!! You cannot defeat me!!	
+DATA_HEX1_HEX04A.PAC_5.93.0	battle	サヤ	あら……ちょっとやばいかも。	Oh my... This might be a bit bad.	
+DATA_HEX1_HEX04A.PAC_5.94.0	battle	サヤ	に、逃げようかしら……。	M-maybe I should run...	
+DATA_HEX1_HEX04A.PAC_5.95.0	battle	リコウ	笑わせるなっ‼	Don't make me laugh!!	
+DATA_HEX1_HEX04A.PAC_5.96.0	battle	リコウ	やられはせんぞ‼	I won't be beaten!!	
+DATA_HEX1_HEX04A.PAC_5.97.0	battle	リコウ	人の弱いところばっかり\n攻撃しやがって……このっ‼	Always hitting where it hurts most... Why, you!!	
+DATA_HEX1_HEX04A.PAC_5.98.0	battle	ジリオラ	お前達……むだ……。	You all... useless...	
+DATA_HEX1_HEX04A.PAC_5.99.0	battle	ジリオラ	私……攻撃全部よける……。	I... dodge every attack...	
+DATA_HEX1_HEX04A.PAC_5.100.0	battle	ジリオラ	死にたくない……。	I don't want to die...	
+DATA_HEX1_HEX04A.PAC_5.107.0	battle	マウルヤ	こんどはお前か……。	So you're next...	
+DATA_HEX1_HEX04A.PAC_5.108.0	battle	マウルヤ	勝った気でいるなよ。	Don't act like you've already won.	
+DATA_HEX1_HEX04A.PAC_5.109.0	battle	マウルヤ	今攻撃するのは\nひきょうというものだぞ‼	Attacking me now is what they call cowardly!!	
+DATA_HEX1_HEX04A.PAC_5.110.0	battle	シン	ぬうおぉぉぉぉぉぉっ‼	Nuoooooooooh!!	
+DATA_HEX1_HEX04A.PAC_5.111.0	battle	ライザ	いやーーーーっ‼	Nooooooo!!	
+DATA_HEX1_HEX04A.PAC_5.113.0	battle	トービー	おいおい、まじかいな‼	Hey, hey, you kiddin' me?!	
+DATA_HEX1_HEX04A.PAC_5.114.0	battle	シャラク	気が遠くなる……。	I'm... fading...	
+DATA_HEX1_HEX04A.PAC_5.115.0	battle	ディノス	これが……死か……。	So this... is death...	
+DATA_HEX1_HEX04A.PAC_5.116.0	battle	サヤ	いたっ……。	Ow...	
+DATA_HEX1_HEX04A.PAC_5.117.0	battle	リコウ	……死ぬ⁉	...I'm dying?!	
+DATA_HEX1_HEX04A.PAC_5.118.0	battle	ジリオラ	むかえが来たようだ……。	It seems... they have come for me...	
+DATA_HEX1_HEX04A.PAC_5.119.0	battle	ウィンク	に、逃げるのよ‼	R-run for it!!	
+DATA_HEX1_HEX04A.PAC_5.120.0	battle	カイリヒ	ドジっちまった……‼	I screwed up...!!	
+DATA_HEX1_HEX04A.PAC_5.121.0	battle	マウルヤ	ここまでか……。	Is this the end...	

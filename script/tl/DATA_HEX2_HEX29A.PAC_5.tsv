@@ -1,113 +1,113 @@
 id	box	speaker	jp	en	snes
-DATA_HEX2_HEX29A.PAC_5.0.0	battle	エト	ハ、ハーディス‼		
-DATA_HEX2_HEX29A.PAC_5.1.0	battle	ハーディス	ふっ……私はどうやら貴様を\n倒さねば前へ進めぬ様だ。		
-DATA_HEX2_HEX29A.PAC_5.2.0	battle	エト	そうか……私もお前とは\nどうしても\nきちんと闘いたくてな……。		
-DATA_HEX2_HEX29A.PAC_5.3.0	battle	カケル	ねえエト……この前の時と\n感じが違うね？		
-DATA_HEX2_HEX29A.PAC_5.4.0	battle	カロン	ハーディス殿、\n私の事を理解してくれたか‼		
-DATA_HEX2_HEX29A.PAC_5.5.0	battle	ハーディス	この前の人間か……。		
-DATA_HEX2_HEX29A.PAC_5.6.0	battle	ロココ	ハーディス様……\nご出陣の時間です。		
-DATA_HEX2_HEX29A.PAC_5.7.0	battle	ハーディス	うむ……これで最後だ、\n俺のもつ全ての力を\n出し切って闘うぞ‼		
-DATA_HEX2_HEX29A.PAC_5.8.0	battle	エト	……のぞむところだっ‼		
-DATA_HEX2_HEX29A.PAC_5.40.0	battle	ハーディス	ふっ……やはり俺の負け……か。		
-DATA_HEX2_HEX29A.PAC_5.40.1	battle	ハーディス	たかが人間が……と思っていたが、\nどうやら間違いだった様だな。		
-DATA_HEX2_HEX29A.PAC_5.41.0	battle	エト	今回はえらく素直なんだな。		
-DATA_HEX2_HEX29A.PAC_5.42.0	battle	ハーディス	これだけ負け続ければ、誰だって\n素直に敗北を認めもするさ。		
-DATA_HEX2_HEX29A.PAC_5.42.1	battle	ハーディス	それに、エト……といったな、\nお前達と闘っている事で\n俺は俺自身を納得させてきた。\n俺自身の存在を……な。		
-DATA_HEX2_HEX29A.PAC_5.43.0	battle	カケル	存在……？		
-DATA_HEX2_HEX29A.PAC_5.44.0	battle	ハーディス	ああ……俺はルシフォン様……\nいや、ルシフォンに仕える三魔将\nとして長き時を過ごしてきた。		
-DATA_HEX2_HEX29A.PAC_5.44.1	battle	ハーディス	しかしマノの事と\n自分の立場の間で苦しんでもきた。		
-DATA_HEX2_HEX29A.PAC_5.45.0	battle	ベイリット	ハーディス……あんた……。		
-DATA_HEX2_HEX29A.PAC_5.46.0	battle	ハーディス	ベイリットか……正直お前が\nうらやましかったよ。		
-DATA_HEX2_HEX29A.PAC_5.48.0	battle	ハーディス	お前がルシフォンにそむいてまで\n手に入れたかった程の自由とは\n一体何なのだろうと……		
-DATA_HEX2_HEX29A.PAC_5.48.1	battle	ハーディス	最近よく思う様になったな。		
-DATA_HEX2_HEX29A.PAC_5.49.0	battle	ベイリット	ハーディス……あんたも自由を？		
-DATA_HEX2_HEX29A.PAC_5.50.0	battle	ハーディス	自由……か、ふっ……\nそうかもしれないな。		
-DATA_HEX2_HEX29A.PAC_5.51.0	battle	カロン	ハーディス殿、\nもっと自分の心を開くのだ‼		
-DATA_HEX2_HEX29A.PAC_5.52.0	battle	ハーディス	き、貴様は……⁉		
-DATA_HEX2_HEX29A.PAC_5.53.0	battle	カロン	今のハーディス殿に\n足りないもの……それは勇気‼		
-DATA_HEX2_HEX29A.PAC_5.54.0	battle	ハーディス	勇気……？		
-DATA_HEX2_HEX29A.PAC_5.55.0	battle	カロン	さよう。ルシフォンという\nかごの中では\nいつまでも手に入りませぬぞ？		
-DATA_HEX2_HEX29A.PAC_5.55.1	battle	カロン	かごをうち破ってこそ\n男というもの‼		
-DATA_HEX2_HEX29A.PAC_5.56.0	battle	ハーディス	お前の……名は？		
-DATA_HEX2_HEX29A.PAC_5.57.0	battle	カロン	カロンと申す。さあハーディス殿、\n共にルシフォンを\n倒そうではないか‼		
-DATA_HEX2_HEX29A.PAC_5.57.1	battle	カロン	そして……\n共に愛を語り合おう……（ぽっ）。		
-DATA_HEX2_HEX29A.PAC_5.58.0	battle	ハーディス	カ、カロン殿……\n俺はカロン殿のその一言で\n目覚めた‼		
-DATA_HEX2_HEX29A.PAC_5.59.0	battle	エト	そ、そうか‼ならば私達と共に\n闘ってくれるのだな⁉		
-DATA_HEX2_HEX29A.PAC_5.60.0	battle	ハーディス	ああ……いや、一緒に\n闘わせてくれ‼		
-DATA_HEX2_HEX29A.PAC_5.60.1	battle	ハーディス	俺はルシフォンを倒し、\n俺は全てを手に入れる‼		
-DATA_HEX2_HEX29A.PAC_5.61.0	battle	カロン	おお……友よ……‼\n共に心を開いて\nいこうではないか‼		
-DATA_HEX2_HEX29A.PAC_5.61.1	battle	カロン	ハーディス殿……（ぽっ）。		
-DATA_HEX2_HEX29A.PAC_5.62.0	battle	ハーディス	カ……カロン……（ぽっ）。		
-DATA_HEX2_HEX29A.PAC_5.63.0	battle	エト	（と……とりあえずハーディスが\n仲間に入った‼よし、これで\nルシフォンを倒せる……‼）		
-DATA_HEX2_HEX29A.PAC_5.63.1	battle	エト	（過去は確実に変わった‼）		
-DATA_HEX2_HEX29A.PAC_5.64.0	battle	ビアンカ	ルシフォン軍の皆さん、\n私はここにいますわっ‼		
-DATA_HEX2_HEX29A.PAC_5.66.0	battle	ガリバン	一気に攻め込むぞいっ‼		
-DATA_HEX2_HEX29A.PAC_5.68.0	battle	セイル	ラスカス、あそこに突撃するよ‼		
-DATA_HEX2_HEX29A.PAC_5.70.0	battle	ベイリット	ロイドン、私の側にいて‼		
-DATA_HEX2_HEX29A.PAC_5.71.0	battle	ネレイド	わ、私だって魔導師なんだ\nからねっ‼		
-DATA_HEX2_HEX29A.PAC_5.73.0	battle	ネプチューン	何がルシフォン軍よ、ちっとも\n強くないじゃない。		
-DATA_HEX2_HEX29A.PAC_5.74.0	battle	ゴロンゴン	ルシフォン軍よ、バナナが\nほしければ私を倒すのだ‼		
-DATA_HEX2_HEX29A.PAC_5.75.0	battle	パンドラ	ふうふう、息切れがしてしまったわ。		
-DATA_HEX2_HEX29A.PAC_5.76.0	battle	ロザリンド	あーん、大砲が重たいよぉ。		
-DATA_HEX2_HEX29A.PAC_5.77.0	battle	ロココ	今度こそ、俺の本気を見せてやる‼		
-DATA_HEX2_HEX29A.PAC_5.80.0	battle	スチュアート	修行の成果を見せてやる‼		
-DATA_HEX2_HEX29A.PAC_5.83.0	battle	プルシア	私は強くなったんだから‼\nあんた達なんかまるめてポイよ‼		
-DATA_HEX2_HEX29A.PAC_5.88.0	battle	ビル	ひさしぶりだな‼今度こそ\nお前達を全滅させてやるぜ‼		
-DATA_HEX2_HEX29A.PAC_5.91.0	battle	アイラム	ほっほっほっ。\nどれ、少しは強くなったかの。		
-DATA_HEX2_HEX29A.PAC_5.96.0	battle	シュナハイム	我が隊の本当の力、\n今こそ見るがよい‼		
-DATA_HEX2_HEX29A.PAC_5.110.0	battle	アルアリーシェ	めんどくさいねぇ……\n命令じゃなきゃ、あんたら\nなんかと闘わないんだよ‼		
-DATA_HEX2_HEX29A.PAC_5.113.0	battle	ナパトローネ	今度の私は、この前の私とは\n違うぞ‼		
-DATA_HEX2_HEX29A.PAC_5.122.0	battle	ハーディス	俺の全てをかける‼\n……いくぞっ‼		
-DATA_HEX2_HEX29A.PAC_5.123.0	battle	ハーディス	俺にとって闘う事とは……\nいや……\n今はまよう時ではない‼		
-DATA_HEX2_HEX29A.PAC_5.124.0	battle	ハーディス	俺はここだっ‼いくぞ‼		
-DATA_HEX2_HEX29A.PAC_5.125.0	battle	ハーディス	さあ構えろ‼		
-DATA_HEX2_HEX29A.PAC_5.139.0	battle	ビート	なめたらあかんで‼		
-DATA_HEX2_HEX29A.PAC_5.140.0	battle	ビート	うわ、きっついなー。		
-DATA_HEX2_HEX29A.PAC_5.163.0	battle	ハーディス	人間が……‼\nこざかしいっ‼		
-DATA_HEX2_HEX29A.PAC_5.164.0	battle	ハーディス	貴様らはなぜ闘っている⁉		
-DATA_HEX2_HEX29A.PAC_5.165.0	battle	ハーディス	自分の意志で闘っている……\nというのか⁉\n笑わせるな‼		
-DATA_HEX2_HEX29A.PAC_5.166.0	battle	ハーディス	まだだ‼……こいっ‼		
-DATA_HEX2_HEX29A.PAC_5.167.0	battle	ハーディス	俺は……俺はあぁぁぁっ‼\nなめるなあーーーーっ‼		
-DATA_HEX2_HEX29A.PAC_5.169.0	battle	スチュアート	……す、すまない……プルシア‼		
-DATA_HEX2_HEX29A.PAC_5.170.0	battle	プルシア	きゃあぁぁ、おにいちゃぁん‼		
-DATA_HEX2_HEX29A.PAC_5.171.0	battle	カラビナー	ふ……ふふっ……。\nた、楽しませて……もらったよ。		
-DATA_HEX2_HEX29A.PAC_5.172.0	battle	ビル	ちくしょーっ、やられた‼		
-DATA_HEX2_HEX29A.PAC_5.173.0	battle	アイラム	ほっほっほっ。\n将来が楽しみじゃのう。		
-DATA_HEX2_HEX29A.PAC_5.175.0	battle	シュナハイム	な、なんと……こうまでしても\n勝てないとは……。		
-DATA_HEX2_HEX29A.PAC_5.176.0	battle	レオン	くそ、今に見ておれ‼		
-DATA_HEX2_HEX29A.PAC_5.177.0	battle	セレス	ふん、あんた達になんか\nつき合ってられないねえ……。		
-DATA_HEX2_HEX29A.PAC_5.178.0	battle	チュリス	部隊を立て直すぞ、退けーっ‼		
-DATA_HEX2_HEX29A.PAC_5.179.0	battle	ドニゴール	がっはっはっ、わしは\n逃げさせてもらうぞ‼		
-DATA_HEX2_HEX29A.PAC_5.185.0	battle	ブリッツ	ほっほっほ……やるのぅ。\nここは一度退いておくとするかの。		
-DATA_HEX2_HEX29A.PAC_5.186.0	battle	ハーディス	くっ……こ、これまでか……‼\nマノ……すまない……‼		
-DATA_HEX2_HEX29A.PAC_5.187.0	battle	パンドラ	みんなーっ‼\nおそくなってごめーん‼		
-DATA_HEX2_HEX29A.PAC_5.188.0	battle	エト	パ、パンドラ‼\n戻ってきたか‼		
-DATA_HEX2_HEX29A.PAC_5.189.0	battle	ネプチューン	エトー‼カケルーっ‼\nみんな、元気にしてた⁉		
-DATA_HEX2_HEX29A.PAC_5.190.0	battle	エト	ネ、ネプチューン‼\n戻ってきたか‼		
-DATA_HEX2_HEX29A.PAC_5.191.0	battle	カルタス	おーい‼みんなあーっ‼\nおそくなってすまない‼		
-DATA_HEX2_HEX29A.PAC_5.192.0	battle	エト	カ、カルタス‼\n戻ってきたか‼		
-DATA_HEX2_HEX29A.PAC_5.193.0	battle	カケル	うわあ……みんなあ……‼\n元気そうだね‼		
-DATA_HEX2_HEX29A.PAC_5.194.0	battle	セイル	なんだか前より\n強くなったみたい‼		
-DATA_HEX2_HEX29A.PAC_5.195.0	battle	サラ	ずいぶんと修行をつんだようね‼		
-DATA_HEX2_HEX29A.PAC_5.196.0	battle	ネレイド	ええ‼\nエトさん、私強くなりました‼		
-DATA_HEX2_HEX29A.PAC_5.197.0	battle	カロン	おおカケル殿‼\n見てくれ‼\n生まれ変わった私を‼		
-DATA_HEX2_HEX29A.PAC_5.198.0	battle	ゴロンゴン	むんっ‼バナナパワーがまた\nパワーアップしたぜ‼		
-DATA_HEX2_HEX29A.PAC_5.199.0	battle	メイフェア	エトさん‼カケルさん‼\nやっと修行を終えてきました‼\n強くなった私をみて下さい‼		
-DATA_HEX2_HEX29A.PAC_5.200.0	battle	クラリス	エト‼カケル‼\n見てくれよ‼\nますます強くなったんだぜ‼		
-DATA_HEX2_HEX29A.PAC_5.201.0	battle	サントス	この俺の修行の成果を見てくれ‼		
-DATA_HEX2_HEX29A.PAC_5.202.0	battle	ガリバン	今までとは違うぞい‼\n大砲もピカピカだぞい‼		
-DATA_HEX2_HEX29A.PAC_5.203.0	battle	ビアンカ	ただいま戻りましたわ‼\nどうです？\n私……強く見えまして？		
-DATA_HEX2_HEX29A.PAC_5.204.0	battle	ネクラマンサー	ぶつぶつぶつ……		Grumble grumble grumble...
-DATA_HEX2_HEX29A.PAC_5.204.1	battle	ネクラマンサー	ちょっと強くなったんだけど、\nどうせ誰も気がつかないん\nだろうな……。		
-DATA_HEX2_HEX29A.PAC_5.205.0	battle	セイラ	私の脚をより美しく\nみがいてきたのよ‼		
-DATA_HEX2_HEX29A.PAC_5.206.0	battle	ロザリンド	みてみてセイルー‼\n私、強くなったんだから‼		
-DATA_HEX2_HEX29A.PAC_5.207.0	battle	ピエール	このきたえられた体を\n見てくれ‼		
-DATA_HEX2_HEX29A.PAC_5.208.0	battle	ジーナ	やっほー‼私だって\nこんなに強くなれたのよ‼		
-DATA_HEX2_HEX29A.PAC_5.209.0	battle	ラビット	にょにょにょ‼\n強くなって戻ってきたにょ‼		
-DATA_HEX2_HEX29A.PAC_5.210.0	battle	パウエル	拙者は強なったでござる‼\n生まれ変わった拙者を\n見てほしいでござる‼		
-DATA_HEX2_HEX29A.PAC_5.211.0	battle	レア	みんなあーっ‼\n私……ますます強くなったわよ‼		
-DATA_HEX2_HEX29A.PAC_5.212.0	battle	ターニャン	にゃーんっ‼\nこれでルシフォン軍のサイフを\n取りまくってやるにゃんっ‼		
-DATA_HEX2_HEX29A.PAC_5.213.0	battle	バルカン	わっはっはっ‼\n今の私にかなうヤツなどいない‼		
+DATA_HEX2_HEX29A.PAC_5.0.0	battle	エト	ハ、ハーディス‼	H-Hardis!!	
+DATA_HEX2_HEX29A.PAC_5.1.0	battle	ハーディス	ふっ……私はどうやら貴様を\n倒さねば前へ進めぬ様だ。	Heh... It seems I cannot move forward unless I defeat you.	
+DATA_HEX2_HEX29A.PAC_5.2.0	battle	エト	そうか……私もお前とは\nどうしても\nきちんと闘いたくてな……。	I see... I, too, have wanted a proper fight with you...	
+DATA_HEX2_HEX29A.PAC_5.3.0	battle	カケル	ねえエト……この前の時と\n感じが違うね？	Hey Eto... he feels different from last time, huh?	
+DATA_HEX2_HEX29A.PAC_5.4.0	battle	カロン	ハーディス殿、\n私の事を理解してくれたか‼	Hardis-dono, have you come to understand me?!	
+DATA_HEX2_HEX29A.PAC_5.5.0	battle	ハーディス	この前の人間か……。	The human from before...	
+DATA_HEX2_HEX29A.PAC_5.6.0	battle	ロココ	ハーディス様……\nご出陣の時間です。	Hardis-sama... It is time to take the field.	
+DATA_HEX2_HEX29A.PAC_5.7.0	battle	ハーディス	うむ……これで最後だ、\n俺のもつ全ての力を\n出し切って闘うぞ‼	Yes... This is the last time. I'll fight with every ounce of strength I have!!	
+DATA_HEX2_HEX29A.PAC_5.8.0	battle	エト	……のぞむところだっ‼	...Bring it on!!	
+DATA_HEX2_HEX29A.PAC_5.40.0	battle	ハーディス	ふっ……やはり俺の負け……か。	Heh... So I lose after all...	
+DATA_HEX2_HEX29A.PAC_5.40.1	battle	ハーディス	たかが人間が……と思っていたが、\nどうやら間違いだった様だな。	I thought, "mere humans"... but it seems I was wrong.	
+DATA_HEX2_HEX29A.PAC_5.41.0	battle	エト	今回はえらく素直なんだな。	You're awfully candid this time.	
+DATA_HEX2_HEX29A.PAC_5.42.0	battle	ハーディス	これだけ負け続ければ、誰だって\n素直に敗北を認めもするさ。	Lose this many times and anyone would admit defeat honestly.	
+DATA_HEX2_HEX29A.PAC_5.42.1	battle	ハーディス	それに、エト……といったな、\nお前達と闘っている事で\n俺は俺自身を納得させてきた。\n俺自身の存在を……な。	Besides, Eto... was it? By fighting you, I've been convincing myself. Of my own existence...	
+DATA_HEX2_HEX29A.PAC_5.43.0	battle	カケル	存在……？	Existence...?	
+DATA_HEX2_HEX29A.PAC_5.44.0	battle	ハーディス	ああ……俺はルシフォン様……\nいや、ルシフォンに仕える三魔将\nとして長き時を過ごしてきた。	Yes... I spent a long time as one of the Three Demon Generals serving Lushifon-sama... no, Lushifon.	
+DATA_HEX2_HEX29A.PAC_5.44.1	battle	ハーディス	しかしマノの事と\n自分の立場の間で苦しんでもきた。	But I have also been torn between Mano and my own position.	
+DATA_HEX2_HEX29A.PAC_5.45.0	battle	ベイリット	ハーディス……あんた……。	Hardis... you...	
+DATA_HEX2_HEX29A.PAC_5.46.0	battle	ハーディス	ベイリットか……正直お前が\nうらやましかったよ。	Bayrit, is it... Honestly, I envied you.	
+DATA_HEX2_HEX29A.PAC_5.48.0	battle	ハーディス	お前がルシフォンにそむいてまで\n手に入れたかった程の自由とは\n一体何なのだろうと……	What is this freedom you wanted so badly you'd even turn against Lushifon...	
+DATA_HEX2_HEX29A.PAC_5.48.1	battle	ハーディス	最近よく思う様になったな。	I've been wondering that a lot lately.	
+DATA_HEX2_HEX29A.PAC_5.49.0	battle	ベイリット	ハーディス……あんたも自由を？	Hardis... you want freedom too?	
+DATA_HEX2_HEX29A.PAC_5.50.0	battle	ハーディス	自由……か、ふっ……\nそうかもしれないな。	Freedom... huh. Heh... Perhaps I do.	
+DATA_HEX2_HEX29A.PAC_5.51.0	battle	カロン	ハーディス殿、\nもっと自分の心を開くのだ‼	Hardis-dono, open your heart more!!	
+DATA_HEX2_HEX29A.PAC_5.52.0	battle	ハーディス	き、貴様は……⁉	Y-you are...?!	
+DATA_HEX2_HEX29A.PAC_5.53.0	battle	カロン	今のハーディス殿に\n足りないもの……それは勇気‼	What you lack now, Hardis-dono... is courage!!	
+DATA_HEX2_HEX29A.PAC_5.54.0	battle	ハーディス	勇気……？	Courage...?	
+DATA_HEX2_HEX29A.PAC_5.55.0	battle	カロン	さよう。ルシフォンという\nかごの中では\nいつまでも手に入りませぬぞ？	Indeed. Inside the cage called Lushifon, you will never find it, will you?	
+DATA_HEX2_HEX29A.PAC_5.55.1	battle	カロン	かごをうち破ってこそ\n男というもの‼	Breaking out of the cage is what makes a man!!	
+DATA_HEX2_HEX29A.PAC_5.56.0	battle	ハーディス	お前の……名は？	Your... name?	
+DATA_HEX2_HEX29A.PAC_5.57.0	battle	カロン	カロンと申す。さあハーディス殿、\n共にルシフォンを\n倒そうではないか‼	I am called Charon. Come, Hardis-dono, let us defeat Lushifon together!!	
+DATA_HEX2_HEX29A.PAC_5.57.1	battle	カロン	そして……\n共に愛を語り合おう……（ぽっ）。	And then... let us speak of love together... *blush*	
+DATA_HEX2_HEX29A.PAC_5.58.0	battle	ハーディス	カ、カロン殿……\n俺はカロン殿のその一言で\n目覚めた‼	Ch-Charon-dono... Those words of yours have awakened me!!	
+DATA_HEX2_HEX29A.PAC_5.59.0	battle	エト	そ、そうか‼ならば私達と共に\n闘ってくれるのだな⁉	R-really?! Then you will fight alongside us?!	
+DATA_HEX2_HEX29A.PAC_5.60.0	battle	ハーディス	ああ……いや、一緒に\n闘わせてくれ‼	Yes... no, let me fight alongside you!!	
+DATA_HEX2_HEX29A.PAC_5.60.1	battle	ハーディス	俺はルシフォンを倒し、\n俺は全てを手に入れる‼	I will defeat Lushifon, and I will have everything!!	
+DATA_HEX2_HEX29A.PAC_5.61.0	battle	カロン	おお……友よ……‼\n共に心を開いて\nいこうではないか‼	Oh... my friend...!! Let us open our hearts together!!	
+DATA_HEX2_HEX29A.PAC_5.61.1	battle	カロン	ハーディス殿……（ぽっ）。	Hardis-dono... *blush*	
+DATA_HEX2_HEX29A.PAC_5.62.0	battle	ハーディス	カ……カロン……（ぽっ）。	Ch... Charon... *blush*	
+DATA_HEX2_HEX29A.PAC_5.63.0	battle	エト	（と……とりあえずハーディスが\n仲間に入った‼よし、これで\nルシフォンを倒せる……‼）	(W-well... anyway, Hardis has joined us!! Good, now we can defeat Lushifon...!!)	
+DATA_HEX2_HEX29A.PAC_5.63.1	battle	エト	（過去は確実に変わった‼）	(The past has definitely changed!!)	
+DATA_HEX2_HEX29A.PAC_5.64.0	battle	ビアンカ	ルシフォン軍の皆さん、\n私はここにいますわっ‼	Everyone in Lushifon's army, I'm right here!!	
+DATA_HEX2_HEX29A.PAC_5.66.0	battle	ガリバン	一気に攻め込むぞいっ‼	We're storming in all at once, I tell ye!!	
+DATA_HEX2_HEX29A.PAC_5.68.0	battle	セイル	ラスカス、あそこに突撃するよ‼	Lascus, we're charging in over there!!	
+DATA_HEX2_HEX29A.PAC_5.70.0	battle	ベイリット	ロイドン、私の側にいて‼	Roydon, stay by my side!!	
+DATA_HEX2_HEX29A.PAC_5.71.0	battle	ネレイド	わ、私だって魔導師なんだ\nからねっ‼	I-I'm a sorcerer too, you know!!	
+DATA_HEX2_HEX29A.PAC_5.73.0	battle	ネプチューン	何がルシフォン軍よ、ちっとも\n強くないじゃない。	Lushifon's army? Big deal. They're not strong at all.	
+DATA_HEX2_HEX29A.PAC_5.74.0	battle	ゴロンゴン	ルシフォン軍よ、バナナが\nほしければ私を倒すのだ‼	Lushifon's army, if you want bananas, you must defeat me!!	
+DATA_HEX2_HEX29A.PAC_5.75.0	battle	パンドラ	ふうふう、息切れがしてしまったわ。	*huff puff* I'm all out of breath.	
+DATA_HEX2_HEX29A.PAC_5.76.0	battle	ロザリンド	あーん、大砲が重たいよぉ。	Waaah, the cannon's so heavy.	
+DATA_HEX2_HEX29A.PAC_5.77.0	battle	ロココ	今度こそ、俺の本気を見せてやる‼	This time I'll show you what I've really got!!	
+DATA_HEX2_HEX29A.PAC_5.80.0	battle	スチュアート	修行の成果を見せてやる‼	I'll show you the fruits of my training!!	
+DATA_HEX2_HEX29A.PAC_5.83.0	battle	プルシア	私は強くなったんだから‼\nあんた達なんかまるめてポイよ‼	I got stronger, you know!! I'll crumple you up and toss you away!!	
+DATA_HEX2_HEX29A.PAC_5.88.0	battle	ビル	ひさしぶりだな‼今度こそ\nお前達を全滅させてやるぜ‼	Long time no see!! This time I'll wipe you all out!!	
+DATA_HEX2_HEX29A.PAC_5.91.0	battle	アイラム	ほっほっほっ。\nどれ、少しは強くなったかの。	Ho ho ho. Now then, have you grown a little stronger?	
+DATA_HEX2_HEX29A.PAC_5.96.0	battle	シュナハイム	我が隊の本当の力、\n今こそ見るがよい‼	Behold the true power of my squad!!	
+DATA_HEX2_HEX29A.PAC_5.110.0	battle	アルアリーシェ	めんどくさいねぇ……\n命令じゃなきゃ、あんたら\nなんかと闘わないんだよ‼	What a pain... If it weren't orders, I'd never fight the likes of you!!	
+DATA_HEX2_HEX29A.PAC_5.113.0	battle	ナパトローネ	今度の私は、この前の私とは\n違うぞ‼	I'm not the same as I was last time!!	
+DATA_HEX2_HEX29A.PAC_5.122.0	battle	ハーディス	俺の全てをかける‼\n……いくぞっ‼	I'll stake everything I have!! ...Here I come!!	
+DATA_HEX2_HEX29A.PAC_5.123.0	battle	ハーディス	俺にとって闘う事とは……\nいや……\n今はまよう時ではない‼	What fighting means to me... no... now is no time for doubt!!	
+DATA_HEX2_HEX29A.PAC_5.124.0	battle	ハーディス	俺はここだっ‼いくぞ‼	I'm right here!! Here I come!!	
+DATA_HEX2_HEX29A.PAC_5.125.0	battle	ハーディス	さあ構えろ‼	Now, on guard!!	
+DATA_HEX2_HEX29A.PAC_5.139.0	battle	ビート	なめたらあかんで‼	Don't you mess with me!!	
+DATA_HEX2_HEX29A.PAC_5.140.0	battle	ビート	うわ、きっついなー。	Whoa, this is rough.	
+DATA_HEX2_HEX29A.PAC_5.163.0	battle	ハーディス	人間が……‼\nこざかしいっ‼	Humans...!! How impudent!!	
+DATA_HEX2_HEX29A.PAC_5.164.0	battle	ハーディス	貴様らはなぜ闘っている⁉	Why do you fight?!	
+DATA_HEX2_HEX29A.PAC_5.165.0	battle	ハーディス	自分の意志で闘っている……\nというのか⁉\n笑わせるな‼	You say you fight of your own will?! Don't make me laugh!!	
+DATA_HEX2_HEX29A.PAC_5.166.0	battle	ハーディス	まだだ‼……こいっ‼	Not yet!! ...Come on!!	
+DATA_HEX2_HEX29A.PAC_5.167.0	battle	ハーディス	俺は……俺はあぁぁぁっ‼\nなめるなあーーーーっ‼	I... I'm...!! Don't underestimate meeeee!!	
+DATA_HEX2_HEX29A.PAC_5.169.0	battle	スチュアート	……す、すまない……プルシア‼	...I-I'm sorry... Prussia!!	
+DATA_HEX2_HEX29A.PAC_5.170.0	battle	プルシア	きゃあぁぁ、おにいちゃぁん‼	Kyaaah, big brotheeer!!	
+DATA_HEX2_HEX29A.PAC_5.171.0	battle	カラビナー	ふ……ふふっ……。\nた、楽しませて……もらったよ。	He... hehe... Th-that was... fun.	
+DATA_HEX2_HEX29A.PAC_5.172.0	battle	ビル	ちくしょーっ、やられた‼	Damn it, they got me!!	
+DATA_HEX2_HEX29A.PAC_5.173.0	battle	アイラム	ほっほっほっ。\n将来が楽しみじゃのう。	Ho ho ho. I look forward to your future.	
+DATA_HEX2_HEX29A.PAC_5.175.0	battle	シュナハイム	な、なんと……こうまでしても\n勝てないとは……。	Wh-what... Even after all this, we can't win...	
+DATA_HEX2_HEX29A.PAC_5.176.0	battle	レオン	くそ、今に見ておれ‼	Damn, just you wait!!	
+DATA_HEX2_HEX29A.PAC_5.177.0	battle	セレス	ふん、あんた達になんか\nつき合ってられないねえ……。	Hmph, I can't be bothered with you lot...	
+DATA_HEX2_HEX29A.PAC_5.178.0	battle	チュリス	部隊を立て直すぞ、退けーっ‼	We'll regroup the unit. Fall baaack!!	
+DATA_HEX2_HEX29A.PAC_5.179.0	battle	ドニゴール	がっはっはっ、わしは\n逃げさせてもらうぞ‼	Gahahaha! I'll be running away now!!	
+DATA_HEX2_HEX29A.PAC_5.185.0	battle	ブリッツ	ほっほっほ……やるのぅ。\nここは一度退いておくとするかの。	Ho ho ho... Not bad. I think I'll withdraw for now.	
+DATA_HEX2_HEX29A.PAC_5.186.0	battle	ハーディス	くっ……こ、これまでか……‼\nマノ……すまない……‼	Ngh... S-so this is it...!! Mano... I'm sorry...!!	
+DATA_HEX2_HEX29A.PAC_5.187.0	battle	パンドラ	みんなーっ‼\nおそくなってごめーん‼	Everyone!! Sorry I'm late!!	
+DATA_HEX2_HEX29A.PAC_5.188.0	battle	エト	パ、パンドラ‼\n戻ってきたか‼	P-Pandora!! You're back!!	
+DATA_HEX2_HEX29A.PAC_5.189.0	battle	ネプチューン	エトー‼カケルーっ‼\nみんな、元気にしてた⁉	Etooo!! Kakeruuu!! Have you all been well?!	
+DATA_HEX2_HEX29A.PAC_5.190.0	battle	エト	ネ、ネプチューン‼\n戻ってきたか‼	N-Neptune!! You're back!!	
+DATA_HEX2_HEX29A.PAC_5.191.0	battle	カルタス	おーい‼みんなあーっ‼\nおそくなってすまない‼	Hey!! Everyone!! Sorry I'm late!!	
+DATA_HEX2_HEX29A.PAC_5.192.0	battle	エト	カ、カルタス‼\n戻ってきたか‼	C-Cartas!! You're back!!	
+DATA_HEX2_HEX29A.PAC_5.193.0	battle	カケル	うわあ……みんなあ……‼\n元気そうだね‼	Wow... everyone...!! You all look great!!	
+DATA_HEX2_HEX29A.PAC_5.194.0	battle	セイル	なんだか前より\n強くなったみたい‼	Everyone looks stronger than before!!	
+DATA_HEX2_HEX29A.PAC_5.195.0	battle	サラ	ずいぶんと修行をつんだようね‼	Looks like you've all trained a lot!!	
+DATA_HEX2_HEX29A.PAC_5.196.0	battle	ネレイド	ええ‼\nエトさん、私強くなりました‼	Yes!! Eto-san, I've gotten stronger!!	
+DATA_HEX2_HEX29A.PAC_5.197.0	battle	カロン	おおカケル殿‼\n見てくれ‼\n生まれ変わった私を‼	Oh, Kakeru-dono!! Behold!! Behold the reborn me!!	
+DATA_HEX2_HEX29A.PAC_5.198.0	battle	ゴロンゴン	むんっ‼バナナパワーがまた\nパワーアップしたぜ‼	Hngh!! My banana power has powered up again!!	
+DATA_HEX2_HEX29A.PAC_5.199.0	battle	メイフェア	エトさん‼カケルさん‼\nやっと修行を終えてきました‼\n強くなった私をみて下さい‼	Eto-san!! Kakeru-san!! I've finally finished my training!! Please see how strong I've become!!	
+DATA_HEX2_HEX29A.PAC_5.200.0	battle	クラリス	エト‼カケル‼\n見てくれよ‼\nますます強くなったんだぜ‼	Eto!! Kakeru!! Look at me!! I got even stronger!!	
+DATA_HEX2_HEX29A.PAC_5.201.0	battle	サントス	この俺の修行の成果を見てくれ‼	Look at the fruits of my training!!	
+DATA_HEX2_HEX29A.PAC_5.202.0	battle	ガリバン	今までとは違うぞい‼\n大砲もピカピカだぞい‼	I'm not the same as before, I tell ye!! My cannon's all shiny too, I tell ye!!	
+DATA_HEX2_HEX29A.PAC_5.203.0	battle	ビアンカ	ただいま戻りましたわ‼\nどうです？\n私……強く見えまして？	I have returned!! Well? Do I... look strong?	
+DATA_HEX2_HEX29A.PAC_5.204.0	battle	ネクラマンサー	ぶつぶつぶつ……	Mutter mutter mutter...	Grumble grumble grumble...
+DATA_HEX2_HEX29A.PAC_5.204.1	battle	ネクラマンサー	ちょっと強くなったんだけど、\nどうせ誰も気がつかないん\nだろうな……。	I got a little stronger, but I bet nobody will even notice...	
+DATA_HEX2_HEX29A.PAC_5.205.0	battle	セイラ	私の脚をより美しく\nみがいてきたのよ‼	I've polished my legs to be even more beautiful!!	
+DATA_HEX2_HEX29A.PAC_5.206.0	battle	ロザリンド	みてみてセイルー‼\n私、強くなったんだから‼	Look, look, Seil!! I got stronger, you know!!	
+DATA_HEX2_HEX29A.PAC_5.207.0	battle	ピエール	このきたえられた体を\n見てくれ‼	Behold this toned body!!	
+DATA_HEX2_HEX29A.PAC_5.208.0	battle	ジーナ	やっほー‼私だって\nこんなに強くなれたのよ‼	Yahoo!! Even I got this strong!!	
+DATA_HEX2_HEX29A.PAC_5.209.0	battle	ラビット	にょにょにょ‼\n強くなって戻ってきたにょ‼	Nyonyonyo!! I came back stronger, nyo!!	
+DATA_HEX2_HEX29A.PAC_5.210.0	battle	パウエル	拙者は強なったでござる‼\n生まれ変わった拙者を\n見てほしいでござる‼	I have grown strong, good sir!! Pray behold my reborn self!!	
+DATA_HEX2_HEX29A.PAC_5.211.0	battle	レア	みんなあーっ‼\n私……ますます強くなったわよ‼	Everyone!! I... I got even stronger!!	
+DATA_HEX2_HEX29A.PAC_5.212.0	battle	ターニャン	にゃーんっ‼\nこれでルシフォン軍のサイフを\n取りまくってやるにゃんっ‼	Nyaaan!! Now I'll swipe all of Lushifon's army's wallets, nya!!	
+DATA_HEX2_HEX29A.PAC_5.213.0	battle	バルカン	わっはっはっ‼\n今の私にかなうヤツなどいない‼	Wahahaha!! No one can match me now!!	
 DATA_HEX2_HEX29A.PAC_5.214.0	battle	トルル	おーい、みんなーっ‼\n見てくれよ‼俺も\n強くなったんだぜ‼		
 DATA_HEX2_HEX29A.PAC_5.215.0	battle	ロイドン	やあみんな‼実にきょうみ深い\n修行だったよ‼		
 DATA_HEX2_HEX29A.PAC_5.216.0	battle	ベイリット	ふっ……今の私より\n強いヤツなんか存在しないわ‼		

@@ -1,10 +1,10 @@
 id	box	speaker	jp	en	snes
-DATA_HEX2_HEX16A.PAC_5.5.0	battle	エト	（また闘わなければ\nならないのか……⁉）		
-DATA_HEX2_HEX16A.PAC_5.5.1	battle	エト	（しかし……\nもう負けはしないっ‼）		
-DATA_HEX2_HEX16A.PAC_5.12.0	battle	ベイリット	くっ……甘く見過ぎていたか⁉\n次はこうは行かないよ‼		
-DATA_HEX2_HEX16A.PAC_5.289.0	battle	マルレーネ	エトさん、すばやさの種を\n見つけました。		
-DATA_HEX2_HEX16A.PAC_5.290.0	battle	ガリバン	エト殿、すばやさの種を\n見つけたぞい。		
-DATA_HEX2_HEX16A.PAC_5.353.0	battle	マルレーネ	エトさん、力の種を\n見つけました。		
-DATA_HEX2_HEX16A.PAC_5.354.0	battle	ガリバン	エト殿、力の種を見つけたぞい。		
-DATA_HEX2_HEX16A.PAC_5.385.0	battle	マルレーネ	エトさん、守りの種を\n見つけました。		
-DATA_HEX2_HEX16A.PAC_5.386.0	battle	ガリバン	エト殿、守りの種を見つけたぞい。		
+DATA_HEX2_HEX16A.PAC_5.5.0	battle	エト	（また闘わなければ\nならないのか……⁉）	(Must I fight this battle again...?!)	
+DATA_HEX2_HEX16A.PAC_5.5.1	battle	エト	（しかし……\nもう負けはしないっ‼）	(But... I will not lose this time!!)	
+DATA_HEX2_HEX16A.PAC_5.12.0	battle	ベイリット	くっ……甘く見過ぎていたか⁉\n次はこうは行かないよ‼	Ngh... Did I take them too lightly?! Next time won't go like this!!	
+DATA_HEX2_HEX16A.PAC_5.289.0	battle	マルレーネ	エトさん、すばやさの種を\n見つけました。	Eto-san, I found a Seed of Speed.	
+DATA_HEX2_HEX16A.PAC_5.290.0	battle	ガリバン	エト殿、すばやさの種を\n見つけたぞい。	Eto-dono, I found a Seed of Speed, I tell ye.	
+DATA_HEX2_HEX16A.PAC_5.353.0	battle	マルレーネ	エトさん、力の種を\n見つけました。	Eto-san, I found a Seed of Power.	
+DATA_HEX2_HEX16A.PAC_5.354.0	battle	ガリバン	エト殿、力の種を見つけたぞい。	Eto-dono, I found a Seed of Power, I tell ye.	
+DATA_HEX2_HEX16A.PAC_5.385.0	battle	マルレーネ	エトさん、守りの種を\n見つけました。	Eto-san, I found a Seed of Defense.	
+DATA_HEX2_HEX16A.PAC_5.386.0	battle	ガリバン	エト殿、守りの種を見つけたぞい。	Eto-dono, I found a Seed of Defense, I tell ye.	

@@ -1,55 +1,55 @@
 id	box	speaker	jp	en	snes
-DATA_HEX2_HEX28A.PAC_5.0.0	battle	スチュアート	プルシア、気を付けろよ‼		
-DATA_HEX2_HEX28A.PAC_5.1.0	battle	プルシア	分かってる、にいさん。		
-DATA_HEX2_HEX28A.PAC_5.2.0	battle	アイーダ	何だってあたしがガキのお守りを\nしなきゃならないんだい⁉		
-DATA_HEX2_HEX28A.PAC_5.3.0	battle	ディック	あねさん、\n甘く見ない方がいいですぜ。		
-DATA_HEX2_HEX28A.PAC_5.3.1	battle	ディック	俺なんか逃げ帰るのが\nやっとでしたからね。		
-DATA_HEX2_HEX28A.PAC_5.4.0	battle	アイーダ	はん、大した相手じゃ\nないだろうさ。		
-DATA_HEX2_HEX28A.PAC_5.4.1	battle	アイーダ	あらあら……どうやら\nおいでなすったようだねえ。\nほら……いくよ‼		
-DATA_HEX2_HEX28A.PAC_5.5.0	battle	エト	みんな、\nもうすぐマルクスの村だぞ‼		
-DATA_HEX2_HEX28A.PAC_5.6.0	battle	カケル	うわあ……さ、さむいなあ……。		
-DATA_HEX2_HEX28A.PAC_5.7.0	battle	ネレイド	あそこを渡れるのかしら……？		
-DATA_HEX2_HEX28A.PAC_5.8.0	battle	ゴロンゴン	マルクスにはおいしいバナナが\nあるかもしれない。		
-DATA_HEX2_HEX28A.PAC_5.9.0	battle	ガリバン	大砲は重いから\n氷の上を渡るのは怖いぞい。		
-DATA_HEX2_HEX28A.PAC_5.10.0	battle	セイル	僕……恐いよおっ‼		
-DATA_HEX2_HEX28A.PAC_5.11.0	battle	エト	自信を持て、みんな‼\nよーし、一気に渡るぞ‼		
-DATA_HEX2_HEX28A.PAC_5.12.0	battle	カケル	あーこわかった。\nきんちょうしたよ。		
-DATA_HEX2_HEX28A.PAC_5.13.0	battle	セイル	そ、空を飛べててよかったあ。\n僕が一番乗りだよ。		
-DATA_HEX2_HEX28A.PAC_5.14.0	battle	エト	ふう、なんとか乗り切ったぞ‼		
-DATA_HEX2_HEX28A.PAC_5.15.0	battle	ナターシャ	やっとマルクスの村ね‼\n早くあったまりましょう。		
-DATA_HEX2_HEX28A.PAC_5.17.0	battle	ネレイド	やりました‼\nみなさん、\n早く村に入りましょう‼		
-DATA_HEX2_HEX28A.PAC_5.20.1	battle	ゴロンゴン	しかしバナナちゃんが\nこおってしまった……。		
-DATA_HEX2_HEX28A.PAC_5.21.0	battle	マルレーネ	マルクスの村を解放しました。		
-DATA_HEX2_HEX28A.PAC_5.42.0	battle	サラ	みなさん、ルシフォン軍は\n追っ払いました‼		
-DATA_HEX2_HEX28A.PAC_5.43.0	battle	エト	マルレーネ、やつらの動きに\n気をつけろ‼		
-DATA_HEX2_HEX28A.PAC_5.44.0	battle	ナターシャ	ルシフォン軍を\n全滅させてやるわ‼		
-DATA_HEX2_HEX28A.PAC_5.45.0	battle	ネレイド	ナターシャさんには、絶対に\n負けないんだから。		
-DATA_HEX2_HEX28A.PAC_5.46.0	battle	カルタス	俺の名前はカルタスだ‼		
-DATA_HEX2_HEX28A.PAC_5.47.0	battle	カケル	マルクスの村を奪うよ‼		
-DATA_HEX2_HEX28A.PAC_5.48.0	battle	メイフェア	エトさん、私との約束を\n忘れないでくださいね‼		
-DATA_HEX2_HEX28A.PAC_5.49.0	battle	クラリス	マルクスの村目指して、\n突撃だあ‼		
-DATA_HEX2_HEX28A.PAC_5.50.0	battle	ヘレネ	誰かけがをしていませんか？		
-DATA_HEX2_HEX28A.PAC_5.51.0	battle	ベイリット	私の力、今こそ見せてあげるわ‼		
-DATA_HEX2_HEX28A.PAC_5.52.0	battle	セイラ	カケル、私が援護するわ‼		
-DATA_HEX2_HEX28A.PAC_5.53.0	battle	ネクラマンサー	ぶつぶつぶつ、私こそが\n最高の魔導師なのだ。		
-DATA_HEX2_HEX28A.PAC_5.54.0	battle	ジーナ	爆弾が必要な方、私に声を\nかけてね。		
-DATA_HEX2_HEX28A.PAC_5.55.0	battle	ピエール	うおおおっ‼ルシフォン軍めっ‼		
-DATA_HEX2_HEX28A.PAC_5.57.0	battle	バルカン	みんな邪魔だぞ‼\nマルクスの村はどこだ⁉		
-DATA_HEX2_HEX28A.PAC_5.58.0	battle	ロイドン	さ、さてと、どこかで読書でも\nしてようかな。		
-DATA_HEX2_HEX28A.PAC_5.59.0	battle	サラ	この世界に平和を取り戻すためよ、\nすなおに死んでちょーだい‼		
-DATA_HEX2_HEX28A.PAC_5.60.0	battle	ヒスバルト	今度は本気で行くぞ‼\n覚悟しろ‼		
-DATA_HEX2_HEX28A.PAC_5.69.0	battle	チーフォン	今度こそお前達、\n全滅させてやるね。		
-DATA_HEX2_HEX28A.PAC_5.71.0	battle	チーフォン	兵隊へっても、\n私まだまだ強いね。		
-DATA_HEX2_HEX28A.PAC_5.82.0	battle	ワイルデン	今度はてかげんなしだ‼\n覚悟しろ‼		
-DATA_HEX2_HEX28A.PAC_5.93.0	battle	コスケ	貴様らの命、今日ここで\n終わりにしてくれる‼		
-DATA_HEX2_HEX28A.PAC_5.96.0	battle	サイゾウ	そう何度も貴様らのようなやつら\nに負けはせん‼いくぞ‼		
-DATA_HEX2_HEX28A.PAC_5.148.0	battle	ロココ	くそっ、一時てったいだ‼		
-DATA_HEX2_HEX28A.PAC_5.149.0	battle	ダイン	お、覚えていろ‼\n今に必ず……‼		
-DATA_HEX2_HEX28A.PAC_5.150.0	battle	ピペロ	次こそは貴様らを倒してみせる‼\n必ずな‼		
-DATA_HEX2_HEX28A.PAC_5.151.0	battle	チーフォン	わ、私死ぬのいやあるーっ‼		
-DATA_HEX2_HEX28A.PAC_5.152.0	battle	フィーンド	今に見ときやー‼		
-DATA_HEX2_HEX28A.PAC_5.153.0	battle	スチュアート	くそっ、修行のしなおしだ‼		
-DATA_HEX2_HEX28A.PAC_5.154.0	battle	プルシア	見てなさいよ、\nいつかぜーったいに\nあんた達に勝ってやるんだから。		
-DATA_HEX2_HEX28A.PAC_5.156.0	battle	ディック	や、やられた……オォース‼		
-DATA_HEX2_HEX28A.PAC_5.161.0	battle	トニー	こんな所で死にたくはないからな、\n俺はとんずらさせてもらうぜ‼		
-DATA_HEX2_HEX28A.PAC_5.164.0	battle	ダービー	わしは不滅だーーっ‼		
+DATA_HEX2_HEX28A.PAC_5.0.0	battle	スチュアート	プルシア、気を付けろよ‼	Prussia, be careful!!	
+DATA_HEX2_HEX28A.PAC_5.1.0	battle	プルシア	分かってる、にいさん。	I know, big brother.	
+DATA_HEX2_HEX28A.PAC_5.2.0	battle	アイーダ	何だってあたしがガキのお守りを\nしなきゃならないんだい⁉	Why the heck do I have to babysit these brats?!	
+DATA_HEX2_HEX28A.PAC_5.3.0	battle	ディック	あねさん、\n甘く見ない方がいいですぜ。	Boss lady, you'd better not take them lightly.	
+DATA_HEX2_HEX28A.PAC_5.3.1	battle	ディック	俺なんか逃げ帰るのが\nやっとでしたからね。	I barely made it out of there alive myself.	
+DATA_HEX2_HEX28A.PAC_5.4.0	battle	アイーダ	はん、大した相手じゃ\nないだろうさ。	Hah, I bet they're nothing special.	
+DATA_HEX2_HEX28A.PAC_5.4.1	battle	アイーダ	あらあら……どうやら\nおいでなすったようだねえ。\nほら……いくよ‼	Well, well... looks like they've shown up. Come on... let's go!!	
+DATA_HEX2_HEX28A.PAC_5.5.0	battle	エト	みんな、\nもうすぐマルクスの村だぞ‼	Everyone, Marcus is just ahead!!	
+DATA_HEX2_HEX28A.PAC_5.6.0	battle	カケル	うわあ……さ、さむいなあ……。	Brrr... I-it's so cold...	
+DATA_HEX2_HEX28A.PAC_5.7.0	battle	ネレイド	あそこを渡れるのかしら……？	Can we really cross over there...?	
+DATA_HEX2_HEX28A.PAC_5.8.0	battle	ゴロンゴン	マルクスにはおいしいバナナが\nあるかもしれない。	Maybe Marcus has tasty bananas.	
+DATA_HEX2_HEX28A.PAC_5.9.0	battle	ガリバン	大砲は重いから\n氷の上を渡るのは怖いぞい。	Cannons are heavy, so crossing the ice is scary, I tell ye.	
+DATA_HEX2_HEX28A.PAC_5.10.0	battle	セイル	僕……恐いよおっ‼	I... I'm scaaared!!	
+DATA_HEX2_HEX28A.PAC_5.11.0	battle	エト	自信を持て、みんな‼\nよーし、一気に渡るぞ‼	Have confidence, everyone!! All right, we cross in one go!!	
+DATA_HEX2_HEX28A.PAC_5.12.0	battle	カケル	あーこわかった。\nきんちょうしたよ。	Phew, that was scary. I was so nervous.	
+DATA_HEX2_HEX28A.PAC_5.13.0	battle	セイル	そ、空を飛べててよかったあ。\n僕が一番乗りだよ。	G-good thing I can fly. I'm the first one across.	
+DATA_HEX2_HEX28A.PAC_5.14.0	battle	エト	ふう、なんとか乗り切ったぞ‼	Whew, we somehow made it through!!	
+DATA_HEX2_HEX28A.PAC_5.15.0	battle	ナターシャ	やっとマルクスの村ね‼\n早くあったまりましょう。	Marcus at last!! Let's hurry and warm up.	
+DATA_HEX2_HEX28A.PAC_5.17.0	battle	ネレイド	やりました‼\nみなさん、\n早く村に入りましょう‼	We did it!! Everyone, let's hurry into the village!!	
+DATA_HEX2_HEX28A.PAC_5.20.1	battle	ゴロンゴン	しかしバナナちゃんが\nこおってしまった……。	But my precious bananas have frozen...	
+DATA_HEX2_HEX28A.PAC_5.21.0	battle	マルレーネ	マルクスの村を解放しました。	We have liberated Marcus.	
+DATA_HEX2_HEX28A.PAC_5.42.0	battle	サラ	みなさん、ルシフォン軍は\n追っ払いました‼	Everyone, we've chased off Lushifon's army!!	
+DATA_HEX2_HEX28A.PAC_5.43.0	battle	エト	マルレーネ、やつらの動きに\n気をつけろ‼	Marlene, watch their movements!!	
+DATA_HEX2_HEX28A.PAC_5.44.0	battle	ナターシャ	ルシフォン軍を\n全滅させてやるわ‼	I'll wipe out Lushifon's army!!	
+DATA_HEX2_HEX28A.PAC_5.45.0	battle	ネレイド	ナターシャさんには、絶対に\n負けないんだから。	I'm absolutely not losing to Natasha-san.	
+DATA_HEX2_HEX28A.PAC_5.46.0	battle	カルタス	俺の名前はカルタスだ‼	My name is Cartas!!	
+DATA_HEX2_HEX28A.PAC_5.47.0	battle	カケル	マルクスの村を奪うよ‼	Let's take Marcus!!	
+DATA_HEX2_HEX28A.PAC_5.48.0	battle	メイフェア	エトさん、私との約束を\n忘れないでくださいね‼	Eto-san, don't forget your promise to me!!	
+DATA_HEX2_HEX28A.PAC_5.49.0	battle	クラリス	マルクスの村目指して、\n突撃だあ‼	Head for Marcus, chaaarge!!	
+DATA_HEX2_HEX28A.PAC_5.50.0	battle	ヘレネ	誰かけがをしていませんか？	Is anyone hurt?	
+DATA_HEX2_HEX28A.PAC_5.51.0	battle	ベイリット	私の力、今こそ見せてあげるわ‼	Now I'll show you my power!!	
+DATA_HEX2_HEX28A.PAC_5.52.0	battle	セイラ	カケル、私が援護するわ‼	Kakeru, I'll cover you!!	
+DATA_HEX2_HEX28A.PAC_5.53.0	battle	ネクラマンサー	ぶつぶつぶつ、私こそが\n最高の魔導師なのだ。	Mutter mutter mutter... I am the greatest sorcerer of all.	
+DATA_HEX2_HEX28A.PAC_5.54.0	battle	ジーナ	爆弾が必要な方、私に声を\nかけてね。	Anyone who needs a bomb, just give me a shout.	
+DATA_HEX2_HEX28A.PAC_5.55.0	battle	ピエール	うおおおっ‼ルシフォン軍めっ‼	Raaagh!! Damn you, Lushifon's army!!	
+DATA_HEX2_HEX28A.PAC_5.57.0	battle	バルカン	みんな邪魔だぞ‼\nマルクスの村はどこだ⁉	Out of my way, all of you!! Where's Marcus?!	
+DATA_HEX2_HEX28A.PAC_5.58.0	battle	ロイドン	さ、さてと、どこかで読書でも\nしてようかな。	W-well then, maybe I'll go do some reading somewhere.	
+DATA_HEX2_HEX28A.PAC_5.59.0	battle	サラ	この世界に平和を取り戻すためよ、\nすなおに死んでちょーだい‼	It's to bring peace back to this world, so be good and die for me!!	
+DATA_HEX2_HEX28A.PAC_5.60.0	battle	ヒスバルト	今度は本気で行くぞ‼\n覚悟しろ‼	This time I'm going all out!! Prepare yourselves!!	
+DATA_HEX2_HEX28A.PAC_5.69.0	battle	チーフォン	今度こそお前達、\n全滅させてやるね。	This time I wipe you all out, yes.	
+DATA_HEX2_HEX28A.PAC_5.71.0	battle	チーフォン	兵隊へっても、\n私まだまだ強いね。	Even with less soldiers, I still very strong, yes.	
+DATA_HEX2_HEX28A.PAC_5.82.0	battle	ワイルデン	今度はてかげんなしだ‼\n覚悟しろ‼	No holding back this time!! Prepare yourselves!!	
+DATA_HEX2_HEX28A.PAC_5.93.0	battle	コスケ	貴様らの命、今日ここで\n終わりにしてくれる‼	Your lives end here today!!	
+DATA_HEX2_HEX28A.PAC_5.96.0	battle	サイゾウ	そう何度も貴様らのようなやつら\nに負けはせん‼いくぞ‼	I won't lose to the likes of you again and again!! Here I come!!	
+DATA_HEX2_HEX28A.PAC_5.148.0	battle	ロココ	くそっ、一時てったいだ‼	Damn, temporary retreat!!	
+DATA_HEX2_HEX28A.PAC_5.149.0	battle	ダイン	お、覚えていろ‼\n今に必ず……‼	Y-you'll pay for this!! Just you wait...!!	
+DATA_HEX2_HEX28A.PAC_5.150.0	battle	ピペロ	次こそは貴様らを倒してみせる‼\n必ずな‼	Next time I'll defeat you!! Count on it!!	
+DATA_HEX2_HEX28A.PAC_5.151.0	battle	チーフォン	わ、私死ぬのいやあるーっ‼	I-I no want to die, yes!!	
+DATA_HEX2_HEX28A.PAC_5.152.0	battle	フィーンド	今に見ときやー‼	You just wait and see!!	
+DATA_HEX2_HEX28A.PAC_5.153.0	battle	スチュアート	くそっ、修行のしなおしだ‼	Damn, back to training!!	
+DATA_HEX2_HEX28A.PAC_5.154.0	battle	プルシア	見てなさいよ、\nいつかぜーったいに\nあんた達に勝ってやるんだから。	Just you watch, someday I'm totally gonna beat you!	
+DATA_HEX2_HEX28A.PAC_5.156.0	battle	ディック	や、やられた……オォース‼	I-I'm beaten... Ooosh!!	
+DATA_HEX2_HEX28A.PAC_5.161.0	battle	トニー	こんな所で死にたくはないからな、\n俺はとんずらさせてもらうぜ‼	I don't wanna die in a place like this, so I'm making a run for it!!	
+DATA_HEX2_HEX28A.PAC_5.164.0	battle	ダービー	わしは不滅だーーっ‼	I am immortaaal!!	

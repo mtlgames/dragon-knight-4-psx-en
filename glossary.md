@@ -51,7 +51,8 @@ SNES translation's glossary (`../dragon-knight-4`), whose names and terms carry 
 | ソニアの街 | the town of Sonia | |
 | レイモンド王国 | the Kingdom of Raymond | レイモンド王 = the King of Raymond |
 | レイモンド大陸 | the Raymond continent | |
-| ロンボニ王国 / ロンボニ大陸 | the Kingdom of Romboni / the Romboni continent | |
+| ロンボニ王国 | the Kingdom of Romboni | |
+| ロンボニ大陸 | the Romboni continent | |
 | ライムリン(王国/大陸) | Limerin | |
 | ドラゴニア大陸 | the Dragonia continent | |
 | ユリシーズ(の街) | Ulysses | |
@@ -80,9 +81,17 @@ SNES translation's glossary (`../dragon-knight-4`), whose names and terms carry 
 | 四天王 | the Four Heavenly Kings | |
 | 部隊 | unit / troops | SRPG squads |
 | 〜隊 | the X Squad | e.g. カルタス隊 = Cartas's Squad |
-| 力の種 / 守りの種 | Seed of Power / Seed of Defense | |
+| 力の種 | Seed of Power | |
+| 守りの種 | Seed of Defense | |
+| 三魔将 | the Three Demon Generals | |
+| デスバレー | Death Valley | also written デス・バレー |
+| ストーンゴーレム | Stone Golem | |
+| 大砲隊 | Cannon Squad | not 砲術隊 (Gunnery Squad) |
 | すばやさの種 | Seed of Speed | raises Move Range (battle text) |
-| 攻撃力 / 防御力 / 移動力 / 攻撃範囲 | Attack / Defense / Move Range / Range | stat names as in the unit info box |
+| 攻撃力 | Attack | stat names as in the unit info box |
+| 防御力 | Defense | |
+| 移動力 | Move Range | |
+| 攻撃範囲 | Range | |
 | 訓練所 | the training ground | |
 | ホワイトドラゴン | the White Dragon | |
 | エルフ(一族) | elf / the elves | |

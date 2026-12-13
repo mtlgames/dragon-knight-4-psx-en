@@ -57,7 +57,12 @@ Run `python -X utf8 tools/batches.py check <batch>` and fix every reported id un
   read the look-alike that fits and report `UNSURE: id - kanji X read as Y`.
 
 ## Notes from earlier batches
-- (none yet)
+- Chinese-style sentence-final ある (Fu, Chifon, Chan Ja): pidgin English ending ", aru" ("You people gonna die,
+  aru"). Kansai dialect (Damon, Ed, Fiend, Beat): casual folksy English ("ya", "nothin'"), no fixed tic.
+- 部隊 = squad / troops; 〜隊 = Squad. 大砲隊 Cannon Squad (not Gunnery). デスバレーの村 the village of Death Valley.
+- Honorifics over SNES wording: Charon's ハーディス様 -> "Hardis-sama", 殿 -> "-dono" (the SNES "Master X" is out).
+- Enemy units in one battle often share lines: keep matching wording; party members saying the same thing in
+  turn each keep their own voice.
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.

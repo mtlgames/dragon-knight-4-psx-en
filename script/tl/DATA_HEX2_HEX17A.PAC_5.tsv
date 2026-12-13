@@ -1,5 +1,5 @@
 id	box	speaker	jp	en	snes
-DATA_HEX2_HEX17A.PAC_5.5.0	battle	エト	（ナターシャは\n私が守ってみせる‼）		
-DATA_HEX2_HEX17A.PAC_5.21.0	battle	ベイリット	な……なぜあんなヤツらに\n負けるんだ⁉\nなぜ……⁉		
-DATA_HEX2_HEX17A.PAC_5.21.1	battle	ベイリット	やむを得ん……退くよっ‼		
-DATA_HEX2_HEX17A.PAC_5.30.0	battle	リュカオン	俺の攻撃、受けてみな‼		
+DATA_HEX2_HEX17A.PAC_5.5.0	battle	エト	（ナターシャは\n私が守ってみせる‼）	(I will protect Natasha!!)	
+DATA_HEX2_HEX17A.PAC_5.21.0	battle	ベイリット	な……なぜあんなヤツらに\n負けるんだ⁉\nなぜ……⁉	Wh... Why would I lose to the likes of them?! Why...?!	
+DATA_HEX2_HEX17A.PAC_5.21.1	battle	ベイリット	やむを得ん……退くよっ‼	No choice... Fall back!!	
+DATA_HEX2_HEX17A.PAC_5.30.0	battle	リュカオン	俺の攻撃、受けてみな‼	Take my attack!!	

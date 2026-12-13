@@ -29,11 +29,30 @@ TAIL = re.compile(r'(?:\[[0-9A-F]{4}\])+$')
 JP = re.compile(r'[぀-ヿ㐀-鿿]')
 
 
-def group_of(stem):
+def menu_group(n):
+    """The menu field MWSET.PAC#2 string n is drawn in (docs/boxes.tsv)."""
+    if n < 224:
+        return 'menu_name'
+    if n == 423 or 426 <= n <= 430 or 447 <= n <= 450:
+        return 'menu_system'
+    if n < 423:
+        return 'menu_attack'
+    if n < 426:
+        return 'menu_stats'
+    if n < 466:
+        return 'menu_prompt'
+    if n < 471:
+        return 'menu_confirm'
+    if n < 506:
+        return 'menu_message'
+    return 'menu_savetitle' if n < 550 else 'menu_debug'
+
+
+def group_of(stem, n=0):
     if stem.startswith('DATA_ETC_OPEN'):
         return 'opening'
     if stem.startswith('DATA_ETC_MWSET'):
-        return 'menu'
+        return menu_group(n)
     if stem.startswith(('DATA_HEX1_', 'DATA_HEX2_')):
         return 'battle'
     if 'ENDING' in stem or 'END_LYM' in stem:
@@ -83,7 +102,7 @@ def units():
                 if name is not None:
                     speaker = name
                 if JP.search(body):
-                    out.append((stem, '%s.%d.%d' % (stem, si, pi), group_of(stem), speaker, body))
+                    out.append((stem, '%s.%d.%d' % (stem, si, pi), group_of(stem, si), speaker, body))
     return out
 
 

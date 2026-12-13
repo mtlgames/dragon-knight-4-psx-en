@@ -1,7 +1,17 @@
 # group	wrap	line_max	shot	note
 # Text groups of the script blocks (tools/insert.py group_of). px = VWF width owned by the project lint (tools/entext.py width).
-# Limits measured in the marker build with tools/debug/view.lua rulers (docs/re/vwf.md). Every box draws only the stored breaks.
+# Dialogue limits measured in the marker build with tools/debug/view.lua rulers (docs/re/vwf.md); menu_* see each note.
+# Every box draws only the stored breaks. tools/wrap.py reads line_max from here.
 town	px	234	docs/screenshots/boxes/town.png	MAT*_A.PAC/SHIN*.DAT portrait box, m05: name line + 3 lines; 39 x m = 234 px fits from x=78 (screen edge ~312); EXE line buffer: max 39 tokens per line incl. spaces; 121 glyphs on one page drew whole (no page cap)
 battle	px	234	docs/screenshots/boxes/battle.png	HEX*.PAC map-battle portrait box, h00: name line + 3 lines, 234 px fits from x=78; PAGE CAP 90 glyph sprites (spaces free), see battle_cap90.png
 opening	px	234	docs/screenshots/boxes/opening_torture.png	OPEN.DAT captions under the CGs (x=16): torture line + 39 x m drawn whole; wider not yet measured; max 39 tokens per line
 ending	px	234	docs/screenshots/boxes/ending.png	ENDING/END_LYM: CG captions and the portrait box (ENDING.BIN's own loops); markers shown, budget taken from the town box (smallest of the two)
+menu_system	px	83	docs/screenshots/boxes/menu_system.png	Battle system menu (MWSET 423, 426-430, 447-450), h09: window inner right edge ~x122, text from x=39; 'Battle Animation' drawn 68 px
+menu_confirm	px	110	docs/screenshots/boxes/menu_confirm.png	YES/NO window (MWSET 466-470), h09 'Head into battle?', h05 'Is this OK?': text x~111, window right edge x~224
+menu_message	px	240	docs/screenshots/boxes/menu_message.png	save-book message box (MWSET 471-505), title load screen: text from x=23 on a 320 px screen; 240 = widest JP line; max 3 lines
+menu_name	px	120	docs/screenshots/boxes/menu_system.png	MWSET 0-223. FIELD NOT SEEN in-game (shot = same VWF renderer only); limit = widest JP line the original draws here
+menu_attack	px	168	docs/screenshots/boxes/menu_system.png	MWSET 224-422. FIELD NOT SEEN in-game; limit = widest JP line
+menu_stats	px	182	docs/screenshots/boxes/menu_system.png	MWSET 424-425. FIELD NOT SEEN in-game; limit = widest JP line incl. [000A] 14 px and [0009] 12 px
+menu_prompt	px	234	docs/screenshots/boxes/menu_system.png	MWSET 431-446, 451-465 item/placement prompts. FIELD NOT SEEN in-game; limit = widest JP line
+menu_savetitle	px	160	docs/screenshots/boxes/menu_message.png	MWSET 506-549 save titles. FIELD NOT SEEN in-game (needs a save); limit = widest JP line
+menu_debug	px	236	docs/screenshots/boxes/menu_system.png	MWSET 550 debug town selector, unreachable in play; limit = widest JP line

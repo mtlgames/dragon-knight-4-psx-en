@@ -1,6 +1,8 @@
 """PAC containers and their LZSS. Format: docs/re/pac.md.
 
 CLI: python -X utf8 tools/pac.py FILE.. -> lists entries."""
+import hashlib
+import os
 import struct
 import sys
 
@@ -51,8 +53,27 @@ def lzss_decode(src):
     return bytes(out[:size]), i
 
 
+CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'work', 'lzss')
+
+
 def lzss_encode(data):
-    """Inverse of lzss_decode: greedy longest match (3..18) over the last 4096 bytes, ring start 0xFEE.
+    """Inverse of lzss_decode, cached in work/lzss by content hash (a full build spends minutes here).
+    A cached stream is used only if it decodes back to data."""
+    path = os.path.join(CACHE, hashlib.sha1(data).hexdigest())
+    if os.path.exists(path):
+        with open(path, 'rb') as f:
+            out = f.read()
+        if lzss_decode(out)[0] == data:
+            return out
+    out = _lzss_encode(data)
+    os.makedirs(CACHE, exist_ok=True)
+    with open(path, 'wb') as f:
+        f.write(out)
+    return out
+
+
+def _lzss_encode(data):
+    """Greedy longest match (3..18) over the last 4096 bytes, ring start 0xFEE.
     Positions before the first byte are the ring's zero fill, so leading zero runs can match there too."""
     out = bytearray(struct.pack('<I', len(data)))
     buf = bytes(0xFEE) + data            # window index k = ring pos (k & 0xFFF) for k >= 0

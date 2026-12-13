@@ -1,12 +1,14 @@
-"""One-command check (pre-commit hook): unit tests in tests/ (+ text lint once batches exist). Exit code gates the commit."""
+"""One-command check (pre-commit hook). Exit code gates the commit; stops at the first failure:
+unit tests, text extraction round trip, batches.py check, then the Phase 7 gate (strict lint, box gate,
+graphics, and a fresh build whose ISO is read back and audited: tools/check_phase7.py)."""
 import os
 import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-r = subprocess.run([sys.executable, '-X', 'utf8', '-m', 'unittest', 'discover', '-s', 'tests', '-t', '.'], cwd=ROOT)
-if r.returncode == 0 and os.path.isfile(os.path.join(ROOT, 'tools', 'check_text.py')):
-    r = subprocess.run([sys.executable, '-X', 'utf8', 'tools/check_text.py'], cwd=ROOT)
-if r.returncode == 0 and os.path.isfile(os.path.join(ROOT, 'tools', 'batches.py')):
-    r = subprocess.run([sys.executable, '-X', 'utf8', 'tools/batches.py', 'check'], cwd=ROOT)
-sys.exit(r.returncode)
+STEPS = (['-m', 'unittest', 'discover', '-s', 'tests', '-t', '.'], ['tools/check_text.py'],
+         ['tools/batches.py', 'check'], ['tools/check_phase7.py'])
+for step in STEPS:
+    r = subprocess.run([sys.executable, '-X', 'utf8', *step], cwd=ROOT)
+    if r.returncode:
+        sys.exit(r.returncode)

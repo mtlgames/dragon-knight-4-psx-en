@@ -43,12 +43,12 @@ FILLER = 'The quick brown fox jumps over the lazy dog. '
 SECTOR = 2048
 
 
-def group_of(bid):
-    """The box a block's text is drawn in (docs/boxes.tsv)."""
+def group_of(bid, i=0):
+    """The box script i of a block is drawn in (docs/boxes.tsv)."""
     if bid.startswith('DATA/ETC/OPEN.DAT'):
         return 'opening'
     if bid.startswith('DATA/ETC/MWSET.PAC'):
-        return 'menu'
+        return pages.menu_group(i)
     if bid.startswith(('DATA/HEX1/', 'DATA/HEX2/')):
         return 'battle'
     if 'ENDING' in bid or 'END_LYM' in bid:
@@ -123,10 +123,10 @@ def block_bytes(data, regs, sid_prefix, rows, bid):
     out = bytearray(data)
     for i, (s, e) in enumerate(regs):
         toks = scripts.tokens(data, s, e)
-        new, pages = marker_tokens(toks, '%s.%d' % (sid_prefix, i))
+        new, found = marker_tokens(toks, '%s.%d' % (sid_prefix, i))
         out[s:e] = struct.pack('<%dH' % len(new), *new)
-        for pid, jp in pages:
-            rows.append((pid, group_of(bid), jp))
+        for pid, jp in found:
+            rows.append((pid, group_of(bid, i), jp))
     assert len(out) == len(data)
     return bytes(out)
 
@@ -163,35 +163,47 @@ def en_tokens(text):
     return out
 
 
+# Pages with no kana/kanji have no translation row: their Japanese punctuation becomes English here (the English
+# font reuses the original punctuation cells, so a copied code would draw another glyph).
+PUNCT = str.maketrans({'。': '.', '？': '?', '！': '!', '‼': '!!', '⁉': '!?', '（': '(', '）': ')'})
+
+
+# Every glyph code an English build may draw: the English font, and the 8 px Latin stat labels (AT DF .. EXP).
+ENGLISH_GLYPHS = set(enfont.CHARS.values()) | set(range(0x180, 0x200))
+
+
 def english_script(toks, box, tl, names, codes, stats):
-    """One script's tokens with every translated page replaced by its wrapped English."""
+    """One script's tokens: every page's ［name］ header and text in English."""
     text = dk4tbl.decode(toks, codes)
     out = []
     for i, pg in enumerate(text.split('{p}')):
         if i:
             out.append(dk4tbl.WAIT)
         lead, name, body, rest = pages.parts(pg)
-        en = tl.get(body.replace('\n', '\\n')) if pages.JP.search(body) else None
-        stats['pages'] += 1
-        if en is None:
-            out += dk4tbl.encode(pg, codes)
-            continue
-        stats['english'] += 1
+        if pages.JP.search(body):
+            en = tl.get(body.replace('\n', '\\n'))
+            if en is None:
+                sys.exit('no translation for page %r' % body)
+            stats['english'] += 1
+        else:
+            en = body.translate(PUNCT)
         out += dk4tbl.encode(lead, codes)
-        if name in names:
+        if name is not None:
+            if name not in names:
+                sys.exit('speaker %r is not in tbl/names.tsv' % name)
             out += en_tokens('［%s］\n' % names[name])
-        elif name is not None:
-            stats.setdefault('no_name', set()).add(name)
-            out += dk4tbl.encode('［%s］\n' % name, codes)
         out += en_tokens(wrap.layout(en, box))
         out += dk4tbl.encode(rest, codes)
+    stray = sorted({t for t in out if is_glyph(t)} - ENGLISH_GLYPHS)
+    if stray:
+        sys.exit('glyph codes with no English glyph %s in %r' % ([hex(t) for t in stray], text))
     return out
 
 
 def english_block(data, regs, bid, tl, names, codes, stats):
     """The block rebuilt: new scripts, header table of word offsets recomputed."""
-    box = group_of(bid)
-    streams = [english_script(scripts.tokens(data, s, e), box, tl, names, codes, stats) for s, e in regs]
+    streams = [english_script(scripts.tokens(data, s, e), group_of(bid, i), tl, names, codes, stats)
+               for i, (s, e) in enumerate(regs)]
     offs, at = [], len(regs)
     for st in streams:
         offs.append(at)
@@ -210,7 +222,7 @@ def script_files(marker=True, base=None):
     if not marker:
         tl, names = load_english()
         codes = dk4tbl.load_codes()
-        stats = {'pages': 0, 'english': 0}
+        stats = {'english': 0}
     for bid, data, regs in blocks:
         rel, _, entry = bid.partition('#')
         if marker:
@@ -233,9 +245,7 @@ def script_files(marker=True, base=None):
             items[int(entry)] = (k, pac.lzss_encode(new) if k == 0x1001 else new)
         out[rel] = pac.pack(items, align)
     if not marker:
-        print('english: %(english)d of %(pages)d pages' % stats)
-        if stats.get('no_name'):
-            print('names missing from tbl/names.tsv (left in Japanese):', ' '.join(sorted(stats['no_name'])))
+        print('english: %d Japanese pages translated' % stats['english'])
     return out, rows
 
 

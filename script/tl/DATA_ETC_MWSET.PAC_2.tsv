@@ -1,448 +1,448 @@
 id	box	speaker	jp	en	snes
-DATA_ETC_MWSET.PAC_2.0.0	menu		カケル	Kakeru	
-DATA_ETC_MWSET.PAC_2.1.0	menu		セイル	Seil	
-DATA_ETC_MWSET.PAC_2.2.0	menu		エト	Eto	
-DATA_ETC_MWSET.PAC_2.3.0	menu		カルタス	Cartas	Cartas,
-DATA_ETC_MWSET.PAC_2.4.0	menu		ネレイド	Nereid	
-DATA_ETC_MWSET.PAC_2.5.0	menu		ナターシャ	Natasha	Natasha
-DATA_ETC_MWSET.PAC_2.6.0	menu		カロン	Charon	Charon,
-DATA_ETC_MWSET.PAC_2.7.0	menu		ゴロンゴン	Gorongon	Gorongon,
-DATA_ETC_MWSET.PAC_2.8.0	menu		ネプチューン	Neptune	
-DATA_ETC_MWSET.PAC_2.9.0	menu		メイフェア	Mayfair	Mayfair,
-DATA_ETC_MWSET.PAC_2.10.0	menu		クラリス	Clarice	Clarice,
-DATA_ETC_MWSET.PAC_2.11.0	menu		パンドラ	Pandora	Pandora,
-DATA_ETC_MWSET.PAC_2.12.0	menu		サントス	Santos	Santos,
-DATA_ETC_MWSET.PAC_2.13.0	menu		ガリバン	Galivan	Galivan,
-DATA_ETC_MWSET.PAC_2.14.0	menu		ビアンカ	Bianca	
-DATA_ETC_MWSET.PAC_2.15.0	menu		ネクラマンサー	Necromancer	Necromancer,
-DATA_ETC_MWSET.PAC_2.16.0	menu		セイラ	Sayla	Sayla,
-DATA_ETC_MWSET.PAC_2.17.0	menu		ロザリンド	Rosalind	Rosalind,
-DATA_ETC_MWSET.PAC_2.18.0	menu		ピエール	Pierre	Pierre,
-DATA_ETC_MWSET.PAC_2.19.0	menu		ジーナ	Gina	
-DATA_ETC_MWSET.PAC_2.20.0	menu		ラビット	Rabbit	Rabbit,
-DATA_ETC_MWSET.PAC_2.21.0	menu		パウエル	Powell	Powell,
-DATA_ETC_MWSET.PAC_2.22.0	menu		レア	Rhea	
-DATA_ETC_MWSET.PAC_2.23.0	menu		ターニャン	Tanyan	Tanyan,
-DATA_ETC_MWSET.PAC_2.24.0	menu		バルカン	Vulcan	Vulcan,
-DATA_ETC_MWSET.PAC_2.25.0	menu		トルル	Torul	
-DATA_ETC_MWSET.PAC_2.27.0	menu		ロイドン	Roydon	
-DATA_ETC_MWSET.PAC_2.28.0	menu		サラ	Sara	
-DATA_ETC_MWSET.PAC_2.29.0	menu		ベイリット	Bayrit	
-DATA_ETC_MWSET.PAC_2.30.0	menu		マルレーネ	Marlene	
-DATA_ETC_MWSET.PAC_2.31.0	menu		ヘレネ	Helene	
-DATA_ETC_MWSET.PAC_2.32.0	menu		ハーディス	Hardis	
-DATA_ETC_MWSET.PAC_2.33.0	menu		シャイア	Shaia	
-DATA_ETC_MWSET.PAC_2.34.0	menu		ランス	Lance	
-DATA_ETC_MWSET.PAC_2.35.0	menu		ココロール	Kokorol	
-DATA_ETC_MWSET.PAC_2.36.0	menu		ムラサメ	Murasame	
-DATA_ETC_MWSET.PAC_2.37.0	menu		フラウナ	Frauna	
-DATA_ETC_MWSET.PAC_2.38.0	menu		シン	Shin	
-DATA_ETC_MWSET.PAC_2.39.0	menu		ラスタ	Rasta	
-DATA_ETC_MWSET.PAC_2.40.0	menu		チェルニー	Czerny	
-DATA_ETC_MWSET.PAC_2.41.0	menu		ジリオラ	Giliola	
-DATA_ETC_MWSET.PAC_2.42.0	menu		チャンドラ	Chandra	
-DATA_ETC_MWSET.PAC_2.43.0	menu		ヒューイ	Huey	
-DATA_ETC_MWSET.PAC_2.44.0	menu		リューイ	Louie	
-DATA_ETC_MWSET.PAC_2.45.0	menu		クーリエ	Courier	
-DATA_ETC_MWSET.PAC_2.46.0	menu		マーベラス	Marvelous	
-DATA_ETC_MWSET.PAC_2.47.0	menu		エミリオ	Emilio	
-DATA_ETC_MWSET.PAC_2.48.0	menu		バルバラ	Barbara	
-DATA_ETC_MWSET.PAC_2.49.0	menu		シャラク	Sharaku	
-DATA_ETC_MWSET.PAC_2.50.0	menu		ディノス	Dinos	
-DATA_ETC_MWSET.PAC_2.51.0	menu		アルフォン	Alfon	
-DATA_ETC_MWSET.PAC_2.52.0	menu		レダ	Leda	
-DATA_ETC_MWSET.PAC_2.53.0	menu		アデル	Adel	
-DATA_ETC_MWSET.PAC_2.54.0	menu		エド	Ed	
-DATA_ETC_MWSET.PAC_2.55.0	menu		ラサーラ	Rasara	
-DATA_ETC_MWSET.PAC_2.56.0	menu		イーグルフェザ	Eagle Feather	
-DATA_ETC_MWSET.PAC_2.57.0	menu		マシュー	Matthew	
-DATA_ETC_MWSET.PAC_2.58.0	menu		リーク	Rieck	
-DATA_ETC_MWSET.PAC_2.59.0	menu		サヤ	Saya	
-DATA_ETC_MWSET.PAC_2.60.0	menu		リコウ	Riko	
-DATA_ETC_MWSET.PAC_2.61.0	menu		ラルク	Lark	
-DATA_ETC_MWSET.PAC_2.62.0	menu		ジャン	Jean	
-DATA_ETC_MWSET.PAC_2.63.0	menu		ヴァイス	Weiss	
-DATA_ETC_MWSET.PAC_2.64.0	menu		バーク	Burke	
-DATA_ETC_MWSET.PAC_2.65.0	menu		チャン・ジャ	Chan Ja	
-DATA_ETC_MWSET.PAC_2.66.0	menu		ダモーン	Damon	
-DATA_ETC_MWSET.PAC_2.67.0	menu		イヨルグ	Iyorg	
-DATA_ETC_MWSET.PAC_2.68.0	menu		ガリュウ	Garyu	
-DATA_ETC_MWSET.PAC_2.69.0	menu		キサラ	Kisara	
-DATA_ETC_MWSET.PAC_2.70.0	menu		カエデマル	Kaedemaru	
-DATA_ETC_MWSET.PAC_2.71.0	menu		ハンゾウ	Hanzo	
-DATA_ETC_MWSET.PAC_2.72.0	menu		ブレイド	Blade	
-DATA_ETC_MWSET.PAC_2.73.0	menu		フェスト	Fest	
-DATA_ETC_MWSET.PAC_2.74.0	menu		ゲレート	Gerete	
-DATA_ETC_MWSET.PAC_2.75.0	menu		ルシフォン	Lushifon	
-DATA_ETC_MWSET.PAC_2.76.0	menu		リュカオン	Lycaon	
-DATA_ETC_MWSET.PAC_2.77.0	menu		ダンク	Dunk	
-DATA_ETC_MWSET.PAC_2.78.0	menu		ディラン	Dylan	
-DATA_ETC_MWSET.PAC_2.79.0	menu		ライザ	Liza	
-DATA_ETC_MWSET.PAC_2.80.0	menu		ザック	Zack	
-DATA_ETC_MWSET.PAC_2.81.0	menu		ハロルド	Harold	
-DATA_ETC_MWSET.PAC_2.82.0	menu		ショウ	Sho	
-DATA_ETC_MWSET.PAC_2.83.0	menu		ライアット	Riot	
-DATA_ETC_MWSET.PAC_2.84.0	menu		ティキ	Tiki	
-DATA_ETC_MWSET.PAC_2.85.0	menu		ユング	Jung	
-DATA_ETC_MWSET.PAC_2.86.0	menu		ビル	Bill	
-DATA_ETC_MWSET.PAC_2.87.0	menu		アイラム	Ailam	
-DATA_ETC_MWSET.PAC_2.88.0	menu		アイーダ	Aida	
-DATA_ETC_MWSET.PAC_2.90.0	menu		リディア	Lydia	
-DATA_ETC_MWSET.PAC_2.91.0	menu		ナイア	Naia	
-DATA_ETC_MWSET.PAC_2.92.0	menu		モリス	Morris	
-DATA_ETC_MWSET.PAC_2.93.0	menu		I・ゴーレム	I-Golem	
-DATA_ETC_MWSET.PAC_2.94.0	menu		ウィンク	Wink	
-DATA_ETC_MWSET.PAC_2.95.0	menu		ラッセル	Russell	
-DATA_ETC_MWSET.PAC_2.96.0	menu		ラディン	Radin	
-DATA_ETC_MWSET.PAC_2.97.0	menu		キリサメ	Kirisame	
-DATA_ETC_MWSET.PAC_2.98.0	menu		ユリアン	Julian	
-DATA_ETC_MWSET.PAC_2.99.0	menu		オーディン	Odin	
-DATA_ETC_MWSET.PAC_2.100.0	menu		シオン	Shion	
-DATA_ETC_MWSET.PAC_2.101.0	menu		ウィンストン	Winston	
-DATA_ETC_MWSET.PAC_2.102.0	menu		ジャンヌ	Jeanne	
-DATA_ETC_MWSET.PAC_2.103.0	menu		マウルヤ	Maurya	
-DATA_ETC_MWSET.PAC_2.104.0	menu		ヒンレック	Hinrek	
-DATA_ETC_MWSET.PAC_2.105.0	menu		ロートレック	Lautrec	
-DATA_ETC_MWSET.PAC_2.106.0	menu		ボドニー	Bodney	
-DATA_ETC_MWSET.PAC_2.107.0	menu		エクシリア	Exilia	
-DATA_ETC_MWSET.PAC_2.108.0	menu		ソナタ	Sonata	
-DATA_ETC_MWSET.PAC_2.109.0	menu		ベリンダ	Belinda	
-DATA_ETC_MWSET.PAC_2.110.0	menu		セイメイ	Seimei	
-DATA_ETC_MWSET.PAC_2.111.0	menu		フュージオン	Fusion	
-DATA_ETC_MWSET.PAC_2.112.0	menu		ファンス	Fance	
-DATA_ETC_MWSET.PAC_2.113.0	menu		フィーア	Fia	
-DATA_ETC_MWSET.PAC_2.114.0	menu		ファンベル	Fanbell	
-DATA_ETC_MWSET.PAC_2.115.0	menu		トービー	Toby	
-DATA_ETC_MWSET.PAC_2.116.0	menu		カイリヒ	Kailich	
-DATA_ETC_MWSET.PAC_2.117.0	menu		ダコー	Dako	
-DATA_ETC_MWSET.PAC_2.118.0	menu		ヒコック	Hickok	
-DATA_ETC_MWSET.PAC_2.119.0	menu		キャライ	Kyarai	
-DATA_ETC_MWSET.PAC_2.120.0	menu		ラーラ	Lara	
-DATA_ETC_MWSET.PAC_2.121.0	menu		カエイ	Kaei	
-DATA_ETC_MWSET.PAC_2.122.0	menu		アンシェル	Anschel	
-DATA_ETC_MWSET.PAC_2.123.0	menu		ジキール	Jekyll	
-DATA_ETC_MWSET.PAC_2.124.0	menu		エリオン	Elion	
-DATA_ETC_MWSET.PAC_2.125.0	menu		ダービー	Derby	
-DATA_ETC_MWSET.PAC_2.126.0	menu		フー	Fu	
-DATA_ETC_MWSET.PAC_2.127.0	menu		ビート	Beat	
-DATA_ETC_MWSET.PAC_2.128.0	menu		シュナハイム	Schnaheim	
-DATA_ETC_MWSET.PAC_2.129.0	menu		フォウディ	Fowdy	
-DATA_ETC_MWSET.PAC_2.130.0	menu		ルシア	Lucia	
-DATA_ETC_MWSET.PAC_2.131.0	menu		コスケ	Kosuke	
-DATA_ETC_MWSET.PAC_2.132.0	menu		サイゾウ	Saizo	
-DATA_ETC_MWSET.PAC_2.133.0	menu		バッシュ	Bash	
-DATA_ETC_MWSET.PAC_2.134.0	menu		ミシェル	Michel	
-DATA_ETC_MWSET.PAC_2.135.0	menu		ミノース	Minos	
-DATA_ETC_MWSET.PAC_2.136.0	menu		パスカル	Pascal	
-DATA_ETC_MWSET.PAC_2.137.0	menu		アム	Am	
-DATA_ETC_MWSET.PAC_2.138.0	menu		ワイルデン	Wilden	
-DATA_ETC_MWSET.PAC_2.139.0	menu		トーマス	Thomas	
-DATA_ETC_MWSET.PAC_2.140.0	menu		ディック	Dick	
-DATA_ETC_MWSET.PAC_2.141.0	menu		クアトロ	Quattro	
-DATA_ETC_MWSET.PAC_2.142.0	menu		エミリア	Emilia	
-DATA_ETC_MWSET.PAC_2.143.0	menu		スカーロイ	Skarloey	
-DATA_ETC_MWSET.PAC_2.144.0	menu		ハンク	Hank	
-DATA_ETC_MWSET.PAC_2.145.0	menu		ニコ	Nico	
-DATA_ETC_MWSET.PAC_2.146.0	menu		レイチェル	Rachel	
-DATA_ETC_MWSET.PAC_2.147.0	menu		メサール	Mesar	
-DATA_ETC_MWSET.PAC_2.148.0	menu		マサトール	Masatol	
-DATA_ETC_MWSET.PAC_2.149.0	menu		M・ゴーレム	M-Golem	
-DATA_ETC_MWSET.PAC_2.150.0	menu		ビクトリア	Victoria	
-DATA_ETC_MWSET.PAC_2.151.0	menu		ジョセフ	Joseph	
-DATA_ETC_MWSET.PAC_2.152.0	menu		ノーサラートン	Northallerton	
-DATA_ETC_MWSET.PAC_2.153.0	menu		シグレ	Shigure	
-DATA_ETC_MWSET.PAC_2.154.0	menu		カリスト	Callisto	
-DATA_ETC_MWSET.PAC_2.155.0	menu		ギルモア	Gilmore	
-DATA_ETC_MWSET.PAC_2.156.0	menu		ラッツ	Ratz	
-DATA_ETC_MWSET.PAC_2.157.0	menu		ヒスバルト	Hisbart	
-DATA_ETC_MWSET.PAC_2.158.0	menu		リオ	Rio	
-DATA_ETC_MWSET.PAC_2.159.0	menu		ダリウス	Darius	
-DATA_ETC_MWSET.PAC_2.160.0	menu		ヒッチコック	Hitchcock	
-DATA_ETC_MWSET.PAC_2.161.0	menu		リッチバック	Richback	
-DATA_ETC_MWSET.PAC_2.162.0	menu		ロココ	Rococo	
-DATA_ETC_MWSET.PAC_2.163.0	menu		クワイエット	Quiet	
-DATA_ETC_MWSET.PAC_2.164.0	menu		アリア	Aria	
-DATA_ETC_MWSET.PAC_2.165.0	menu		イプトール	Iptor	
-DATA_ETC_MWSET.PAC_2.166.0	menu		シダラ	Shidara	
-DATA_ETC_MWSET.PAC_2.167.0	menu		モノホーン	Monohorn	
-DATA_ETC_MWSET.PAC_2.168.0	menu		シャンバラ	Shambala	
-DATA_ETC_MWSET.PAC_2.169.0	menu		ピットフィン	Pitfin	
-DATA_ETC_MWSET.PAC_2.170.0	menu		アルバーノ	Albano	
-DATA_ETC_MWSET.PAC_2.171.0	menu		バホール	Bahol	
-DATA_ETC_MWSET.PAC_2.172.0	menu		エリーン	Eileen	
-DATA_ETC_MWSET.PAC_2.173.0	menu		マッドキャップ	Madcap	
-DATA_ETC_MWSET.PAC_2.174.0	menu		トニー	Tony	
-DATA_ETC_MWSET.PAC_2.175.0	menu		デューラ	Dura	
-DATA_ETC_MWSET.PAC_2.176.0	menu		ルファナ	Rufana	
-DATA_ETC_MWSET.PAC_2.177.0	menu		ヨイチ	Yoichi	
-DATA_ETC_MWSET.PAC_2.178.0	menu		クライス	Kreis	
-DATA_ETC_MWSET.PAC_2.179.0	menu		ダイン	Dain	
-DATA_ETC_MWSET.PAC_2.180.0	menu		ピペロ	Pipero	
-DATA_ETC_MWSET.PAC_2.181.0	menu		ラフキンス	Rafkins	
-DATA_ETC_MWSET.PAC_2.182.0	menu		チーフォン	Chifon	
-DATA_ETC_MWSET.PAC_2.183.0	menu		フィーンド	Fiend	
-DATA_ETC_MWSET.PAC_2.184.0	menu		ジュラス	Juras	
-DATA_ETC_MWSET.PAC_2.185.0	menu		シナド	Shinado	
-DATA_ETC_MWSET.PAC_2.186.0	menu		アルアリーシェ	Alarishe	
-DATA_ETC_MWSET.PAC_2.187.0	menu		ナパトローネ	Napatrone	
-DATA_ETC_MWSET.PAC_2.188.0	menu		テンコウ	Tenko	
-DATA_ETC_MWSET.PAC_2.189.0	menu		バーレット	Barrett	
-DATA_ETC_MWSET.PAC_2.190.0	menu		ロービル	Robil	
-DATA_ETC_MWSET.PAC_2.191.0	menu		ウォリ	Wori	
-DATA_ETC_MWSET.PAC_2.192.0	menu		レオン	Leon	
-DATA_ETC_MWSET.PAC_2.193.0	menu		セレス	Ceres	
-DATA_ETC_MWSET.PAC_2.194.0	menu		チュリス	Churis	
-DATA_ETC_MWSET.PAC_2.195.0	menu		ドニゴール	Donegal	
-DATA_ETC_MWSET.PAC_2.196.0	menu		ブルーノ	Bruno	
-DATA_ETC_MWSET.PAC_2.197.0	menu		スチュアート	Stuart	
-DATA_ETC_MWSET.PAC_2.198.0	menu		プルシア	Prussia	
-DATA_ETC_MWSET.PAC_2.199.0	menu		カラビナー	Carabiner	
-DATA_ETC_MWSET.PAC_2.200.0	menu		ディ・レイ	Di Ray	
-DATA_ETC_MWSET.PAC_2.201.0	menu		ブリッツ	Blitz	
-DATA_ETC_MWSET.PAC_2.202.0	menu		アキュラジー	Accuracy	
-DATA_ETC_MWSET.PAC_2.203.0	menu		テラ	Terra	
-DATA_ETC_MWSET.PAC_2.204.0	menu		ニブリック	Niblick	
-DATA_ETC_MWSET.PAC_2.205.0	menu		P・ゴーレム	P-Golem	
-DATA_ETC_MWSET.PAC_2.207.0	menu		ドウム	Doum	
-DATA_ETC_MWSET.PAC_2.208.0	menu		商人アスパル	Aspar the Merchant	
-DATA_ETC_MWSET.PAC_2.209.0	menu		剣士隊	Swordsman Squad	
-DATA_ETC_MWSET.PAC_2.210.0	menu		ドラゴンナイト歩兵隊	Dragon Knight Foot Squad	
-DATA_ETC_MWSET.PAC_2.211.0	menu		ドラゴンナイト飛行隊	Dragon Knight Air Squad	
-DATA_ETC_MWSET.PAC_2.212.0	menu		魔法隊	Magic Squad	
-DATA_ETC_MWSET.PAC_2.213.0	menu		騎馬隊	Cavalry Squad	
-DATA_ETC_MWSET.PAC_2.214.0	menu		弓矢隊	Archery Squad	
-DATA_ETC_MWSET.PAC_2.215.0	menu		大砲隊	Cannon Squad	
-DATA_ETC_MWSET.PAC_2.216.0	menu		忍者隊	Ninja Squad	
-DATA_ETC_MWSET.PAC_2.217.0	menu		戦斧隊	Axe Squad	
-DATA_ETC_MWSET.PAC_2.218.0	menu		格闘隊	Brawler Squad	
-DATA_ETC_MWSET.PAC_2.219.0	menu		工作隊	Sapper Squad	
-DATA_ETC_MWSET.PAC_2.220.0	menu		ルシフォン隊	Lushifon's Squad	
-DATA_ETC_MWSET.PAC_2.221.0	menu		ストーンゴーレム隊	Stone Golem Squad	
-DATA_ETC_MWSET.PAC_2.222.0	menu		僧侶隊	Priest Squad	
-DATA_ETC_MWSET.PAC_2.223.0	menu		ライトフォール	Light Fall	
-DATA_ETC_MWSET.PAC_2.224.0	menu		ホーリーシャイン	Holy Shine	
-DATA_ETC_MWSET.PAC_2.225.0	menu		ラストジャッジメント	Last Judgment	
-DATA_ETC_MWSET.PAC_2.226.0	menu		リバウンドアタック	Rebound Attack	
-DATA_ETC_MWSET.PAC_2.227.0	menu		グレートスピン	Great Spin	
-DATA_ETC_MWSET.PAC_2.228.0	menu		風神剣	Wind God Sword	
-DATA_ETC_MWSET.PAC_2.229.0	menu		雷神剣	Thunder God Sword	
-DATA_ETC_MWSET.PAC_2.230.0	menu		四天輪聖剣	Four Rings Holy Sword	
-DATA_ETC_MWSET.PAC_2.231.0	menu		壊塵斬	Ruin Slash	
-DATA_ETC_MWSET.PAC_2.232.0	menu		鋼針剣	Steel Needle Sword	
-DATA_ETC_MWSET.PAC_2.233.0	menu		覇王斬	King Slash	
-DATA_ETC_MWSET.PAC_2.234.0	menu		トルネード	Tornado	
-DATA_ETC_MWSET.PAC_2.235.0	menu		ヒートストーム	Heat Storm	
-DATA_ETC_MWSET.PAC_2.236.0	menu		ニードルサイクロン	Needle Cyclone	
-DATA_ETC_MWSET.PAC_2.237.0	menu		フェニックスアタック	Phoenix Attack	
-DATA_ETC_MWSET.PAC_2.238.0	menu		ファイアーウェーブ	Fire Wave	
-DATA_ETC_MWSET.PAC_2.239.0	menu		ファイナルフレアー	Final Flare	
-DATA_ETC_MWSET.PAC_2.240.0	menu		ローズレイン	Rose Rain	
-DATA_ETC_MWSET.PAC_2.241.0	menu		ブラッディローズ	Bloody Rose	
-DATA_ETC_MWSET.PAC_2.242.0	menu		グランドローズ	Grand Rose	
-DATA_ETC_MWSET.PAC_2.243.0	menu		針槍	Needle Spear	
-DATA_ETC_MWSET.PAC_2.244.0	menu		流星槍	Meteor Spear	
-DATA_ETC_MWSET.PAC_2.245.0	menu		猛虎撃滅槍	Fierce Tiger Doom Spear	
-DATA_ETC_MWSET.PAC_2.246.0	menu		海烈剣	Raging Sea Sword	
-DATA_ETC_MWSET.PAC_2.247.0	menu		深青波三段	Deep Blue Triple Wave	
-DATA_ETC_MWSET.PAC_2.248.0	menu		龍神剣	Dragon God Sword	
-DATA_ETC_MWSET.PAC_2.249.0	menu		二本射ち	Double Shot	
-DATA_ETC_MWSET.PAC_2.250.0	menu		静雲の矢	Still Cloud Arrow	
-DATA_ETC_MWSET.PAC_2.251.0	menu		エルフの願い	Elf's Wish	
-DATA_ETC_MWSET.PAC_2.253.0	menu		流星の矢	Meteor Arrow	
-DATA_ETC_MWSET.PAC_2.255.0	menu		スターライト	Starlight	
-DATA_ETC_MWSET.PAC_2.256.0	menu		デッドリーダンス	Deadly Dance	
-DATA_ETC_MWSET.PAC_2.257.0	menu		ラストステージ	Last Stage	
-DATA_ETC_MWSET.PAC_2.258.0	menu		五投手裏剣	Five Shuriken Throw	
-DATA_ETC_MWSET.PAC_2.259.0	menu		霞分身	Mist Clone	
-DATA_ETC_MWSET.PAC_2.260.0	menu		鬼神晃滅斬	Demon God Flash Slash	
-DATA_ETC_MWSET.PAC_2.261.0	menu		爆撃砲	Blast Cannon	
-DATA_ETC_MWSET.PAC_2.262.0	menu		爆天砲	Sky Blast Cannon	
-DATA_ETC_MWSET.PAC_2.263.0	menu		爆滅砲	Doom Blast Cannon	
-DATA_ETC_MWSET.PAC_2.264.0	menu		ヒートソード	Heat Sword	
-DATA_ETC_MWSET.PAC_2.265.0	menu		ムーンサルトソード	Moonsault Sword	
-DATA_ETC_MWSET.PAC_2.266.0	menu		ソーラーレイソード	Solar Ray Sword	
-DATA_ETC_MWSET.PAC_2.267.0	menu		氷撃嵐	Ice Strike Storm	
-DATA_ETC_MWSET.PAC_2.268.0	menu		凍風撃	Frost Wind Strike	
-DATA_ETC_MWSET.PAC_2.269.0	menu		氷簾昇	Rising Ice Curtain	
-DATA_ETC_MWSET.PAC_2.270.0	menu		桜	Cherry Blossom	
-DATA_ETC_MWSET.PAC_2.271.0	menu		霞	Mist	
-DATA_ETC_MWSET.PAC_2.272.0	menu		紅連	Crimson Lotus	
-DATA_ETC_MWSET.PAC_2.273.0	menu		すごいたいほうこうげき	Super Cannon Attack	
-DATA_ETC_MWSET.PAC_2.274.0	menu		すぺしゃるぼんばー	Special Bomber	
-DATA_ETC_MWSET.PAC_2.275.0	menu		すーぱーでらっくすたいほうX	Super Deluxe Cannon X	
-DATA_ETC_MWSET.PAC_2.276.0	menu		グレネードアタック	Grenade Attack	
-DATA_ETC_MWSET.PAC_2.277.0	menu		ウェーブブロウ	Wave Blow	
-DATA_ETC_MWSET.PAC_2.278.0	menu		アトミックボンバー	Atomic Bomber	
-DATA_ETC_MWSET.PAC_2.279.0	menu		ジーナ特製はれつ爆弾	Gina's Special Burst Bomb	
-DATA_ETC_MWSET.PAC_2.280.0	menu		ジーナ特製仕込み爆弾	Gina's Special Trick Bomb	
-DATA_ETC_MWSET.PAC_2.281.0	menu		ジーナ特製撃滅爆弾	Gina's Special Doom Bomb	
-DATA_ETC_MWSET.PAC_2.282.0	menu		ファイアーシャット	Fire Shut	
-DATA_ETC_MWSET.PAC_2.283.0	menu		ライジングブラスト	Rising Blast	
-DATA_ETC_MWSET.PAC_2.284.0	menu		カーネルエクスプロージョン	Kernel Explosion	
-DATA_ETC_MWSET.PAC_2.285.0	menu		炎霞弾	Flame Haze Shell	
-DATA_ETC_MWSET.PAC_2.286.0	menu		震烈弾	Quake Shell	
-DATA_ETC_MWSET.PAC_2.287.0	menu		滅烈爆撃弾	Doom Blast Shell	
-DATA_ETC_MWSET.PAC_2.288.0	menu		シルフィードアロー	Sylphid Arrow	
-DATA_ETC_MWSET.PAC_2.289.0	menu		グノメアタック	Gnome Attack	
-DATA_ETC_MWSET.PAC_2.290.0	menu		ファイアードラゴン	Fire Dragon	
-DATA_ETC_MWSET.PAC_2.291.0	menu		フレームサクセション	Flame Succession	
-DATA_ETC_MWSET.PAC_2.292.0	menu		サンダープレート	Thunder Plate	
-DATA_ETC_MWSET.PAC_2.293.0	menu		イリュージョンフロード	Illusion Fraud	
-DATA_ETC_MWSET.PAC_2.294.0	menu		スティンガー砲	Stinger Cannon	
-DATA_ETC_MWSET.PAC_2.295.0	menu		パンツァー砲	Panzer Cannon	
-DATA_ETC_MWSET.PAC_2.296.0	menu		アストロス砲	Astros Cannon	
-DATA_ETC_MWSET.PAC_2.297.0	menu		フリーズブレス	Freeze Breath	
-DATA_ETC_MWSET.PAC_2.298.0	menu		ブリザードウォール	Blizzard Wall	
-DATA_ETC_MWSET.PAC_2.299.0	menu		アイスシールブレス	Ice Seal Breath	
-DATA_ETC_MWSET.PAC_2.300.0	menu		ファーブニルサンダー	Fafnir Thunder	
-DATA_ETC_MWSET.PAC_2.301.0	menu		ライトニングフレアー	Lightning Flare	
-DATA_ETC_MWSET.PAC_2.302.0	menu		火炎の書	Book of Flame	
-DATA_ETC_MWSET.PAC_2.303.0	menu		水撃の書	Book of Water Strikes	
-DATA_ETC_MWSET.PAC_2.304.0	menu		黒魔術の書	Book of Black Magic	
-DATA_ETC_MWSET.PAC_2.305.0	menu		レ・ラルス・ラピス	Re Lars Lapis	
-DATA_ETC_MWSET.PAC_2.306.0	menu		メレ・ラルス・ビアル	Mele Lars Bial	
-DATA_ETC_MWSET.PAC_2.307.0	menu		カレ・ラルス・シンテ	Kare Lars Shinte	
-DATA_ETC_MWSET.PAC_2.308.0	menu		邪黒波	Evil Black Wave	
-DATA_ETC_MWSET.PAC_2.309.0	menu		狂影拳	Mad Shadow Fist	
-DATA_ETC_MWSET.PAC_2.310.0	menu		夜魔狼撃拳	Night Demon Wolf Fist	
-DATA_ETC_MWSET.PAC_2.311.0	menu		ドラゴシュート	Drago Shoot	
-DATA_ETC_MWSET.PAC_2.312.0	menu		ドラゴライズシュート	Drago Rise Shoot	
-DATA_ETC_MWSET.PAC_2.313.0	menu		ウィバーショット	Wyver Shot	
-DATA_ETC_MWSET.PAC_2.314.0	menu		白き祈り	White Prayer	
-DATA_ETC_MWSET.PAC_2.315.0	menu		天の恵み	Heaven's Blessing	
-DATA_ETC_MWSET.PAC_2.316.0	menu		天使の歌	Angel's Song	
-DATA_ETC_MWSET.PAC_2.317.0	menu		イビルラーヴァ	Evil Lava	
-DATA_ETC_MWSET.PAC_2.318.0	menu		ゴーストグラビテーション	Ghost Gravitation	
-DATA_ETC_MWSET.PAC_2.319.0	menu		カオスゲート	Chaos Gate	
-DATA_ETC_MWSET.PAC_2.322.0	menu		ラスト\nジャッジメント	Last\nJudgment	
-DATA_ETC_MWSET.PAC_2.334.0	menu		フェニックス\nアタック	Phoenix\nAttack	
-DATA_ETC_MWSET.PAC_2.370.0	menu		すごい\nたいほうこうげき	Super Cannon\nAttack	
-DATA_ETC_MWSET.PAC_2.372.0	menu		すーぱーでらっくす\nたいほうX	Super Deluxe\nCannon X	
-DATA_ETC_MWSET.PAC_2.376.0	menu		ジーナ特製\nはれつ爆弾	Gina's Special\nBurst Bomb	
-DATA_ETC_MWSET.PAC_2.377.0	menu		ジーナ特製\n仕込み爆弾	Gina's Special\nTrick Bomb	
-DATA_ETC_MWSET.PAC_2.378.0	menu		ジーナ特製\n撃滅爆弾	Gina's Special\nDoom Bomb	
-DATA_ETC_MWSET.PAC_2.381.0	menu		カーネル\nエクスプロージョン	Kernel\nExplosion	
-DATA_ETC_MWSET.PAC_2.388.0	menu		フレーム\nサクセション	Flame\nSuccession	
-DATA_ETC_MWSET.PAC_2.390.0	menu		イリュージョン\nフロード	Illusion\nFraud	
-DATA_ETC_MWSET.PAC_2.397.0	menu		ファーブニル\nサンダー	Fafnir\nThunder	
-DATA_ETC_MWSET.PAC_2.398.0	menu		ライトニング\nフレアー	Lightning\nFlare	
-DATA_ETC_MWSET.PAC_2.402.0	menu		レ・ラルス・\nラピス	Re Lars\nLapis	
-DATA_ETC_MWSET.PAC_2.403.0	menu		メレ・ラルス・\nビアル	Mele Lars\nBial	
-DATA_ETC_MWSET.PAC_2.404.0	menu		カレ・ラルス・\nシンテ	Kare Lars\nShinte	
-DATA_ETC_MWSET.PAC_2.409.0	menu		ドラゴライズ\nシュート	Drago Rise\nShoot	
-DATA_ETC_MWSET.PAC_2.415.0	menu		ゴースト\nグラビテーション	Ghost\nGravitation	
-DATA_ETC_MWSET.PAC_2.418.0	menu		残存数／	Men/	
-DATA_ETC_MWSET.PAC_2.419.0	menu		攻撃力	Attack	
-DATA_ETC_MWSET.PAC_2.420.0	menu		射程距離	Range	
-DATA_ETC_MWSET.PAC_2.421.0	menu		防御力	Defense	
-DATA_ETC_MWSET.PAC_2.422.0	menu		移動範囲	Move Range	
-DATA_ETC_MWSET.PAC_2.423.0	menu		特殊攻撃	Special Attack	
-DATA_ETC_MWSET.PAC_2.424.0	menu		LV[0009][0009][0009][0009][0009]残存数／	LV[0009][0009][0009][0009][0009]Men/	
-DATA_ETC_MWSET.PAC_2.425.0	menu		攻撃力[000A][000A][000A][000A][000A][000A][000A]射程距離\n防御力[000A][000A][000A][000A][000A][000A][000A]移動範囲	Attack[000A][000A][000A][000A][000A][000A][000A]Range\nDefense[000A][000A][000A][000A][000A][000A][000A]Move Range	
-DATA_ETC_MWSET.PAC_2.426.0	menu		移動	Move	
-DATA_ETC_MWSET.PAC_2.427.0	menu		音声	Voice	
-DATA_ETC_MWSET.PAC_2.428.0	menu		サウンド	Sound	
-DATA_ETC_MWSET.PAC_2.429.0	menu		ステータス	Status	
-DATA_ETC_MWSET.PAC_2.430.0	menu		アイテム	Items	
-DATA_ETC_MWSET.PAC_2.436.0	menu		どれを使いますか？	Which one will you use?	
-DATA_ETC_MWSET.PAC_2.437.0	menu		守りの種	Seed of Defense	
-DATA_ETC_MWSET.PAC_2.438.0	menu		力の種	Seed of Power	
-DATA_ETC_MWSET.PAC_2.439.0	menu		光の種	Seed of Light	
-DATA_ETC_MWSET.PAC_2.440.0	menu		いくつ使いますか？	How many will you use?	
-DATA_ETC_MWSET.PAC_2.441.0	menu		誰に使いますか	Use it on whom?	
-DATA_ETC_MWSET.PAC_2.442.0	menu		主人公ユニットの配置です	Place the hero's unit.	
-DATA_ETC_MWSET.PAC_2.443.0	menu		あと	Place	
-DATA_ETC_MWSET.PAC_2.444.0	menu		人	more	
-DATA_ETC_MWSET.PAC_2.446.0	menu		ユニットを配置して下さい[000A][000A]あと[000A][0009]人	Place your units.[000A][000A]Left:[000A][0009]	
-DATA_ETC_MWSET.PAC_2.447.0	menu		バトルアニメ	Battle Animation	
-DATA_ETC_MWSET.PAC_2.449.0	menu		撤[000A]退	Retreat[000A]	
-DATA_ETC_MWSET.PAC_2.450.0	menu		ターン終了	End Turn	
-DATA_ETC_MWSET.PAC_2.466.0	menu		撤退しますか？	Retreat?	
-DATA_ETC_MWSET.PAC_2.467.0	menu		出撃しますか？	Head into battle?	
-DATA_ETC_MWSET.PAC_2.468.0	menu		街を出ますか？	Leave town?	
-DATA_ETC_MWSET.PAC_2.469.0	menu		誰を呼びますか？	Who will you call?	
-DATA_ETC_MWSET.PAC_2.470.0	menu		よろしいですか？	Is this OK?	
-DATA_ETC_MWSET.PAC_2.471.0	menu		メモリーカードを調べて\nみよう……	Let's have a look at\nthe memory card...	
-DATA_ETC_MWSET.PAC_2.472.0	menu		おや、データがいっぱいで、\n冒険の記録ができないよ。	Hmm, the card is full, so I\ncan't record your adventure.	
-DATA_ETC_MWSET.PAC_2.473.0	menu		おや？メモリーカードが差さって\nないぞ。	Huh? There's no memory card\ninserted.	
-DATA_ETC_MWSET.PAC_2.474.0	menu		新しいメモリーカードだね。\n初期化するかい？	A new memory card, eh?\nShall I format it?	
-DATA_ETC_MWSET.PAC_2.475.0	menu		おや、確かこのノートには\n何か書いたはずなんだが……	Hmm, I'm sure I wrote something\nin this notebook before...	
-DATA_ETC_MWSET.PAC_2.475.1	menu		どの街まで書き込んだか\nわからないけど、\nこのノートに書き込むかい？	I can't tell which town it goes\nup to, but shall I write\nin this notebook?	
-DATA_ETC_MWSET.PAC_2.476.0	menu		どのノートに書き込むんだい？	Which notebook shall I write in?	
-DATA_ETC_MWSET.PAC_2.477.0	menu		よし、書き込んだぞ‼	There, all written down!!	
-DATA_ETC_MWSET.PAC_2.478.0	menu		おや、メモリーカードを\n抜いたらいけないよ。	Whoa, don't pull out\nthe memory card.	
-DATA_ETC_MWSET.PAC_2.479.0	menu		冒険の記録の途中に\nメモリーカードを抜いたら\n記録できないぞ。	If you pull out the memory card\nwhile I'm recording your adventure,\nI can't record it.	
-DATA_ETC_MWSET.PAC_2.480.0	menu		おや、初期化が出来ないようだぞ。\nメモリーカードが\n壊れているのかもしれないぞ。	Hmm, I can't seem to format it.\nThe memory card\nmay be damaged.	
-DATA_ETC_MWSET.PAC_2.480.1	menu		すまないけどもう一度\nさしなおしてもらえるかい？	Sorry, but could you\nreinsert it once more?	
-DATA_ETC_MWSET.PAC_2.481.0	menu		初期化の途中にメモリーカードを\n抜いたらいけないよ。	Don't pull out the memory card\nwhile it's formatting.	
-DATA_ETC_MWSET.PAC_2.482.0	menu		おや、冒険の記録が出来ないぞ。\nメモリーカードが\n壊れているのかもしれないな。	Hmm, I can't record the adventure.\nThe memory card\nmay be damaged.	
-DATA_ETC_MWSET.PAC_2.482.1	menu		悪いけどもう一度さしなおして\nもらえるかい？	Sorry, but could you reinsert\nit once more?	
-DATA_ETC_MWSET.PAC_2.483.0	menu		おや、メモリーカードが\n壊れているぞ。	Hmm, the memory card\nis damaged.	
-DATA_ETC_MWSET.PAC_2.484.0	menu		カリカリカリ……	Scritch scritch scritch...	
-DATA_ETC_MWSET.PAC_2.485.0	menu		このノートでいいのかい？	This notebook, then?	
-DATA_ETC_MWSET.PAC_2.486.0	menu		また今度、\n話しを聞かせてほしいな。	Do tell me more stories\nanother time.	
-DATA_ETC_MWSET.PAC_2.487.0	menu		ひやかしはこまるな、\nカケル君。	No teasing now,\nKakeru-kun.	
-DATA_ETC_MWSET.PAC_2.487.1	menu		メモリーカードが差さって\nないじゃないか。	There's no memory card\nin there!	
-DATA_ETC_MWSET.PAC_2.488.0	menu		君らしくないじゃないか、\nエト君。	That's not like you,\nEto-kun.	
-DATA_ETC_MWSET.PAC_2.489.0	menu		カケル君……\nいいかげんにしてくれよ。	Kakeru-kun...\ngive it a rest, will you?	
-DATA_ETC_MWSET.PAC_2.490.0	menu		エト君、なんてことを‼\nいいかげんにしてくれよ。	Eto-kun, how could you!!\nGive it a rest, will you?	
-DATA_ETC_MWSET.PAC_2.491.0	menu		僕だって怒るよ、カケル君‼\nこう見えても、剣士の腕前は\n軽く5LVはあるんだからね‼	Even I get angry, Kakeru-kun!!\nI may not look it, but my\nswordsmanship is easily LV 5!!	
-DATA_ETC_MWSET.PAC_2.492.0	menu		僕だって怒るよ、エト君‼\nペンは剣よりも強し……\nというだろ⁉	Even I get angry, Eto-kun!!\nThe pen is mightier than the\nsword... as they say, right?!	
-DATA_ETC_MWSET.PAC_2.493.0	menu		新しい冒険をはじめます。\nよろしいですか？	Start a new adventure.\nIs that OK?	
-DATA_ETC_MWSET.PAC_2.494.0	menu		メモリーカードをチェックしています……。	Checking the memory card...	
-DATA_ETC_MWSET.PAC_2.495.0	menu		このデータでよろしいですか？	Use this data?	
-DATA_ETC_MWSET.PAC_2.496.0	menu		ロード中です……\nメモリーカードを抜かないで下さい。	Loading...\nDo not remove the memory card.	
-DATA_ETC_MWSET.PAC_2.497.0	menu		その冒険のノートには\nロード出来るデータがありません。	That adventure notebook has\nno data that can be loaded.	
-DATA_ETC_MWSET.PAC_2.498.0	menu		よし、初期化したぞ‼	There, it's formatted!!	
-DATA_ETC_MWSET.PAC_2.499.0	menu		けしけしけし……	Scrub scrub scrub...	
-DATA_ETC_MWSET.PAC_2.500.0	menu		冒険のノートを選んで下さい。	Choose an adventure notebook.	
-DATA_ETC_MWSET.PAC_2.501.0	menu		メモリーカードがありません。\nメモリーカードを差して下さい。	No memory card.\nPlease insert a memory card.	
-DATA_ETC_MWSET.PAC_2.502.0	menu		ロードに失敗しました。\nデータが壊れています。	Loading failed.\nThe data is corrupted.	
-DATA_ETC_MWSET.PAC_2.502.1	menu		念のためもう一度差しなおして\n試して下さい。	To be safe, reinsert the card\nand try again.	
-DATA_ETC_MWSET.PAC_2.503.0	menu		ロードに失敗しました。\nメモリーカードが壊れています。	Loading failed.\nThe memory card is damaged.	
-DATA_ETC_MWSET.PAC_2.504.0	menu		メモリーカードが壊れています。	The memory card is damaged.	
-DATA_ETC_MWSET.PAC_2.505.0	menu		メモリーカードが抜かれました‼	The memory card was removed!!	
-DATA_ETC_MWSET.PAC_2.506.0	menu		「カケル、\n[000A][000A]ソニアの街にて」	"Kakeru,\n[000A][000A]in the town of Sonia"	
-DATA_ETC_MWSET.PAC_2.507.0	menu		「カケル、\n[000A][000A]レイモンド王国にて」	"Kakeru,\n[000A][000A]in the Kingdom of Raymond"	
-DATA_ETC_MWSET.PAC_2.508.0	menu		「カケル、\n[000A][000A]ユリシーズの街にて」	"Kakeru,\n[000A][000A]in the town of Ulysses"	
-DATA_ETC_MWSET.PAC_2.509.0	menu		「カケル、\n[000A][000A]ラビニアの街にて」	"Kakeru,\n[000A][000A]in the town of Lavinia"	
-DATA_ETC_MWSET.PAC_2.510.0	menu		「カケル、\n[000A][000A]トリアノンの村にて」	"Kakeru,\n[000A][000A]in the village of Trianon"	
-DATA_ETC_MWSET.PAC_2.511.0	menu		「カケル、\n[000A][000A]シーボーズの港街にて」	"Kakeru,\n[000A][000A]in the port town of Seaboze"	
-DATA_ETC_MWSET.PAC_2.512.0	menu		「カケル、\n[000A][000A]カラープの港街にて」	"Kakeru,\n[000A][000A]in the port town of Karap"	
-DATA_ETC_MWSET.PAC_2.513.0	menu		「カケル、\n[000A][000A]ロンボニ王国にて」	"Kakeru,\n[000A][000A]in the Kingdom of Romboni"	
-DATA_ETC_MWSET.PAC_2.514.0	menu		「カケル、\n[000A][000A]ミシエルの街にて」	"Kakeru,\n[000A][000A]in the town of Michiel"	
-DATA_ETC_MWSET.PAC_2.515.0	menu		「カケル、\n[000A][000A]ホビットの村にて」	"Kakeru,\n[000A][000A]in the Hobbit village"	
-DATA_ETC_MWSET.PAC_2.516.0	menu		「カケル、\n[000A][000A]プレイズの港街にて」	"Kakeru,\n[000A][000A]in the port town of Blaze"	
-DATA_ETC_MWSET.PAC_2.517.0	menu		「カケル、\n[000A][000A]孤島の生活五日目」	"Kakeru,\n[000A][000A]island life, day 5"	
-DATA_ETC_MWSET.PAC_2.518.0	menu		「カケル、\n[000A][000A]孤島の生活一ヶ月目」	"Kakeru,\n[000A][000A]island life, month 1"	
-DATA_ETC_MWSET.PAC_2.519.0	menu		「カケル、\n[000A][000A]タスタの港街にて」	"Kakeru,\n[000A][000A]in the port town of Tasta"	
-DATA_ETC_MWSET.PAC_2.520.0	menu		「カケル、\n[000A][000A]デスバレーの村にて」	"Kakeru,\n[000A][000A]in the village of Death Valley"	
-DATA_ETC_MWSET.PAC_2.521.0	menu		「カケル、\n[000A][000A]ドラゴンの砦にて」	"Kakeru,\n[000A][000A]at the Dragon Fortress"	
-DATA_ETC_MWSET.PAC_2.522.0	menu		「カケル、\n[000A][000A]ドワラルの村にて」	"Kakeru,\n[000A][000A]in the village of Dwaral"	
-DATA_ETC_MWSET.PAC_2.523.0	menu		「カケル、\n[000A][000A]ポーの港街にて」	"Kakeru,\n[000A][000A]in the port town of Poe"	
-DATA_ETC_MWSET.PAC_2.524.0	menu		「カケル、\n[000A][000A]ディノの港街にて」	"Kakeru,\n[000A][000A]in the port town of Dino"	
-DATA_ETC_MWSET.PAC_2.525.0	menu		「カケル、\n[000A][000A]マルクスの村にて」	"Kakeru,\n[000A][000A]in the village of Marcus"	
-DATA_ETC_MWSET.PAC_2.526.0	menu		「カケル、\n[000A][000A]リーゼンの街にて」	"Kakeru,\n[000A][000A]in the town of Riesen"	
-DATA_ETC_MWSET.PAC_2.527.0	menu		「カケル、\n[000A][000A]ライムリン王国にて」	"Kakeru,\n[000A][000A]in the Kingdom of Limerin"	
-DATA_ETC_MWSET.PAC_2.528.0	menu		「エト、\n[000A][000A]レイモンド王国にて」	"Eto,\n[000A][000A]in the Kingdom of Raymond"	
-DATA_ETC_MWSET.PAC_2.529.0	menu		「エト、\n[000A][000A]ユリシーズの街にて」	"Eto,\n[000A][000A]in the town of Ulysses"	
-DATA_ETC_MWSET.PAC_2.530.0	menu		「エト、\n[000A][000A]ラビニアの街にて」	"Eto,\n[000A][000A]in the town of Lavinia"	
-DATA_ETC_MWSET.PAC_2.531.0	menu		「エト、\n[000A][000A]トリアノンの村にて」	"Eto,\n[000A][000A]in the village of Trianon"	
-DATA_ETC_MWSET.PAC_2.532.0	menu		「エト、\n[000A][000A]シーボーズの港街にて」	"Eto,\n[000A][000A]in the port town of Seaboze"	
-DATA_ETC_MWSET.PAC_2.533.0	menu		「エト、\n[000A][000A]カラープの港街にて」	"Eto,\n[000A][000A]in the port town of Karap"	
-DATA_ETC_MWSET.PAC_2.534.0	menu		「エト、\n[000A][000A]ロンボニ王国にて」	"Eto,\n[000A][000A]in the Kingdom of Romboni"	
-DATA_ETC_MWSET.PAC_2.535.0	menu		「エト、\n[000A][000A]ミシエルの街にて」	"Eto,\n[000A][000A]in the town of Michiel"	
-DATA_ETC_MWSET.PAC_2.536.0	menu		「エト、\n[000A][000A]ホビットの村にて」	"Eto,\n[000A][000A]in the Hobbit village"	
-DATA_ETC_MWSET.PAC_2.537.0	menu		「エト、\n[000A][000A]プレイズの港街にて」	"Eto,\n[000A][000A]in the port town of Blaze"	
-DATA_ETC_MWSET.PAC_2.538.0	menu		「エト、\n[000A][000A]孤島の生活五日目」	"Eto,\n[000A][000A]island life, day 5"	
-DATA_ETC_MWSET.PAC_2.539.0	menu		「エト、\n[000A][000A]孤島の生活一ヶ月目」	"Eto,\n[000A][000A]island life, month 1"	
-DATA_ETC_MWSET.PAC_2.540.0	menu		「エト、\n[000A][000A]タスタの港街にて」	"Eto,\n[000A][000A]in the port town of Tasta"	
-DATA_ETC_MWSET.PAC_2.541.0	menu		「エト、\n[000A][000A]ドラゴンの砦にて」	"Eto,\n[000A][000A]at the Dragon Fortress"	
-DATA_ETC_MWSET.PAC_2.543.0	menu		「エト、\n[000A][000A]ドワラルの村にて」	"Eto,\n[000A][000A]in the village of Dwaral"	
-DATA_ETC_MWSET.PAC_2.544.0	menu		「エト、\n[000A][000A]ポーの港街にて」	"Eto,\n[000A][000A]in the port town of Poe"	
-DATA_ETC_MWSET.PAC_2.545.0	menu		「エト、\n[000A][000A]ディノの港街にて」	"Eto,\n[000A][000A]in the port town of Dino"	
-DATA_ETC_MWSET.PAC_2.546.0	menu		「エト、\n[000A][000A]マルクスの村にて」	"Eto,\n[000A][000A]in the village of Marcus"	
-DATA_ETC_MWSET.PAC_2.547.0	menu		「エト、\n[000A][000A]リーゼンの街にて」	"Eto,\n[000A][000A]in the town of Riesen"	
-DATA_ETC_MWSET.PAC_2.548.0	menu		「エト、\n[000A][000A]ライムリン王国にて」	"Eto,\n[000A][000A]in the Kingdom of Limerin"	
-DATA_ETC_MWSET.PAC_2.549.0	menu		メッセージ更新中\nお話し出来ません	Updating messages.\nCannot talk right now.	
-DATA_ETC_MWSET.PAC_2.550.0	menu		街セレクター[000A][000A]イベントつき\n[000A]\nm00[000A]m01[000A]m02[000A]m03[000A]m04\nm05[000A]m06[000A]m07[000A]m08[000A]m09\nm10[000A]m11[000A]m12[000A]m13[000A]m14\nm15[000A]m16[000A]m17[000A]m18[000A]m19\nm20[000A]m21[000A]m22[000A]m23[000A]m24\n[0602]m01[000A]m02[000A]m03[000A]m04[000A]m05\nm06[000A]m07[000A]m08[000A]m09[000A]m10\nm11[000A]m12[000A]m13[000A]m14[000A]m15\nm17[000A]m18[000A]m19[000A]m20[000A]m21\nm22[000A]m23[000A]m24[000A]x24[000A]end	Town Selector[000A][000A]With Events\n[000A]\nm00[000A]m01[000A]m02[000A]m03[000A]m04\nm05[000A]m06[000A]m07[000A]m08[000A]m09\nm10[000A]m11[000A]m12[000A]m13[000A]m14\nm15[000A]m16[000A]m17[000A]m18[000A]m19\nm20[000A]m21[000A]m22[000A]m23[000A]m24\n[0602]m01[000A]m02[000A]m03[000A]m04[000A]m05\nm06[000A]m07[000A]m08[000A]m09[000A]m10\nm11[000A]m12[000A]m13[000A]m14[000A]m15\nm17[000A]m18[000A]m19[000A]m20[000A]m21\nm22[000A]m23[000A]m24[000A]x24[000A]end	
+DATA_ETC_MWSET.PAC_2.0.0	menu_name		カケル	Kakeru	
+DATA_ETC_MWSET.PAC_2.1.0	menu_name		セイル	Seil	
+DATA_ETC_MWSET.PAC_2.2.0	menu_name		エト	Eto	
+DATA_ETC_MWSET.PAC_2.3.0	menu_name		カルタス	Cartas	Cartas,
+DATA_ETC_MWSET.PAC_2.4.0	menu_name		ネレイド	Nereid	
+DATA_ETC_MWSET.PAC_2.5.0	menu_name		ナターシャ	Natasha	Natasha
+DATA_ETC_MWSET.PAC_2.6.0	menu_name		カロン	Charon	Charon,
+DATA_ETC_MWSET.PAC_2.7.0	menu_name		ゴロンゴン	Gorongon	Gorongon,
+DATA_ETC_MWSET.PAC_2.8.0	menu_name		ネプチューン	Neptune	
+DATA_ETC_MWSET.PAC_2.9.0	menu_name		メイフェア	Mayfair	Mayfair,
+DATA_ETC_MWSET.PAC_2.10.0	menu_name		クラリス	Clarice	Clarice,
+DATA_ETC_MWSET.PAC_2.11.0	menu_name		パンドラ	Pandora	Pandora,
+DATA_ETC_MWSET.PAC_2.12.0	menu_name		サントス	Santos	Santos,
+DATA_ETC_MWSET.PAC_2.13.0	menu_name		ガリバン	Galivan	Galivan,
+DATA_ETC_MWSET.PAC_2.14.0	menu_name		ビアンカ	Bianca	
+DATA_ETC_MWSET.PAC_2.15.0	menu_name		ネクラマンサー	Necromancer	Necromancer,
+DATA_ETC_MWSET.PAC_2.16.0	menu_name		セイラ	Sayla	Sayla,
+DATA_ETC_MWSET.PAC_2.17.0	menu_name		ロザリンド	Rosalind	Rosalind,
+DATA_ETC_MWSET.PAC_2.18.0	menu_name		ピエール	Pierre	Pierre,
+DATA_ETC_MWSET.PAC_2.19.0	menu_name		ジーナ	Gina	
+DATA_ETC_MWSET.PAC_2.20.0	menu_name		ラビット	Rabbit	Rabbit,
+DATA_ETC_MWSET.PAC_2.21.0	menu_name		パウエル	Powell	Powell,
+DATA_ETC_MWSET.PAC_2.22.0	menu_name		レア	Rhea	
+DATA_ETC_MWSET.PAC_2.23.0	menu_name		ターニャン	Tanyan	Tanyan,
+DATA_ETC_MWSET.PAC_2.24.0	menu_name		バルカン	Vulcan	Vulcan,
+DATA_ETC_MWSET.PAC_2.25.0	menu_name		トルル	Torul	
+DATA_ETC_MWSET.PAC_2.27.0	menu_name		ロイドン	Roydon	
+DATA_ETC_MWSET.PAC_2.28.0	menu_name		サラ	Sara	
+DATA_ETC_MWSET.PAC_2.29.0	menu_name		ベイリット	Bayrit	
+DATA_ETC_MWSET.PAC_2.30.0	menu_name		マルレーネ	Marlene	
+DATA_ETC_MWSET.PAC_2.31.0	menu_name		ヘレネ	Helene	
+DATA_ETC_MWSET.PAC_2.32.0	menu_name		ハーディス	Hardis	
+DATA_ETC_MWSET.PAC_2.33.0	menu_name		シャイア	Shaia	
+DATA_ETC_MWSET.PAC_2.34.0	menu_name		ランス	Lance	
+DATA_ETC_MWSET.PAC_2.35.0	menu_name		ココロール	Kokorol	
+DATA_ETC_MWSET.PAC_2.36.0	menu_name		ムラサメ	Murasame	
+DATA_ETC_MWSET.PAC_2.37.0	menu_name		フラウナ	Frauna	
+DATA_ETC_MWSET.PAC_2.38.0	menu_name		シン	Shin	
+DATA_ETC_MWSET.PAC_2.39.0	menu_name		ラスタ	Rasta	
+DATA_ETC_MWSET.PAC_2.40.0	menu_name		チェルニー	Czerny	
+DATA_ETC_MWSET.PAC_2.41.0	menu_name		ジリオラ	Giliola	
+DATA_ETC_MWSET.PAC_2.42.0	menu_name		チャンドラ	Chandra	
+DATA_ETC_MWSET.PAC_2.43.0	menu_name		ヒューイ	Huey	
+DATA_ETC_MWSET.PAC_2.44.0	menu_name		リューイ	Louie	
+DATA_ETC_MWSET.PAC_2.45.0	menu_name		クーリエ	Courier	
+DATA_ETC_MWSET.PAC_2.46.0	menu_name		マーベラス	Marvelous	
+DATA_ETC_MWSET.PAC_2.47.0	menu_name		エミリオ	Emilio	
+DATA_ETC_MWSET.PAC_2.48.0	menu_name		バルバラ	Barbara	
+DATA_ETC_MWSET.PAC_2.49.0	menu_name		シャラク	Sharaku	
+DATA_ETC_MWSET.PAC_2.50.0	menu_name		ディノス	Dinos	
+DATA_ETC_MWSET.PAC_2.51.0	menu_name		アルフォン	Alfon	
+DATA_ETC_MWSET.PAC_2.52.0	menu_name		レダ	Leda	
+DATA_ETC_MWSET.PAC_2.53.0	menu_name		アデル	Adel	
+DATA_ETC_MWSET.PAC_2.54.0	menu_name		エド	Ed	
+DATA_ETC_MWSET.PAC_2.55.0	menu_name		ラサーラ	Rasara	
+DATA_ETC_MWSET.PAC_2.56.0	menu_name		イーグルフェザ	Eagle Feather	
+DATA_ETC_MWSET.PAC_2.57.0	menu_name		マシュー	Matthew	
+DATA_ETC_MWSET.PAC_2.58.0	menu_name		リーク	Rieck	
+DATA_ETC_MWSET.PAC_2.59.0	menu_name		サヤ	Saya	
+DATA_ETC_MWSET.PAC_2.60.0	menu_name		リコウ	Riko	
+DATA_ETC_MWSET.PAC_2.61.0	menu_name		ラルク	Lark	
+DATA_ETC_MWSET.PAC_2.62.0	menu_name		ジャン	Jean	
+DATA_ETC_MWSET.PAC_2.63.0	menu_name		ヴァイス	Weiss	
+DATA_ETC_MWSET.PAC_2.64.0	menu_name		バーク	Burke	
+DATA_ETC_MWSET.PAC_2.65.0	menu_name		チャン・ジャ	Chan Ja	
+DATA_ETC_MWSET.PAC_2.66.0	menu_name		ダモーン	Damon	
+DATA_ETC_MWSET.PAC_2.67.0	menu_name		イヨルグ	Iyorg	
+DATA_ETC_MWSET.PAC_2.68.0	menu_name		ガリュウ	Garyu	
+DATA_ETC_MWSET.PAC_2.69.0	menu_name		キサラ	Kisara	
+DATA_ETC_MWSET.PAC_2.70.0	menu_name		カエデマル	Kaedemaru	
+DATA_ETC_MWSET.PAC_2.71.0	menu_name		ハンゾウ	Hanzo	
+DATA_ETC_MWSET.PAC_2.72.0	menu_name		ブレイド	Blade	
+DATA_ETC_MWSET.PAC_2.73.0	menu_name		フェスト	Fest	
+DATA_ETC_MWSET.PAC_2.74.0	menu_name		ゲレート	Gerete	
+DATA_ETC_MWSET.PAC_2.75.0	menu_name		ルシフォン	Lushifon	
+DATA_ETC_MWSET.PAC_2.76.0	menu_name		リュカオン	Lycaon	
+DATA_ETC_MWSET.PAC_2.77.0	menu_name		ダンク	Dunk	
+DATA_ETC_MWSET.PAC_2.78.0	menu_name		ディラン	Dylan	
+DATA_ETC_MWSET.PAC_2.79.0	menu_name		ライザ	Liza	
+DATA_ETC_MWSET.PAC_2.80.0	menu_name		ザック	Zack	
+DATA_ETC_MWSET.PAC_2.81.0	menu_name		ハロルド	Harold	
+DATA_ETC_MWSET.PAC_2.82.0	menu_name		ショウ	Sho	
+DATA_ETC_MWSET.PAC_2.83.0	menu_name		ライアット	Riot	
+DATA_ETC_MWSET.PAC_2.84.0	menu_name		ティキ	Tiki	
+DATA_ETC_MWSET.PAC_2.85.0	menu_name		ユング	Jung	
+DATA_ETC_MWSET.PAC_2.86.0	menu_name		ビル	Bill	
+DATA_ETC_MWSET.PAC_2.87.0	menu_name		アイラム	Ailam	
+DATA_ETC_MWSET.PAC_2.88.0	menu_name		アイーダ	Aida	
+DATA_ETC_MWSET.PAC_2.90.0	menu_name		リディア	Lydia	
+DATA_ETC_MWSET.PAC_2.91.0	menu_name		ナイア	Naia	
+DATA_ETC_MWSET.PAC_2.92.0	menu_name		モリス	Morris	
+DATA_ETC_MWSET.PAC_2.93.0	menu_name		I・ゴーレム	I-Golem	
+DATA_ETC_MWSET.PAC_2.94.0	menu_name		ウィンク	Wink	
+DATA_ETC_MWSET.PAC_2.95.0	menu_name		ラッセル	Russell	
+DATA_ETC_MWSET.PAC_2.96.0	menu_name		ラディン	Radin	
+DATA_ETC_MWSET.PAC_2.97.0	menu_name		キリサメ	Kirisame	
+DATA_ETC_MWSET.PAC_2.98.0	menu_name		ユリアン	Julian	
+DATA_ETC_MWSET.PAC_2.99.0	menu_name		オーディン	Odin	
+DATA_ETC_MWSET.PAC_2.100.0	menu_name		シオン	Shion	
+DATA_ETC_MWSET.PAC_2.101.0	menu_name		ウィンストン	Winston	
+DATA_ETC_MWSET.PAC_2.102.0	menu_name		ジャンヌ	Jeanne	
+DATA_ETC_MWSET.PAC_2.103.0	menu_name		マウルヤ	Maurya	
+DATA_ETC_MWSET.PAC_2.104.0	menu_name		ヒンレック	Hinrek	
+DATA_ETC_MWSET.PAC_2.105.0	menu_name		ロートレック	Lautrec	
+DATA_ETC_MWSET.PAC_2.106.0	menu_name		ボドニー	Bodney	
+DATA_ETC_MWSET.PAC_2.107.0	menu_name		エクシリア	Exilia	
+DATA_ETC_MWSET.PAC_2.108.0	menu_name		ソナタ	Sonata	
+DATA_ETC_MWSET.PAC_2.109.0	menu_name		ベリンダ	Belinda	
+DATA_ETC_MWSET.PAC_2.110.0	menu_name		セイメイ	Seimei	
+DATA_ETC_MWSET.PAC_2.111.0	menu_name		フュージオン	Fusion	
+DATA_ETC_MWSET.PAC_2.112.0	menu_name		ファンス	Fance	
+DATA_ETC_MWSET.PAC_2.113.0	menu_name		フィーア	Fia	
+DATA_ETC_MWSET.PAC_2.114.0	menu_name		ファンベル	Fanbell	
+DATA_ETC_MWSET.PAC_2.115.0	menu_name		トービー	Toby	
+DATA_ETC_MWSET.PAC_2.116.0	menu_name		カイリヒ	Kailich	
+DATA_ETC_MWSET.PAC_2.117.0	menu_name		ダコー	Dako	
+DATA_ETC_MWSET.PAC_2.118.0	menu_name		ヒコック	Hickok	
+DATA_ETC_MWSET.PAC_2.119.0	menu_name		キャライ	Kyarai	
+DATA_ETC_MWSET.PAC_2.120.0	menu_name		ラーラ	Lara	
+DATA_ETC_MWSET.PAC_2.121.0	menu_name		カエイ	Kaei	
+DATA_ETC_MWSET.PAC_2.122.0	menu_name		アンシェル	Anschel	
+DATA_ETC_MWSET.PAC_2.123.0	menu_name		ジキール	Jekyll	
+DATA_ETC_MWSET.PAC_2.124.0	menu_name		エリオン	Elion	
+DATA_ETC_MWSET.PAC_2.125.0	menu_name		ダービー	Derby	
+DATA_ETC_MWSET.PAC_2.126.0	menu_name		フー	Fu	
+DATA_ETC_MWSET.PAC_2.127.0	menu_name		ビート	Beat	
+DATA_ETC_MWSET.PAC_2.128.0	menu_name		シュナハイム	Schnaheim	
+DATA_ETC_MWSET.PAC_2.129.0	menu_name		フォウディ	Fowdy	
+DATA_ETC_MWSET.PAC_2.130.0	menu_name		ルシア	Lucia	
+DATA_ETC_MWSET.PAC_2.131.0	menu_name		コスケ	Kosuke	
+DATA_ETC_MWSET.PAC_2.132.0	menu_name		サイゾウ	Saizo	
+DATA_ETC_MWSET.PAC_2.133.0	menu_name		バッシュ	Bash	
+DATA_ETC_MWSET.PAC_2.134.0	menu_name		ミシェル	Michel	
+DATA_ETC_MWSET.PAC_2.135.0	menu_name		ミノース	Minos	
+DATA_ETC_MWSET.PAC_2.136.0	menu_name		パスカル	Pascal	
+DATA_ETC_MWSET.PAC_2.137.0	menu_name		アム	Am	
+DATA_ETC_MWSET.PAC_2.138.0	menu_name		ワイルデン	Wilden	
+DATA_ETC_MWSET.PAC_2.139.0	menu_name		トーマス	Thomas	
+DATA_ETC_MWSET.PAC_2.140.0	menu_name		ディック	Dick	
+DATA_ETC_MWSET.PAC_2.141.0	menu_name		クアトロ	Quattro	
+DATA_ETC_MWSET.PAC_2.142.0	menu_name		エミリア	Emilia	
+DATA_ETC_MWSET.PAC_2.143.0	menu_name		スカーロイ	Skarloey	
+DATA_ETC_MWSET.PAC_2.144.0	menu_name		ハンク	Hank	
+DATA_ETC_MWSET.PAC_2.145.0	menu_name		ニコ	Nico	
+DATA_ETC_MWSET.PAC_2.146.0	menu_name		レイチェル	Rachel	
+DATA_ETC_MWSET.PAC_2.147.0	menu_name		メサール	Mesar	
+DATA_ETC_MWSET.PAC_2.148.0	menu_name		マサトール	Masatol	
+DATA_ETC_MWSET.PAC_2.149.0	menu_name		M・ゴーレム	M-Golem	
+DATA_ETC_MWSET.PAC_2.150.0	menu_name		ビクトリア	Victoria	
+DATA_ETC_MWSET.PAC_2.151.0	menu_name		ジョセフ	Joseph	
+DATA_ETC_MWSET.PAC_2.152.0	menu_name		ノーサラートン	Northallerton	
+DATA_ETC_MWSET.PAC_2.153.0	menu_name		シグレ	Shigure	
+DATA_ETC_MWSET.PAC_2.154.0	menu_name		カリスト	Callisto	
+DATA_ETC_MWSET.PAC_2.155.0	menu_name		ギルモア	Gilmore	
+DATA_ETC_MWSET.PAC_2.156.0	menu_name		ラッツ	Ratz	
+DATA_ETC_MWSET.PAC_2.157.0	menu_name		ヒスバルト	Hisbart	
+DATA_ETC_MWSET.PAC_2.158.0	menu_name		リオ	Rio	
+DATA_ETC_MWSET.PAC_2.159.0	menu_name		ダリウス	Darius	
+DATA_ETC_MWSET.PAC_2.160.0	menu_name		ヒッチコック	Hitchcock	
+DATA_ETC_MWSET.PAC_2.161.0	menu_name		リッチバック	Richback	
+DATA_ETC_MWSET.PAC_2.162.0	menu_name		ロココ	Rococo	
+DATA_ETC_MWSET.PAC_2.163.0	menu_name		クワイエット	Quiet	
+DATA_ETC_MWSET.PAC_2.164.0	menu_name		アリア	Aria	
+DATA_ETC_MWSET.PAC_2.165.0	menu_name		イプトール	Iptor	
+DATA_ETC_MWSET.PAC_2.166.0	menu_name		シダラ	Shidara	
+DATA_ETC_MWSET.PAC_2.167.0	menu_name		モノホーン	Monohorn	
+DATA_ETC_MWSET.PAC_2.168.0	menu_name		シャンバラ	Shambala	
+DATA_ETC_MWSET.PAC_2.169.0	menu_name		ピットフィン	Pitfin	
+DATA_ETC_MWSET.PAC_2.170.0	menu_name		アルバーノ	Albano	
+DATA_ETC_MWSET.PAC_2.171.0	menu_name		バホール	Bahol	
+DATA_ETC_MWSET.PAC_2.172.0	menu_name		エリーン	Eileen	
+DATA_ETC_MWSET.PAC_2.173.0	menu_name		マッドキャップ	Madcap	
+DATA_ETC_MWSET.PAC_2.174.0	menu_name		トニー	Tony	
+DATA_ETC_MWSET.PAC_2.175.0	menu_name		デューラ	Dura	
+DATA_ETC_MWSET.PAC_2.176.0	menu_name		ルファナ	Rufana	
+DATA_ETC_MWSET.PAC_2.177.0	menu_name		ヨイチ	Yoichi	
+DATA_ETC_MWSET.PAC_2.178.0	menu_name		クライス	Kreis	
+DATA_ETC_MWSET.PAC_2.179.0	menu_name		ダイン	Dain	
+DATA_ETC_MWSET.PAC_2.180.0	menu_name		ピペロ	Pipero	
+DATA_ETC_MWSET.PAC_2.181.0	menu_name		ラフキンス	Rafkins	
+DATA_ETC_MWSET.PAC_2.182.0	menu_name		チーフォン	Chifon	
+DATA_ETC_MWSET.PAC_2.183.0	menu_name		フィーンド	Fiend	
+DATA_ETC_MWSET.PAC_2.184.0	menu_name		ジュラス	Juras	
+DATA_ETC_MWSET.PAC_2.185.0	menu_name		シナド	Shinado	
+DATA_ETC_MWSET.PAC_2.186.0	menu_name		アルアリーシェ	Alarishe	
+DATA_ETC_MWSET.PAC_2.187.0	menu_name		ナパトローネ	Napatrone	
+DATA_ETC_MWSET.PAC_2.188.0	menu_name		テンコウ	Tenko	
+DATA_ETC_MWSET.PAC_2.189.0	menu_name		バーレット	Barrett	
+DATA_ETC_MWSET.PAC_2.190.0	menu_name		ロービル	Robil	
+DATA_ETC_MWSET.PAC_2.191.0	menu_name		ウォリ	Wori	
+DATA_ETC_MWSET.PAC_2.192.0	menu_name		レオン	Leon	
+DATA_ETC_MWSET.PAC_2.193.0	menu_name		セレス	Ceres	
+DATA_ETC_MWSET.PAC_2.194.0	menu_name		チュリス	Churis	
+DATA_ETC_MWSET.PAC_2.195.0	menu_name		ドニゴール	Donegal	
+DATA_ETC_MWSET.PAC_2.196.0	menu_name		ブルーノ	Bruno	
+DATA_ETC_MWSET.PAC_2.197.0	menu_name		スチュアート	Stuart	
+DATA_ETC_MWSET.PAC_2.198.0	menu_name		プルシア	Prussia	
+DATA_ETC_MWSET.PAC_2.199.0	menu_name		カラビナー	Carabiner	
+DATA_ETC_MWSET.PAC_2.200.0	menu_name		ディ・レイ	Di Ray	
+DATA_ETC_MWSET.PAC_2.201.0	menu_name		ブリッツ	Blitz	
+DATA_ETC_MWSET.PAC_2.202.0	menu_name		アキュラジー	Accuracy	
+DATA_ETC_MWSET.PAC_2.203.0	menu_name		テラ	Terra	
+DATA_ETC_MWSET.PAC_2.204.0	menu_name		ニブリック	Niblick	
+DATA_ETC_MWSET.PAC_2.205.0	menu_name		P・ゴーレム	P-Golem	
+DATA_ETC_MWSET.PAC_2.207.0	menu_name		ドウム	Doum	
+DATA_ETC_MWSET.PAC_2.208.0	menu_name		商人アスパル	Aspar the Merchant	
+DATA_ETC_MWSET.PAC_2.209.0	menu_name		剣士隊	Swordsman Squad	
+DATA_ETC_MWSET.PAC_2.210.0	menu_name		ドラゴンナイト歩兵隊	Dragon Knight Foot Squad	
+DATA_ETC_MWSET.PAC_2.211.0	menu_name		ドラゴンナイト飛行隊	Dragon Knight Air Squad	
+DATA_ETC_MWSET.PAC_2.212.0	menu_name		魔法隊	Magic Squad	
+DATA_ETC_MWSET.PAC_2.213.0	menu_name		騎馬隊	Cavalry Squad	
+DATA_ETC_MWSET.PAC_2.214.0	menu_name		弓矢隊	Archery Squad	
+DATA_ETC_MWSET.PAC_2.215.0	menu_name		大砲隊	Cannon Squad	
+DATA_ETC_MWSET.PAC_2.216.0	menu_name		忍者隊	Ninja Squad	
+DATA_ETC_MWSET.PAC_2.217.0	menu_name		戦斧隊	Axe Squad	
+DATA_ETC_MWSET.PAC_2.218.0	menu_name		格闘隊	Brawler Squad	
+DATA_ETC_MWSET.PAC_2.219.0	menu_name		工作隊	Sapper Squad	
+DATA_ETC_MWSET.PAC_2.220.0	menu_name		ルシフォン隊	Lushifon's Squad	
+DATA_ETC_MWSET.PAC_2.221.0	menu_name		ストーンゴーレム隊	Stone Golem Squad	
+DATA_ETC_MWSET.PAC_2.222.0	menu_name		僧侶隊	Priest Squad	
+DATA_ETC_MWSET.PAC_2.223.0	menu_name		ライトフォール	Light Fall	
+DATA_ETC_MWSET.PAC_2.224.0	menu_attack		ホーリーシャイン	Holy Shine	
+DATA_ETC_MWSET.PAC_2.225.0	menu_attack		ラストジャッジメント	Last Judgment	
+DATA_ETC_MWSET.PAC_2.226.0	menu_attack		リバウンドアタック	Rebound Attack	
+DATA_ETC_MWSET.PAC_2.227.0	menu_attack		グレートスピン	Great Spin	
+DATA_ETC_MWSET.PAC_2.228.0	menu_attack		風神剣	Wind God Sword	
+DATA_ETC_MWSET.PAC_2.229.0	menu_attack		雷神剣	Thunder God Sword	
+DATA_ETC_MWSET.PAC_2.230.0	menu_attack		四天輪聖剣	Four Rings Holy Sword	
+DATA_ETC_MWSET.PAC_2.231.0	menu_attack		壊塵斬	Ruin Slash	
+DATA_ETC_MWSET.PAC_2.232.0	menu_attack		鋼針剣	Steel Needle Sword	
+DATA_ETC_MWSET.PAC_2.233.0	menu_attack		覇王斬	King Slash	
+DATA_ETC_MWSET.PAC_2.234.0	menu_attack		トルネード	Tornado	
+DATA_ETC_MWSET.PAC_2.235.0	menu_attack		ヒートストーム	Heat Storm	
+DATA_ETC_MWSET.PAC_2.236.0	menu_attack		ニードルサイクロン	Needle Cyclone	
+DATA_ETC_MWSET.PAC_2.237.0	menu_attack		フェニックスアタック	Phoenix Attack	
+DATA_ETC_MWSET.PAC_2.238.0	menu_attack		ファイアーウェーブ	Fire Wave	
+DATA_ETC_MWSET.PAC_2.239.0	menu_attack		ファイナルフレアー	Final Flare	
+DATA_ETC_MWSET.PAC_2.240.0	menu_attack		ローズレイン	Rose Rain	
+DATA_ETC_MWSET.PAC_2.241.0	menu_attack		ブラッディローズ	Bloody Rose	
+DATA_ETC_MWSET.PAC_2.242.0	menu_attack		グランドローズ	Grand Rose	
+DATA_ETC_MWSET.PAC_2.243.0	menu_attack		針槍	Needle Spear	
+DATA_ETC_MWSET.PAC_2.244.0	menu_attack		流星槍	Meteor Spear	
+DATA_ETC_MWSET.PAC_2.245.0	menu_attack		猛虎撃滅槍	Fierce Tiger Doom Spear	
+DATA_ETC_MWSET.PAC_2.246.0	menu_attack		海烈剣	Raging Sea Sword	
+DATA_ETC_MWSET.PAC_2.247.0	menu_attack		深青波三段	Deep Blue Triple Wave	
+DATA_ETC_MWSET.PAC_2.248.0	menu_attack		龍神剣	Dragon God Sword	
+DATA_ETC_MWSET.PAC_2.249.0	menu_attack		二本射ち	Double Shot	
+DATA_ETC_MWSET.PAC_2.250.0	menu_attack		静雲の矢	Still Cloud Arrow	
+DATA_ETC_MWSET.PAC_2.251.0	menu_attack		エルフの願い	Elf's Wish	
+DATA_ETC_MWSET.PAC_2.253.0	menu_attack		流星の矢	Meteor Arrow	
+DATA_ETC_MWSET.PAC_2.255.0	menu_attack		スターライト	Starlight	
+DATA_ETC_MWSET.PAC_2.256.0	menu_attack		デッドリーダンス	Deadly Dance	
+DATA_ETC_MWSET.PAC_2.257.0	menu_attack		ラストステージ	Last Stage	
+DATA_ETC_MWSET.PAC_2.258.0	menu_attack		五投手裏剣	Five Shuriken Throw	
+DATA_ETC_MWSET.PAC_2.259.0	menu_attack		霞分身	Mist Clone	
+DATA_ETC_MWSET.PAC_2.260.0	menu_attack		鬼神晃滅斬	Demon God Flash Slash	
+DATA_ETC_MWSET.PAC_2.261.0	menu_attack		爆撃砲	Blast Cannon	
+DATA_ETC_MWSET.PAC_2.262.0	menu_attack		爆天砲	Sky Blast Cannon	
+DATA_ETC_MWSET.PAC_2.263.0	menu_attack		爆滅砲	Doom Blast Cannon	
+DATA_ETC_MWSET.PAC_2.264.0	menu_attack		ヒートソード	Heat Sword	
+DATA_ETC_MWSET.PAC_2.265.0	menu_attack		ムーンサルトソード	Moonsault Sword	
+DATA_ETC_MWSET.PAC_2.266.0	menu_attack		ソーラーレイソード	Solar Ray Sword	
+DATA_ETC_MWSET.PAC_2.267.0	menu_attack		氷撃嵐	Ice Strike Storm	
+DATA_ETC_MWSET.PAC_2.268.0	menu_attack		凍風撃	Frost Wind Strike	
+DATA_ETC_MWSET.PAC_2.269.0	menu_attack		氷簾昇	Rising Ice Curtain	
+DATA_ETC_MWSET.PAC_2.270.0	menu_attack		桜	Cherry Blossom	
+DATA_ETC_MWSET.PAC_2.271.0	menu_attack		霞	Mist	
+DATA_ETC_MWSET.PAC_2.272.0	menu_attack		紅連	Crimson Lotus	
+DATA_ETC_MWSET.PAC_2.273.0	menu_attack		すごいたいほうこうげき	Super Cannon Attack	
+DATA_ETC_MWSET.PAC_2.274.0	menu_attack		すぺしゃるぼんばー	Special Bomber	
+DATA_ETC_MWSET.PAC_2.275.0	menu_attack		すーぱーでらっくすたいほうX	Super Deluxe Cannon X	
+DATA_ETC_MWSET.PAC_2.276.0	menu_attack		グレネードアタック	Grenade Attack	
+DATA_ETC_MWSET.PAC_2.277.0	menu_attack		ウェーブブロウ	Wave Blow	
+DATA_ETC_MWSET.PAC_2.278.0	menu_attack		アトミックボンバー	Atomic Bomber	
+DATA_ETC_MWSET.PAC_2.279.0	menu_attack		ジーナ特製はれつ爆弾	Gina's Special Burst Bomb	
+DATA_ETC_MWSET.PAC_2.280.0	menu_attack		ジーナ特製仕込み爆弾	Gina's Special Trick Bomb	
+DATA_ETC_MWSET.PAC_2.281.0	menu_attack		ジーナ特製撃滅爆弾	Gina's Special Doom Bomb	
+DATA_ETC_MWSET.PAC_2.282.0	menu_attack		ファイアーシャット	Fire Shut	
+DATA_ETC_MWSET.PAC_2.283.0	menu_attack		ライジングブラスト	Rising Blast	
+DATA_ETC_MWSET.PAC_2.284.0	menu_attack		カーネルエクスプロージョン	Kernel Explosion	
+DATA_ETC_MWSET.PAC_2.285.0	menu_attack		炎霞弾	Flame Haze Shell	
+DATA_ETC_MWSET.PAC_2.286.0	menu_attack		震烈弾	Quake Shell	
+DATA_ETC_MWSET.PAC_2.287.0	menu_attack		滅烈爆撃弾	Doom Blast Shell	
+DATA_ETC_MWSET.PAC_2.288.0	menu_attack		シルフィードアロー	Sylphid Arrow	
+DATA_ETC_MWSET.PAC_2.289.0	menu_attack		グノメアタック	Gnome Attack	
+DATA_ETC_MWSET.PAC_2.290.0	menu_attack		ファイアードラゴン	Fire Dragon	
+DATA_ETC_MWSET.PAC_2.291.0	menu_attack		フレームサクセション	Flame Succession	
+DATA_ETC_MWSET.PAC_2.292.0	menu_attack		サンダープレート	Thunder Plate	
+DATA_ETC_MWSET.PAC_2.293.0	menu_attack		イリュージョンフロード	Illusion Fraud	
+DATA_ETC_MWSET.PAC_2.294.0	menu_attack		スティンガー砲	Stinger Cannon	
+DATA_ETC_MWSET.PAC_2.295.0	menu_attack		パンツァー砲	Panzer Cannon	
+DATA_ETC_MWSET.PAC_2.296.0	menu_attack		アストロス砲	Astros Cannon	
+DATA_ETC_MWSET.PAC_2.297.0	menu_attack		フリーズブレス	Freeze Breath	
+DATA_ETC_MWSET.PAC_2.298.0	menu_attack		ブリザードウォール	Blizzard Wall	
+DATA_ETC_MWSET.PAC_2.299.0	menu_attack		アイスシールブレス	Ice Seal Breath	
+DATA_ETC_MWSET.PAC_2.300.0	menu_attack		ファーブニルサンダー	Fafnir Thunder	
+DATA_ETC_MWSET.PAC_2.301.0	menu_attack		ライトニングフレアー	Lightning Flare	
+DATA_ETC_MWSET.PAC_2.302.0	menu_attack		火炎の書	Book of Flame	
+DATA_ETC_MWSET.PAC_2.303.0	menu_attack		水撃の書	Book of Water Strikes	
+DATA_ETC_MWSET.PAC_2.304.0	menu_attack		黒魔術の書	Book of Black Magic	
+DATA_ETC_MWSET.PAC_2.305.0	menu_attack		レ・ラルス・ラピス	Re Lars Lapis	
+DATA_ETC_MWSET.PAC_2.306.0	menu_attack		メレ・ラルス・ビアル	Mele Lars Bial	
+DATA_ETC_MWSET.PAC_2.307.0	menu_attack		カレ・ラルス・シンテ	Kare Lars Shinte	
+DATA_ETC_MWSET.PAC_2.308.0	menu_attack		邪黒波	Evil Black Wave	
+DATA_ETC_MWSET.PAC_2.309.0	menu_attack		狂影拳	Mad Shadow Fist	
+DATA_ETC_MWSET.PAC_2.310.0	menu_attack		夜魔狼撃拳	Night Demon Wolf Fist	
+DATA_ETC_MWSET.PAC_2.311.0	menu_attack		ドラゴシュート	Drago Shoot	
+DATA_ETC_MWSET.PAC_2.312.0	menu_attack		ドラゴライズシュート	Drago Rise Shoot	
+DATA_ETC_MWSET.PAC_2.313.0	menu_attack		ウィバーショット	Wyver Shot	
+DATA_ETC_MWSET.PAC_2.314.0	menu_attack		白き祈り	White Prayer	
+DATA_ETC_MWSET.PAC_2.315.0	menu_attack		天の恵み	Heaven's Blessing	
+DATA_ETC_MWSET.PAC_2.316.0	menu_attack		天使の歌	Angel's Song	
+DATA_ETC_MWSET.PAC_2.317.0	menu_attack		イビルラーヴァ	Evil Lava	
+DATA_ETC_MWSET.PAC_2.318.0	menu_attack		ゴーストグラビテーション	Ghost Gravitation	
+DATA_ETC_MWSET.PAC_2.319.0	menu_attack		カオスゲート	Chaos Gate	
+DATA_ETC_MWSET.PAC_2.322.0	menu_attack		ラスト\nジャッジメント	Last\nJudgment	
+DATA_ETC_MWSET.PAC_2.334.0	menu_attack		フェニックス\nアタック	Phoenix\nAttack	
+DATA_ETC_MWSET.PAC_2.370.0	menu_attack		すごい\nたいほうこうげき	Super Cannon\nAttack	
+DATA_ETC_MWSET.PAC_2.372.0	menu_attack		すーぱーでらっくす\nたいほうX	Super Deluxe\nCannon X	
+DATA_ETC_MWSET.PAC_2.376.0	menu_attack		ジーナ特製\nはれつ爆弾	Gina's Special\nBurst Bomb	
+DATA_ETC_MWSET.PAC_2.377.0	menu_attack		ジーナ特製\n仕込み爆弾	Gina's Special\nTrick Bomb	
+DATA_ETC_MWSET.PAC_2.378.0	menu_attack		ジーナ特製\n撃滅爆弾	Gina's Special\nDoom Bomb	
+DATA_ETC_MWSET.PAC_2.381.0	menu_attack		カーネル\nエクスプロージョン	Kernel\nExplosion	
+DATA_ETC_MWSET.PAC_2.388.0	menu_attack		フレーム\nサクセション	Flame\nSuccession	
+DATA_ETC_MWSET.PAC_2.390.0	menu_attack		イリュージョン\nフロード	Illusion\nFraud	
+DATA_ETC_MWSET.PAC_2.397.0	menu_attack		ファーブニル\nサンダー	Fafnir\nThunder	
+DATA_ETC_MWSET.PAC_2.398.0	menu_attack		ライトニング\nフレアー	Lightning\nFlare	
+DATA_ETC_MWSET.PAC_2.402.0	menu_attack		レ・ラルス・\nラピス	Re Lars\nLapis	
+DATA_ETC_MWSET.PAC_2.403.0	menu_attack		メレ・ラルス・\nビアル	Mele Lars\nBial	
+DATA_ETC_MWSET.PAC_2.404.0	menu_attack		カレ・ラルス・\nシンテ	Kare Lars\nShinte	
+DATA_ETC_MWSET.PAC_2.409.0	menu_attack		ドラゴライズ\nシュート	Drago Rise\nShoot	
+DATA_ETC_MWSET.PAC_2.415.0	menu_attack		ゴースト\nグラビテーション	Ghost\nGravitation	
+DATA_ETC_MWSET.PAC_2.418.0	menu_attack		残存数／	Men/	
+DATA_ETC_MWSET.PAC_2.419.0	menu_attack		攻撃力	Attack	
+DATA_ETC_MWSET.PAC_2.420.0	menu_attack		射程距離	Range	
+DATA_ETC_MWSET.PAC_2.421.0	menu_attack		防御力	Defense	
+DATA_ETC_MWSET.PAC_2.422.0	menu_attack		移動範囲	Move Range	
+DATA_ETC_MWSET.PAC_2.423.0	menu_system		特殊攻撃	Special Attack	
+DATA_ETC_MWSET.PAC_2.424.0	menu_stats		LV[0009][0009][0009][0009][0009]残存数／	LV[0009][0009][0009][0009][0009]Men/	
+DATA_ETC_MWSET.PAC_2.425.0	menu_stats		攻撃力[000A][000A][000A][000A][000A][000A][000A]射程距離\n防御力[000A][000A][000A][000A][000A][000A][000A]移動範囲	Attack[000A][000A][000A][000A][000A][000A][000A]Range\nDefense[000A][000A][000A][000A][000A][000A][000A]Move Range	
+DATA_ETC_MWSET.PAC_2.426.0	menu_system		移動	Move	
+DATA_ETC_MWSET.PAC_2.427.0	menu_system		音声	Voice	
+DATA_ETC_MWSET.PAC_2.428.0	menu_system		サウンド	Sound	
+DATA_ETC_MWSET.PAC_2.429.0	menu_system		ステータス	Status	
+DATA_ETC_MWSET.PAC_2.430.0	menu_system		アイテム	Items	
+DATA_ETC_MWSET.PAC_2.436.0	menu_prompt		どれを使いますか？	Which one will you use?	
+DATA_ETC_MWSET.PAC_2.437.0	menu_prompt		守りの種	Seed of Defense	
+DATA_ETC_MWSET.PAC_2.438.0	menu_prompt		力の種	Seed of Power	
+DATA_ETC_MWSET.PAC_2.439.0	menu_prompt		光の種	Seed of Light	
+DATA_ETC_MWSET.PAC_2.440.0	menu_prompt		いくつ使いますか？	How many will you use?	
+DATA_ETC_MWSET.PAC_2.441.0	menu_prompt		誰に使いますか	Use it on whom?	
+DATA_ETC_MWSET.PAC_2.442.0	menu_prompt		主人公ユニットの配置です	Place the hero's unit.	
+DATA_ETC_MWSET.PAC_2.443.0	menu_prompt		あと	Place	
+DATA_ETC_MWSET.PAC_2.444.0	menu_prompt		人	more	
+DATA_ETC_MWSET.PAC_2.446.0	menu_prompt		ユニットを配置して下さい[000A][000A]あと[000A][0009]人	Place your units.[000A][000A]Left:[000A][0009]	
+DATA_ETC_MWSET.PAC_2.447.0	menu_system		バトルアニメ	Battle Animation	
+DATA_ETC_MWSET.PAC_2.449.0	menu_system		撤[000A]退	Retreat[000A]	
+DATA_ETC_MWSET.PAC_2.450.0	menu_system		ターン終了	End Turn	
+DATA_ETC_MWSET.PAC_2.466.0	menu_confirm		撤退しますか？	Retreat?	
+DATA_ETC_MWSET.PAC_2.467.0	menu_confirm		出撃しますか？	Head into battle?	
+DATA_ETC_MWSET.PAC_2.468.0	menu_confirm		街を出ますか？	Leave town?	
+DATA_ETC_MWSET.PAC_2.469.0	menu_confirm		誰を呼びますか？	Who will you call?	
+DATA_ETC_MWSET.PAC_2.470.0	menu_confirm		よろしいですか？	Is this OK?	
+DATA_ETC_MWSET.PAC_2.471.0	menu_message		メモリーカードを調べて\nみよう……	Let's have a look at\nthe memory card...	
+DATA_ETC_MWSET.PAC_2.472.0	menu_message		おや、データがいっぱいで、\n冒険の記録ができないよ。	Hmm, the card is full, so I\ncan't record your adventure.	
+DATA_ETC_MWSET.PAC_2.473.0	menu_message		おや？メモリーカードが差さって\nないぞ。	Huh? There's no memory card\ninserted.	
+DATA_ETC_MWSET.PAC_2.474.0	menu_message		新しいメモリーカードだね。\n初期化するかい？	A new memory card, eh?\nShall I format it?	
+DATA_ETC_MWSET.PAC_2.475.0	menu_message		おや、確かこのノートには\n何か書いたはずなんだが……	Hmm, I'm sure I wrote something\nin this notebook before...	
+DATA_ETC_MWSET.PAC_2.475.1	menu_message		どの街まで書き込んだか\nわからないけど、\nこのノートに書き込むかい？	I can't tell which town it goes\nup to, but shall I write\nin this notebook?	
+DATA_ETC_MWSET.PAC_2.476.0	menu_message		どのノートに書き込むんだい？	Which notebook shall I write in?	
+DATA_ETC_MWSET.PAC_2.477.0	menu_message		よし、書き込んだぞ‼	There, all written down!!	
+DATA_ETC_MWSET.PAC_2.478.0	menu_message		おや、メモリーカードを\n抜いたらいけないよ。	Whoa, don't pull out\nthe memory card.	
+DATA_ETC_MWSET.PAC_2.479.0	menu_message		冒険の記録の途中に\nメモリーカードを抜いたら\n記録できないぞ。	If you pull out the memory card\nwhile I'm recording your adventure,\nI can't record it.	
+DATA_ETC_MWSET.PAC_2.480.0	menu_message		おや、初期化が出来ないようだぞ。\nメモリーカードが\n壊れているのかもしれないぞ。	Hmm, I can't seem to format it.\nThe memory card\nmay be damaged.	
+DATA_ETC_MWSET.PAC_2.480.1	menu_message		すまないけどもう一度\nさしなおしてもらえるかい？	Sorry, but could you\nreinsert it once more?	
+DATA_ETC_MWSET.PAC_2.481.0	menu_message		初期化の途中にメモリーカードを\n抜いたらいけないよ。	Don't pull out the memory card\nwhile it's formatting.	
+DATA_ETC_MWSET.PAC_2.482.0	menu_message		おや、冒険の記録が出来ないぞ。\nメモリーカードが\n壊れているのかもしれないな。	Hmm, I can't record the adventure.\nThe memory card\nmay be damaged.	
+DATA_ETC_MWSET.PAC_2.482.1	menu_message		悪いけどもう一度さしなおして\nもらえるかい？	Sorry, but could you reinsert\nit once more?	
+DATA_ETC_MWSET.PAC_2.483.0	menu_message		おや、メモリーカードが\n壊れているぞ。	Hmm, the memory card\nis damaged.	
+DATA_ETC_MWSET.PAC_2.484.0	menu_message		カリカリカリ……	Scritch scritch scritch...	
+DATA_ETC_MWSET.PAC_2.485.0	menu_message		このノートでいいのかい？	This notebook, then?	
+DATA_ETC_MWSET.PAC_2.486.0	menu_message		また今度、\n話しを聞かせてほしいな。	Do tell me more stories\nanother time.	
+DATA_ETC_MWSET.PAC_2.487.0	menu_message		ひやかしはこまるな、\nカケル君。	No teasing now,\nKakeru-kun.	
+DATA_ETC_MWSET.PAC_2.487.1	menu_message		メモリーカードが差さって\nないじゃないか。	There's no memory card\nin there!	
+DATA_ETC_MWSET.PAC_2.488.0	menu_message		君らしくないじゃないか、\nエト君。	That's not like you,\nEto-kun.	
+DATA_ETC_MWSET.PAC_2.489.0	menu_message		カケル君……\nいいかげんにしてくれよ。	Kakeru-kun...\ngive it a rest, will you?	
+DATA_ETC_MWSET.PAC_2.490.0	menu_message		エト君、なんてことを‼\nいいかげんにしてくれよ。	Eto-kun, how could you!!\nGive it a rest, will you?	
+DATA_ETC_MWSET.PAC_2.491.0	menu_message		僕だって怒るよ、カケル君‼\nこう見えても、剣士の腕前は\n軽く5LVはあるんだからね‼	Even I get angry, Kakeru-kun!!\nI may not look it, but my\nswordsmanship is easily LV 5!!	
+DATA_ETC_MWSET.PAC_2.492.0	menu_message		僕だって怒るよ、エト君‼\nペンは剣よりも強し……\nというだろ⁉	Even I get angry, Eto-kun!!\nThe pen is mightier than the\nsword... as they say, right?!	
+DATA_ETC_MWSET.PAC_2.493.0	menu_message		新しい冒険をはじめます。\nよろしいですか？	Start a new adventure.\nIs that OK?	
+DATA_ETC_MWSET.PAC_2.494.0	menu_message		メモリーカードをチェックしています……。	Checking the memory card...	
+DATA_ETC_MWSET.PAC_2.495.0	menu_message		このデータでよろしいですか？	Use this data?	
+DATA_ETC_MWSET.PAC_2.496.0	menu_message		ロード中です……\nメモリーカードを抜かないで下さい。	Loading...\nDo not remove the memory card.	
+DATA_ETC_MWSET.PAC_2.497.0	menu_message		その冒険のノートには\nロード出来るデータがありません。	That adventure notebook has\nno data that can be loaded.	
+DATA_ETC_MWSET.PAC_2.498.0	menu_message		よし、初期化したぞ‼	There, it's formatted!!	
+DATA_ETC_MWSET.PAC_2.499.0	menu_message		けしけしけし……	Scrub scrub scrub...	
+DATA_ETC_MWSET.PAC_2.500.0	menu_message		冒険のノートを選んで下さい。	Choose an adventure notebook.	
+DATA_ETC_MWSET.PAC_2.501.0	menu_message		メモリーカードがありません。\nメモリーカードを差して下さい。	No memory card.\nPlease insert a memory card.	
+DATA_ETC_MWSET.PAC_2.502.0	menu_message		ロードに失敗しました。\nデータが壊れています。	Loading failed.\nThe data is corrupted.	
+DATA_ETC_MWSET.PAC_2.502.1	menu_message		念のためもう一度差しなおして\n試して下さい。	To be safe, reinsert the card\nand try again.	
+DATA_ETC_MWSET.PAC_2.503.0	menu_message		ロードに失敗しました。\nメモリーカードが壊れています。	Loading failed.\nThe memory card is damaged.	
+DATA_ETC_MWSET.PAC_2.504.0	menu_message		メモリーカードが壊れています。	The memory card is damaged.	
+DATA_ETC_MWSET.PAC_2.505.0	menu_message		メモリーカードが抜かれました‼	The memory card was removed!!	
+DATA_ETC_MWSET.PAC_2.506.0	menu_savetitle		「カケル、\n[000A][000A]ソニアの街にて」	"Kakeru,\n[000A][000A]in the town of Sonia"	
+DATA_ETC_MWSET.PAC_2.507.0	menu_savetitle		「カケル、\n[000A][000A]レイモンド王国にて」	"Kakeru,\n[000A][000A]in the Kingdom of Raymond"	
+DATA_ETC_MWSET.PAC_2.508.0	menu_savetitle		「カケル、\n[000A][000A]ユリシーズの街にて」	"Kakeru,\n[000A][000A]in the town of Ulysses"	
+DATA_ETC_MWSET.PAC_2.509.0	menu_savetitle		「カケル、\n[000A][000A]ラビニアの街にて」	"Kakeru,\n[000A][000A]in the town of Lavinia"	
+DATA_ETC_MWSET.PAC_2.510.0	menu_savetitle		「カケル、\n[000A][000A]トリアノンの村にて」	"Kakeru,\n[000A][000A]in the village of Trianon"	
+DATA_ETC_MWSET.PAC_2.511.0	menu_savetitle		「カケル、\n[000A][000A]シーボーズの港街にて」	"Kakeru,\n[000A][000A]in the port town of Seaboze"	
+DATA_ETC_MWSET.PAC_2.512.0	menu_savetitle		「カケル、\n[000A][000A]カラープの港街にて」	"Kakeru,\n[000A][000A]in the port town of Karap"	
+DATA_ETC_MWSET.PAC_2.513.0	menu_savetitle		「カケル、\n[000A][000A]ロンボニ王国にて」	"Kakeru,\n[000A][000A]in the Kingdom of Romboni"	
+DATA_ETC_MWSET.PAC_2.514.0	menu_savetitle		「カケル、\n[000A][000A]ミシエルの街にて」	"Kakeru,\n[000A][000A]in the town of Michiel"	
+DATA_ETC_MWSET.PAC_2.515.0	menu_savetitle		「カケル、\n[000A][000A]ホビットの村にて」	"Kakeru,\n[000A][000A]in the Hobbit village"	
+DATA_ETC_MWSET.PAC_2.516.0	menu_savetitle		「カケル、\n[000A][000A]プレイズの港街にて」	"Kakeru,\n[000A][000A]in the port town of Blaze"	
+DATA_ETC_MWSET.PAC_2.517.0	menu_savetitle		「カケル、\n[000A][000A]孤島の生活五日目」	"Kakeru,\n[000A][000A]island life, day 5"	
+DATA_ETC_MWSET.PAC_2.518.0	menu_savetitle		「カケル、\n[000A][000A]孤島の生活一ヶ月目」	"Kakeru,\n[000A][000A]island life, month 1"	
+DATA_ETC_MWSET.PAC_2.519.0	menu_savetitle		「カケル、\n[000A][000A]タスタの港街にて」	"Kakeru,\n[000A][000A]in the port town of Tasta"	
+DATA_ETC_MWSET.PAC_2.520.0	menu_savetitle		「カケル、\n[000A][000A]デスバレーの村にて」	"Kakeru,\n[000A][000A]in the village of Death Valley"	
+DATA_ETC_MWSET.PAC_2.521.0	menu_savetitle		「カケル、\n[000A][000A]ドラゴンの砦にて」	"Kakeru,\n[000A][000A]at the Dragon Fortress"	
+DATA_ETC_MWSET.PAC_2.522.0	menu_savetitle		「カケル、\n[000A][000A]ドワラルの村にて」	"Kakeru,\n[000A][000A]in the village of Dwaral"	
+DATA_ETC_MWSET.PAC_2.523.0	menu_savetitle		「カケル、\n[000A][000A]ポーの港街にて」	"Kakeru,\n[000A][000A]in the port town of Poe"	
+DATA_ETC_MWSET.PAC_2.524.0	menu_savetitle		「カケル、\n[000A][000A]ディノの港街にて」	"Kakeru,\n[000A][000A]in the port town of Dino"	
+DATA_ETC_MWSET.PAC_2.525.0	menu_savetitle		「カケル、\n[000A][000A]マルクスの村にて」	"Kakeru,\n[000A][000A]in the village of Marcus"	
+DATA_ETC_MWSET.PAC_2.526.0	menu_savetitle		「カケル、\n[000A][000A]リーゼンの街にて」	"Kakeru,\n[000A][000A]in the town of Riesen"	
+DATA_ETC_MWSET.PAC_2.527.0	menu_savetitle		「カケル、\n[000A][000A]ライムリン王国にて」	"Kakeru,\n[000A][000A]in the Kingdom of Limerin"	
+DATA_ETC_MWSET.PAC_2.528.0	menu_savetitle		「エト、\n[000A][000A]レイモンド王国にて」	"Eto,\n[000A][000A]in the Kingdom of Raymond"	
+DATA_ETC_MWSET.PAC_2.529.0	menu_savetitle		「エト、\n[000A][000A]ユリシーズの街にて」	"Eto,\n[000A][000A]in the town of Ulysses"	
+DATA_ETC_MWSET.PAC_2.530.0	menu_savetitle		「エト、\n[000A][000A]ラビニアの街にて」	"Eto,\n[000A][000A]in the town of Lavinia"	
+DATA_ETC_MWSET.PAC_2.531.0	menu_savetitle		「エト、\n[000A][000A]トリアノンの村にて」	"Eto,\n[000A][000A]in the village of Trianon"	
+DATA_ETC_MWSET.PAC_2.532.0	menu_savetitle		「エト、\n[000A][000A]シーボーズの港街にて」	"Eto,\n[000A][000A]in the port town of Seaboze"	
+DATA_ETC_MWSET.PAC_2.533.0	menu_savetitle		「エト、\n[000A][000A]カラープの港街にて」	"Eto,\n[000A][000A]in the port town of Karap"	
+DATA_ETC_MWSET.PAC_2.534.0	menu_savetitle		「エト、\n[000A][000A]ロンボニ王国にて」	"Eto,\n[000A][000A]in the Kingdom of Romboni"	
+DATA_ETC_MWSET.PAC_2.535.0	menu_savetitle		「エト、\n[000A][000A]ミシエルの街にて」	"Eto,\n[000A][000A]in the town of Michiel"	
+DATA_ETC_MWSET.PAC_2.536.0	menu_savetitle		「エト、\n[000A][000A]ホビットの村にて」	"Eto,\n[000A][000A]in the Hobbit village"	
+DATA_ETC_MWSET.PAC_2.537.0	menu_savetitle		「エト、\n[000A][000A]プレイズの港街にて」	"Eto,\n[000A][000A]in the port town of Blaze"	
+DATA_ETC_MWSET.PAC_2.538.0	menu_savetitle		「エト、\n[000A][000A]孤島の生活五日目」	"Eto,\n[000A][000A]island life, day 5"	
+DATA_ETC_MWSET.PAC_2.539.0	menu_savetitle		「エト、\n[000A][000A]孤島の生活一ヶ月目」	"Eto,\n[000A][000A]island life, month 1"	
+DATA_ETC_MWSET.PAC_2.540.0	menu_savetitle		「エト、\n[000A][000A]タスタの港街にて」	"Eto,\n[000A][000A]in the port town of Tasta"	
+DATA_ETC_MWSET.PAC_2.541.0	menu_savetitle		「エト、\n[000A][000A]ドラゴンの砦にて」	"Eto,\n[000A][000A]at the Dragon Fortress"	
+DATA_ETC_MWSET.PAC_2.543.0	menu_savetitle		「エト、\n[000A][000A]ドワラルの村にて」	"Eto,\n[000A][000A]in the village of Dwaral"	
+DATA_ETC_MWSET.PAC_2.544.0	menu_savetitle		「エト、\n[000A][000A]ポーの港街にて」	"Eto,\n[000A][000A]in the port town of Poe"	
+DATA_ETC_MWSET.PAC_2.545.0	menu_savetitle		「エト、\n[000A][000A]ディノの港街にて」	"Eto,\n[000A][000A]in the port town of Dino"	
+DATA_ETC_MWSET.PAC_2.546.0	menu_savetitle		「エト、\n[000A][000A]マルクスの村にて」	"Eto,\n[000A][000A]in the village of Marcus"	
+DATA_ETC_MWSET.PAC_2.547.0	menu_savetitle		「エト、\n[000A][000A]リーゼンの街にて」	"Eto,\n[000A][000A]in the town of Riesen"	
+DATA_ETC_MWSET.PAC_2.548.0	menu_savetitle		「エト、\n[000A][000A]ライムリン王国にて」	"Eto,\n[000A][000A]in the Kingdom of Limerin"	
+DATA_ETC_MWSET.PAC_2.549.0	menu_savetitle		メッセージ更新中\nお話し出来ません	Updating messages.\nCannot talk right now.	
+DATA_ETC_MWSET.PAC_2.550.0	menu_debug		街セレクター[000A][000A]イベントつき\n[000A]\nm00[000A]m01[000A]m02[000A]m03[000A]m04\nm05[000A]m06[000A]m07[000A]m08[000A]m09\nm10[000A]m11[000A]m12[000A]m13[000A]m14\nm15[000A]m16[000A]m17[000A]m18[000A]m19\nm20[000A]m21[000A]m22[000A]m23[000A]m24\n[0602]m01[000A]m02[000A]m03[000A]m04[000A]m05\nm06[000A]m07[000A]m08[000A]m09[000A]m10\nm11[000A]m12[000A]m13[000A]m14[000A]m15\nm17[000A]m18[000A]m19[000A]m20[000A]m21\nm22[000A]m23[000A]m24[000A]x24[000A]end	Town Selector[000A][000A]With Events\n[000A]\nm00[000A]m01[000A]m02[000A]m03[000A]m04\nm05[000A]m06[000A]m07[000A]m08[000A]m09\nm10[000A]m11[000A]m12[000A]m13[000A]m14\nm15[000A]m16[000A]m17[000A]m18[000A]m19\nm20[000A]m21[000A]m22[000A]m23[000A]m24\n[0602]m01[000A]m02[000A]m03[000A]m04[000A]m05\nm06[000A]m07[000A]m08[000A]m09[000A]m10\nm11[000A]m12[000A]m13[000A]m14[000A]m15\nm17[000A]m18[000A]m19[000A]m20[000A]m21\nm22[000A]m23[000A]m24[000A]x24[000A]end	

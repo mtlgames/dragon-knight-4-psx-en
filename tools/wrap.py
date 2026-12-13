@@ -16,12 +16,23 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import entext  # noqa: E402
 
-LINE_PX = 234
 LINE_TOKENS = 39
 LINES = 3
 PAGE_GLYPHS = {'battle': 90}
 CMD = re.compile(r'\[[0-9A-F]{4}\]')
 PIECE = re.compile(r'\[[0-9A-F]{4}\]|.', re.S)
+# Commands that move the pen (docs/re/text.md); [0009] is also the slot a runtime digit is drawn into.
+ADVANCE = {'[0008]': 8, '[0009]': 12, '[000A]': 14}
+
+
+def _limits():
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs', 'boxes.tsv')
+    with open(path, encoding='utf-8') as f:
+        rows = [ln.split('\t') for ln in f if ln.strip() and not ln.startswith('#')]
+    return {r[0]: int(r[2]) for r in rows}
+
+
+LINE_PX = _limits()  # box -> px
 
 
 def tokens(s):
@@ -29,18 +40,18 @@ def tokens(s):
 
 
 def px(s):
-    return entext.width(CMD.sub('', s))
+    return entext.width(CMD.sub('', s)) + sum(ADVANCE.get(c, 0) for c in CMD.findall(s))
 
 
 def glyphs(s):
     return sum(1 for c in CMD.sub('', s) if c != ' ')
 
 
-def fits(line):
-    return px(line) <= LINE_PX and tokens(line) <= LINE_TOKENS
+def fits(line, box='town'):
+    return px(line) <= LINE_PX[box] and tokens(line) <= LINE_TOKENS
 
 
-def wrap_lines(en):
+def wrap_lines(en, box='town'):
     """[line]; a word longer than a line is an error (ValueError)."""
     out = []
     for para in en.replace('\\n', '\n').split('\n'):
@@ -49,10 +60,10 @@ def wrap_lines(en):
             if not word:
                 continue
             cand = word if not cur else cur + ' ' + word
-            if fits(cand):
+            if fits(cand, box):
                 cur = cand
                 continue
-            if not cur or not fits(word):
+            if not cur or not fits(word, box):
                 raise ValueError('word does not fit a line: %r' % word)
             out.append(cur)
             cur = word
@@ -62,15 +73,15 @@ def wrap_lines(en):
 
 def paginate(en, box='town'):
     """[[line, ..], ..] pages of at most LINES lines (and the box's glyph cap)."""
-    if box == 'menu':  # menu/UI strings (MWSET.PAC#2): the English keeps its own lines, no wrap, no new pages
+    if box.startswith('menu'):  # menu/UI strings (MWSET.PAC#2): the English keeps its own lines, no wrap, no new pages
         lines = en.replace('\\n', '\n').split('\n')
         for ln in lines:
-            if not fits(ln):
-                raise ValueError('menu line too long: %r' % ln)
+            if not fits(ln, box):
+                raise ValueError('%s line too long (%d px): %r' % (box, px(ln), ln))
         return [lines]
     cap = PAGE_GLYPHS.get(box)
     pages, cur = [], []
-    for ln in wrap_lines(en):
+    for ln in wrap_lines(en, box):
         if cur and (len(cur) == LINES or (cap and sum(map(glyphs, cur)) + glyphs(ln) > cap)):
             pages.append(cur)
             cur = []

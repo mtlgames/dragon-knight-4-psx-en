@@ -2,8 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator - next (phase 7 passed 2026-12-14: `python -X utf8 tools/check_phase7.py`,
-  which needs a current build: run `tools/build.py` first; that build also passed `emu.py --smoke`).
+- **Phase:** 8. QA in the emulator - next (phase 7 passed 2026-12-14: `python -X utf8 tools/check_phase7.py`;
+  its review findings fixed the same day: Japanese ［name］ headers on punctuation-only pages, menu width limits,
+  a check that builds and reads back its own image, hook runs it).
+- **Phase 8 must see:** menu fields never reached, limits taken from the widest Japanese line only
+  (`docs/boxes.tsv` notes "FIELD NOT SEEN"): unit names, attack names, stat labels, item/placement prompts, save titles.
 - **Next:** first translate what was never extracted (EXE/overlay strings: menus, name entry, save/load, battle UI
   labels; see "Not extracted yet") and survey them in-game, then tours + visual QA; set phase 8's `check`
   (the template `$SKILL` in status.json is not a real variable).
@@ -33,14 +36,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`work/review/fix_story*.tsv`). Rounds: 1 (39 issue), 2 (32), 3-5, 6 (17 issue of 25). Capped at round 6
   (decisions D10): r6 findings applied (`fix_story_r6.tsv`, 19 fixed / 3 rejected, `work/review/r6/notes.md`),
   chapters closed "fixed" (`verdicts/r6_fixed.tsv`). All 47 chapters ok/fixed.
-- **Phase 7 check:** `tools/check_phase7.py` (lint, gfx check, fresh build, per-file write ranges incl. EXE via
-  armips on 00/FF images). Needs a build after the last edit.
+- **Phase 7 check:** `tools/check_phase7.py` (lint, box gate, gfx check, its own build into `work/check7`, ISO read
+  back: decoded leaves, glyph/command scan, romdiff writes). Part of `tools/check.py`. LZSS cached in `work/lzss`
+  (cold run >10 min).
 - **Phase 6 check:** `python -X utf8 tools/check_phase6.py` (lint + story manifest + reviews.tsv + graphics rows).
 - **Limits:** EXE-path boxes max 39 tokens per line (incl. spaces); battle box 90 glyphs/page (cause not found,
   wrap.py pages around it). RAM load limits of grown PACs not measured (m00 works with SNES text).
 - **Not extracted yet:** EXE/overlay strings (menus, name entry, save/load, battle UI labels), graphics text.
 - **Not covered by the debug tool:** `END_LYM` ending, game over, save/load menus. No save editor.
-- **Open bugs:** names カルレーネ / ルシフオン (script typos) missing from tbl/names.tsv.
+- **Open bugs:** none known.
 - **Waiting on the user:** GUI keyboard input in `tools/pcsx/` not checked by hand (unattended run).
   Prologue FMV (`DATA/ETC/LOGO.STR`): two Japanese captions are burned into the video. Subtitling them means
   re-encoding frames, so the patch would carry the game's own footage (the skill asks for your ruling first).

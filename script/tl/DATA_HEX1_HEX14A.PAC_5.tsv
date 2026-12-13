@@ -1,8 +1,8 @@
 id	box	speaker	jp	en	snes
 DATA_HEX1_HEX14A.PAC_5.0.0	battle	アルアリーシェ	ふふふ……まんまと私達のもとへ\nやってきた様ですわ。\nばかな人達……‼	Hehehe... It seems you've walked right into our hands. Such fools...!!	
-DATA_HEX1_HEX14A.PAC_5.1.0	battle	テンコウ	我ら忍者部隊がお相手いたす‼	We of the Ninja unit shall be your opponents!!	
+DATA_HEX1_HEX14A.PAC_5.1.0	battle	テンコウ	我ら忍者部隊がお相手いたす‼	We of the Ninja Squad shall be your opponents!!	
 DATA_HEX1_HEX14A.PAC_5.2.0	battle	シナド	一度は敗れているが……\n今度は負けないぜ‼	I lost to you once... but not this time!!	
-DATA_HEX1_HEX14A.PAC_5.3.0	battle	ナパトローネ	ふっ……勝機は我らに‼	Heh... Victory is ours!!	
+DATA_HEX1_HEX14A.PAC_5.3.0	battle	ナパトローネ	ふっ……勝機は我らに‼	Heh... The odds are in our favor!!	
 DATA_HEX1_HEX14A.PAC_5.4.0	battle	エト	はあはあ、い、行くぞ‼	*pant pant* L-let's go!!	
 DATA_HEX1_HEX14A.PAC_5.5.0	battle	カケル	エト、息切れしてるよ。	Eto, you're out of breath.	
 DATA_HEX1_HEX14A.PAC_5.6.0	battle	ネプチューン	エト、早くルシフォン軍と\n闘おうってば。	Eto, c'mon, let's hurry up and fight Lushifon's army.	
@@ -18,8 +18,8 @@ DATA_HEX1_HEX14A.PAC_5.22.0	battle	パンドラ	やったわ、リーゼンの�
 DATA_HEX1_HEX14A.PAC_5.31.0	battle	ジーナ	やったあ‼リーゼンの街を\n取り返したんだから‼	We did it!! We won Riesen back, so there!!	
 DATA_HEX1_HEX14A.PAC_5.36.0	battle	バルカン	ふふふ、私の活躍で\nリーゼンの街を取り返したぞ‼	Hehehe, thanks to my heroics, we've taken Riesen back!!	
 DATA_HEX1_HEX14A.PAC_5.40.0	battle	レア	やったわ‼\nこれで私達の勝ちね‼	We did it!! That means we win!!	
-DATA_HEX1_HEX14A.PAC_5.41.0	battle	ラビット	にょにょにょ、\n敵がいっぱいだにょ‼	Nyonyonyo, there's tons of enemies, nyo!!	
-DATA_HEX1_HEX14A.PAC_5.42.0	battle	パウエル	拙者の爆弾が火をふくで\nござるぞ‼	My bombs shall breathe fire, good sir!!	
+DATA_HEX1_HEX14A.PAC_5.41.0	battle	ラビット	にょにょにょ、\n敵がいっぱいだにょ‼	Nyo nyo nyo, there's tons of enemies, nyo!!	
+DATA_HEX1_HEX14A.PAC_5.42.0	battle	パウエル	拙者の爆弾が火をふくで\nござるぞ‼	Behold, my bombs shall spew fire!!	
 DATA_HEX1_HEX14A.PAC_5.43.0	battle	ネプチューン	パパのかたきは絶対に\n討ってみせるわ‼	I'll avenge Papa no matter what!!	
 DATA_HEX1_HEX14A.PAC_5.44.0	battle	ゴロンゴン	ルシフォン軍よ、バナナをあげる\nから負けを認めるのだ‼	Lushifon's army, I'll give you a banana, so admit defeat!!	
 DATA_HEX1_HEX14A.PAC_5.45.0	battle	ロザリンド	セイル、私のために\n闘ってくれてるのね。	Seil, you're fighting for my sake, aren't you?	
@@ -52,7 +52,7 @@ DATA_HEX1_HEX14A.PAC_5.125.0	battle	バーレット	お前達とは、根本的�
 DATA_HEX1_HEX14A.PAC_5.126.0	battle	バーレット	くぅっ、虫けらどもめ……‼	Grr, you worms...!!	
 DATA_HEX1_HEX14A.PAC_5.136.0	battle	カラビナー	ふふっ……楽しませてもらったよ。	Heh... That was fun.	
 DATA_HEX1_HEX14A.PAC_5.137.0	battle	ビート	か、かんべんしてやーっ‼	G-gimme a break!!	
-DATA_HEX1_HEX14A.PAC_5.138.0	battle	シュナハイム	わ、我が大砲隊が\nやられるなんて……。	M-my cannon squad, beaten...	
+DATA_HEX1_HEX14A.PAC_5.138.0	battle	シュナハイム	わ、我が大砲隊が\nやられるなんて……。	M-my Cannon Squad, beaten...	
 DATA_HEX1_HEX14A.PAC_5.143.0	battle	シナド	だめかーっ‼	No gooood!!	
 DATA_HEX1_HEX14A.PAC_5.144.0	battle	アルアリーシェ	ゆ、油断したわ……。	I-I let my guard down...	
 DATA_HEX1_HEX14A.PAC_5.146.0	battle	テンコウ	むう……だめか……。	Mmh... no good...	
@@ -63,7 +63,7 @@ DATA_HEX1_HEX14A.PAC_5.153.0	battle	エト	い、生きてたのか‼	Y-you're 
 DATA_HEX1_HEX14A.PAC_5.154.0	battle	レア	はい……しかしあの爆撃で\n助かったのは私一人だけ……	Yes... But I was the only one who survived that bombardment...	
 DATA_HEX1_HEX14A.PAC_5.154.1	battle	レア	他の人を助けてあげられな\nかったんです……\nすみません……。	I couldn't save anyone else... I'm sorry...	
 DATA_HEX1_HEX14A.PAC_5.155.0	battle	ナターシャ	でも……よく無事で……\n本当によかったわ。	Still... you made it out safe... I'm so glad.	
-DATA_HEX1_HEX14A.PAC_5.156.0	battle	マルレーネ	みんな……\nあきらめていたんですよ。	We'd all... given up on you.	
+DATA_HEX1_HEX14A.PAC_5.156.0	battle	マルレーネ	みんな……\nあきらめていたんですよ。	We'd all... given up hope of seeing you alive.	
 DATA_HEX1_HEX14A.PAC_5.157.0	battle	サントス	そうか……\n他のヤツはだめだったか……。	I see... So the others didn't make it...	
 DATA_HEX1_HEX14A.PAC_5.158.0	battle	ロザリンド	レアがいてくれたら\nとっても心強いわ‼	Having Rhea with us makes me feel super safe!!	
 DATA_HEX1_HEX14A.PAC_5.159.0	battle	カケル	でもレア……大丈夫？闘える？	But Rhea... are you okay? Can you fight?	

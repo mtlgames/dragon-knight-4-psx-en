@@ -145,7 +145,7 @@ DATA_MAT1_MAT00_A.PAC_4.40.33	town	カケル	なにを？	What is?	About what?
 DATA_MAT1_MAT00_A.PAC_4.40.34	town	バーン	タケルの息子なら、無二の親友である\nバーン様の頼みをきかないはずがない。	If you're Takeru's son, you could hardly refuse a favor from the great Bahn-sama, his one and only best friend.	If you are Takeru's son, you could hardly refuse a favor from the great Bahn, his one and only best friend.
 DATA_MAT1_MAT00_A.PAC_4.40.35	town	カケル	だから悪いやつを、一緒に倒しに行くんで\nしょう？	So we're gonna go beat the bad guys together, right?	
 DATA_MAT1_MAT00_A.PAC_4.40.36	town	バーン	いーや、その前にやってもらいたい事がある。	Nooope. Before that, there's something I want you to do.	
-DATA_MAT1_MAT00_A.PAC_4.40.37	town	バーン	……頼みというのはだな、\nこの街の北東に「マリアンの家」がある。	...Here's the favor. Northeast of this town, there's "Marian's House."	
+DATA_MAT1_MAT00_A.PAC_4.40.37	town	バーン	……頼みというのはだな、\nこの街の北東に「マリアンの家」がある。	...Here's the favor. In the northeast part of town, there's "Marian's House."	
 DATA_MAT1_MAT00_A.PAC_4.40.38	town	カケル	うんうん。	Uh-huh.	Uh-huh.
 DATA_MAT1_MAT00_A.PAC_4.40.39	town	バーン	もともとそこはマリアンって娘が、天涯孤独\nな子供達の面倒をみるための家だったんだ。	It started out as a home where a girl named Marian looked after children who had no one in the world.	
 DATA_MAT1_MAT00_A.PAC_4.40.40	town	カケル	へえ……マリアンさんってやさしいんだね。	Wow... Marian-san sounds really nice.	
@@ -280,7 +280,7 @@ DATA_MAT1_MAT00_A.PAC_4.57.4	town	カケル	なんだ、\nまだめそめそし�
 DATA_MAT1_MAT00_A.PAC_4.57.5	town	セイル	うるさいっ！みーんな君が\n悪いんじゃないかあっ‼	Shut up! This is all your fault!!	
 DATA_MAT1_MAT00_A.PAC_4.57.6	town	サラ	セイルさんっ‼\nまだめそめそしてるのっ‼\nいーかげんにしなさいっ‼	Seil-san!! Are you still whimpering?! That's enough!!	
 DATA_MAT1_MAT00_A.PAC_4.58.0	town	セイル	きたあっ、サラだあっ‼\n殺されるう‼	She's here, it's Sara!! She's gonna kill me!!	
-DATA_MAT1_MAT00_A.PAC_4.58.1	town	セイル	カケル君っ‼\nは、早く街の外に\n逃げるんだあっ‼	Kakeru-kun!! H-hurry, run for the edge of town!!	
+DATA_MAT1_MAT00_A.PAC_4.58.1	town	セイル	カケル君っ‼\nは、早く街の外に\n逃げるんだあっ‼	Kakeru-kun!! H-hurry, let's get out of town!!	
 DATA_MAT1_MAT00_A.PAC_4.59.0	town	マリアン	いらっしゃい、「マリアンの家」にようこそ。	Welcome to "Marian's House."	Welcome to "Marian's House."
 DATA_MAT1_MAT00_A.PAC_4.59.1	town	カケル	おねーさん、ライナスはいる？	Miss, is Linus here?	Miss, is Linus here?
 DATA_MAT1_MAT00_A.PAC_4.59.2	town	マリアン	ライナスちゃんは、山にキノコとりに\n行ってますけど？	Linus-chan has gone up the mountain to pick mushrooms, you see.	

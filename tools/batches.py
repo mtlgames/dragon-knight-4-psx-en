@@ -146,11 +146,11 @@ MAX_PAGES = 2  # English for one JP page may run to this many box pages (tools/w
 def width_problems(entry, en):
     """English is one paragraph per page; tools/wrap.py wraps it to 39 tokens x 3 lines (battle: 90 glyphs)."""
     try:
-        pages = wrap.paginate(en, entry.get("box") or "town")
+        n = wrap.box_pages(en, entry.get("box") or "town")
     except ValueError as ex:
         return [str(ex)]
-    if len(pages) > MAX_PAGES:
-        return [f"{len(pages)} box pages after wrapping (max {MAX_PAGES}): shorten"]
+    if n > MAX_PAGES:
+        return [f"{n} box pages after wrapping (max {MAX_PAGES}): shorten"]
     return []
 
 

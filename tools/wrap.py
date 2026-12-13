@@ -79,6 +79,35 @@ def paginate(en, box='town'):
     return pages
 
 
+# A speaker change inside a page: engine commands then ［name］ (e.g. [A8FF][A820]［女の声］) open a fresh box.
+SEG = re.compile(r'((?:\[[0-9A-F]{4}\])*［[^］\n]*］)')
+
+
+def segments(en):
+    """[(header or '', text)]: the page split at each mid-page speaker change."""
+    parts = SEG.split(en)
+    out = [('', parts[0])]
+    for i in range(1, len(parts), 2):
+        out.append((parts[i], parts[i + 1]))
+    return out
+
+
+def layout(en, box='town'):
+    """The page as the engine gets it: lines joined by \\n, box pages by {p}, each speaker segment boxed alone."""
+    out = []
+    for hdr, txt in segments(en):
+        txt = txt.replace('\\n', '\n').strip(' \n').replace('\n', '\\n')
+        body = '{p}'.join('\n'.join(p) for p in paginate(txt, box)) if txt else ''
+        out.append(hdr + ('\n' + body if hdr and body else body))
+    return '\n'.join(s for s in out if s)
+
+
+def box_pages(en, box='town'):
+    """Most box pages any one speaker segment takes (the lint's length measure)."""
+    return max(len(paginate(t.replace('\\n', '\n').strip(' \n').replace('\n', '\\n'), box))
+               for _, t in segments(en))
+
+
 if __name__ == '__main__':
     box = sys.argv[sys.argv.index('--box') + 1] if '--box' in sys.argv else 'town'
     for i, pg in enumerate(paginate(sys.argv[1], box)):

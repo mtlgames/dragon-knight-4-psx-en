@@ -181,7 +181,7 @@ def english_script(toks, box, tl, names, codes, stats):
         elif name is not None:
             stats.setdefault('no_name', set()).add(name)
             out += dk4tbl.encode('［%s］\n' % name, codes)
-        out += en_tokens('{p}'.join('\n'.join(p) for p in wrap.paginate(en, box)))
+        out += en_tokens(wrap.layout(en, box))
         out += dk4tbl.encode(rest, codes)
     return out
 

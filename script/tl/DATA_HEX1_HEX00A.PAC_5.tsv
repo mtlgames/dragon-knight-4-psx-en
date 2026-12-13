@@ -74,7 +74,7 @@ DATA_HEX1_HEX00A.PAC_5.71.0	battle	ベイリット	みんな、この泉で傷�
 DATA_HEX1_HEX00A.PAC_5.72.0	battle	サラ	みんな、\nここでしっかり傷を治してね‼	Everyone, heal your wounds up good here!!	
 DATA_HEX1_HEX00A.PAC_5.73.0	battle	ジーナ	何かある予感がする……。\n特にこの私の周り。	I have a feeling something's here... Right around me, especially.	
 DATA_HEX1_HEX00A.PAC_5.74.0	battle	ラビット	にょにょにょ⁉\nこの周り……何かあるにょ。	Nyo nyo nyo?! There's something... around here, nyo.	
-DATA_HEX1_HEX00A.PAC_5.75.0	battle	パウエル	むむむ……拙者の周りに\n何かあるでござる‼	Hmm hmm hmm... There is something about me, good sir!!	
+DATA_HEX1_HEX00A.PAC_5.75.0	battle	パウエル	むむむ……拙者の周りに\n何かあるでござる‼	Hmm hmm hmm... There is something hereabouts, close at hand, good sir!!	
 DATA_HEX1_HEX00A.PAC_5.76.0	battle	ピエール	む……何かあるな、俺の周りに。\n……何かの種だな。	Hm... There's something around me. ...Some kind of seed.	
 DATA_HEX1_HEX00A.PAC_5.77.0	battle	ナターシャ	きゃあっ‼カ……カケルっ‼	Kyaah!! K... Kakeru!!	
 DATA_HEX1_HEX00A.PAC_5.78.0	battle	カケル	ナターシャ‼\n大丈夫だよ、自信をもって‼	Natasha!! You'll be fine, have some confidence!!	
@@ -204,7 +204,7 @@ DATA_HEX1_HEX00A.PAC_5.206.0	battle	ハーディス	まかせろ、カロン‼\
 DATA_HEX1_HEX00A.PAC_5.207.0	battle	ハーディス	カ、カロン‼俺に力を……‼	Ch-Charon!! Give me strength...!!	
 DATA_HEX1_HEX00A.PAC_5.208.0	battle	カロン	おお……ハーディス殿‼\n我が愛の力……\n受け取ってくれいっ‼	Ohh... Hardis-dono!! The power of my love... take it!!	
 DATA_HEX1_HEX00A.PAC_5.209.0	battle	セイラ	ロイドン‼\nこっちに来ちゃだめっ‼\n危ないわ‼	Roydon!! Don't come over here!! It's dangerous!!	
-DATA_HEX1_HEX00A.PAC_5.210.0	battle	ロイドン	何を言ってるんだい⁉\n僕でも君一人くらい\n守ってみせるよ‼	What are you saying?! Even I can protect one girl like you!!	
+DATA_HEX1_HEX00A.PAC_5.210.0	battle	ロイドン	何を言ってるんだい⁉\n僕でも君一人くらい\n守ってみせるよ‼	What are you saying?! Even I can protect you, at least!! Just watch me!!	
 DATA_HEX1_HEX00A.PAC_5.211.0	battle	ロイドン	セイラ、\nそばにいてくれないかい⁉	Sayla, won't you stay by my side?!	
 DATA_HEX1_HEX00A.PAC_5.212.0	battle	セイラ	ロイドン‼大丈夫よ‼\n私達の愛の前には……\n敵なんて関係ないわ‼	Roydon!! It's all right!! Before our love... enemies don't matter at all!!	
 DATA_HEX1_HEX00A.PAC_5.213.0	battle	カケル	うわあーーーっ‼	Waaaaaah!!	
@@ -274,7 +274,7 @@ DATA_HEX1_HEX00A.PAC_5.273.0	battle	ネクラマンサー	……どうせ私な�
 DATA_HEX1_HEX00A.PAC_5.274.0	battle	ジーナ	……私、もう……だめ……。	...I... can't... go on...	
 DATA_HEX1_HEX00A.PAC_5.275.0	battle	ピエール	うわあぁ、死にたくなあぁぁい‼	Waaah, I don't wanna diiie!!	
 DATA_HEX1_HEX00A.PAC_5.276.0	battle	ラビット	にょにょ……\nやられちゃったにょ……。	Nyo nyo... they got me, nyo...	
-DATA_HEX1_HEX00A.PAC_5.277.0	battle	パウエル	後を……頼むでござる……。	I leave the rest... to thee, good sirs...	
+DATA_HEX1_HEX00A.PAC_5.277.0	battle	パウエル	後を……頼むでござる……。	I leave the rest... to you, good sirs...	
 DATA_HEX1_HEX00A.PAC_5.278.0	battle	ターニャン	にゃああぁぁぁん‼	Nyaaaaan!!	
 DATA_HEX1_HEX00A.PAC_5.279.0	battle	バルカン	この私がやられるとは……\nルシフォン軍おそるべし……。	That I should be defeated... Lushifon's army is a fearsome thing...	
 DATA_HEX1_HEX00A.PAC_5.280.0	battle	レア	こんな……こんな所で\nやられるわけには……‼	I can't... I can't be beaten in a place like this...!!	

@@ -188,7 +188,7 @@ DATA_MAT1_MAT05_A.PAC_4.41.3	town	カケル	それはトルヘスさんに\n言�
 DATA_MAT1_MAT05_A.PAC_4.41.4	town	カケル	あのおじさん、本当にゆうづうが\nきかないんだ。	That old guy really won't bend the rules.	
 DATA_MAT1_MAT05_A.PAC_4.41.5	town	クラリス	そうか……そうだよな。\nメイフェアだったら、すぐに他の\n軍隊に入れてもらえるさ。	I see... yeah, figures. Mayfair'll get into another army in no time.	
 DATA_MAT1_MAT05_A.PAC_4.41.6	town	クラリス	……なんたって、弓使いは貴重な\n存在だからな。	...After all, archers are a rare find.	
-DATA_MAT1_MAT05_A.PAC_4.41.7	town	クラリス	よーし、ルシフォンを倒すために\n命がけで闘ってやる。\n……がんばろうぜ、カケル。	All right, I'll fight with my life on the line to beat Lushifon. ...Let's do our best, Kakeru.	
+DATA_MAT1_MAT05_A.PAC_4.41.7	town	クラリス	よーし、ルシフォンを倒すために\n命がけで闘ってやる。\n……がんばろうぜ、カケル。	All right, I'll put my life on the line to beat Lushifon. ...Let's give 'em hell, Kakeru.	
 DATA_MAT1_MAT05_A.PAC_4.42.0	town	クラリス	おい、いつまで待たせるんだよ。	Hey, how long are you gonna keep me waiting?	Hey, how long are you gonna keep me waiting?
 DATA_MAT1_MAT05_A.PAC_4.43.0	town	カケル	サラって、セイルの教育係\nなんだよね。	Sara, you're Seil's tutor, right?	
 DATA_MAT1_MAT05_A.PAC_4.43.1	town	サラ	そうだけど？	Yes, and?	
@@ -440,7 +440,7 @@ DATA_MAT1_MAT05_A.PAC_4.115.0	town	クラリス	いや……私の方こそわ�
 DATA_MAT1_MAT05_A.PAC_4.115.1	town	カケル	気にしないでね。ルシフォンさえ倒せば\nいつでも会えるんだから……。	Don't worry about it. Once we beat Lushifon, you can see her anytime...	
 DATA_MAT1_MAT05_A.PAC_4.115.2	town	クラリス	そうだよな。あいつはしっかりしてるから、\nいつかまた会えるだろうな。	That's right. She's a dependable one, so I'm sure we'll meet again someday.	
 DATA_MAT1_MAT05_A.PAC_4.115.3	town	カケル	だから元気出して、これから僕らと一緒に\nがんばろうよ。	So cheer up, and let's do our best together from now on.	
-DATA_MAT1_MAT05_A.PAC_4.115.4	town	クラリス	ああ‼私、メイフェアの分までがんばるよ‼\nカケル、今日はありがとうな。	Yeah!! I'll do my best for Mayfair's share too!! Kakeru, thanks for today.	
+DATA_MAT1_MAT05_A.PAC_4.115.4	town	クラリス	ああ‼私、メイフェアの分までがんばるよ‼\nカケル、今日はありがとうな。	Yeah!! I'll fight hard enough for me and Mayfair both!! Kakeru, thanks for today.	
 DATA_MAT1_MAT05_A.PAC_4.115.5	town	カケル	クラリスも色々あったんだな。\n力付けてあげなきゃ。	Clarice has been through a lot too, huh. I've gotta give her some strength.	
 DATA_MAT1_MAT05_A.PAC_4.116.1	town	メイフェア	よろしくお願いします……。	Pleased to meet you...	
 DATA_MAT1_MAT05_A.PAC_4.116.2	town	カケル	妹のクラリスの事、\nまだ心配してるの？	Are you still worried about your little sister Clarice?	
@@ -459,7 +459,7 @@ DATA_MAT1_MAT05_A.PAC_4.118.4	town	カケル	僕もメイフェアみたいな�
 DATA_MAT1_MAT05_A.PAC_4.118.6	town	メイフェア	カケルさん、なんだかはずかしいです。\n私は準備で忙しいので、また……。	Kakeru-san, you're making me rather embarrassed. I'm busy getting ready, so until later...	
 DATA_MAT1_MAT05_A.PAC_4.119.0	town	メイフェア	いいえ……私の方こそわがまま言って\nすみませんでした……。	No... I'm the one who should apologize for being selfish...	
 DATA_MAT1_MAT05_A.PAC_4.119.2	town	メイフェア	そうですよね。あの子はしっかり者だから、\nいつか……必ず会えると思います。	You're right. She's a dependable girl, so I'm sure... we'll meet again someday.	
-DATA_MAT1_MAT05_A.PAC_4.119.4	town	メイフェア	ええ‼私、クラリスの分までがんばります‼\nカケルさん、今日は本当にありがとう。	Yes!! I'll do my best for Clarice's share too!! Kakeru-san, thank you so much for today.	
+DATA_MAT1_MAT05_A.PAC_4.119.4	town	メイフェア	ええ‼私、クラリスの分までがんばります‼\nカケルさん、今日は本当にありがとう。	Yes!! I'll do my best for both Clarice and me!! Kakeru-san, thank you so much for today.	
 DATA_MAT1_MAT05_A.PAC_4.119.5	town	カケル	……メイフェアも色々あったんだな。\n力付けてあげなきゃ。	...Mayfair's been through a lot too, huh. I've gotta give her some strength.	
 DATA_MAT1_MAT05_A.PAC_4.120.0	town	カケル	やあ、きれーなおねーさん‼	Hey there, pretty lady!!	
 DATA_MAT1_MAT05_A.PAC_4.120.1	town	パンドラ	パンドラでいいわよ、ぼうや。	Just Pandora is fine, little boy.	

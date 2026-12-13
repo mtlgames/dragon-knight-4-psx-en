@@ -141,13 +141,13 @@ DATA_MAT2_MAT11_A2.PAC_3.35.14	town	エト	少し休んでいた方がいいな�
 DATA_MAT2_MAT11_A2.PAC_3.35.16	town	エト	ピンピンしてるのは私だけでは\nない……カケルもだぞ。	I'm not the only one who's perfectly fine... So is Kakeru.	
 DATA_MAT2_MAT11_A2.PAC_3.37.1	town	エト	ガリバン……無事だったんだな。	Galivan... so you made it.	Galivan... so you made it.
 DATA_MAT2_MAT11_A2.PAC_3.37.3	town	エト	ガリバン……起きられるか？	Galivan... can you get up?	
-DATA_MAT2_MAT11_A2.PAC_3.37.4	town	ガリバン	エ、エト殿……ここは\nどこだぞい⁉	E-Eto-dono... Where are we, I tell ye?!	
+DATA_MAT2_MAT11_A2.PAC_3.37.4	town	ガリバン	エ、エト殿……ここは\nどこだぞい⁉	E-Eto-dono... Where in blazes are we?!	
 DATA_MAT2_MAT11_A2.PAC_3.37.5	town	エト	船が沈没したんだ……何も覚えて\nないのか？	The ship sank... Don't you remember anything?	
-DATA_MAT2_MAT11_A2.PAC_3.37.7	town	ガリバン	そうだ、思い出したぞい……\nドラゴンナイトが、急襲して\nきたんだぞい。	That's right, now I remember, I tell ye... The Dragon Knight launched a surprise attack, I tell ye.	
+DATA_MAT2_MAT11_A2.PAC_3.37.7	town	ガリバン	そうだ、思い出したぞい……\nドラゴンナイトが、急襲して\nきたんだぞい。	Aye, now I remember... The Dragon Knight took us by surprise, I tell ye.	
 DATA_MAT2_MAT11_A2.PAC_3.37.8	town	エト	そう、それでこの島に流れ着いた\nみたいだ……私達には幸運の女神\nがついてるみたいだな。	Yes, and it seems we washed up on this island... Lady Luck must be on our side.	
-DATA_MAT2_MAT11_A2.PAC_3.37.9	town	ガリバン	船が沈められたのにかぞい⁉	Even though our ship got sunk, I tell ye?!	
+DATA_MAT2_MAT11_A2.PAC_3.37.9	town	ガリバン	船が沈められたのにかぞい⁉	Lucky?! Our ship got sunk!	
 DATA_MAT2_MAT11_A2.PAC_3.37.10	town	エト	死ななかっただけ幸運だろ？\n……普通であれば、今頃は\nサメのえさになってるはずだ。	Just surviving is lucky, isn't it? ...Normally, we'd be shark food by now.	
-DATA_MAT2_MAT11_A2.PAC_3.37.12	town	ガリバン	確かにそうだぞい……\n俺達は幸運だぞい。	That's true enough, I tell ye... We're lucky, I tell ye.	
+DATA_MAT2_MAT11_A2.PAC_3.37.12	town	ガリバン	確かにそうだぞい……\n俺達は幸運だぞい。	Aye, true enough... We're lucky, I tell ye.	
 DATA_MAT2_MAT11_A2.PAC_3.39.0	town	ビアンカ	うーん……エト……責任とってね。	Mmm... Eto... you have to take responsibility.	Mmm... Eto... you have to take responsibility.
 DATA_MAT2_MAT11_A2.PAC_3.39.3	town	エト	ビアンカ……大丈夫か？	Bianca... are you all right?	Bianca... are you all right?
 DATA_MAT2_MAT11_A2.PAC_3.39.5	town	エト	よかった……平気みたいだな。	Good... she seems to be all right.	
@@ -179,7 +179,7 @@ DATA_MAT2_MAT11_A2.PAC_3.48.8	town	ロザリンド	エト……ここはどこ�
 DATA_MAT2_MAT11_A2.PAC_3.48.9	town	エト	名前は知らないけど、小さな島\nみたいだ。	I don't know its name, but it looks like some little island.	
 DATA_MAT2_MAT11_A2.PAC_3.48.10	town	ロザリンド	……エ、エトさん……セイルは⁉	...E-Eto-san... where's Seil?!	
 DATA_MAT2_MAT11_A2.PAC_3.49.0	town	エト	まだ見つけてないけど……\nきっと無事だろう。	I haven't found him yet... but I'm sure he's safe.	I haven't found them yet... but I'm sure they're fine.
-DATA_MAT2_MAT11_A2.PAC_3.49.1	town	ロザリンド	……セイルが無事じゃなかったら\n……私、死んでやるから。	...If Seil isn't safe... I swear I'll die too.	
+DATA_MAT2_MAT11_A2.PAC_3.49.1	town	ロザリンド	……セイルが無事じゃなかったら\n……私、死んでやるから。	...If Seil isn't safe... I swear I'll kill myself.	
 DATA_MAT2_MAT11_A2.PAC_3.50.0	town	エト	セイルは無事だ……ちょっと\n海水を飲んだみたいだけどな。	Seil is safe... Though it looks like he swallowed a bit of seawater.	Seil is safe... Though it looks like he swallowed a bit of seawater.
 DATA_MAT2_MAT11_A2.PAC_3.51.0	town	ロザリンド	エト……身体が動かないの。	Eto... I can't move my body.	Eto... I can't move my body.
 DATA_MAT2_MAT11_A2.PAC_3.52.1	town	エト	ピエールも無事だな……。	Pierre's safe too...	
@@ -209,7 +209,7 @@ DATA_MAT2_MAT11_A2.PAC_3.62.5	town	エト	……あ……また果てた……�
 DATA_MAT2_MAT11_A2.PAC_3.62.6	town	エト	……サラ、目を覚まさないと\nマウストゥマウスの人工呼吸を\nするぞ。	...Sara, if you don't wake up, I'm giving you mouth-to-mouth resuscitation.	
 DATA_MAT2_MAT11_A2.PAC_3.62.7	town	サラ	……こ、この変質者あああぁっ‼	...Y-you PERVERRRRT!!	
 DATA_MAT2_MAT11_A2.PAC_3.62.8	town	エト	ぐわあっ‼	Gwaaah!!	
-DATA_MAT2_MAT11_A2.PAC_3.62.12	town	エト	おや？じゃないだろうがまったく\n……大丈夫か？[000A]サラ。	Don't "oh" me, honestly... Are you all right?[000A] Sara.	
+DATA_MAT2_MAT11_A2.PAC_3.62.12	town	エト	おや？じゃないだろうがまったく\n……大丈夫か？[000A]サラ。	Don't "my" me either, honestly... Are you all right,[000A] Sara?	
 DATA_MAT2_MAT11_A2.PAC_3.62.14	town	エト	……お前な……前回とパターンが\n一緒じゃないか‼	...Come on... this is the same pattern as last time!!	
 DATA_MAT2_MAT11_A2.PAC_3.62.15	town	サラ	？……前回って何よ。	? ...What do you mean, last time?	
 DATA_MAT2_MAT11_A2.PAC_3.62.16	town	エト	……気にするな	...Never mind.	

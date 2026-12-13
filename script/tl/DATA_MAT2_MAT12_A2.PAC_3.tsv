@@ -67,7 +67,7 @@ DATA_MAT2_MAT12_A2.PAC_3.16.0	town	ナターシャ	エト……私達、ずっ�
 DATA_MAT2_MAT12_A2.PAC_3.17.0	town	エト	（あれれ……マルレーネが木の上にいるぞ）	(Huh... Marlene's up in the tree.)	(Huh... Marlene's up in the tree.)
 DATA_MAT2_MAT12_A2.PAC_3.17.1	town	エト	（そうか……確かカケルだった時、\nマルレーネから果物をもらったんだ）	(Right... back when I was Kakeru, Marlene gave me some fruit.)	
 DATA_MAT2_MAT12_A2.PAC_3.17.2	town	マルレーネ	そこにいるのは……誰ですか？	Who's... there?	
-DATA_MAT2_MAT12_A2.PAC_3.17.5	town	エト	カケルの時にそうしてくれたように……\nまた私に果物をくれるのか？	Are you going to give me fruit again... the way you did for Kakeru?	Are you going to give me fruit again... the way you did for Kakeru?
+DATA_MAT2_MAT12_A2.PAC_3.17.5	town	エト	カケルの時にそうしてくれたように……\nまた私に果物をくれるのか？	Are you going to give me fruit again... the way you did when I was Kakeru?	Are you going to give me fruit again... the way you did for Kakeru?
 DATA_MAT2_MAT12_A2.PAC_3.17.6	town	マルレーネ	どうぞ、よかったら食べてください。	Here, please have some if you'd like.	
 DATA_MAT2_MAT12_A2.PAC_3.17.7	town	エト	ありがとう……マルレーネ。	Thank you... Marlene.	Thank you... Marlene.
 DATA_MAT2_MAT12_A2.PAC_3.17.9	town	エト	どうして……私を助けた？	Why... did you save me?	Why... did you save me?
@@ -82,7 +82,7 @@ DATA_MAT2_MAT12_A2.PAC_3.17.18	town	エト	はははは……確かにそうだ�
 DATA_MAT2_MAT12_A2.PAC_3.18.0	town	マルレーネ	エトさん……前もこの孤島に\n流されてきたのですか？	Eto-san... were you washed up on this island before, too?	Eto... were you washed up on this island before, too?
 DATA_MAT2_MAT12_A2.PAC_3.18.1	town	エト	そのとおりだ、以前とまったく\n同じ出来事が起こっている。	That's right. Exactly the same things are happening as before.	
 DATA_MAT2_MAT12_A2.PAC_3.18.2	town	マルレーネ	エトさんが故意に何か\nしなければ、過去は変わらない\nということですね。	So unless you deliberately do something, Eto-san, the past won't change.	
-DATA_MAT2_MAT12_A2.PAC_3.18.3	town	エト	そうでなければ困るんだ……\n同じことが繰り返されたら、私が\n未来からきた意味がなくなる。	It had better... If the same things keep repeating, there's no point in my having come from the future.	
+DATA_MAT2_MAT12_A2.PAC_3.18.3	town	エト	そうでなければ困るんだ……\n同じことが繰り返されたら、私が\n未来からきた意味がなくなる。	It has to work that way... If the same things just happen all over again, there's no point in my having come from the future.	
 DATA_MAT2_MAT12_A2.PAC_3.18.5	town	エト	マルレーネ……私が未来から\nきたカケルだということを\n信じてくれるか？	Marlene... will you believe me when I say I'm Kakeru, come from the future?	Marlene... will you believe me when I say I'm Kakeru, come from the future?
 DATA_MAT2_MAT12_A2.PAC_3.18.7	town	マルレーネ	信じないわけにはいかない\nみたいですね。	It seems I have no choice but to believe you.	It seems I have no choice but to believe you.
 DATA_MAT2_MAT12_A2.PAC_3.18.8	town	マルレーネ	あなたの言うとおり船は\n沈みましたし、何よりも黒い石の\n存在を人間であるあなたが\n知っているのですから。	The ship sank just as you said, and above all, you, a human, know that the black stone exists.	
@@ -125,7 +125,7 @@ DATA_MAT2_MAT12_A2.PAC_3.19.22	town	エト	たとえそれが……罪のない�
 DATA_MAT2_MAT12_A2.PAC_3.19.23	town	マルレーネ	……そうです……そのとおりです、\nエトさん。	...Yes... That's right, Eto-san.	
 DATA_MAT2_MAT12_A2.PAC_3.19.24	town	エト	今も……そう思っているのか？	Do you... still feel that way now?	Do you... still feel that way now?
 DATA_MAT2_MAT12_A2.PAC_3.19.25	town	マルレーネ	……わかりません。\n……本当にわからないんです。	...I don't know. ...I truly don't know.	
-DATA_MAT2_MAT12_A2.PAC_3.20.0	town	マルレーネ	エトさん、私はルシフォンと同じ\n魔族の女です。	Eto-san, I am a demon woman, the same as Lushifon.	
+DATA_MAT2_MAT12_A2.PAC_3.20.0	town	マルレーネ	エトさん、私はルシフォンと同じ\n魔族の女です。	Eto-san, I am a woman of the demon race, the same race as Lushifon.	
 DATA_MAT2_MAT12_A2.PAC_3.20.1	town	マルレーネ	……私と一緒にいることは、\nあなたの仲間達を裏切ることに\nなります。	...Being with me means betraying your comrades.	
 DATA_MAT2_MAT12_A2.PAC_3.20.2	town	エト	私の仲間ではない。\n……マルレーネの仲間でも\nあるんだ。	They aren't just my comrades. ...They're your comrades too, Marlene.	
 DATA_MAT2_MAT12_A2.PAC_3.20.4	town	マルレーネ	もう……一緒に闘うことは\nできませんね。	We can't... fight together anymore, can we.	
@@ -135,7 +135,7 @@ DATA_MAT2_MAT12_A2.PAC_3.20.8	town	エト	……私に黒い石を渡してく�
 DATA_MAT2_MAT12_A2.PAC_3.20.10	town	エト	深く悲しい色をしていたが……\nそれ以上に、優しくあたたか\nかったんだ。	They were a deep, sorrowful color... but more than that, they were kind and warm.	
 DATA_MAT2_MAT12_A2.PAC_3.20.12	town	エト	あんな瞳で私を見てくれた女性を、\n自分の敵だと思うことはできない。\n……できるはずがない。	I can't think of a woman who looked at me with eyes like that as my enemy. ...There's no way I could.	
 DATA_MAT2_MAT12_A2.PAC_3.20.14	town	マルレーネ	後悔しても……知りませんよ。	Don't blame me... if you come to regret it.	Don't blame me... if you come to regret it.
-DATA_MAT2_MAT12_A2.PAC_3.20.15	town	エト	望むところさ……私はあの時の、\n君の瞳を信じる。	Bring it on... I believe in the eyes you had back then.	
+DATA_MAT2_MAT12_A2.PAC_3.20.15	town	エト	望むところさ……私はあの時の、\n君の瞳を信じる。	So be it... I believe in the look in your eyes that day.	
 DATA_MAT2_MAT12_A2.PAC_3.20.16	town	マルレーネ	信じる……私を？	You believe... in me?	You believe... in me?
 DATA_MAT2_MAT12_A2.PAC_3.20.17	town	エト	そうだ……君を信じるんだ。	That's right... I believe in you.	That's right... I believe in you.
 DATA_MAT2_MAT12_A2.PAC_3.21.0	town	マルレーネ	エトさん……私、自分のことが\nわからなくなってきました。	Eto-san... I don't understand myself anymore.	Eto... I don't understand myself anymore.
@@ -181,8 +181,8 @@ DATA_MAT2_MAT12_A2.PAC_3.33.0	town	ネプチューン	げげげげっ‼また�
 DATA_MAT2_MAT12_A2.PAC_3.33.1	town	エト	さすがネプチューン、魚釣りの腕\nは一流だな。	As expected of Neptune, a first-rate angler.	As expected of Neptune, a first-rate angler.
 DATA_MAT2_MAT12_A2.PAC_3.33.2	town	ネプチューン	何を言ってるのよ、腕は一流で\n魚が二流じゃ仕方がないわ。	What are you talking about? First-rate skill is no use if the fish are second-rate.	
 DATA_MAT2_MAT12_A2.PAC_3.33.3	town	エト	きれいな魚じゃないか……これの\nどこが二流なんだ？	It's a pretty fish... What's second-rate about it?	It's a pretty fish... What's second-rate about it?
-DATA_MAT2_MAT12_A2.PAC_3.34.0	town	ネプチューン	エト……さっきね、石の魚が浜に\nうち上げられてたわよ。	Eto... a little while ago, a stone fish washed up on the beach.	
-DATA_MAT2_MAT12_A2.PAC_3.34.1	town	エト	石の……魚。	A stone... fish.	
+DATA_MAT2_MAT12_A2.PAC_3.34.0	town	ネプチューン	エト……さっきね、石の魚が浜に\nうち上げられてたわよ。	Eto... a little while ago, a fish turned to stone washed up on the beach.	
+DATA_MAT2_MAT12_A2.PAC_3.34.1	town	エト	石の……魚。	A fish... turned to stone.	
 DATA_MAT2_MAT12_A2.PAC_3.34.2	town	ネプチューン	黒い霧が動き出したのかしら。\n……ここにこられたら、\n逃げ場なんてどこにもないわよ。	Maybe the Black Mist has started moving... If it comes here, there's nowhere at all to run.	
 DATA_MAT2_MAT12_A2.PAC_3.35.0	town	ネプチューン	まったく、漁船でも商船でも、\nルシフォン軍の船でもいいから\n……通ってくれないのかしら？	Honestly, a fishing boat, a merchant ship, even one of Lushifon's army's ships would do... Won't anything pass by?	Honestly, a fishing boat, a merchant ship, even one of Lushifon's army's ships would do... Won't anything pass by?
 DATA_MAT2_MAT12_A2.PAC_3.36.0	town	ゴロンゴン	エト、この島はいいなあ……\nバナナが山ほど採れるぞ。	Eto, this island's great... There are mountains of bananas.	Eto, this island's great... There are mountains of bananas.
@@ -244,7 +244,7 @@ DATA_MAT2_MAT12_A2.PAC_3.51.0	town	ガリバン	ふうふうふう……エト�
 DATA_MAT2_MAT12_A2.PAC_3.51.1	town	エト	だいぶ木箱ができたようだな。\n……うんうん。	Looks like you've made quite a few crates. ...Good, good.	
 DATA_MAT2_MAT12_A2.PAC_3.51.2	town	ガリバン	このまま島にいるとやがて\n果実はとれなくなるぞい。	If we stay on this island, sooner or later there'll be no more fruit to pick, I tell ye.	
 DATA_MAT2_MAT12_A2.PAC_3.51.3	town	ガリバン	……保存食を入れるために木箱は、\nたくさん必要だぞい。	...We need lots of crates to hold the preserved food, I tell ye.	
-DATA_MAT2_MAT12_A2.PAC_3.52.0	town	ガリバン	エト殿、カケル殿の父上は母上に\nよく叱られるそうだぞい。	Eto-dono, I hear Kakeru-dono's father gets scolded by his mother all the time, I tell ye.	
+DATA_MAT2_MAT12_A2.PAC_3.52.0	town	ガリバン	エト殿、カケル殿の父上は母上に\nよく叱られるそうだぞい。	Eto-dono, I hear Kakeru-dono's mother scolds his father all the time, I tell ye.	
 DATA_MAT2_MAT12_A2.PAC_3.52.1	town	ガリバン	……聞いてみなければわからない\nものだぞい。	...Ye never know till ye ask, I tell ye.	
 DATA_MAT2_MAT12_A2.PAC_3.52.2	town	エト	わっはっはっ、さすがの\nヤマト・タケルもルナには\nかなわないようだな。	Wahahaha, so even the great Yamato Takeru is no match for Luna.	
 DATA_MAT2_MAT12_A2.PAC_3.52.3	town	ガリバン	一度本人に会ってみたいぞい。\n……ルシフォンを倒したら、\nカケル殿に頼んでみるぞい。	I'd like to meet the man himself someday. ...Once we defeat Lushifon, I'll ask Kakeru-dono, I tell ye.	
@@ -491,7 +491,7 @@ DATA_MAT2_MAT12_A2.PAC_3.101.6	town	パンドラ	エトは恋愛したくない�
 DATA_MAT2_MAT12_A2.PAC_3.101.7	town	エト	出来ればいいのだが……。	I would if I could...	
 DATA_MAT2_MAT12_A2.PAC_3.101.8	town	パンドラ	出来るわよ‼\nもーうじうじしちゃっていやねえっ‼	Of course you can!! Ugh, quit moping around like that!!	
 DATA_MAT2_MAT12_A2.PAC_3.101.9	town	エト	別にうじうじしているつもりは\nないのだが……。	I don't mean to be mopey about it...	
-DATA_MAT2_MAT12_A2.PAC_3.102.0	town	エト	今してるさ……パンドラに。	I'm doing it right now... with you, Pandora.	
+DATA_MAT2_MAT12_A2.PAC_3.102.0	town	エト	今してるさ……パンドラに。	I'm in love right now... with you, Pandora.	
 DATA_MAT2_MAT12_A2.PAC_3.102.1	town	パンドラ	あははは。キザねえ……。	Ahahaha. Aren't you smooth...	
 DATA_MAT2_MAT12_A2.PAC_3.102.2	town	エト	やっぱりそう思うか。	So you think so too.	
 DATA_MAT2_MAT12_A2.PAC_3.102.3	town	パンドラ	あははは。今どきはやらないわよ、\nそんなセリフ。	Ahahaha. Nobody uses lines like that anymore.	
@@ -606,7 +606,7 @@ DATA_MAT2_MAT12_A2.PAC_3.114.6	town	エト	い、いや……な？	W-well... yo
 DATA_MAT2_MAT12_A2.PAC_3.114.7	town	エト	ナターシャとかにくらべたら、\n少し子供っぽいかなと思ってな。	Compared to Natasha and the others, I thought you were a bit childish.	
 DATA_MAT2_MAT12_A2.PAC_3.114.8	town	ロザリンド	ひどーい、ナターシャだってまだまだ\n子供じゃないのよ‼	How meaaan! Natasha's still just a kid herself!!	
 DATA_MAT2_MAT12_A2.PAC_3.114.9	town	エト	それはそうだが……	That may be so, but...	
-DATA_MAT2_MAT12_A2.PAC_3.114.10	town	ロザリンド	私だってもう少ししたら、ナイスバディの\nおねーさんになるんだから‼	Give me a little more time and I'll be a big sister with a knockout body!!	
+DATA_MAT2_MAT12_A2.PAC_3.114.10	town	ロザリンド	私だってもう少ししたら、ナイスバディの\nおねーさんになるんだから‼	Give me a little more time and I'll be a grown woman with a knockout body!!	
 DATA_MAT2_MAT12_A2.PAC_3.114.11	town	ロザリンド	その時になって、近づいて来ても\n相手にしてあげないから‼	And when that happens, don't think I'll give you the time of day if you come sniffing around!!	
 DATA_MAT2_MAT12_A2.PAC_3.114.12	town	エト	……うーん。\nそうだな、もう少し様子を見てみるか。	...Hmm. Well, I suppose I'll wait and see how it goes.	
 DATA_MAT2_MAT12_A2.PAC_3.114.13	town	ロザリンド	……様子を見てみるって、あんたね。	..."Wait and see how it goes"? Why, you...	

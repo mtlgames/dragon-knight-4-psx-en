@@ -158,14 +158,14 @@ def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
     under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
     out = []
+    by_path = {path.resolve(): entries for path, _, entries in docs()}  # script/tl/*.tsv
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             out.append((line[3:].strip(), []))
         elif out and line.lower().startswith("scripts:"):
             for g in line.split(":", 1)[1].split():
                 for path in sorted(SCRIPT.glob(g)):
-                    doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+                    out[-1][1].extend(by_path.get(path.resolve(), []))
     return out
 
 

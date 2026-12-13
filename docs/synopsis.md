@@ -233,3 +233,7 @@ END_LYM: victory, then Eto says goodbye to each ally as his body fades ("Do I lo
 ## Part 2 affection talks (Eto)
 scripts: tl/DATA_MAT2_SHIN2.DAT_*.tsv
 As part 1's, with Eto calling the women (adds Helene). Not tied to one chapter.
+
+## Menus and UI names (MWSET.PAC string table)
+scripts: tl/DATA_ETC_MWSET*.tsv
+Names, unit types, items, spells and menu labels shown in menus and the map-battle UI; not a story chapter. Judge consistency with the glossary and the dialogue.

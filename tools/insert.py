@@ -28,6 +28,7 @@ import dk4tbl  # noqa: E402
 import enfont  # noqa: E402
 import filetable  # noqa: E402
 import gfx  # noqa: E402
+import gfx_make  # noqa: E402
 import isols  # noqa: E402
 import pac  # noqa: E402
 import pages  # noqa: E402
@@ -256,6 +257,48 @@ def space_patch(data, sites):
     return bytes(out)
 
 
+# HEX.BIN's battle-name drawer (file 0x11cc, loaded at 0x800c7a78; docs/re/graphics.md mini-font row) maps game
+# kana codes to 8x8 cells. English: a byte table (gfx_make.mini_table(), written at file 0x1284 = 0x800c8cfc, in
+# the replaced mapping code) gives the cell of each code 0x32..0x98; other codes (the 0x08 space) draw a blank cell.
+# Cells are 16 a row from (104, 200), redrawn by gfx_make.py hex_minifont. The end test < 0x28 becomes < 0x08 so
+# the space draws.
+MINIFONT_PATCH = (
+    (0x122c, 0x2c820028, [0x2c820008]),  # sltiu v0, a0, 0x28 -> 0x08
+    (0x1240, 0x3402006a, [
+        0x2483ffce,  # addiu v1, a0, -0x32
+        0x2c620067,  # sltiu v0, v1, 0x67
+        0x10400005,  # beqz  v0, blank
+        0x3c01800d,  # lui   at, 0x800d
+        0x00230821,  # addu  at, at, v1
+        0x90238cfc,  # lbu   v1, -0x7304(at)  (table 0x800c8cfc)
+        0x10000002,  # b     cell
+        0x00000000,  # nop
+        0x34030000 | gfx_make.MINI_FREE[-1],  # blank: ori v1, zero, BLANK
+        0x3062000f,  # cell: andi v0, v1, 0xf
+        0x000210c0,  # sll   v0, v0, 3
+        0x24520068,  # addiu s2, v0, 0x68     (u)
+        0x00031103,  # sra   v0, v1, 4
+        0x000210c0,  # sll   v0, v0, 3
+        0x245100c8,  # addiu s1, v0, 0xc8     (v)
+        0x08032359,  # j     0x800c8d64       (file 0x12ec: draw)
+        0x00000000,  # nop
+    ]),
+)
+MINIFONT_TABLE = 0x1284
+
+
+def minifont_patch(data):
+    out = bytearray(data)
+    for off, old, words in MINIFONT_PATCH:
+        assert struct.unpack_from('<I', out, off)[0] == old, hex(off)
+        struct.pack_into('<%dI' % len(words), out, off, *words)
+    assert struct.unpack_from('<I', data, 0x1250)[0] == 0x08032359  # the original's own jump to the draw code
+    table = gfx_make.mini_table()
+    assert len(table) == 0x67 and MINIFONT_TABLE + len(table) <= 0x12ec
+    out[MINIFONT_TABLE:MINIFONT_TABLE + len(table)] = table
+    return bytes(out)
+
+
 # ---- EXE --------------------------------------------------------------------------------------------
 
 def armips(exe_path):
@@ -333,6 +376,7 @@ def apply(tree, marker=True):
     edits = {MWSET: font_pac(orig(MWSET))}
     for rel, sites in SPACE_SITES.items():
         edits[rel] = space_patch(orig(rel), sites)
+    edits['DATA/HEXBIN/HEX.BIN'] = minifont_patch(edits['DATA/HEXBIN/HEX.BIN'])
     if not marker:
         edits = gfx.files(edits)  # redrawn graphics text (gfx/index.tsv)
     files, rows = script_files(marker, edits)

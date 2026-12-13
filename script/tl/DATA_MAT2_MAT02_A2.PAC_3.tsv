@@ -16,7 +16,7 @@ DATA_MAT2_MAT02_A2.PAC_3.4.0	town	カケル	エト、そろそろ東に行こう
 DATA_MAT2_MAT02_A2.PAC_3.4.1	town	カケル	よし、行くか。\nまだだめだ。	All right, let's go.\nNot yet.	
 DATA_MAT2_MAT02_A2.PAC_3.5.0	town	エト	いや、まだだめだ。	No, not yet.	
 DATA_MAT2_MAT02_A2.PAC_3.6.0	town	エト	（しかたがない……カケルの\n言う通り、この街にいると\n黒い霧が来てしまう）	(Can't be helped... Kakeru's right. If we stay in this town, the Black Mist will reach us.)	
-DATA_MAT2_MAT02_A2.PAC_3.7.1	town	エト	（き、きたあ‼）	(H-here it comes!!)	
+DATA_MAT2_MAT02_A2.PAC_3.7.1	town	エト	（き、きたあ‼）	(H-here they come!!)	
 DATA_MAT2_MAT02_A2.PAC_3.7.3	town	カロン	私はこれから、ラビニアにいるルシフォンの\n軍勢をけ散らしに行ってくる。\n誰かこの女を引きとってくれいっ‼	I go now to scatter Lushifon's forces in Lavinia. Will someone not take this woman off my hands?!	
 DATA_MAT2_MAT02_A2.PAC_3.7.6	town	エト	わ、私が引き取るぞ‼	I-I'll take her!!	
 DATA_MAT2_MAT02_A2.PAC_3.7.7	town	カロン	お前はこの女の知り合いか？	Are you an acquaintance of this woman?	Are you an acquaintance of this woman?
@@ -27,7 +27,7 @@ DATA_MAT2_MAT02_A2.PAC_3.7.12	town	エト	カ、カケル……お前の名前�
 DATA_MAT2_MAT02_A2.PAC_3.7.13	town	カロン	ふむ、かわいい顔をした男の子だな……。	Hmm, what a pretty-faced boy...	
 DATA_MAT2_MAT02_A2.PAC_3.7.15	town	カロン	はっ⁉い、いかん‼……お前はこの女の\n知り合いだな⁉	Ah?! N-no, this will not do!! ...You know this woman, do you not?!	
 DATA_MAT2_MAT02_A2.PAC_3.7.19	town	ナターシャ	んん……カ、カケル……。	Mmm... K-Kakeru...	Mmm... K-Kakeru....
-DATA_MAT2_MAT02_A2.PAC_3.7.22	town	エト	うん、確かに知り合いだ……\nそうだろカケル？	Yes, we certainly know her... Right, Kakeru?	
+DATA_MAT2_MAT02_A2.PAC_3.7.22	town	エト	うん、確かに知り合いだ……\nそうだろカケル？	Yes, he certainly knows her... Right, Kakeru?	
 DATA_MAT2_MAT02_A2.PAC_3.9.0	town	エト	（ナターシャ……）	(Natasha...)	(Natasha...)
 DATA_MAT2_MAT02_A2.PAC_3.9.1	town	カケル	だ、大丈夫かなあ。	I-is she gonna be okay?	I-is she gonna be okay?
 DATA_MAT2_MAT02_A2.PAC_3.9.2	town	エト	平気だろう……見たところ、\nけがはしてないみたいだし。	She'll be fine... From the look of her, she isn't hurt.	
@@ -75,7 +75,7 @@ DATA_MAT2_MAT02_A2.PAC_3.18.1	town	カケル	どうしてわかるの？	How do 
 DATA_MAT2_MAT02_A2.PAC_3.19.0	town	エト	（しまった……部隊は選び終ってたんだ）	(Oops... I already finished picking the unit.)	(Oops... I already finished picking the unit.)
 DATA_MAT2_MAT02_A2.PAC_3.19.1	town	カケル	ねえねえ……どうして仲間になってくれる\nってわかるの？	Hey, hey... how do you know she'll join us?	Hey, hey... how do you know she'll join us?
 DATA_MAT2_MAT02_A2.PAC_3.20.0	town	エト	な、なんとなく……そんな気がしたんだ。	J-just... a hunch, that's all.	J-just... a hunch, that's all.
-DATA_MAT2_MAT02_A2.PAC_3.20.1	town	ネレイド	み、見てないで早く助けて下さいっ‼	D-don't just stand there watching, help me already!!	
+DATA_MAT2_MAT02_A2.PAC_3.20.1	town	ネレイド	み、見てないで早く助けて下さいっ‼	P-please don't just stand there watching, help me!!	
 DATA_MAT2_MAT02_A2.PAC_3.21.1	town	カケル	うん、お礼は現金で払って\nくれればいいからね。	Sure. You can pay me back in cash, that's all.	
 DATA_MAT2_MAT02_A2.PAC_3.21.4	town	カケル	えーと……\nなんて言ったっけ？	Umm... what did I say?	
 DATA_MAT2_MAT02_A2.PAC_3.21.9	town	ネレイド	そうですよね……本当に\nありがとうございました。	Of course... Thank you so very much.	
@@ -92,7 +92,7 @@ DATA_MAT2_MAT02_A2.PAC_3.25.0	town	エト	ネレイドじゃないか……こ�
 DATA_MAT2_MAT02_A2.PAC_3.25.5	town	エト	ネレイドってば。	Nereid, come on.	Nereid, come on.
 DATA_MAT2_MAT02_A2.PAC_3.25.7	town	ネレイド	どうして私の名前を知ってるのですか？	How do you know my name?	
 DATA_MAT2_MAT02_A2.PAC_3.25.9	town	エト	なんとなく……顔がネレイドって\n感じだったのだ。	Just a hunch... You simply have a Nereid sort of face.	
-DATA_MAT2_MAT02_A2.PAC_3.25.10	town	ネレイド	めちゃくちゃなことを言ってないで\n助けてください……	Stop talking nonsense and help me...	
+DATA_MAT2_MAT02_A2.PAC_3.25.10	town	ネレイド	めちゃくちゃなことを言ってないで\n助けてください……	Please stop talking nonsense and help me...	
 DATA_MAT2_MAT02_A2.PAC_3.25.11	town	ネレイド	自分ではこのロープを解くことができません。	I can't untie this rope by myself.	
 DATA_MAT2_MAT02_A2.PAC_3.27.0	town	ネレイド	お、お願いです……助けてください。	P-please... help me.	P-please... help me.
 DATA_MAT2_MAT02_A2.PAC_3.27.1	town	ネレイド	もちろん助ける\n絶対助けない	Of course I'll help\nNo way I'm helping	
@@ -102,7 +102,7 @@ DATA_MAT2_MAT02_A2.PAC_3.30.3	town	エト	い、いや……今度は絶対に�
 DATA_MAT2_MAT02_A2.PAC_3.30.6	town	ネレイド	変な……人だわ。	What a... strange man.	What a... strange man.
 DATA_MAT2_MAT02_A2.PAC_3.31.0	town	エト	わっはっはっ、\n私は女性の味方だからな。	Wahahaha, for I am a friend to all women.	Wahahaha, for I am a friend to all women.
 DATA_MAT2_MAT02_A2.PAC_3.32.0	town	エト	いや、私が助けなくてもカケルが\n助けてくれるだろう。	No, even if I don't help you, Kakeru will.	No, even if I don't help you, Kakeru will.
-DATA_MAT2_MAT02_A2.PAC_3.32.1	town	ネレイド	意味不明の事を言わないでくださいっ‼	Stop saying things that make no sense!!	
+DATA_MAT2_MAT02_A2.PAC_3.32.1	town	ネレイド	意味不明の事を言わないでくださいっ‼	Please stop saying things that make no sense!!	
 DATA_MAT2_MAT02_A2.PAC_3.32.2	town	エト	じゃあ……私はこれで失礼する。	Well then... I'll take my leave.	Well then... I'll take my leave.
 DATA_MAT2_MAT02_A2.PAC_3.32.3	town	ネレイド	あっ‼待ってえ‼はく情ものお‼	Ah!! Wait!! You heartless meanie!!	
 DATA_MAT2_MAT02_A2.PAC_3.33.0	town	エト	ネレイドじゃないか……\n訓練所に登録したのか？	Why, it's Nereid... Did you sign up at the training ground?	

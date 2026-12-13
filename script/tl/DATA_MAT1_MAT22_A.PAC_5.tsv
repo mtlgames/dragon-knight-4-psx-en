@@ -294,8 +294,8 @@ DATA_MAT1_MAT22_A.PAC_5.104.1	town		西の空を見てみろ‼再び黒い霧�
 DATA_MAT1_MAT22_A.PAC_5.104.2	town	カケル	何が急げだよ……自分はあんな\n事をしておいてさ。	Look who's telling us to hurry... after what he was doing.	
 DATA_MAT1_MAT22_A.PAC_5.104.3	town	セイル	あんな事って？	What was he doing?	
 DATA_MAT1_MAT22_A.PAC_5.104.4	town	エト	説明するな、カケルっ‼私は\n今すぐにそこに行くぞっ‼	Don't explain, Kakeru!! I'm coming over there right now!!	
-DATA_MAT1_MAT22_A.PAC_5.104.5	town	エト	さあみんな、口紅を落としてから\n出発だあっ‼	Come on, everyone, wipe off your lipstick and then we set out!!	
-DATA_MAT1_MAT22_A.PAC_5.104.6	town	カケル	口紅を落としてからだって、\n……ぼけつをほったね。	"Wipe off your lipstick," huh... He just dug his own grave.	
+DATA_MAT1_MAT22_A.PAC_5.104.5	town	エト	さあみんな、口紅を落としてから\n出発だあっ‼	All right, everyone, we set out as soon as the lipstick's off!!	
+DATA_MAT1_MAT22_A.PAC_5.104.6	town	カケル	口紅を落としてからだって、\n……ぼけつをほったね。	"As soon as the lipstick's off," huh... He just dug his own grave.	
 DATA_MAT1_MAT22_A.PAC_5.104.7	town	セイル	ナターシャって……口紅なんて\nつけてたっけ？	Was Natasha... even wearing lipstick?	
 DATA_MAT1_MAT22_A.PAC_5.104.8	town	カケル	……知らないよ。	...How should I know?	
 DATA_MAT1_MAT22_A.PAC_5.106.0	town	セイル	はあはあはあ……\n一人でどこに行くの？	Huff, huff, huff... Where are you going all by yourself?	
@@ -328,11 +328,11 @@ DATA_MAT1_MAT22_A.PAC_5.117.11	town	ベイリット	……カケル、\nあた�
 DATA_MAT1_MAT22_A.PAC_5.117.12	town	カケル	ベイリット……？	Bayrit...?	
 DATA_MAT1_MAT22_A.PAC_5.117.13	town	ベイリット	ご、ごめん……\nカケルはやさしいな。	S-sorry... You're kind, Kakeru.	
 DATA_MAT1_MAT22_A.PAC_5.117.14	town	カケル	僕、何もしてないよ。	I didn't do anything.	
-DATA_MAT1_MAT22_A.PAC_5.117.15	town	ベイリット	ううん……一人より二人でいる方が……	No... being two instead of one...	
-DATA_MAT1_MAT22_A.PAC_5.117.16	town	ベイリット	つらい時や悲しい時には\n気が楽になるって事……。	makes things easier when you're hurting or sad...	
+DATA_MAT1_MAT22_A.PAC_5.117.15	town	ベイリット	ううん……一人より二人でいる方が……	No... having someone with you instead of being alone...	
+DATA_MAT1_MAT22_A.PAC_5.117.16	town	ベイリット	つらい時や悲しい時には\n気が楽になるって事……。	makes it easier when you're hurting or sad...	
 DATA_MAT1_MAT22_A.PAC_5.117.17	town	カケル	ベイリットはいつも一人だったの？	Bayrit, were you always alone?	
 DATA_MAT1_MAT22_A.PAC_5.117.18	town	ベイリット	うん……今まではそれが普通だと思ってた。	Yeah... until now I thought that was normal.	
-DATA_MAT1_MAT22_A.PAC_5.117.19	town	ベイリット	そばにいてくれるって事がこんなに\nあったかい事だと……\n今初めて知った気がする……。	Having someone by your side is this warm... I feel like I'm only just learning that now...	
+DATA_MAT1_MAT22_A.PAC_5.117.19	town	ベイリット	そばにいてくれるって事がこんなに\nあったかい事だと……\n今初めて知った気がする……。	How warm it feels just to have someone stay by your side... I think I'm only learning that now...	
 DATA_MAT1_MAT22_A.PAC_5.117.20	town	ベイリット	こういう幸せも……あるんだな。	So there's this kind of happiness too...	
 DATA_MAT1_MAT22_A.PAC_5.117.21	town	カケル	じゃあ、ルシフォンを倒すと\nきっともっと幸せになれるよ‼	Then once we beat Lushifon, I bet you'll be even happier!!	
 DATA_MAT1_MAT22_A.PAC_5.117.22	town	ベイリット	……。\n（カケル……それは出来ないんだ……。）	...... (Kakeru... I can't do that...)	
@@ -480,7 +480,7 @@ DATA_MAT1_MAT22_A.PAC_5.134.8	town	ジーナ	うん‼もっちろんよ‼	Yeah
 DATA_MAT1_MAT22_A.PAC_5.135.0	town	ジーナ	ね？けっこういい所でしょう。	See? Pretty nice spot, right?	
 DATA_MAT1_MAT22_A.PAC_5.135.1	town	カケル	へえ……こんな所があったのかあ。	Wow... I didn't know there was a place like this.	
 DATA_MAT1_MAT22_A.PAC_5.136.0	town	ジーナ	さあさあ、お弁当広げて……ほら。	C'mon, c'mon, let's spread out the lunch... there.	
-DATA_MAT1_MAT22_A.PAC_5.137.0	town	カケル	へえ……すごいや。\nかやくご飯のおにぎりだね。	Wow... amazing. Rice balls made with mixed rice!	
+DATA_MAT1_MAT22_A.PAC_5.137.0	town	カケル	へえ……すごいや。\nかやくご飯のおにぎりだね。	Wow... amazing. Firecracker rice balls!	
 DATA_MAT1_MAT22_A.PAC_5.137.1	town	ジーナ	へへへぇ。おいしそうでしょ？	Heh heh heh. Looks yummy, right?	
 DATA_MAT1_MAT22_A.PAC_5.138.0	town	カケル	うん……ばくばく……おいひい……\nごくん……よ。	Yeah... munch munch... 's good... gulp... really.	
 DATA_MAT1_MAT22_A.PAC_5.138.1	town	ジーナ	よかった……まだまだあるのよ。\nどんどん食べてね。	I'm so glad... There's lots more. Eat up!	

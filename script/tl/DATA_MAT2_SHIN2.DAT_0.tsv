@@ -1,17 +1,17 @@
 id	box	speaker	jp	en	snes
-DATA_MAT2_SHIN2.DAT_0.0.0	town	ネレイド	なんです？一体……。\n私、やる事あるんですけど……。		
-DATA_MAT2_SHIN2.DAT_0.1.0	town	ネレイド	あらエトさん……どうしたんです？		
-DATA_MAT2_SHIN2.DAT_0.2.0	town	ネレイド	エトさん、二人っきりで会えるなんて\n私……とってもうれしいです‼		
-DATA_MAT2_SHIN2.DAT_0.2.1	town	ネレイド	で……お話ってなんです？		
-DATA_MAT2_SHIN2.DAT_0.3.0	town	ネレイド	エトさん……会いたかった‼\nずっと待ってたんですよ。		
-DATA_MAT2_SHIN2.DAT_0.3.1	town	ネレイド	今日はどうしたんですか？		
-DATA_MAT2_SHIN2.DAT_0.4.0	town	ネレイド	あら……こんな所で私のエトさんと\nなにしてるんですか⁉		
-DATA_MAT2_SHIN2.DAT_0.4.1	town	ネレイド	エトさんとは私がお話しするんです‼\nあなたは向こうにいっててください‼		
-DATA_MAT2_SHIN2.DAT_0.4.3	town	ネレイド	知りません‼エトさんなんて……\n私がこんなに好きなのに……		
-DATA_MAT2_SHIN2.DAT_0.4.4	town	ネレイド	エトさんのバカ‼		
-DATA_MAT2_SHIN2.DAT_0.4.5	town	エト	（……ふう……）		
-DATA_MAT2_SHIN2.DAT_0.5.0	town	エト	いや……ちょっと話がしたかったんだが。		
-DATA_MAT2_SHIN2.DAT_0.5.2	town	エト	や、やばい……ネレイドと最近\n全然うまくいってなかったな……。		
-DATA_MAT2_SHIN2.DAT_0.5.3	town	エト	あの怒りようでは、もうネレイドは\n呼び出せないな……\nしまったあっ‼		
-DATA_MAT2_SHIN2.DAT_0.6.0	town	ネレイド	むにゃむにゃ……ん……あら……\nこんな夜中に呼び出してくれるなんて……		
-DATA_MAT2_SHIN2.DAT_0.6.1	town	ネレイド	で……一体どうしたんですか？		
+DATA_MAT2_SHIN2.DAT_0.0.0	town	ネレイド	なんです？一体……。\n私、やる事あるんですけど……。	What is it, anyway...? I have things to do, you know...	
+DATA_MAT2_SHIN2.DAT_0.1.0	town	ネレイド	あらエトさん……どうしたんです？	Oh, Eto-san... what's the matter?	
+DATA_MAT2_SHIN2.DAT_0.2.0	town	ネレイド	エトさん、二人っきりで会えるなんて\n私……とってもうれしいです‼	Eto-san, getting to meet you all alone... I'm so happy!!	
+DATA_MAT2_SHIN2.DAT_0.2.1	town	ネレイド	で……お話ってなんです？	So... what did you want to talk about?	
+DATA_MAT2_SHIN2.DAT_0.3.0	town	ネレイド	エトさん……会いたかった‼\nずっと待ってたんですよ。	Eto-san... I missed you so much!! I've been waiting all this time.	
+DATA_MAT2_SHIN2.DAT_0.3.1	town	ネレイド	今日はどうしたんですか？	What brings you here today?	
+DATA_MAT2_SHIN2.DAT_0.4.0	town	ネレイド	あら……こんな所で私のエトさんと\nなにしてるんですか⁉	Oh my... and what are you doing here with my Eto-san?!	
+DATA_MAT2_SHIN2.DAT_0.4.1	town	ネレイド	エトさんとは私がお話しするんです‼\nあなたは向こうにいっててください‼	I'm the one who's talking with Eto-san!! You go over there!!	
+DATA_MAT2_SHIN2.DAT_0.4.3	town	ネレイド	知りません‼エトさんなんて……\n私がこんなに好きなのに……	Hmph!! I don't care about you, Eto-san... And here I like you so much...	
+DATA_MAT2_SHIN2.DAT_0.4.4	town	ネレイド	エトさんのバカ‼	Eto-san, you idiot!!	
+DATA_MAT2_SHIN2.DAT_0.4.5	town	エト	（……ふう……）	(...Phew...)	
+DATA_MAT2_SHIN2.DAT_0.5.0	town	エト	いや……ちょっと話がしたかったんだが。	Well... I just wanted to talk a little.	
+DATA_MAT2_SHIN2.DAT_0.5.2	town	エト	や、やばい……ネレイドと最近\n全然うまくいってなかったな……。	Th-this is bad... Things haven't been going well with Nereid at all lately...	
+DATA_MAT2_SHIN2.DAT_0.5.3	town	エト	あの怒りようでは、もうネレイドは\n呼び出せないな……\nしまったあっ‼	As angry as she is, I can't call Nereid out anymore... Blast it!!	
+DATA_MAT2_SHIN2.DAT_0.6.0	town	ネレイド	むにゃむにゃ……ん……あら……\nこんな夜中に呼び出してくれるなんて……	Mumble mumble... mm... oh my... calling me out in the middle of the night like this...	
+DATA_MAT2_SHIN2.DAT_0.6.1	town	ネレイド	で……一体どうしたんですか？	So... what on earth is the matter?	

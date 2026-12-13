@@ -64,7 +64,7 @@ DATA_MAT1_MAT23_A.PAC_3.11.1	town	サラ	避けた⁉……あれを……っ⁉
 DATA_MAT1_MAT23_A.PAC_3.12.1	town	マルレーネ	……くっ！	...Ngh!	
 DATA_MAT1_MAT23_A.PAC_3.13.0	town	カケル	……サラ！ベイリットぉぉ！	...Sara! Bayrit!	
 DATA_MAT1_MAT23_A.PAC_3.14.0	town	マルレーネ	ベイリット……！\n……なさい……っ！	Bayrit...! ...stop it...!	
-DATA_MAT1_MAT23_A.PAC_3.14.1	town	ベイリット	うるさ……っ！……に……を\n取られて……るかっ！	Shut... up...! ...as if... I'd let... take...!	
+DATA_MAT1_MAT23_A.PAC_3.14.1	town	ベイリット	うるさ……っ！……に……を\n取られて……るかっ！	Shut... up...! ...I won't... let you... take... from me...!	
 DATA_MAT1_MAT23_A.PAC_3.15.0	town	カケル	やめるんだ、マルレーネ。\nベイリットぉっ！	Stop it, Marlene. Bayrit!	
 DATA_MAT1_MAT23_A.PAC_3.16.0	town	ベイリット	ふふ……いい所に来たわね、\nカケル。最後だから教えて\nあげるわ。この女もあたしと……	Heh heh... you came at a good time, Kakeru. Since this is the end, I'll tell you. This woman, like me, is...	
 DATA_MAT1_MAT23_A.PAC_3.16.1	town	マルレーネ	……‼黙れぇっ！	...!! Silence!	
@@ -395,7 +395,7 @@ DATA_MAT1_MAT23_A.PAC_3.121.1	town	カケル	ビアンカ⁉	Bianca?!
 DATA_MAT1_MAT23_A.PAC_3.121.3	town	ビアンカ	……私には、まだわからないのです。	...I still don't know.	
 DATA_MAT1_MAT23_A.PAC_3.121.4	town	ビアンカ	この闘いがすべて終わった時。\n……私はエトさんかカケルか\n……自分の意志で選びます。	When this fight is all over... Eto-san or Kakeru... I'll choose of my own free will.	
 DATA_MAT1_MAT23_A.PAC_3.121.5	town	カケル	ビ…ア……。	Bi... an...	
-DATA_MAT1_MAT23_A.PAC_3.121.6	town	ビアンカ	だからお願い……私を……。	So please... me...	
+DATA_MAT1_MAT23_A.PAC_3.121.6	town	ビアンカ	だからお願い……私を……。	So please... won't you...	
 DATA_MAT1_MAT23_A.PAC_3.121.7	town	カケル	……わかったよ。僕も覚悟しておく。	...Okay. I'll be ready for it too.	
 DATA_MAT1_MAT23_A.PAC_3.121.8	town	ビアンカ	あ……りがとう……カケル。	Th... thank you... Kakeru.	
 DATA_MAT1_MAT23_A.PAC_3.122.0	town	ビアンカ	カケルさん……あれから私、冷静に\nなって考え直しましたの。	Kakeru-san... since then, I've calmed down and thought it over again.	
@@ -495,7 +495,7 @@ DATA_MAT1_MAT23_A.PAC_3.135.3	town	パンドラ	あはははっ。いくらな�
 DATA_MAT1_MAT23_A.PAC_3.135.4	town	カケル	そういう意味じゃないんだってば……。	That's not what I meant...	
 DATA_MAT1_MAT23_A.PAC_3.136.0	town	カケル	サラって強いなあ。\nサラの魔法ってすごいよね。	You're really strong, Sara. Your magic is amazing.	
 DATA_MAT1_MAT23_A.PAC_3.136.1	town	サラ	そうでもないわよ。	Not really.	
-DATA_MAT1_MAT23_A.PAC_3.136.2	town	カケル	その七つの宝玉……ちょっと触ってみても\n……いい？	Those seven jewels... is it okay... if I touch them for a sec?	
+DATA_MAT1_MAT23_A.PAC_3.136.2	town	カケル	その七つの宝玉……ちょっと触ってみても\n……いい？	Those seven Orbs... is it okay... if I touch them for a sec?	
 DATA_MAT1_MAT23_A.PAC_3.136.3	town	サラ	カケルさんならいいわよ。\nはい。	For you, Kakeru-san, sure. Here.	
 DATA_MAT1_MAT23_A.PAC_3.136.5	town	カケル	（何かが僕の頭の中に\n飛び込んでくるみたいだっ‼）	(It feels like something's rushing into my head!!)	
 DATA_MAT1_MAT23_A.PAC_3.136.6	town	サラ	ち、ちょっとカケルさん……どうしたの？\n急にだまっちゃって……。	H-hey, Kakeru-san... what's wrong? You suddenly went quiet...	
@@ -590,7 +590,7 @@ DATA_MAT1_MAT23_A.PAC_3.146.20	town	カケル	ど、どうしちゃったの一�
 DATA_MAT1_MAT23_A.PAC_3.146.21	town	ナターシャ	ご、ごめんなさい……\n今日の私、ヘンよね？	S-sorry... I'm acting weird today, aren't I?	
 DATA_MAT1_MAT23_A.PAC_3.146.23	town	ナターシャ	カケル……私……。	Kakeru... I...	
 DATA_MAT1_MAT23_A.PAC_3.146.24	town	ナターシャ	ううん……今日の事……気にしないで。\nカケル、ごめんね。	No... forget about today. I'm sorry, Kakeru.	
-DATA_MAT1_MAT23_A.PAC_3.146.25	town	カケル	僕……ナターシャの事……。	I... about you, Natasha...	
+DATA_MAT1_MAT23_A.PAC_3.146.25	town	カケル	僕……ナターシャの事……。	I... the way I feel about you, Natasha...	
 DATA_MAT1_MAT23_A.PAC_3.147.0	town	カケル	ねえ、ネレイド……\n最近エトとはうまくいってるの？	Hey, Nereid... are things going well with Eto lately?	
 DATA_MAT1_MAT23_A.PAC_3.147.5	town	ネレイド	カケルさんは……私とエトさんが\nうまくいったほうがいいんですか？	Kakeru-san... would you rather things went well between Eto-san and me?	
 DATA_MAT1_MAT23_A.PAC_3.147.6	town	ネレイド	A：もちろんだよ。\nB：そんな事はないけどさ……。\nC：本当は……イヤだ‼	A: Of course!\nB: It's not that, but...\nC: Honestly... I'd hate it!!	
@@ -660,10 +660,10 @@ DATA_MAT1_MAT23_A.PAC_3.156.6	town	レア	……知りません‼	...I don't wa
 DATA_MAT1_MAT23_A.PAC_3.156.7	town	カケル	あっ！レア‼\n……悪い事言っちゃったかなあ……。	Ah! Rhea!! ...Guess I said something bad...	
 DATA_MAT1_MAT23_A.PAC_3.157.0	town		だったらなおさらがんばろうよ！	Then let's try even harder!	
 DATA_MAT1_MAT23_A.PAC_3.157.1	town	レア	カケル……さん……。	Kakeru... -san...	
-DATA_MAT1_MAT23_A.PAC_3.157.2	town	カケル	確かにヘレネはかわいそうだった\nかもしれない。	Sure, what happened to Helene might've been awful.	
+DATA_MAT1_MAT23_A.PAC_3.157.2	town	カケル	確かにヘレネはかわいそうだった\nかもしれない。	I know... what happened to Helene was awful.	
 DATA_MAT1_MAT23_A.PAC_3.157.4	town	カケル	でも、ざんこくな言い方だけど、死んで\nしまった人達はもう生き返らないんだ！	But, and this is a harsh way to put it, the people who died aren't coming back!	
-DATA_MAT1_MAT23_A.PAC_3.157.5	town	カケル	だったら、今生き残っている僕達が\nせいいっぱいに生き、そしてルシフォンを\n倒す事が、	So for those of us still alive to live as hard as we can, and defeat Lushifon...	
-DATA_MAT1_MAT23_A.PAC_3.157.6	town	カケル	僕達が死んでいった人達にできるゆいいつの\n事なんだ。	...is the only thing we can do for the people who died.	
+DATA_MAT1_MAT23_A.PAC_3.157.5	town	カケル	だったら、今生き残っている僕達が\nせいいっぱいに生き、そしてルシフォンを\n倒す事が、	So those of us who survived have to live our lives to the fullest and beat Lushifon...	
+DATA_MAT1_MAT23_A.PAC_3.157.6	town	カケル	僕達が死んでいった人達にできるゆいいつの\n事なんだ。	...because that's the only thing we can do for the people who died.	
 DATA_MAT1_MAT23_A.PAC_3.157.8	town	カケル	あ……ご、ごめん。\n説教みたいな事言っちゃったね。	Ah... s-sorry. That sounded like a lecture, huh?	
 DATA_MAT1_MAT23_A.PAC_3.157.9	town	レア	いえ、いいんです。\nカケルさん、私、少し元気が出てきました。	No, it's all right. Kakeru-san, I feel a little better now.	
 DATA_MAT1_MAT23_A.PAC_3.157.10	town	レア	そうですよね。\n生きて、ルシフォンを倒す事がヘレネの\nためになるんですよね……。	You're right. Living on and defeating Lushifon is what I can do for Helene...	

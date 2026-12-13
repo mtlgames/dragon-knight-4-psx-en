@@ -1,16 +1,16 @@
 id	box	speaker	jp	en	snes
-DATA_MAT2_SHIN2.DAT_1.0.0	town	ナターシャ	何なのよ一体……何か用なの？		
-DATA_MAT2_SHIN2.DAT_1.1.0	town	ナターシャ	あらエト……どうしたの？		
-DATA_MAT2_SHIN2.DAT_1.2.0	town	ナターシャ	エト……会いたかったの……。		
-DATA_MAT2_SHIN2.DAT_1.4.0	town	ナターシャ	あらあ……エトお……\nこんな所でひなたぼっこ？		
-DATA_MAT2_SHIN2.DAT_1.4.3	town	エト	お、おい、そういうつもりでは……。		
-DATA_MAT2_SHIN2.DAT_1.4.5	town	エト	あの……ナターシャ？		
-DATA_MAT2_SHIN2.DAT_1.4.6	town	ナターシャ	だめなのよ……ね？\nエト、わーかーる？		
-DATA_MAT2_SHIN2.DAT_1.4.9	town	ナターシャ	カケルとケンカしてぴりぴりしてるの‼\n必要以上に私を怒らせたいの⁉		
-DATA_MAT2_SHIN2.DAT_1.4.10	town	エト	断じてその様な事は……‼		
-DATA_MAT2_SHIN2.DAT_1.4.12	town	エト	……後で呼ばねば‼		
-DATA_MAT2_SHIN2.DAT_1.5.0	town	エト	あのな、ナターシャ……。		
-DATA_MAT2_SHIN2.DAT_1.5.2	town	エト	何か私に怒ってないか？		
-DATA_MAT2_SHIN2.DAT_1.5.3	town	ナターシャ	怒りもするわよっ‼\nエトったら……ひどいわっ‼		
-DATA_MAT2_SHIN2.DAT_1.5.4	town	エト	ひどいって……\nそんなに怒っていたとは……。		
-DATA_MAT2_SHIN2.DAT_1.6.0	town	ナターシャ	ふわぁぁ……むにゃむにゃ……\nエトお……呼んだ……？		
+DATA_MAT2_SHIN2.DAT_1.0.0	town	ナターシャ	何なのよ一体……何か用なの？	What is it, anyway... Do you want something?	
+DATA_MAT2_SHIN2.DAT_1.1.0	town	ナターシャ	あらエト……どうしたの？	Oh, Eto... what's up?	
+DATA_MAT2_SHIN2.DAT_1.2.0	town	ナターシャ	エト……会いたかったの……。	Eto... I wanted to see you...	
+DATA_MAT2_SHIN2.DAT_1.4.0	town	ナターシャ	あらあ……エトお……\nこんな所でひなたぼっこ？	Oh my... Etooo... soaking up the sun out here?	
+DATA_MAT2_SHIN2.DAT_1.4.3	town	エト	お、おい、そういうつもりでは……。	H-hey, that's not what I meant...	
+DATA_MAT2_SHIN2.DAT_1.4.5	town	エト	あの……ナターシャ？	Um... Natasha?	
+DATA_MAT2_SHIN2.DAT_1.4.6	town	ナターシャ	だめなのよ……ね？\nエト、わーかーる？	You mustn't... right? Eto, do you un-der-stand?	
+DATA_MAT2_SHIN2.DAT_1.4.9	town	ナターシャ	カケルとケンカしてぴりぴりしてるの‼\n必要以上に私を怒らせたいの⁉	I'm on edge from fighting with Kakeru!! Do you want to make me angrier than I need to be?!	
+DATA_MAT2_SHIN2.DAT_1.4.10	town	エト	断じてその様な事は……‼	By no means would I...!!	
+DATA_MAT2_SHIN2.DAT_1.4.12	town	エト	……後で呼ばねば‼	...I must call her again later!!	
+DATA_MAT2_SHIN2.DAT_1.5.0	town	エト	あのな、ナターシャ……。	Look, Natasha...	
+DATA_MAT2_SHIN2.DAT_1.5.2	town	エト	何か私に怒ってないか？	Are you angry with me about something?	
+DATA_MAT2_SHIN2.DAT_1.5.3	town	ナターシャ	怒りもするわよっ‼\nエトったら……ひどいわっ‼	Of course I'm angry!! Eto, you're so mean!!	
+DATA_MAT2_SHIN2.DAT_1.5.4	town	エト	ひどいって……\nそんなに怒っていたとは……。	Mean...? I had no idea she was this angry...	
+DATA_MAT2_SHIN2.DAT_1.6.0	town	ナターシャ	ふわぁぁ……むにゃむにゃ……\nエトお……呼んだ……？	Yaawn... mumble mumble... Etooo... did you call...?	

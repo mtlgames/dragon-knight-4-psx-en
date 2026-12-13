@@ -40,7 +40,7 @@ DATA_MAT2_MAT14_A2.PAC_3.9.5	town	エト	ここであやしまれてバレたり
 DATA_MAT2_MAT14_A2.PAC_3.9.6	town	ベイリット	（ぎくっ！）	(Gulp!)	
 DATA_MAT2_MAT14_A2.PAC_3.9.7	town	ベイリット	ほ、本当よ、カケル。あたしも\n……ル……ルシフォンと、\nた……闘うわっ！	I-it's true, Kakeru. I'll... f-fight... L-Lushifon too!	
 DATA_MAT2_MAT14_A2.PAC_3.9.8	town	カケル	やったあ！新しい仲間だね。	Yay! A new comrade!	
-DATA_MAT2_MAT14_A2.PAC_3.9.9	town	ベイリット	み、みなさんよろしくお願い\nしまぁす！	N-nice to meet you all!	
+DATA_MAT2_MAT14_A2.PAC_3.9.9	town	ベイリット	み、みなさんよろしくお願い\nしまぁす！	I-I hope we'll all get alo~ong!	
 DATA_MAT2_MAT14_A2.PAC_3.9.10	town	ベイリット	ベイリットが仲間に加わった‼\n[AC96][A8FD][A3FF][A801][A91B]［サラ］\n……ふんっ！	Bayrit joined the party!!\n[AC96][A8FD][A3FF][A801][A91B]［Sara］\n...Hmph!	
 DATA_MAT2_MAT14_A2.PAC_3.9.11	town	セイル	さ、サラ……？どうしたの？\nき……機嫌……悪そうだね……。	S-Sara...? What's wrong? Y-you seem... in a bad mood...	
 DATA_MAT2_MAT14_A2.PAC_3.9.12	town	サラ	（ぴくうっ！）	(Twitch!)	
@@ -123,8 +123,8 @@ DATA_MAT2_MAT14_A2.PAC_3.33.7	town	カロン	エト殿……みんなには内�
 DATA_MAT2_MAT14_A2.PAC_3.34.0	town	カロン	じゃぶじゃぶじゃぶ。\n……ううむ、汚れがとれんぞ。	Scrub scrub scrub. ...Hmm, this stain won't come out.	
 DATA_MAT2_MAT14_A2.PAC_3.35.0	town	カロン	エト殿……誰にも言わないでくれ、\n頼む。	Eto-dono... don't tell anyone, I beg you.	
 DATA_MAT2_MAT14_A2.PAC_3.36.0	town	ネプチューン	エト……いつになったら、\nこの島から出られるのかしら？	Eto... when do you think we'll get off this island?	Eto... when do you think we'll get off this island?
-DATA_MAT2_MAT14_A2.PAC_3.36.1	town	エト	予定ではそろそろのはずなんだが…。	By my plan, it should be any time now...	
-DATA_MAT2_MAT14_A2.PAC_3.36.2	town	ネプチューン	予定って？	Your plan?	The plan?
+DATA_MAT2_MAT14_A2.PAC_3.36.1	town	エト	予定ではそろそろのはずなんだが…。	If things go as scheduled, it should be any time now...	
+DATA_MAT2_MAT14_A2.PAC_3.36.2	town	ネプチューン	予定って？	Scheduled?	The plan?
 DATA_MAT2_MAT14_A2.PAC_3.36.3	town	エト	あ……いや……なんでもないぞ。	Ah... no... it's nothing.	Ah... no... it's nothing.
 DATA_MAT2_MAT14_A2.PAC_3.37.0	town	ネプチューン	エト、ちゃんと見張ってた方が\nいいわよ……いつ船が通るか\nわからないんだから。	Eto, you'd better keep a proper lookout... There's no telling when a ship will pass by.	
 DATA_MAT2_MAT14_A2.PAC_3.38.1	town	ゴロンゴン	おおおおおっ‼こ、こんなに長い\nバナナもある……\nうーん、幸せだなあ。	Ooooooh!! Th-there are even bananas this long... Mmm, I'm so happy.	
@@ -154,7 +154,7 @@ DATA_MAT2_MAT14_A2.PAC_3.46.2	town	クラリス	……そうだよな。\n……
 DATA_MAT2_MAT14_A2.PAC_3.47.0	town	クラリス	さてと……昨日釣ったヒトデでも\n食べるか。	Well then... guess I'll eat that starfish I caught yesterday.	Well then... guess I'll eat that starfish I caught yesterday.
 DATA_MAT2_MAT14_A2.PAC_3.48.0	town	サントス	ようエト……ポカポカしてて\n気持ちがいいな。	Hey, Eto... Nice and warm out, feels great, huh.	Hey, Eto... Nice and warm out, feels good.
 DATA_MAT2_MAT14_A2.PAC_3.48.1	town	エト	ああ……いい天気だ。	Yes... it's fine weather.	
-DATA_MAT2_MAT14_A2.PAC_3.48.2	town	サントス	今日もまた原住民の生活が\n始まるのか……はっきり言って\nうんざりだぜ。	Another day of living like a castaway native, huh... Frankly, I'm sick of it.	
+DATA_MAT2_MAT14_A2.PAC_3.48.2	town	サントス	今日もまた原住民の生活が\n始まるのか……はっきり言って\nうんざりだぜ。	Another day of living like an island native, huh... Frankly, I'm sick of it.	
 DATA_MAT2_MAT14_A2.PAC_3.48.3	town	エト	そう言うな、サントス……\nそのうちに誰かが助けてくれるさ。	Don't say that, Santos... Someone will come to rescue us sooner or later.	
 DATA_MAT2_MAT14_A2.PAC_3.48.4	town	サントス	誰かって、誰がだ？	Someone? Who's someone?	
 DATA_MAT2_MAT14_A2.PAC_3.48.5	town	エト	おいおい、サントス……\nそうつっかかるなよ。	Come now, Santos... don't snap at me like that.	
@@ -269,7 +269,7 @@ DATA_MAT2_MAT14_A2.PAC_3.87.7	town	クラリス	雑草だっていいさ……�
 DATA_MAT2_MAT14_A2.PAC_3.87.8	town	エト	だからといってペンペン花はないだろ？\nちょっとこっちにかしてくれ。	Even so, shepherd's purse just won't do, will it? Give it back here a moment.	
 DATA_MAT2_MAT14_A2.PAC_3.87.9	town	クラリス	いやだね、一度もらったものは私のもんだ‼	No way. Once you've given me something, it's mine!!	
 DATA_MAT2_MAT14_A2.PAC_3.87.10	town	エト	そうではなくて……私のプライドが\n許さないのだ‼	That's not it... My pride won't allow it!!	
-DATA_MAT2_MAT14_A2.PAC_3.87.11	town	エト	雑草などあげてしまったとあっては……‼	If word got out that I gave a girl a weed...!!	
+DATA_MAT2_MAT14_A2.PAC_3.87.11	town	エト	雑草などあげてしまったとあっては……‼	To think I gave a girl a weed...!!	
 DATA_MAT2_MAT14_A2.PAC_3.87.12	town	クラリス	いやだっ‼\nもうもらったからな‼	No way!! You already gave it to me!!	
 DATA_MAT2_MAT14_A2.PAC_3.87.13	town	エト	行ってしまった……。	She's gone...	She's gone...
 DATA_MAT2_MAT14_A2.PAC_3.87.14	town	エト	私も初めてだ……\n雑草をあげて喜ばせたのは……。	It's a first for me too... making someone happy by giving them a weed...	
@@ -318,7 +318,7 @@ DATA_MAT2_MAT14_A2.PAC_3.91.5	town	パンドラ	あははははっ‼そうか�
 DATA_MAT2_MAT14_A2.PAC_3.91.6	town	エト	私より……カケルの方が\n男として魅力があるのか？	Is Kakeru... more attractive as a man than I am?	
 DATA_MAT2_MAT14_A2.PAC_3.91.7	town	パンドラ	男の魅力ねえ……そりゃあエトの方が\n魅力的よ。	Attractive as a man, hmm... Well, you're the more attractive one, Eto.	
 DATA_MAT2_MAT14_A2.PAC_3.91.8	town	パンドラ	何といってもその兜の下に\n隠された素顔が……。	Above all, the real face hidden under that helmet...	
-DATA_MAT2_MAT14_A2.PAC_3.91.9	town	エト	こ、この兜は取れないぞっ‼\nひどい傷があって見せれないのだ。	Th-this helmet doesn't come off!! I have a terrible scar I can't show.	
+DATA_MAT2_MAT14_A2.PAC_3.91.9	town	エト	こ、この兜は取れないぞっ‼\nひどい傷があって見せれないのだ。	I-I can't take this helmet off!! I have a terrible scar I can't let anyone see.	
 DATA_MAT2_MAT14_A2.PAC_3.91.10	town	パンドラ	あらそうなの……いい男っぽいのにねえ。	Oh, is that so... Too bad, you seem like such a handsome man.	
 DATA_MAT2_MAT14_A2.PAC_3.91.11	town	パンドラ	でも関係ないわ。エトはエト。\nとっても魅力的ないい男だわ。	But it doesn't matter. Eto is Eto. A very attractive, good man.	
 DATA_MAT2_MAT14_A2.PAC_3.91.12	town	エト	（パンドラは\n物分かりが良くてよかった……。）	(Thank goodness Pandora is so understanding...)	
@@ -401,7 +401,7 @@ DATA_MAT2_MAT14_A2.PAC_3.97.12	town	エト	どんな料理でも出てくる魔�
 DATA_MAT2_MAT14_A2.PAC_3.97.14	town	エト	ああ、早くこんな所出たいな。	Ah, I want to get out of this place soon.	
 DATA_MAT2_MAT14_A2.PAC_3.97.15	town	ネレイド	この島を出たら、魚と果物以外のものを\nたくさん食べたいですね。	Once we leave this island, I want to eat lots of things besides fish and fruit.	
 DATA_MAT2_MAT14_A2.PAC_3.97.16	town	エト	はっはっはっ。\nでもあんまり食べすぎるとふとるぞ。	Hahaha. But eat too much and you'll get fat.	
-DATA_MAT2_MAT14_A2.PAC_3.98.0	town	エト	ネプチューンは\n元は漁師の娘だったな。	Neptune, you used to be a fisherman's daughter, right?	
+DATA_MAT2_MAT14_A2.PAC_3.98.0	town	エト	ネプチューンは\n元は漁師の娘だったな。	Neptune, you grew up a fisherman's daughter, right?	
 DATA_MAT2_MAT14_A2.PAC_3.98.1	town	ネプチューン	そうよ。それがどうしたの？	That's right. What about it?	
 DATA_MAT2_MAT14_A2.PAC_3.98.2	town	エト	それなら剣は誰に教わったんだい？\n漁師なら剣なんて使わないはずだろう？	Then who taught you to use a sword? Fishermen don't use swords, do they?	
 DATA_MAT2_MAT14_A2.PAC_3.98.6	town	エト	ネプチューンの恋人かあ。\nうーむ、気になる……。	Neptune's lover, eh? Hmm, now I'm curious...	

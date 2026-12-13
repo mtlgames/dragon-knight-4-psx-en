@@ -9,7 +9,7 @@ DATA_MAT2_MAT05_A2.PAC_4.2.0	town	セイル	マルレーネさんと話をした
 DATA_MAT2_MAT05_A2.PAC_4.2.1	town	エト	何か話があるなら、\nマルレーネの所に行けば\nいいじゃないか。	If you've got something to say, just go see Marlene.	
 DATA_MAT2_MAT05_A2.PAC_4.3.0	town	セイル	美人だよなあ……。	She's so pretty...	
 DATA_MAT2_MAT05_A2.PAC_4.4.0	town	エト	カケル……こんな所で何を\nやってるんだ？	Kakeru... what are you doing here?	
-DATA_MAT2_MAT05_A2.PAC_4.4.1	town	カケル	エト、マルレーネを知らない？	Eto, do you know Marlene?	Eto, do you know Marlene?
+DATA_MAT2_MAT05_A2.PAC_4.4.1	town	カケル	エト、マルレーネを知らない？	Eto, know anything about Marlene?	Eto, do you know Marlene?
 DATA_MAT2_MAT05_A2.PAC_4.4.2	town	エト	ああ、トリアノンの村で仲間に\nしたぞ。	Sure, she joined us in the village of Trianon.	Sure, she joined us in the village of Trianon.
 DATA_MAT2_MAT05_A2.PAC_4.4.3	town	カケル	……そうじゃなくて。	...That's not what I meant.	...That's not what I meant.
 DATA_MAT2_MAT05_A2.PAC_4.4.4	town	エト	すごい美人だな。	She's a real beauty.	She's a real beauty.
@@ -270,7 +270,7 @@ DATA_MAT2_MAT05_A2.PAC_4.55.8	town	エト	今聞いたことは忘れてくれ�
 DATA_MAT2_MAT05_A2.PAC_4.55.9	town	クラリス	安心していいよ……\n私はそう言われなくても\n忘れっぽいたちなんだ。	Don't worry... Even without being told, I'm the forgetful type.	
 DATA_MAT2_MAT05_A2.PAC_4.56.1	town	エト	そうあせるな……船の修理が\n終ったらすぐにでも出発するさ。	Don't be so impatient... We'll set out as soon as the ship's repairs are done.	
 DATA_MAT2_MAT05_A2.PAC_4.57.0	town	エト	サラ……ここにいたのか。	Sara... So this is where you were.	
-DATA_MAT2_MAT05_A2.PAC_4.57.1	town	サラ	……日焼けはしてないわよ。	...I'm not getting a tan, you know.	
+DATA_MAT2_MAT05_A2.PAC_4.57.1	town	サラ	……日焼けはしてないわよ。	...It's not a tan, you know.	
 DATA_MAT2_MAT05_A2.PAC_4.57.2	town	エト	……そんなことは言っていないぞ。	...I didn't say anything of the sort.	
 DATA_MAT2_MAT05_A2.PAC_4.58.0	town	エト	そういえば、サラはどうやって\n黒い霧を逃れてきたんだ？	Come to think of it, Sara, how did you escape the Black Mist?	
 DATA_MAT2_MAT05_A2.PAC_4.58.1	town	サラ	ふふふ……私の前からは黒い霧も\n避けてとおるの。正義の前に敵は\nないのよ。	Hehehe... Even the Black Mist steers clear of me. Justice knows no foe.	

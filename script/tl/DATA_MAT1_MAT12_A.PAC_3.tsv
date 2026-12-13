@@ -195,7 +195,7 @@ DATA_MAT1_MAT12_A.PAC_3.46.5	town	サントス	まあ、いつでも闘えるよ
 DATA_MAT1_MAT12_A.PAC_3.47.0	town	サントス	木を切る作業だって、足こしの\n訓練になるぜ……カケルもやって\nみたらどうだ？	Chopping wood is good training for your legs and back... Why don't you give it a try, Kakeru?	
 DATA_MAT1_MAT12_A.PAC_3.47.1	town	カケル	何で切るの？	What do you cut with?	
 DATA_MAT1_MAT12_A.PAC_3.47.2	town	サントス	ほれ、手製の斧だよ……\n使ってみな。	Here, a handmade axe... give it a go.	
-DATA_MAT1_MAT12_A.PAC_3.47.4	town	カケル	すぱぱぱっ‼	Whack-whack-whack!!	
+DATA_MAT1_MAT12_A.PAC_3.47.4	town	カケル	すぱぱぱっ‼	Shwack!!	
 DATA_MAT1_MAT12_A.PAC_3.47.5	town	サントス	す、すごいなお前……普通、一発\nで切るか？	Y-you're amazing... Who cuts through it in one stroke?	
 DATA_MAT1_MAT12_A.PAC_3.47.6	town	カケル	サントス、ようするにかくどと\nタイミングだよ。	Santos, it's all about angle and timing.	
 DATA_MAT1_MAT12_A.PAC_3.47.8	town	サントス	カケル、あっちに行ってろ……\n俺の仕事を奪うなよ。	Kakeru, go over there... Don't steal my job.	
@@ -238,8 +238,8 @@ DATA_MAT1_MAT12_A.PAC_3.60.0	town	ロザリンド	カケル……聞いて、聞
 DATA_MAT1_MAT12_A.PAC_3.60.1	town	カケル	な、なに⁉	Wh-what?!	
 DATA_MAT1_MAT12_A.PAC_3.60.2	town	ロザリンド	さっきね、セイルと話を\nしちゃった……とっても\n意気投合しちゃったの。	Just now, I talked with Seil... We really hit it off.	Just now, I talked with Seil... We really hit it off.
 DATA_MAT1_MAT12_A.PAC_3.60.3	town	カケル	ふーん……よかったね。	Hmm... good for you.	Hmm... good for you.
-DATA_MAT1_MAT12_A.PAC_3.60.4	town	ロザリンド	セイルはね、私のことが嫌いじゃ\nないんですって。\n……つまり好きってことよね。	Seil says he doesn't hate me. ...That means he loves me, right?	
-DATA_MAT1_MAT12_A.PAC_3.60.6	town	ロザリンド	そうよ、嫌いの反対は好きだもの。	Of course it does, the opposite of hate is love.	
+DATA_MAT1_MAT12_A.PAC_3.60.4	town	ロザリンド	セイルはね、私のことが嫌いじゃ\nないんですって。\n……つまり好きってことよね。	Seil says he doesn't dislike me. ...That means he likes me, right?	
+DATA_MAT1_MAT12_A.PAC_3.60.6	town	ロザリンド	そうよ、嫌いの反対は好きだもの。	Of course it does! The opposite of dislike is like.	
 DATA_MAT1_MAT12_A.PAC_3.60.7	town	カケル	確かにそうだけど……。	Well, that's true, but...	
 DATA_MAT1_MAT12_A.PAC_3.60.8	town	ロザリンド	なによ、カケル……人の幸せを\nねたんでるの？	What is it, Kakeru... are you jealous of other people's happiness?	
 DATA_MAT1_MAT12_A.PAC_3.60.9	town	カケル	ぼ、僕が⁉……まさか⁉	M-me?! ...No way?!	

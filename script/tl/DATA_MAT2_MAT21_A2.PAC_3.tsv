@@ -1,694 +1,694 @@
 id	box	speaker	jp	en	snes
-DATA_MAT2_MAT21_A2.PAC_3.1.0	town	セイル	エト……空からライムリン大陸を\n見てたんだけど、お城なんて\nどこにも見えなかったよ。		
-DATA_MAT2_MAT21_A2.PAC_3.1.1	town	エト	たぶんライムリン王国は、大陸の\n東の果てにあるのだろう。		
-DATA_MAT2_MAT21_A2.PAC_3.1.2	town	セイル	ということは、まだまだ\nルシフォン軍と闘わないと\nいけないんだね。		
-DATA_MAT2_MAT21_A2.PAC_3.1.3	town	エト	まだルシフォン軍と闘うのが\n恐いのか？		
-DATA_MAT2_MAT21_A2.PAC_3.1.4	town	セイル	ううん、恐くないと言えばウソに\nなるけど……最近、ドラゴンの\n背中に乗ってるのが楽しいんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.1.5	town	エト	さすがドラゴンナイトの子孫だ。		
-DATA_MAT2_MAT21_A2.PAC_3.1.6	town	セイル	えっへん。		
-DATA_MAT2_MAT21_A2.PAC_3.2.0	town	エト	セイルも、最近は大人っぽく\nなったな。		Seil, you've grown quite grown-up lately.
-DATA_MAT2_MAT21_A2.PAC_3.2.1	town	セイル	……エトってさあ……女の子と\nキスしたことあるよね？		
-DATA_MAT2_MAT21_A2.PAC_3.2.2	town	エト	わっはっはっ‼もちろんだぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.2.3	town	セイル	最初からうまくいった？		Did it go well from the start?
-DATA_MAT2_MAT21_A2.PAC_3.2.4	town	エト	昔の話だから忘れてしまったが、\n……最初は女性にリードして\nもらった覚えがある。		
-DATA_MAT2_MAT21_A2.PAC_3.2.5	town	セイル	そうなんだ……エトの最初の\n女の子って、どんな人なの？		
-DATA_MAT2_MAT21_A2.PAC_3.2.6	town	エト	……きれいな人だったな。\n……まぶしいぐらい、美しい人だ。		
-DATA_MAT2_MAT21_A2.PAC_3.2.7	town	セイル	うわあ……僕だったら\n緊張しちゃって声もだせないよ、\nきっと。		Wow... If it were me, I'd be so nervous I couldn't even make a sound, I bet.
-DATA_MAT2_MAT21_A2.PAC_3.3.0	town	セイル	僕も女の子にリードして\nもらわないと……だめなのかなあ。		Maybe I need a girl to take the lead too... or I'm hopeless.
-DATA_MAT2_MAT21_A2.PAC_3.4.0	town	エト	カケル……寝るのか？		
-DATA_MAT2_MAT21_A2.PAC_3.4.1	town	カケル	ううん、違うよ。		
-DATA_MAT2_MAT21_A2.PAC_3.4.2	town	エト	じゃあ……誰かを待ってるのか？		
-DATA_MAT2_MAT21_A2.PAC_3.4.3	town	カケル	ううん、それも違うよ。		
-DATA_MAT2_MAT21_A2.PAC_3.4.4	town	エト	じゃあ、食べるのか？		
-DATA_MAT2_MAT21_A2.PAC_3.4.5	town	カケル	違うよ。		
-DATA_MAT2_MAT21_A2.PAC_3.4.6	town	エト	じ、じゃあ、飲むのか？		
-DATA_MAT2_MAT21_A2.PAC_3.4.8	town	エト	はあはあはあ……一体何を\nしようとしてるんだ⁉		
-DATA_MAT2_MAT21_A2.PAC_3.4.9	town	カケル	ただ立っているだけだよ、エト。		
-DATA_MAT2_MAT21_A2.PAC_3.5.0	town	カケル	あのね、エト……\n僕はマルレーネと。		
-DATA_MAT2_MAT21_A2.PAC_3.5.1	town	エト	その話は聞きたくないな。		I don't want to hear about that.
-DATA_MAT2_MAT21_A2.PAC_3.5.4	town	カケル	エト……変だよ。		
-DATA_MAT2_MAT21_A2.PAC_3.5.5	town	エト	変ではない。		
-DATA_MAT2_MAT21_A2.PAC_3.5.6	town	カケル	マルレーネと、ルシフォンに\nついて話をしたのに……\nエトは聞きたくないんだね。		Marlene and I talked about Lushifon... but I guess you don't want to hear it, Eto.
-DATA_MAT2_MAT21_A2.PAC_3.5.8	town	エト	聞きたいぞ\n聞きたくないな……		
-DATA_MAT2_MAT21_A2.PAC_3.6.0	town		聞きたいぞ、カケル。		I want to hear it, Kakeru.
-DATA_MAT2_MAT21_A2.PAC_3.6.1	town	カケル	もう遅いよ……エトと話をしてる\nうちに忘れちゃった。		
-DATA_MAT2_MAT21_A2.PAC_3.6.2	town	エト	あ、あのなあ……。		N-now look here...
-DATA_MAT2_MAT21_A2.PAC_3.7.0	town		き、聞きたくないな。\n……誰が聞くものか。		
-DATA_MAT2_MAT21_A2.PAC_3.7.1	town	カケル	なんか変だなあ……エトの態度。		Something's weird... the way Eto's acting.
-DATA_MAT2_MAT21_A2.PAC_3.8.0	town	カケル	エト……僕に何か用なの？		
-DATA_MAT2_MAT21_A2.PAC_3.9.4	town	カケル	ただ一生けん命に、相手の幸せを\n願う気持ち……		
-DATA_MAT2_MAT21_A2.PAC_3.9.5	town	カケル	相手のために一番いいようになる\nことを願うのが愛なんだって\nその人は言ってた。		That person said love is wishing for whatever's best for the one you care about.
-DATA_MAT2_MAT21_A2.PAC_3.9.6	town	カケル	うまく言えないんだけど……。		I can't really explain it well...
-DATA_MAT2_MAT21_A2.PAC_3.9.8	town	エト	（うーん、ほほえましい光景だ）		
-DATA_MAT2_MAT21_A2.PAC_3.10.3	town	エト	（……セイルが見たらヤキモチを\nやくかもしれないな）		
-DATA_MAT2_MAT21_A2.PAC_3.11.1	town	カケル	（……これでよかったの\nかなぁ？）		
-DATA_MAT2_MAT21_A2.PAC_3.12.1	town	エト	どうしたんだナターシャ、元気が\nないな……。		
-DATA_MAT2_MAT21_A2.PAC_3.12.2	town	ナターシャ	やっぱりカケルは誤解してるわ。		
-DATA_MAT2_MAT21_A2.PAC_3.12.3	town	ナターシャ	……私が何か話をしようとすると、\n必ずエトと話してればって\n言うんですもの。		
-DATA_MAT2_MAT21_A2.PAC_3.12.5	town	ナターシャ	このままだと今のカケルも……\nマルレーネさんが好きになって\nしまうのかしら？		If this goes on, will the Kakeru of now... fall in love with Marlene too?
-DATA_MAT2_MAT21_A2.PAC_3.12.7	town	エト	それは、今のカケルにしか\nわからない。		Only the Kakeru of now can know that.
-DATA_MAT2_MAT21_A2.PAC_3.12.8	town	ナターシャ	ウソつき……あなたを信じれば\n平気だって言ったじゃない。		
-DATA_MAT2_MAT21_A2.PAC_3.12.10	town	ナターシャ	私……どうしたらいいの？		
-DATA_MAT2_MAT21_A2.PAC_3.12.11	town	ナターシャ	なんだかカケルをだましてる\nみたいで……私、いや。		
-DATA_MAT2_MAT21_A2.PAC_3.12.12	town	エト	ナターシャ……がまんしてくれ。		
-DATA_MAT2_MAT21_A2.PAC_3.12.13	town	ナターシャ	いやいやっ……カケルが私を\n誤解してるなんて、絶対にいや‼\n[A8FF][A30F][A036][B3E6][B2E3]［エト］\nナターシャ……落ち着くんだ‼		
-DATA_MAT2_MAT21_A2.PAC_3.12.14	town	ナターシャ	エト、手を離して‼		
-DATA_MAT2_MAT21_A2.PAC_3.12.15	town	エト	だめだ……私の言うことを聞け‼		
-DATA_MAT2_MAT21_A2.PAC_3.12.16	town	ナターシャ	エトって勝手なのね。		
-DATA_MAT2_MAT21_A2.PAC_3.12.17	town	ナターシャ	……あなたはマルレーネさんが好きだから、\n私達のことなんかどうでもいいんでしょ⁉		
-DATA_MAT2_MAT21_A2.PAC_3.12.18	town	エト	ば、馬鹿なことを……。		
-DATA_MAT2_MAT21_A2.PAC_3.12.19	town	ナターシャ	どうせ私は馬鹿ですよ‼でも馬鹿なりに\n誤解を解く方法を考えたんだから‼		
-DATA_MAT2_MAT21_A2.PAC_3.12.20	town	ナターシャ	ちゃんとカケルに話せば、彼だってわかって\nくれるはず……絶対にわかってくれるわ‼		
-DATA_MAT2_MAT21_A2.PAC_3.12.22	town	ナターシャ	このままカケルに誤解されてるのはいや。\n……絶対にいやなの‼		
-DATA_MAT2_MAT21_A2.PAC_3.12.23	town	エト	ならば私達の最後を教えてやる‼		
-DATA_MAT2_MAT21_A2.PAC_3.12.24	town	エト	私はみんなが石像になって、ルシフォンの手\nで砕かれるのを見たんだ‼		
-DATA_MAT2_MAT21_A2.PAC_3.12.26	town	ナターシャ	なんて……言ったの？		
-DATA_MAT2_MAT21_A2.PAC_3.12.27	town	エト	私の目の前でみんな砕け散っていった。\n……ナターシャ、君もだ。		
-DATA_MAT2_MAT21_A2.PAC_3.12.30	town	ナターシャ	ルシフォンは……どうなったの？		What... happened to Lushifon?
-DATA_MAT2_MAT21_A2.PAC_3.12.31	town	エト	あいつにとって私達を殺すことは、\n虫を殺すよりも簡単なんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.12.32	town	エト	……やつには強力な魔力がある。		
-DATA_MAT2_MAT21_A2.PAC_3.12.33	town	ナターシャ	じ、じゃあ……。		Th-then...
-DATA_MAT2_MAT21_A2.PAC_3.12.34	town	エト	そう、またそうなることがわかっているのに、		
-DATA_MAT2_MAT21_A2.PAC_3.12.35	town	エト	……どうしてライムリン大陸にきたのかと\n聞きたいんだろ？		
-DATA_MAT2_MAT21_A2.PAC_3.12.37	town	エト	みんなが石像に変えられた時に、その場に\nいない人物がいた。		
-DATA_MAT2_MAT21_A2.PAC_3.12.38	town	エト	……その人物がいれば、未来は変わるかも\n知れないのだ。		
-DATA_MAT2_MAT21_A2.PAC_3.12.39	town	ナターシャ	もしかして……それがマルレーネさん？		Could it be... that's Marlene?
-DATA_MAT2_MAT21_A2.PAC_3.12.40	town	エト	そう……彼女なんだ。		Yes... it's her.
-DATA_MAT2_MAT21_A2.PAC_3.12.42	town	エト	ナターシャ、理解してほしい。		
-DATA_MAT2_MAT21_A2.PAC_3.12.43	town	エト	……私がいなければ、再び同じことが\n繰り返される。		
-DATA_MAT2_MAT21_A2.PAC_3.12.44	town	エト	みんな殺され、カケルだけが魔法を\nかけられてろうやに閉じこめられるんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.12.45	town	ナターシャ	カケルだけ……生き残るの？		
-DATA_MAT2_MAT21_A2.PAC_3.12.46	town	エト	そう……そして再びエトとなったカケルが、\nレイモンド王国に降り立つんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.12.48	town	エト	どこかで過去を変えなければ、永遠に\n同じことの繰り返しだ。		
-DATA_MAT2_MAT21_A2.PAC_3.12.49	town	エト	……あんな悲しい光景を見るのは、\n私だけでたくさんだ。\n[A0FF][A801][A900]［ナターシャ］\nごめんなさい……エト。		
-DATA_MAT2_MAT21_A2.PAC_3.12.50	town	エト	ナターシャ、わかって\nくれたんだね。		
-DATA_MAT2_MAT21_A2.PAC_3.12.51	town	ナターシャ	私、自分のことばかり考えてて、\n……あなたがそんな悲しい思いを\nしてるなんて知らなかった。		
-DATA_MAT2_MAT21_A2.PAC_3.12.52	town	エト	本当は言うべきことではなかった\nのだが……。		The truth is, I should never have told you...
-DATA_MAT2_MAT21_A2.PAC_3.12.53	town	ナターシャ	安心して、エト……もう二度と\nカケルに話すなんて言わないわ。		Don't worry, Eto... I won't say I'll tell Kakeru ever again.
-DATA_MAT2_MAT21_A2.PAC_3.13.0	town	ナターシャ	マルレーネさんがいなくなると、\n……私達はルシフォンに\n殺されるのね。		
-DATA_MAT2_MAT21_A2.PAC_3.13.1	town	エト	しかし彼女がいなくなったと\nいって、そこから引き返すわけ\nにもいかないんだ……。		
-DATA_MAT2_MAT21_A2.PAC_3.13.2	town	エト	石になるよりは、わずかな可能性\nにかけてでも、ライムリン城に\n乗り込んだ方がいい。		
-DATA_MAT2_MAT21_A2.PAC_3.13.3	town	ナターシャ	あなたで……エトは何人目なの\nかしら？		
-DATA_MAT2_MAT21_A2.PAC_3.13.4	town	エト	……わからない……私が知って\nいるのは、今のカケルと私自身の\n存在だけだ。		
-DATA_MAT2_MAT21_A2.PAC_3.14.0	town	ナターシャ	どうしてあなたが悲しい目を\nしているのか……その理由が\nやっとわかったわ。		I finally understand... why you have such sad eyes.
-DATA_MAT2_MAT21_A2.PAC_3.15.1	town	エト	マルレーネ……海を見てるのか？		Marlene... watching the sea?
-DATA_MAT2_MAT21_A2.PAC_3.15.3	town	エト	口をきいてくれないんだな……。		So you won't talk to me...
-DATA_MAT2_MAT21_A2.PAC_3.15.4	town	マルレーネ	私と話す時間があったら、\nナターシャさんの所に\nいればいいでしょう。		
-DATA_MAT2_MAT21_A2.PAC_3.15.5	town	エト	私はマルレーネと一緒に\nいたいのだ。		
-DATA_MAT2_MAT21_A2.PAC_3.15.6	town	マルレーネ	よくそんなことが言えますね。		
-DATA_MAT2_MAT21_A2.PAC_3.15.7	town	マルレーネ	……私と一緒にいることは、\nあなたの大事な仲間に対する\n裏切りですよ。		
-DATA_MAT2_MAT21_A2.PAC_3.15.8	town	エト	前にも言っただろう……私は君の\nことを信じていると。		
-DATA_MAT2_MAT21_A2.PAC_3.15.9	town	マルレーネ	私の瞳の色の話ですか？		You mean what you said about the color of my eyes?
-DATA_MAT2_MAT21_A2.PAC_3.15.10	town	マルレーネ	……私の瞳にあなたの言っている\n優しさやあたたかさなどあるとは\n思えませんが。		
-DATA_MAT2_MAT21_A2.PAC_3.15.11	town	エト	それでも……私は君のことを\n信じるだろう。		Even so... I will still believe in you.
-DATA_MAT2_MAT21_A2.PAC_3.15.12	town	マルレーネ	……ルシフォンは魔界の四天王の\n一人です。		
-DATA_MAT2_MAT21_A2.PAC_3.15.13	town	マルレーネ	……あなた達人間がまとめて\nかかっても、勝てる相手では\nありません。		
-DATA_MAT2_MAT21_A2.PAC_3.15.14	town	エト	ああ……ベイリットから聞いた。		
-DATA_MAT2_MAT21_A2.PAC_3.15.15	town	マルレーネ	それがわかっているなら……\nあなた達はここから引き返すべき\nです。		
-DATA_MAT2_MAT21_A2.PAC_3.15.16	town	マルレーネ	……大事な仲間のためにも、\nそれ以外の道はありません。		
-DATA_MAT2_MAT21_A2.PAC_3.15.17	town	エト	ふ……ははは。		
-DATA_MAT2_MAT21_A2.PAC_3.15.18	town	マルレーネ	な、何がおかしいのですか⁉		
-DATA_MAT2_MAT21_A2.PAC_3.15.19	town	エト	どうして私達を助けようとする。		
-DATA_MAT2_MAT21_A2.PAC_3.15.20	town	エト	……君はカケルをルシフォンの\n前に連れて行き、ルシフォンから\n愛されたいんじゃないのか？		
-DATA_MAT2_MAT21_A2.PAC_3.15.21	town	マルレーネ	そ、それは……カケルさんが\nいなくても、ルシフォンに\n愛される自信があるからです。		Th-that's... because I'm confident Lushifon will love me even without Kakeru.
-DATA_MAT2_MAT21_A2.PAC_3.15.22	town	エト	ウソだ。		That's a lie.
-DATA_MAT2_MAT21_A2.PAC_3.15.23	town	マルレーネ	ウソじゃありません。		
-DATA_MAT2_MAT21_A2.PAC_3.15.24	town	エト	いや、ウソをついている。		
-DATA_MAT2_MAT21_A2.PAC_3.15.25	town	マルレーネ	いいかげんにしてください……\nもうエトさんと話をすること\nなんかありませんっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.16.1	town	エト	……どうしてそんな悲しそうな\n顔をする。		
-DATA_MAT2_MAT21_A2.PAC_3.16.2	town	マルレーネ	……別に悲しくなんかありません。\n……もともとこういう顔です。		
-DATA_MAT2_MAT21_A2.PAC_3.16.3	town	エト	ならば私が答えてあげよう……\nそれは君が優しい女性だからだ。		Then I'll tell you why... It's because you're a kind woman.
-DATA_MAT2_MAT21_A2.PAC_3.16.4	town	マルレーネ	優しくありませんっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.16.5	town	エト	いいや、優しい。		
-DATA_MAT2_MAT21_A2.PAC_3.16.6	town	マルレーネ	魔界の王の娘である私が、\nどうして優しいのですかっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.16.7	town	マルレーネ	……私のことを全て知っている\nように言わないでくださいっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.16.8	town	エト	……魔界の王の娘⁉		
-DATA_MAT2_MAT21_A2.PAC_3.16.9	town	マルレーネ	そうです……私は魔界の王\nミナクスの娘、イノ。		
-DATA_MAT2_MAT21_A2.PAC_3.16.10	town	エト	そ、そうだったのか……。		S-so that's how it was...
-DATA_MAT2_MAT21_A2.PAC_3.16.11	town	マルレーネ	エトさん、私のことが大嫌いに\nなったでしょ？		
-DATA_MAT2_MAT21_A2.PAC_3.16.12	town	マルレーネ	……あなたは神の血を引く方\nですもの。		
-DATA_MAT2_MAT21_A2.PAC_3.17.0	town	マルレーネ	エトさん、これ以上何を話せと\nいうのですか？		
-DATA_MAT2_MAT21_A2.PAC_3.17.1	town	マルレーネ	……嫉妬深い魔族の娘と\n話していると、あなたの神の血が\n汚れますよ。		
-DATA_MAT2_MAT21_A2.PAC_3.17.2	town	エト	汚れる？\n……どうして汚れるんだ？		
-DATA_MAT2_MAT21_A2.PAC_3.17.3	town	マルレーネ	私が魔界の王の娘だからです。\n……神の血を引く方とは、\n水と油の存在です。		
-DATA_MAT2_MAT21_A2.PAC_3.17.4	town	エト	君が魔族だろうが、悪魔だろうが\n関係ないな……		
-DATA_MAT2_MAT21_A2.PAC_3.17.5	town	エト	信じるということは、相手の姿や\n立場で変わるものではない。		Believing in someone doesn't change with how they look or where they stand.
-DATA_MAT2_MAT21_A2.PAC_3.17.6	town	マルレーネ	……もうやめてください。\n……エトさん。		
-DATA_MAT2_MAT21_A2.PAC_3.18.0	town	マルレーネ	私はミナクスの娘です。\n……優しいはずがありません。		
-DATA_MAT2_MAT21_A2.PAC_3.19.0	town	ネレイド	エトさん、この港街の東には……\nマルクスの村があるそうです。		
-DATA_MAT2_MAT21_A2.PAC_3.19.1	town	エト	よく知っているな、ネレイドは。		
-DATA_MAT2_MAT21_A2.PAC_3.19.2	town	ネレイド	カケルさんから聞いたんです……\nカケルさんは、エトさんから\n聞いたって言ってましたけど。		
-DATA_MAT2_MAT21_A2.PAC_3.19.3	town	エト	……あれれ……カケルとそんな話\nをしたかな？		
-DATA_MAT2_MAT21_A2.PAC_3.20.1	town	エト	そうだな……ネレイドの胸と\nおなじくらいかな。		
-DATA_MAT2_MAT21_A2.PAC_3.20.3	town	ネレイド	じゃあ……小さいんですね。		Then... it's small, isn't it?
-DATA_MAT2_MAT21_A2.PAC_3.21.0	town	ネレイド	ルシフォンって、どんな人\nなのかしら……？		I wonder what kind of person Lushifon is...?
-DATA_MAT2_MAT21_A2.PAC_3.22.0	town	カルタス	ようエト……とうとうライムリン\n大陸にこれたな。		
-DATA_MAT2_MAT21_A2.PAC_3.22.2	town	カルタス	しかしまあ、長い船旅だったぜ。\n……陸地に上がった時、脚が\nふらふらしちまったよ。		
-DATA_MAT2_MAT21_A2.PAC_3.23.0	town	カルタス	エト、確かにここはライムリン\n大陸だけど、		
-DATA_MAT2_MAT21_A2.PAC_3.23.2	town	エト	ライムリン王国は大陸の東の端さ。\n……まだまだ遠いが、少なくとも\n海を渡る必要はない。		
-DATA_MAT2_MAT21_A2.PAC_3.23.3	town	カルタス	そりゃあいい……もう船旅は\nこりごりなんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.25.1	town	カロン	ライムリン大陸にこれたことは\nうれしいが……これでまた、\nカケル殿とお別れする日が\n近づいてしまった訳だ。		
-DATA_MAT2_MAT21_A2.PAC_3.26.0	town	カロン	私はカケル殿とずっと一緒に\nいたいのだ。		
-DATA_MAT2_MAT21_A2.PAC_3.26.1	town	エト	一緒にいて……\nどうするつもりだ？		
-DATA_MAT2_MAT21_A2.PAC_3.26.2	town	カロン	決まっているではないか……\n一つの部屋で暮らすのだ。		
-DATA_MAT2_MAT21_A2.PAC_3.26.3	town	エト	お断りだ。		I decline.
-DATA_MAT2_MAT21_A2.PAC_3.26.4	town	カロン	エト殿が答えることではない\nだろう……カケル殿であれば、\nきっと首をたてに振ってくれる。		
-DATA_MAT2_MAT21_A2.PAC_3.27.0	town	カロン	ルシフォンを倒して、カケル殿と\nスイートホームを作るのだ。\n……ふふふふ。		
-DATA_MAT2_MAT21_A2.PAC_3.28.0	town	ネプチューン	うーん……すうすうすう。		Mmm... zzz, zzz, zzz.
-DATA_MAT2_MAT21_A2.PAC_3.28.1	town	エト	ネプチューンは寝ている……\n疲れてるのだろう、きっと。		
-DATA_MAT2_MAT21_A2.PAC_3.29.0	town	エト	ネプチューンは寝ている。\n……他の場所に行こう。		
-DATA_MAT2_MAT21_A2.PAC_3.30.0	town	ゴロンゴン	ひ、ひどい……ひどすぎる。		H-how cruel... too cruel.
-DATA_MAT2_MAT21_A2.PAC_3.30.1	town	エト	ゴロンゴン、地面にバナナの皮を\n捨てたら危ないぞ。		Gorongon, it's dangerous to throw banana peels on the ground.
-DATA_MAT2_MAT21_A2.PAC_3.30.2	town	ゴロンゴン	俺じゃないっ‼ライナスとかいう\n悪ガキがやりやがったんだ‼		
-DATA_MAT2_MAT21_A2.PAC_3.31.0	town	ゴロンゴン	ふうふうふう……あいつも、\nバナナみたいに服をひんむいて、\nそのへんに放り捨ててやるうっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.32.0	town	パンドラ	カケルって、ナターシャのことが\n好きなのかしら？		
-DATA_MAT2_MAT21_A2.PAC_3.32.1	town	エト	ああ、ナターシャもカケルが\n好きみたいだぞ。		Yeah, and it looks like Natasha likes Kakeru too.
-DATA_MAT2_MAT21_A2.PAC_3.32.2	town	パンドラ	ふーん、やっぱりねえ……。		
-DATA_MAT2_MAT21_A2.PAC_3.33.0	town	パンドラ	あーあ、私も彼氏が欲しいわ。		
-DATA_MAT2_MAT21_A2.PAC_3.33.1	town	エト	パンドラだったら、素敵な彼氏が\nできそうだな。		
-DATA_MAT2_MAT21_A2.PAC_3.33.2	town	パンドラ	やだあ、エトったら……どんな\n彼氏ができると思うのお？		Oh stop it, Eto... So what kind of boyfriend do you think I'll get?
-DATA_MAT2_MAT21_A2.PAC_3.33.3	town	パンドラ	金持ちハゲ\n美男子\nとにかく神経のふといやつ		
-DATA_MAT2_MAT21_A2.PAC_3.34.0	town		そりゃあ……金持ちハゲだろう。		Well... a rich bald guy, I'd say.
-DATA_MAT2_MAT21_A2.PAC_3.34.1	town	パンドラ	……どうしてそうなるのよ。\n……金持ちハゲなんて、大っ嫌い。		
-DATA_MAT2_MAT21_A2.PAC_3.35.0	town		そりゃあ……やっぱり美男子って\nやつじゃないか？		
-DATA_MAT2_MAT21_A2.PAC_3.35.1	town	パンドラ	残念でした……私はそーゆーやつ\nは嫌いなの。		
-DATA_MAT2_MAT21_A2.PAC_3.36.0	town		そりゃあ……とにかく神経の\nふといやつだろうな。		
-DATA_MAT2_MAT21_A2.PAC_3.36.1	town	パンドラ	……どういう意味よ……わたしが、\nデリカシー皆無だとでも言うの？		
-DATA_MAT2_MAT21_A2.PAC_3.37.0	town	パンドラ	私が彼氏にしたいタイプは……\nカケルがもう少し大人になった\nような感じの人かしら。		
-DATA_MAT2_MAT21_A2.PAC_3.37.1	town	エト	うれしいぞ、パンドラ。		
-DATA_MAT2_MAT21_A2.PAC_3.37.3	town	パンドラ	あなたにお礼を言われるような\nことを言ったかしら？		
-DATA_MAT2_MAT21_A2.PAC_3.38.0	town	パンドラ	彼氏の話は、ルシフォンを倒した\n後にしましょうよ。		
-DATA_MAT2_MAT21_A2.PAC_3.38.1	town	パンドラ	……そうじゃないと、なんとなく\n現実味がないわ。		
-DATA_MAT2_MAT21_A2.PAC_3.39.1	town	エト	メイフェアは寝てるな……。		Mayfair's asleep...
-DATA_MAT2_MAT21_A2.PAC_3.41.1	town	エト	クラリスは寝てるな……。		Clarice is asleep...
-DATA_MAT2_MAT21_A2.PAC_3.43.0	town	サントス	ようエト……この港街は、\nだいぶ破壊されてるな。		
-DATA_MAT2_MAT21_A2.PAC_3.43.2	town	サントス	エト、俺達ががんばらないと\n……この世界はルシフォンの\nものになっちまうぜ。		
-DATA_MAT2_MAT21_A2.PAC_3.44.1	town	エト	がんばろうな、サントス。		
-DATA_MAT2_MAT21_A2.PAC_3.44.2	town	サントス	おうよ、まかせろ‼		
-DATA_MAT2_MAT21_A2.PAC_3.45.0	town	サントス	ルシフォンにとどめを刺すのは\n俺様だ……ふっふっふっ。		
-DATA_MAT2_MAT21_A2.PAC_3.46.0	town	ガリバン	エト殿……この街はずいぶんと\n破壊されてるぞい。		
-DATA_MAT2_MAT21_A2.PAC_3.46.2	town	ガリバン	エト殿、我々ががんばらないと\n……この世界はルシフォンに\n乗っ取られてしまうのだろうぞい。		
-DATA_MAT2_MAT21_A2.PAC_3.48.0	town	ガリバン	ルシフォンにとどめを刺すのは\n私だぞい……ルシフォンに怒りを\nぶつけてやるぞい。		
-DATA_MAT2_MAT21_A2.PAC_3.51.1	town	エト	話しかけるって……\nネクラマンサーは、ずっと\nげろげろしてたじゃないか。		
-DATA_MAT2_MAT21_A2.PAC_3.51.2	town	ネクラマンサー	……それでも話しかけて\n欲しかったのだ……ふん。		
-DATA_MAT2_MAT21_A2.PAC_3.52.0	town	ネクラマンサー	ぶつぶつぶつ……この港街でも、\n私には誰も話しかけてくれない。		
-DATA_MAT2_MAT21_A2.PAC_3.53.0	town	ネクラマンサー	ぶつぶつぶつ。\n……まだ気持ち悪いぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.54.0	town	セイラ	エト、ライナスってやつを\n知ってる？		Eto, do you know a guy called Linus?
-DATA_MAT2_MAT21_A2.PAC_3.54.1	town	エト	ああ、知ってるぞ……私達の後を\nつけ回してる小僧だ。		
-DATA_MAT2_MAT21_A2.PAC_3.54.2	town	セイラ	あいつ、すらりと伸びた脚の私を\nつけ回すのよ。\n……気味が悪いったらないわ。		
-DATA_MAT2_MAT21_A2.PAC_3.54.3	town	エト	ライナスは、セイラのことが気に\n入ったんじゃないか？		
-DATA_MAT2_MAT21_A2.PAC_3.54.4	town	セイラ	冗談じゃないわよ。		
-DATA_MAT2_MAT21_A2.PAC_3.54.5	town	セイラ	……すらりと伸びた脚と、知的な\n顔立ちの私が相手にして\n欲しいのはロイドンだけ。		
-DATA_MAT2_MAT21_A2.PAC_3.55.0	town	セイラ	エト……ロイドンって、真面目\nすぎると思わない？		
-DATA_MAT2_MAT21_A2.PAC_3.55.1	town	セイラ	彼ったら冗談の一つも言わないの。\n……私と話してても、いつも本の\n話しかしないし。		
-DATA_MAT2_MAT21_A2.PAC_3.56.0	town	セイラ	あーあ、もっと刺激的な\nおつき合いがしたいわあ。		
-DATA_MAT2_MAT21_A2.PAC_3.57.0	town	ロザリンド	押しの一手で、セイルに\nきっと私のことを振り返らせて\n見せるわっ！		I'll keep pushing, and I'll make Seil turn and look my way for sure!
-DATA_MAT2_MAT21_A2.PAC_3.58.0	town	ピエール	エト……早くルシフォンを\nやっつけて、英雄に\nなりたいよなあ。		Eto... I wanna beat Lushifon fast and become a hero.
-DATA_MAT2_MAT21_A2.PAC_3.58.1	town	エト	英雄になって……それから\nどうするんだ？		
-DATA_MAT2_MAT21_A2.PAC_3.58.2	town	ピエール	英雄になれば、みんながちやほや\nしてくれるだろうし……女にも、\nもてもてだ。		Once I'm a hero, everybody will make a fuss over me... and the girls will be all over me.
-DATA_MAT2_MAT21_A2.PAC_3.58.3	town	エト	みんなにちやほやされて、女にも\nもてもてになって……それから\nどうするんだ？		
-DATA_MAT2_MAT21_A2.PAC_3.58.5	town	ピエール	そうなれば毎日が楽しく\n暮らせると思ったんだけど……\n違うのかな？		
-DATA_MAT2_MAT21_A2.PAC_3.59.0	town	ピエール	そうか、わかったぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.59.1	town	ピエール	……英雄になったら、また冒険の\n旅に出て……もっとすごい英雄に\nなればいいんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.59.2	town	ピエール	……待てよ……そうなると俺は、\nずーっと冒険の旅を続けなきゃ\nいけないことになるな。		
-DATA_MAT2_MAT21_A2.PAC_3.60.0	town	ピエール	エト……英雄になんかならない方\nが、気が楽かも知れないな。		Eto... maybe it'd be easier not to become a hero at all.
-DATA_MAT2_MAT21_A2.PAC_3.61.0	town	ジーナ	あーあ……壁に穴を開けちゃった。		Oh no... I blew a hole in the wall.
-DATA_MAT2_MAT21_A2.PAC_3.61.1	town	エト	ジーナ、爆弾を使ったのか？		Gina, did you use a bomb?
-DATA_MAT2_MAT21_A2.PAC_3.61.2	town	ジーナ	うん、新しい爆弾の実験をしたの。\n……でもまた失敗しちゃった。		
-DATA_MAT2_MAT21_A2.PAC_3.62.1	town	ジーナ	こんなに街をぼろぼろにする\nなんて……ひどいわあ。		
-DATA_MAT2_MAT21_A2.PAC_3.62.2	town	エト	おいおい、ジーナだって壁に穴を\n開けたじゃないか。		
-DATA_MAT2_MAT21_A2.PAC_3.64.0	town	ラビット	エトにょ……\nまたルシフォン軍との\n闘いが始まるにょ。		Eto, nyo... The fighting with Lushifon's army is starting again, nyo.
-DATA_MAT2_MAT21_A2.PAC_3.64.1	town	ラビット	僕はがんばるにょ……\nルシフォン軍なんか\n大嫌いだにょ。		I'll do my best, nyo... I hate Lushifon's army, nyo.
-DATA_MAT2_MAT21_A2.PAC_3.65.1	town	エト	そうだラビット、自信を持てば\n強くなれるぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.65.2	town	ラビット	その必要はないにょ……自信を\n持たなくても、僕は十分に\n強いにょ。		
-DATA_MAT2_MAT21_A2.PAC_3.65.3	town	エト	……ラビット……自信の持ちすぎ\nは、命を落とすことになるぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.66.0	town	ラビット	エト……次の戦闘で、僕が大活躍\nする予定だにょ。		
-DATA_MAT2_MAT21_A2.PAC_3.67.0	town	パウエル	おお、エト殿……また闘いが\n始まるでござるな。		
-DATA_MAT2_MAT21_A2.PAC_3.67.1	town	パウエル	拙者、がんばるでござる。\n……エト殿、見ててくだされ。		
-DATA_MAT2_MAT21_A2.PAC_3.68.2	town	パウエル	拙者が、この街の住人達のかたき\nを討つでござる。\n……今日から拙者は羊の皮を\nかぶったウシになるでござるぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.68.3	town	エト	……羊の皮をかぶったウシ。\n……うーん、想像すらできない\n生き物だな。		
-DATA_MAT2_MAT21_A2.PAC_3.71.0	town	ターニャン	エト、またルシフォン軍と\n闘うにゃん……お互いに気を\nつけるにゃん。		Eto, we're fighting Lushifon's army again, nya... Let's both be careful, nya.
-DATA_MAT2_MAT21_A2.PAC_3.71.1	town	エト	ターニャン、ちゃんとつめの\n手入れをしとけよ。		
-DATA_MAT2_MAT21_A2.PAC_3.71.2	town	ターニャン	……エト、私はネコじゃない\nにゃん。\n……人間だにゃん。		
-DATA_MAT2_MAT21_A2.PAC_3.72.0	town	ターニャン	ルシフォン軍のやつらから、\n色々と盗んでやるにゃん。		
-DATA_MAT2_MAT21_A2.PAC_3.72.1	town	ターニャン	……でも、あいつらは大した物を\n持ってないにゃん。		
-DATA_MAT2_MAT21_A2.PAC_3.73.0	town	バルカン	マルレーネ……海がきれいだな。		Marlene... the sea is beautiful.
-DATA_MAT2_MAT21_A2.PAC_3.73.2	town	バルカン	マルレーネ……潮の香りがするな。		Marlene... I can smell the salt air.
-DATA_MAT2_MAT21_A2.PAC_3.73.3	town	エト	バルカン、ここから話しかけても\n……マルレーネには聞こえないん\nじゃないか？		Vulcan, even if you talk from here... Marlene can't hear you, can she?
-DATA_MAT2_MAT21_A2.PAC_3.73.4	town	バルカン	ふん、どーせ側で話しかけても\n無視されるのだ……どこから\n話しかけても同じだぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.73.5	town	エト	か、悲しすぎる……。		Th-that's too sad...
-DATA_MAT2_MAT21_A2.PAC_3.74.0	town	バルカン	さっき冗談でな、マルレーネに\n言ってやったんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.74.2	town	バルカン	マルレーネ……一晩一緒に\nいてくれってな。		
-DATA_MAT2_MAT21_A2.PAC_3.74.3	town	エト	すごいことを言うな。		
-DATA_MAT2_MAT21_A2.PAC_3.74.4	town	バルカン	そうしたら無視されるどころか、\n凍り付くような目でにらまれて\nしまった……ざまーみろ。		
-DATA_MAT2_MAT21_A2.PAC_3.75.0	town	バルカン	こうなったらやけだ……\nマルレーネに思いっきり\n嫌われてやる。		Fine, I'll go all out... I'll make Marlene hate me as much as she possibly can.
-DATA_MAT2_MAT21_A2.PAC_3.76.0	town	トルル	エト……ライムリン王国って\nどこにあるの？		Eto... where's the Kingdom of Limerin?
-DATA_MAT2_MAT21_A2.PAC_3.76.1	town	エト	だぶん、大陸の東端だろう。		
-DATA_MAT2_MAT21_A2.PAC_3.76.2	town	トルル	まだ遠いんだね……ちぇっ。		Still far away, huh... Tch.
-DATA_MAT2_MAT21_A2.PAC_3.77.1	town	エト	トルル、一人で行ったら危ないぞ。\n……ルシフォン軍にはドラゴン\nナイトがたくさんいるんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.77.3	town	エト	とにかく一人で行かないでくれ。\n……トルルは私達にとって、\n大事な戦力なんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.78.0	town	トルル	僕はセイルよりも、ドラゴンの\n乗り方がうまいんだ。\n……あいつには負けたくないな。		
-DATA_MAT2_MAT21_A2.PAC_3.79.0	town	レア	エトさん……やっとライムリンに\nたどり着きましたね。		Eto... We've finally reached Limerin.
-DATA_MAT2_MAT21_A2.PAC_3.79.2	town	レア	この大陸のどこかに、ルシフォン\nはいるはずです。		
-DATA_MAT2_MAT21_A2.PAC_3.79.3	town	レア	……そしてルシフォンと会えば、\n彼の目的もはっきりするでしょう。		
-DATA_MAT2_MAT21_A2.PAC_3.80.0	town	レア	ルシフォンは、この世界を\n支配すること以外の目的が\nあるはずです……。		Lushifon must have some goal other than ruling this world...
-DATA_MAT2_MAT21_A2.PAC_3.81.0	town	ヘレネ	あら、エトさん。こんにちは。		
-DATA_MAT2_MAT21_A2.PAC_3.81.1	town	エト	やあ、ヘレネ。\n何をしているんだ？		
-DATA_MAT2_MAT21_A2.PAC_3.81.2	town	ヘレネ	けがをした人の手当に使う薬や\n薬草を集めてるんですけど……\nなかなかみつかりません。		I'm gathering medicine and herbs to treat the wounded... but they're hard to find.
-DATA_MAT2_MAT21_A2.PAC_3.82.0	town	ヘレネ	……見つからないなあ……。		...I can't find any...
-DATA_MAT2_MAT21_A2.PAC_3.83.0	town	サラ	フ、フン！		
-DATA_MAT2_MAT21_A2.PAC_3.84.0	town	エト	サラ……立ち聞きとは\nよくない趣味だな。		
-DATA_MAT2_MAT21_A2.PAC_3.84.1	town	サラ	……今のは……彼女の本心ね。\n……間違いなく。		
-DATA_MAT2_MAT21_A2.PAC_3.84.2	town	エト	ああ。魔族にもまた人を愛する者\nがいる……人間の中に悪人が\nいるように。		
-DATA_MAT2_MAT21_A2.PAC_3.84.3	town	サラ	アタシは……わからなくなって\nしまった……魔族もまた人を\n愛するのだとしたら……		
-DATA_MAT2_MAT21_A2.PAC_3.84.4	town	サラ	あたしが今まで信じてきたことは\n間違いだったの？		
-DATA_MAT2_MAT21_A2.PAC_3.85.0	town	サラ	ごめんなさい……\n一人にしておいて。		
-DATA_MAT2_MAT21_A2.PAC_3.86.0	town	エト	おや？サラとベイリットが一緒に\nいるとはめずらしいな。\n仲直りでもしたかな……？		
-DATA_MAT2_MAT21_A2.PAC_3.86.1	town	ベイリット	……あたしはあんな軟弱な男が\n戦闘に参加するその神経が		
-DATA_MAT2_MAT21_A2.PAC_3.86.2	town	ベイリット	わからないって言っただけ\nじゃない！		
-DATA_MAT2_MAT21_A2.PAC_3.86.3	town	サラ	[AF3C]……だぁかぁらぁ！		
-DATA_MAT2_MAT21_A2.PAC_3.86.4	town	サラ	なぜ魔族のアンタがそんなこと\n心配する必要があるのかって\n言ってんのよ！		
-DATA_MAT2_MAT21_A2.PAC_3.86.5	town	ベイリット	あんなやつが闘いに\n参加したところで\n戦力になると思ってるの⁉		
-DATA_MAT2_MAT21_A2.PAC_3.86.6	town	サラ	あたし達の戦力がへって\nうれしいのはアンタ達\nルシフォン軍でしょうが！		
-DATA_MAT2_MAT21_A2.PAC_3.86.7	town	サラ	ロイドンが死んだら大変なのは\nアタシ達の方でしょ！		
-DATA_MAT2_MAT21_A2.PAC_3.86.8	town	ベイリット	どこが大変なのよ、あんな\n役たたずが死んだところで！		
-DATA_MAT2_MAT21_A2.PAC_3.86.9	town	サラ	困るわよ！		
-DATA_MAT2_MAT21_A2.PAC_3.86.10	town	ベイリット	どうしてっ⁉		
-DATA_MAT2_MAT21_A2.PAC_3.86.11	town	サラ	セーブができなくなるっっ！\n（きっぱり）		
-DATA_MAT2_MAT21_A2.PAC_3.86.12	town	エト	（……おいおい）		
-DATA_MAT2_MAT21_A2.PAC_3.87.0	town	エト	……ロイドン？		...Roydon?
-DATA_MAT2_MAT21_A2.PAC_3.87.1	town	ベイリット	そんなわけのわからないことで、		
-DATA_MAT2_MAT21_A2.PAC_3.87.2	town	ベイリット	小説のために戦闘に参加したい\nっていう彼の希望をやめさせよう\nってわけ⁉\nあんた、それでも仲間なの⁉		
-DATA_MAT2_MAT21_A2.PAC_3.87.3	town	サラ	アンタに言われたかあないわよ！		
-DATA_MAT2_MAT21_A2.PAC_3.87.4	town	サラ	だいたいアンタ、ロイドンを戦闘\nに参加させたいの⁉\nやめさせたいのっ⁉言ってること\nが支離滅裂じゃないのっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.88.0	town	エト	あ！ま……待て、ロイドン！\n今きてはいかん！		
-DATA_MAT2_MAT21_A2.PAC_3.88.1	town	サラ	まったく……なんなの、そのよく\nわかんない精神構造は……\nこれだから魔族ってゆーのはっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.88.2	town	ロイドン	……魔族？		
-DATA_MAT2_MAT21_A2.PAC_3.88.3	town	ベイリット	……あ⁉		
-DATA_MAT2_MAT21_A2.PAC_3.88.4	town	ロイドン	誰が魔族なんだい？		
-DATA_MAT2_MAT21_A2.PAC_3.88.5	town	サラ	あ……それは……。		
-DATA_MAT2_MAT21_A2.PAC_3.88.6	town	ベイリット	や……やめ……！		
-DATA_MAT2_MAT21_A2.PAC_3.88.7	town	サラ	フンっ、このベイリットよ！		
-DATA_MAT2_MAT21_A2.PAC_3.89.0	town	エト	よせ！やめないかサラ！		
-DATA_MAT2_MAT21_A2.PAC_3.89.1	town	サラ	くっ……。		
-DATA_MAT2_MAT21_A2.PAC_3.90.2	town	エト	ロ、ロイドン……実はな……。		
-DATA_MAT2_MAT21_A2.PAC_3.90.3	town	ベイリット	よしてよ！自分のことくらい\n自分で説明できるわよ！		
-DATA_MAT2_MAT21_A2.PAC_3.90.4	town	ロイドン	……それで、どういうこと\nなんだい？		
-DATA_MAT2_MAT21_A2.PAC_3.90.5	town	ベイリット	……さ、サラの言ってたことは\n……本当よ……あたしは……		
-DATA_MAT2_MAT21_A2.PAC_3.90.6	town	ベイリット	魔界四天王・ルシフォンの\n配下なのよっ！		
-DATA_MAT2_MAT21_A2.PAC_3.90.7	town	ロイドン	ほ、本当かい⁉		
-DATA_MAT2_MAT21_A2.PAC_3.90.8	town	ベイリット	ほ、本当よ……。\n驚いたでしょう？		
-DATA_MAT2_MAT21_A2.PAC_3.90.10	town	ロイドン	ああ、驚いたとも！\nすごいぞ！こんなこと予想も\nしてなかった！		
-DATA_MAT2_MAT21_A2.PAC_3.90.11	town	ロイドン	これはすごい小説が書けそうだ‼		
-DATA_MAT2_MAT21_A2.PAC_3.90.13	town	ベイリット	ろ……ロイドン？		
-DATA_MAT2_MAT21_A2.PAC_3.90.14	town	ロイドン	なんだい？ベイリット。		
-DATA_MAT2_MAT21_A2.PAC_3.90.15	town	ベイリット	あの……あたしのこと……\n怖くない……の？		
-DATA_MAT2_MAT21_A2.PAC_3.90.16	town	ロイドン	怖い？……どうして？		
-DATA_MAT2_MAT21_A2.PAC_3.90.17	town	ベイリット	どうして……って……あたしは\n魔族なのよ！		
-DATA_MAT2_MAT21_A2.PAC_3.90.18	town	ベイリット	それも、あなた達の敵、\nルシフォンの配下で、あなた達の\n心を乱すために仲間のふりをして\nもぐりこんでいたのよ！		
-DATA_MAT2_MAT21_A2.PAC_3.90.19	town	ベイリット	そんな女……。		
-DATA_MAT2_MAT21_A2.PAC_3.90.20	town	ロイドン	でも、今は違うんだろう？		
-DATA_MAT2_MAT21_A2.PAC_3.90.21	town	ロイドン	今の君は、僕達の仲間だ。\nそうなんだろう、エト君？		
-DATA_MAT2_MAT21_A2.PAC_3.90.22	town	エト	ああ……ロイドンの言う\nとおりだとも。		
-DATA_MAT2_MAT21_A2.PAC_3.90.23	town	ベイリット	あたしを……嫌いにならないの？		
-DATA_MAT2_MAT21_A2.PAC_3.90.24	town	ロイドン	嫌う理由なんかないさ。君は僕達\nの大切な仲間なんだから。		
-DATA_MAT2_MAT21_A2.PAC_3.90.26	town	ロイドン	じゃあ、僕はノートの整理を\nしなくちゃならないから。\nエト、また後で話にきてくれよ。		
-DATA_MAT2_MAT21_A2.PAC_3.90.27	town	エト	ああ、わかった。		
-DATA_MAT2_MAT21_A2.PAC_3.91.0	town	ベイリット	ロイドン……あなたって人は……。		
-DATA_MAT2_MAT21_A2.PAC_3.92.0	town	ベイリット	ああ……あたしは……\nロイドンが好き……		
-DATA_MAT2_MAT21_A2.PAC_3.92.1	town	ベイリット	では……ルシフォン様に対する\n気持ちは⁉この気持ちは……\nうそだというの？わからない……。		
-DATA_MAT2_MAT21_A2.PAC_3.92.2	town	エト	（魔族といっても……人を愛する\n気持ちは我々と変わりはしない。\n……そうだとも）		
-DATA_MAT2_MAT21_A2.PAC_3.93.0	town	ロイドン	エト……僕は決心したよ。		Eto... I've made up my mind.
-DATA_MAT2_MAT21_A2.PAC_3.93.1	town	エト	決心したって……何をだ？		
-DATA_MAT2_MAT21_A2.PAC_3.93.2	town	ロイドン	決まってるじゃないか。\n僕も君達と一緒に闘うんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.93.3	town	エト	ほ、本気かロイドン⁉		
-DATA_MAT2_MAT21_A2.PAC_3.94.0	town	ロイドン	もちろん本気さ……正直言って恐いけど、\nセイラと相談して決めたことなんだ。		Of course I'm serious... Honestly, I'm scared, but I talked it over with Sayla and decided.
-DATA_MAT2_MAT21_A2.PAC_3.95.0	town	ロイドン	もちろん本気さ……正直言って恐いけど、\n自分で考えて決めたことなんだ。		Of course I'm serious... Honestly, I'm scared, but I thought it over and decided myself.
-DATA_MAT2_MAT21_A2.PAC_3.96.0	town	ロイドン	ベイリットのこともあったしね。		
-DATA_MAT2_MAT21_A2.PAC_3.96.1	town	ロイドン	この冒険をもっと深く書きこんでいくには、\n自分自身がもう一歩ふみこむ必要があると\n思うんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.97.0	town		……もっとリアルな文章を書くためには、\nみんなと一緒に闘うしか方法がないことに\n気づいたんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.97.1	town	エト	ロイドン、君一人じゃ部隊は\n作れないだろう？		
-DATA_MAT2_MAT21_A2.PAC_3.97.2	town	ロイドン	この街に隠れてた連中を見つけたよ。		
-DATA_MAT2_MAT21_A2.PAC_3.97.4	town	ロイドン	これでさらにリアルな冒険小説が書けるぞ。\n……エト君、期待しててくれ‼		
-DATA_MAT2_MAT21_A2.PAC_3.98.1	town	エト	大丈夫かな……。		Will he be all right...
-DATA_MAT2_MAT21_A2.PAC_3.98.2	town	ロイドン	エト君に迷惑をかけるつもりはないよ……\n自分の命は、自分で守るつもりさ。		I don't intend to be a burden to you, Eto... I plan to protect my own life.
-DATA_MAT2_MAT21_A2.PAC_3.98.3	town	ロイドン	さあさあエト君、そんな顔をしてないで船旅\nのことを僕に話してくれよ。\n……今日は何色のノートがいい？		
-DATA_MAT2_MAT21_A2.PAC_3.99.0	town	ロイドン	やあ、エト君。\nまた話を聞かせてくれるんだね。		
-DATA_MAT2_MAT21_A2.PAC_3.99.1	town	ロイドン	さあて……エト君、何色がいい？		
-DATA_MAT2_MAT21_A2.PAC_3.100.0	town	ライナス	ちっ……あの脚のきれーな\nねーちゃんは、どこに\n行ったんだろ？		
-DATA_MAT2_MAT21_A2.PAC_3.101.0	town	ライナス	ちっ、誰かをいぢめてやりたい\nなあ。		
-DATA_MAT2_MAT21_A2.PAC_3.102.2	town	エト	お前がそこにいるからだ。		Because you're there.
-DATA_MAT2_MAT21_A2.PAC_3.102.3	town	ライナス	俺がここにいるのは、\n俺様の勝手だい‼		
-DATA_MAT2_MAT21_A2.PAC_3.103.0	town	ライナス	……お前なんか大嫌いだっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.104.0	town	ラスカス	ライムリン大陸には初めてきたが\n……人間の匂いが充満してて、\n気分が悪くなってくる。		This is my first time on the Limerin continent... The whole place reeks of humans. It's making me sick.
-DATA_MAT2_MAT21_A2.PAC_3.105.1	town	ラスカス	私に話しかけるな……ついつい\nしゃべってしまうではないか。		Don't talk to me... You'll make me start chatting despite myself.
-DATA_MAT2_MAT21_A2.PAC_3.107.0	town	サイレス	私に近づくなと言っているだろう。\n……人間の匂いがつくと、砦に\n戻った時に嫌われるからな。		
-DATA_MAT2_MAT21_A2.PAC_3.108.5	town	ベンガル	……悪いやつの懐に飛び込み、\nあることないこと、\n重箱のすみをほじくるように\n暴きたててやるうっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.108.6	town	エト	こいつ……変なやつだな。		
-DATA_MAT2_MAT21_A2.PAC_3.108.8	town	ベンガル	……私の仲間は、\nこの港街で木箱の中にじーっと\n隠れていたんだぞ‼		
-DATA_MAT2_MAT21_A2.PAC_3.108.9	town	エト	別に……\nいばることじゃないと思うが。		
-DATA_MAT2_MAT21_A2.PAC_3.111.0	town	エト	よーし、みんな‼\nまたルシフォン軍と\n闘う時がきた‼		
-DATA_MAT2_MAT21_A2.PAC_3.112.0	town	ナターシャ	エト、出発するのね。		Eto, we're setting out?
-DATA_MAT2_MAT21_A2.PAC_3.112.1	town	エト	ナターシャ、みんなを\n集めてくれ‼マルクスの村に\n向かって出発するぞ‼		
-DATA_MAT2_MAT21_A2.PAC_3.113.0	town	エト	いや……まだ出発はしないぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.114.0	town	エト	まだだ……もう少し、休んでから\n出発しよう。		Not yet... Let's rest a little longer before we set out.
-DATA_MAT2_MAT21_A2.PAC_3.115.1	town	エト	本もぼろぼろだ……タイトルすら\n読むことができない。		
-DATA_MAT2_MAT21_A2.PAC_3.117.0	town	エト	絵まで破くとは……ルシフォン軍\nもひどいことをするな。		
-DATA_MAT2_MAT21_A2.PAC_3.118.0	town		エトは力の種を8個見つけた‼		
-DATA_MAT2_MAT21_A2.PAC_3.121.0	town		エトは守りの種を8個見つけた‼		
-DATA_MAT2_MAT21_A2.PAC_3.124.0	town	エト	やっと海をこえたな……次は……\nいや、闘いの事を考えるのは今は\nよそう。		
-DATA_MAT2_MAT21_A2.PAC_3.124.1	town	エト	さてと……おや、なんだ？\nああ……誰かを呼んで\nデート出来る場所だったな……		
-DATA_MAT2_MAT21_A2.PAC_3.124.2	town	エト	ここで呼ばない手は\n無いではないか。		
-DATA_MAT2_MAT21_A2.PAC_3.127.0	town	エト	よかったな、ベイリット。		
-DATA_MAT2_MAT21_A2.PAC_3.127.1	town	ベイリット	エト……あたし、分からないのよ。		
-DATA_MAT2_MAT21_A2.PAC_3.127.3	town	ベイリット	ルシフォン様に忠誠をちかい……\n愛されたいと思っていた気持ち……。		
-DATA_MAT2_MAT21_A2.PAC_3.127.4	town	エト	ベイリットはロイドンが好きなのでは\nなかったのか？		
-DATA_MAT2_MAT21_A2.PAC_3.127.5	town	ベイリット	あたしはロイドンが好き……\nでもルシフォン様は……		
-DATA_MAT2_MAT21_A2.PAC_3.127.6	town	ベイリット	ああ……分からない‼		
-DATA_MAT2_MAT21_A2.PAC_3.127.7	town	エト	ルシフォンとロイドンをくらべても\n仕方がないだろう。		
-DATA_MAT2_MAT21_A2.PAC_3.127.9	town	エト	ベイリット……君の心の中には一人しか\nいないからだ。		
-DATA_MAT2_MAT21_A2.PAC_3.127.10	town	エト	それは君自身が一番よく知っているだろ？		
-DATA_MAT2_MAT21_A2.PAC_3.127.12	town	エト	ルシフォンに対する以前の君の気持ちは\n消えたんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.127.13	town	エト	ベイリット……君は今日生まれ変わったんだ。\nそう思えばいい。		
-DATA_MAT2_MAT21_A2.PAC_3.127.14	town	ベイリット	生まれ……変わった……。		
-DATA_MAT2_MAT21_A2.PAC_3.127.15	town	エト	そう……それから自分の気持ちを考えるんだ。\n答えはそこにあるはずだ。		
-DATA_MAT2_MAT21_A2.PAC_3.127.16	town	ベイリット	……‼\n何かが分かった気がする……‼		
-DATA_MAT2_MAT21_A2.PAC_3.127.17	town	エト	ベイリットはただの女の子なんだな。\nかわいいよ。		
-DATA_MAT2_MAT21_A2.PAC_3.127.18	town	ベイリット	あたしが……？		
-DATA_MAT2_MAT21_A2.PAC_3.127.19	town	エト	私には恋に悩むただの女の子に見えるぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.127.20	town	ベイリット	てれるなあ……エト。\n……今日話せてうれしかった。		
-DATA_MAT2_MAT21_A2.PAC_3.128.1	town	マルレーネ	……どうしたんですか？\n急に黙りこんで。		
-DATA_MAT2_MAT21_A2.PAC_3.128.2	town	エト	ああ……考えていたんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.128.3	town	マルレーネ	……何をですか？		
-DATA_MAT2_MAT21_A2.PAC_3.128.4	town	エト	私達も……いつかは別れ別れになる日が\n来るのだ……ということを。		
-DATA_MAT2_MAT21_A2.PAC_3.128.6	town	エト	例えルシフォンを倒せたとしても……\n私にはその先というものはないのだからな。		
-DATA_MAT2_MAT21_A2.PAC_3.128.7	town	マルレーネ	エトさん……まさか、ルシフォンとの\n闘いで死ぬつもりなの⁉		
-DATA_MAT2_MAT21_A2.PAC_3.128.8	town	エト	いや……そんな気はない。\nただ、そう感じただけの事だ。		
-DATA_MAT2_MAT21_A2.PAC_3.128.10	town	エト	私達はルシフォンを倒すために集まった。		
-DATA_MAT2_MAT21_A2.PAC_3.128.11	town	エト	だから、目的を果たせば、\nみんな去っていく……。		
-DATA_MAT2_MAT21_A2.PAC_3.128.12	town	マルレーネ	エトさん……私……。		
-DATA_MAT2_MAT21_A2.PAC_3.128.13	town	エト	そう、マルレーネ……君とも別れることに\nなるのだろうね……きっと。		
-DATA_MAT2_MAT21_A2.PAC_3.128.15	town	エト	もし、ルシフォンを倒せなかったら……\nいや、よそう。		
-DATA_MAT2_MAT21_A2.PAC_3.128.16	town	エト	こんな事は言うべきではなかった。		
-DATA_MAT2_MAT21_A2.PAC_3.128.17	town	マルレーネ	‼エトさん……‼		
-DATA_MAT2_MAT21_A2.PAC_3.128.18	town	エト	今となっては、君の正体が何であっても\nいい……		
-DATA_MAT2_MAT21_A2.PAC_3.128.19	town	エト	ただ、ここまで仲間としてやってきて\nくれた事……感謝している。		
-DATA_MAT2_MAT21_A2.PAC_3.128.20	town	マルレーネ	あなたは……あなたっていう人は……。		
-DATA_MAT2_MAT21_A2.PAC_3.128.21	town	エト	マ、マルレーネ……⁉		
-DATA_MAT2_MAT21_A2.PAC_3.128.22	town	マルレーネ	どうして……どうして私の前に現われたの\nですか‼どうして……‼		
-DATA_MAT2_MAT21_A2.PAC_3.128.24	town	マルレーネ	う……うっ……ううっ……。		
-DATA_MAT2_MAT21_A2.PAC_3.128.25	town	エト	……そうではないだろう。		
-DATA_MAT2_MAT21_A2.PAC_3.128.27	town	エト	君が……私達の前に現われたのだ。		
-DATA_MAT2_MAT21_A2.PAC_3.128.30	town	マルレーネ	……ああ……なぜ？どうしてあなたなの？		
-DATA_MAT2_MAT21_A2.PAC_3.128.31	town	マルレーネ	あの時私の前に立ったのが……\nあなたでなければよかったのに……‼		
-DATA_MAT2_MAT21_A2.PAC_3.128.32	town	エト	君はそう思っているのか？		
-DATA_MAT2_MAT21_A2.PAC_3.128.34	town	エト	私は……神と運命に感謝している。		
-DATA_MAT2_MAT21_A2.PAC_3.128.35	town	マルレーネ	どうして⁉何を……感謝していると言うの⁉		
-DATA_MAT2_MAT21_A2.PAC_3.128.36	town	エト	こうして……君と再び出会えた事を。		
-DATA_MAT2_MAT21_A2.PAC_3.128.37	town	マルレーネ	ああ……‼あなたは……ひどい人です‼		
-DATA_MAT2_MAT21_A2.PAC_3.128.38	town	マルレーネ	私が魔族の女である事も……\nなぜここにいるのかも知っているくせに、\nそんな事を言うんですね‼		
-DATA_MAT2_MAT21_A2.PAC_3.128.40	town	マルレーネ	私は……どうすればいいの？\n……うっ……ううっ……。		
-DATA_MAT2_MAT21_A2.PAC_3.129.0	town	エト	おーい……ビアンカーっ。\n……寝ているんだな。		
-DATA_MAT2_MAT21_A2.PAC_3.129.1	town	エト	すごいいびきをかいていたりして……。\nいかん、ビアンカに失礼だな。		
-DATA_MAT2_MAT21_A2.PAC_3.129.2	town	エト	またの機会にする……か。		
-DATA_MAT2_MAT21_A2.PAC_3.130.0	town	エト	ふむ……クラリスは寝ている様だ。\n次の街では話せるとよいのだが。		
-DATA_MAT2_MAT21_A2.PAC_3.130.1	town	エト	さてどうしたものか……。\nたまには一人でいるのもいいものだが……。\nやっぱりつまらんな。		
-DATA_MAT2_MAT21_A2.PAC_3.131.0	town	エト	ふむ……メイフェアは寝ている様だ。\n次の街では話せるとよいのだが。		
-DATA_MAT2_MAT21_A2.PAC_3.132.0	town	エト	今度の闘いが終わったら、\n少しはのんびり休みたいものだな。		
-DATA_MAT2_MAT21_A2.PAC_3.132.1	town	ジーナ	そうね……少しゆっくりしたいな……。		
-DATA_MAT2_MAT21_A2.PAC_3.132.2	town	エト	ジーナには、何か目的がありそうだな。		
-DATA_MAT2_MAT21_A2.PAC_3.132.3	town	ジーナ	うん……あのね、\nカケルとゆっくりお話ししたいの。		
-DATA_MAT2_MAT21_A2.PAC_3.132.4	town	ジーナ	A：エッチな事でもするのか？\nB：ハイキングにでもいくのか？\nC：さあ……できるかな。		
-DATA_MAT2_MAT21_A2.PAC_3.133.1	town	ジーナ	……エト、そういう発言はおじさんの証拠よ。		
-DATA_MAT2_MAT21_A2.PAC_3.133.2	town	エト	お……おじさん⁉		
-DATA_MAT2_MAT21_A2.PAC_3.133.3	town	ジーナ	そうよ。下品な冗談はやめてよね。		
-DATA_MAT2_MAT21_A2.PAC_3.133.4	town	エト	おじさんはないだろ？		
-DATA_MAT2_MAT21_A2.PAC_3.133.5	town	ジーナ	だってそうなんだもん。エトって\nエッチでやらしーおじさんなんだわっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.133.6	town	エト	おにーさんだっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.133.7	town	ジーナ	いーだっ‼エトのばかっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.133.8	town	エト	まったくこれだから子供は……。\n冗談が通じないではないか。		
-DATA_MAT2_MAT21_A2.PAC_3.134.0	town	エト	ハイキングにでもいくのか？		
-DATA_MAT2_MAT21_A2.PAC_3.134.1	town	ジーナ	そうなの！野原とか丘の上で\nおべんとう食べながら、		
-DATA_MAT2_MAT21_A2.PAC_3.134.2	town	ジーナ	いろんなお話をしたいの……。\nすてきだろうな……。		
-DATA_MAT2_MAT21_A2.PAC_3.134.3	town	エト	いつかできるようになるさ……		
-DATA_MAT2_MAT21_A2.PAC_3.134.4	town	エト	ルシフォンさえ倒せば、平和が来る。\nそうしたら……。		
-DATA_MAT2_MAT21_A2.PAC_3.134.5	town	ジーナ	そうね……いつか、そうできたらなあ……。		
-DATA_MAT2_MAT21_A2.PAC_3.134.6	town	エト	そう遠い事でもないさ。		
-DATA_MAT2_MAT21_A2.PAC_3.134.7	town	ジーナ	うん、がんばらなきゃ。その日のためにも‼		
-DATA_MAT2_MAT21_A2.PAC_3.134.8	town	エト	その意気だ、ジーナ。		
-DATA_MAT2_MAT21_A2.PAC_3.134.9	town	エト	未来は自分で切り開くものだからな。\nそれにはまず今の自分をそうなる様に\n変えていかなきゃならないからな。		
-DATA_MAT2_MAT21_A2.PAC_3.134.10	town	ジーナ	そうね。ハイキングのためにがんばろっと‼		
-DATA_MAT2_MAT21_A2.PAC_3.134.11	town	エト	（少し違う気がするが……。）		
-DATA_MAT2_MAT21_A2.PAC_3.135.0	town	エト	さあ……できるかな。		
-DATA_MAT2_MAT21_A2.PAC_3.135.1	town	ジーナ	……そうよね……カケルがOKして\nくれなかったら……できないもんね。		
-DATA_MAT2_MAT21_A2.PAC_3.135.2	town	エト	あ、いや、ジーナ……そういう意味じゃない。		
-DATA_MAT2_MAT21_A2.PAC_3.135.4	town	エト	それだけ時間が取れるかどうか、\nという意味で言ったんだ。誤解しないでくれ。		
-DATA_MAT2_MAT21_A2.PAC_3.135.5	town	ジーナ	そうだよね……うん、みんな一生けん命\n闘っている最中に、		
-DATA_MAT2_MAT21_A2.PAC_3.135.6	town	ジーナ	私だけがうかれていても……\n周りに悪いもんね……。		
-DATA_MAT2_MAT21_A2.PAC_3.135.9	town	エト	そう気を落とすなよ。ルシフォンを倒せば\nいくらだって遊べるんだから。		
-DATA_MAT2_MAT21_A2.PAC_3.135.10	town	エト	ジーナだってルシフォンを倒さなければ\nならない理由があるから、\n私達とこうして闘っているんだろ？		
-DATA_MAT2_MAT21_A2.PAC_3.135.12	town	エト	じゃあがんばればいい。\nそれからでも遅くはないさ。		
-DATA_MAT2_MAT21_A2.PAC_3.135.13	town	ジーナ	そうね、そうだよね、\nあせらなくてもいいよね？		
-DATA_MAT2_MAT21_A2.PAC_3.135.14	town	ジーナ	私……何をあせってたんだろう？\nエト、変な事言ってごめんね。もう大丈夫。\n私、がんばるからね。		
-DATA_MAT2_MAT21_A2.PAC_3.136.0	town	エト	パンドラ……何か悩み事でもあるのか？		
-DATA_MAT2_MAT21_A2.PAC_3.136.1	town	パンドラ	別にないわよ。		
-DATA_MAT2_MAT21_A2.PAC_3.136.2	town	エト	そうか……ならいいのだが。		
-DATA_MAT2_MAT21_A2.PAC_3.136.3	town	パンドラ	あら……心配してくれてるの？		
-DATA_MAT2_MAT21_A2.PAC_3.136.4	town	エト	当たり前じゃないか。		
-DATA_MAT2_MAT21_A2.PAC_3.136.6	town	エト	だって私達は仲間だろ？		
-DATA_MAT2_MAT21_A2.PAC_3.136.7	town	パンドラ	……仲間……だけ？		
-DATA_MAT2_MAT21_A2.PAC_3.136.8	town	エト	パンドラ……私に何を言ってほしいのだ？		
-DATA_MAT2_MAT21_A2.PAC_3.136.9	town	パンドラ	いいのよ……仲間なら仲間として\n心配してくれてる……それだけで。		
-DATA_MAT2_MAT21_A2.PAC_3.136.10	town	エト	……パンドラ、私がなぜこうやって君だけと\n話をしていると思っているんだ？		
-DATA_MAT2_MAT21_A2.PAC_3.136.12	town	エト	仲間として……という言葉に間違いはない。		
-DATA_MAT2_MAT21_A2.PAC_3.136.13	town	エト	しかし仲間の中でも私にとって大切な人は\nいるんだ。\nな、パンドラ？		
-DATA_MAT2_MAT21_A2.PAC_3.136.14	town	パンドラ	エト……。\n私……うれしい……。		
-DATA_MAT2_MAT21_A2.PAC_3.137.1	town	サラ	何よ？話がないなら帰るわよ。\n忙しいんだから。		
-DATA_MAT2_MAT21_A2.PAC_3.137.2	town	エト	私はサラと話がしたいのだ。\nそれだけの理由ではいけないか？		
-DATA_MAT2_MAT21_A2.PAC_3.137.3	town	サラ	別にいいけどね……。		
-DATA_MAT2_MAT21_A2.PAC_3.137.4	town	エト	……前から聞こうと思っていたのだが、\nその数珠はどうしたのだ？		
-DATA_MAT2_MAT21_A2.PAC_3.137.5	town	サラ	ああ……これ？\nこれは私の父の形見なのよ。		
-DATA_MAT2_MAT21_A2.PAC_3.137.6	town	エト	サラのお父さん？形見……？\nす、すまない、悪い事を聞いてしまったな。		
-DATA_MAT2_MAT21_A2.PAC_3.137.8	town	サラ	父様が世界にあるといわれる7つの宝玉を\n手に入れるため、旅にでたのよ。		
-DATA_MAT2_MAT21_A2.PAC_3.137.9	town	サラ	その宝玉を7つ持つ者は、1つだけ何でも\n望みをかなえてくれるって……		
-DATA_MAT2_MAT21_A2.PAC_3.137.10	town	サラ	そんな言い伝えだけを頼りに、\n父様は旅だったわ。		
-DATA_MAT2_MAT21_A2.PAC_3.137.11	town	エト	サラのお父さんは立派な人だったんだな。		
-DATA_MAT2_MAT21_A2.PAC_3.137.12	town	サラ	……で結局集まったはいいけど、最後の\n1つの宝玉を守っている		
-DATA_MAT2_MAT21_A2.PAC_3.137.20	town	サラ	ごめんなさいね、ヘンな話して……。		
-DATA_MAT2_MAT21_A2.PAC_3.137.21	town	エト	いや、かまわないさ。\nサラの違う一面が見れてうれしかったよ。		
-DATA_MAT2_MAT21_A2.PAC_3.137.22	town	サラ	い、いやねえ……。\n照れちゃうじゃない。		
-DATA_MAT2_MAT21_A2.PAC_3.138.0	town	エト	（あ、そうか……サラのお父さんは……。）		
-DATA_MAT2_MAT21_A2.PAC_3.138.1	town	サラ	私の父はね……ばかな人だったわ……。		
-DATA_MAT2_MAT21_A2.PAC_3.138.2	town	サラ	世界にあるといわれる7つの宝玉を\n手に入れるため、旅にでたのよ。		
-DATA_MAT2_MAT21_A2.PAC_3.138.13	town	エト	（だから必要以上に\n魔族をにくむのか……。）		
-DATA_MAT2_MAT21_A2.PAC_3.139.0	town	エト	最近ロイドンとはどうなんだ？		
-DATA_MAT2_MAT21_A2.PAC_3.139.1	town	セイラ	なんだか忙しいみたい……\nずっとつくえに向かって書いてるわ。		
-DATA_MAT2_MAT21_A2.PAC_3.139.2	town	エト	そうか……ところでセイラは\nロイドンの本を読んだ事があるかい？		
-DATA_MAT2_MAT21_A2.PAC_3.139.3	town	セイラ	そういえばこの前……なんだったっけ……		
-DATA_MAT2_MAT21_A2.PAC_3.139.4	town	セイラ	とにかくヘンな名前の本を\nすすめられたんだけど、\n途中で寝ちゃったわ。		
-DATA_MAT2_MAT21_A2.PAC_3.139.5	town	エト	わっはっはっ‼\nセイラには読書は向かないのかな。		
-DATA_MAT2_MAT21_A2.PAC_3.139.6	town	セイラ	そうじゃなくて‼\nつまんなかったの‼		
-DATA_MAT2_MAT21_A2.PAC_3.139.7	town	エト	ロイドンの書いた本がか？		
-DATA_MAT2_MAT21_A2.PAC_3.139.8	town	セイラ	……私には理解できないだけかもしれない\nけど……		
-DATA_MAT2_MAT21_A2.PAC_3.139.9	town	セイラ	とにかく難し過ぎるのよね、\n彼の書いた本って。		
-DATA_MAT2_MAT21_A2.PAC_3.139.10	town	エト	でも彼は私達の冒険小説を\n書いているんだろ？		
-DATA_MAT2_MAT21_A2.PAC_3.139.11	town	セイラ	ええそうよ。でもロイドンは好きでも\nロイドンの書いた本は別ね。		
-DATA_MAT2_MAT21_A2.PAC_3.139.12	town	セイラ	A：ロイドンが泣くぞ。\nB：ロイドンが好きなら1さつぐらい……\nC：本までは理解出来ない様だな。		
-DATA_MAT2_MAT21_A2.PAC_3.140.0	town	エト	そんな事ではロイドンが泣くぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.140.1	town	セイラ	だって……本当に難しいのよ。		
-DATA_MAT2_MAT21_A2.PAC_3.140.2	town	エト	しかしロイドンにとっては自分で書いた本は\nもう一人の自分だ……		
-DATA_MAT2_MAT21_A2.PAC_3.140.3	town	エト	とまで言っていたがな……。		
-DATA_MAT2_MAT21_A2.PAC_3.140.4	town	セイラ	だめなものはだめなのっ‼\nエトも一度読んでみたらいいわ‼		
-DATA_MAT2_MAT21_A2.PAC_3.140.5	town	セイラ	はい、これ。		
-DATA_MAT2_MAT21_A2.PAC_3.140.6	town	エト	……ぱらぱらぱら……		
-DATA_MAT2_MAT21_A2.PAC_3.140.7	town	セイラ	ねえちょっと……ちゃんと読んでるの？		
-DATA_MAT2_MAT21_A2.PAC_3.140.8	town	エト	（よ、読めないのだが……）		
-DATA_MAT2_MAT21_A2.PAC_3.140.9	town	セイラ	彼の書き方ってすごく難しいのよ……。		
-DATA_MAT2_MAT21_A2.PAC_3.140.10	town	セイラ	特にそこの23ページ目なんかね……って\nエト、聞いてるの⁉		
-DATA_MAT2_MAT21_A2.PAC_3.140.11	town	エト	……難しいな。		
-DATA_MAT2_MAT21_A2.PAC_3.140.12	town	セイラ	でしょ？私には無理よ、\nロイドンの本を理解する事は‼		
-DATA_MAT2_MAT21_A2.PAC_3.140.13	town	エト	……。\n（これ……何の本なんだろ？）		
-DATA_MAT2_MAT21_A2.PAC_3.141.0	town	エト	ロイドンが好きなら\n1さつぐらいは読んだらどうだ？		
-DATA_MAT2_MAT21_A2.PAC_3.141.1	town	セイラ	そう思って読んでみたんだけど……\n私、本って苦手で……。		
-DATA_MAT2_MAT21_A2.PAC_3.141.2	town	エト	……そうだ、セイラのしゅみをロイドンに\n教えてあげる……というのはどうだ？		
-DATA_MAT2_MAT21_A2.PAC_3.141.3	town	セイラ	脚のお手入れ？ロイドンには無理よ。		
-DATA_MAT2_MAT21_A2.PAC_3.141.4	town	エト	セイラは脚が全てだったな……。		
-DATA_MAT2_MAT21_A2.PAC_3.142.0	town	エト	本までは理解出来ない様だな。		
-DATA_MAT2_MAT21_A2.PAC_3.142.1	town	セイラ	私達って全然しゅみが違うのよね。		
-DATA_MAT2_MAT21_A2.PAC_3.142.2	town	エト	つき合っているからといって、\n何もしゅみまで真似る必要はないさ。		
-DATA_MAT2_MAT21_A2.PAC_3.142.4	town	エト	相手が自分にないものをもっているから……\n魅力を感じる事だってあるぜ。		
-DATA_MAT2_MAT21_A2.PAC_3.142.5	town	セイラ	そうよね……あ、じゃあこれはどうかしら？		
-DATA_MAT2_MAT21_A2.PAC_3.142.7	town	セイラ	交かん日記っ‼		
-DATA_MAT2_MAT21_A2.PAC_3.143.0	town	エト	ん？どうしたんだターニャン。\nやけに機嫌が良さそうだな。		
-DATA_MAT2_MAT21_A2.PAC_3.143.1	town	ターニャン	にゃにゃにゃ。\nにゃんにゃんにゃん。		
-DATA_MAT2_MAT21_A2.PAC_3.143.2	town	エト	ど……どうしたんだターニャン‼\nおちついて人間の言葉を話すんだ‼		
-DATA_MAT2_MAT21_A2.PAC_3.143.3	town	ターニャン	今のは歌ってただけにゃん。		
-DATA_MAT2_MAT21_A2.PAC_3.143.4	town	エト	あ、そう……って違う‼		
-DATA_MAT2_MAT21_A2.PAC_3.143.5	town	エト	なぜそんなに機嫌がいいのかというのを\n聞いていたんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.143.6	town	ターニャン	にゃんにゃん。\nカケルが私の事をほめてくれたにゃん。		
-DATA_MAT2_MAT21_A2.PAC_3.143.7	town	ターニャン	なんだか知らないけど私はカケルに\nほめられるとすごくうれしいにゃん。		
-DATA_MAT2_MAT21_A2.PAC_3.143.8	town	エト	（ふむ、ターニャンはカケルの事が\n好きみたいだな。）		
-DATA_MAT2_MAT21_A2.PAC_3.143.9	town	エト	それはよかったじゃにゃいか。		
-DATA_MAT2_MAT21_A2.PAC_3.143.10	town	ターニャン	……エト、なんだか言葉使いが変だにゃん。		
-DATA_MAT2_MAT21_A2.PAC_3.143.11	town	エト	そうか？私はターニャンに合わせている\nつもりにゃのだが？		
-DATA_MAT2_MAT21_A2.PAC_3.143.12	town	ターニャン	私はそんなに変な言葉使いじゃないにゃん。		
-DATA_MAT2_MAT21_A2.PAC_3.143.13	town	エト	うーん、私なりに多少アレンジして\nみたのだが、気に入らなかったみたいだな。		
-DATA_MAT2_MAT21_A2.PAC_3.143.14	town	ターニャン	……あたりまえだにゃん。		
-DATA_MAT2_MAT21_A2.PAC_3.144.0	town	エト	ナターシャ、どうしたんだ？		
-DATA_MAT2_MAT21_A2.PAC_3.144.2	town	エト	……にしては元気がないぞ？		
-DATA_MAT2_MAT21_A2.PAC_3.144.3	town	ナターシャ	エト……あなたの心のつらさを少しでも\n分かってあげられたら……って思うけど……。		
-DATA_MAT2_MAT21_A2.PAC_3.144.4	town	エト	……思うけど？		
-DATA_MAT2_MAT21_A2.PAC_3.144.5	town	ナターシャ	でもきっとその役目は、\n私よりマルレーネさんの方がいいのね。		
-DATA_MAT2_MAT21_A2.PAC_3.144.7	town	ナターシャ	本当は……誰が好きなの？		
-DATA_MAT2_MAT21_A2.PAC_3.144.8	town	ナターシャ	A：マルレーネ\nB：ナターシャ\nC：……。		
-DATA_MAT2_MAT21_A2.PAC_3.145.0	town	エト	マルレーネ……なのかな。		
-DATA_MAT2_MAT21_A2.PAC_3.145.1	town	ナターシャ	やっぱりそうなの……。		
-DATA_MAT2_MAT21_A2.PAC_3.145.2	town	エト	私はカケルとは違うんだ、\n分かってくれるな、ナターシャ？		
-DATA_MAT2_MAT21_A2.PAC_3.145.3	town	ナターシャ	そのつもりなんだけど……		
-DATA_MAT2_MAT21_A2.PAC_3.145.4	town	ナターシャ	でもエトがマルレーネさんを好きという\n事は……って……私、またバカな事を\n考えちゃうわ……。		
-DATA_MAT2_MAT21_A2.PAC_3.145.6	town	ナターシャ	ううん、でももう大丈夫‼\n心配しないで‼		
-DATA_MAT2_MAT21_A2.PAC_3.145.7	town	エト	そうか、分かってくれるか。		
-DATA_MAT2_MAT21_A2.PAC_3.145.8	town	ナターシャ	私が好きなのはカケル……\nエトではないのね？		
-DATA_MAT2_MAT21_A2.PAC_3.145.9	town	エト	そうやっていわれると傷つくな……。		
-DATA_MAT2_MAT21_A2.PAC_3.145.10	town	ナターシャ	い、いやだわ、エト……。		
-DATA_MAT2_MAT21_A2.PAC_3.145.11	town	エト	本当さ。		
-DATA_MAT2_MAT21_A2.PAC_3.145.12	town	ナターシャ	……でもエトの事、マルレーネさんにも\n理解してもらえるといいのにね。		
-DATA_MAT2_MAT21_A2.PAC_3.145.14	town	ナターシャ	そんな悲しい目をしないで。		
-DATA_MAT2_MAT21_A2.PAC_3.145.15	town	ナターシャ	大丈夫よ、未来は変わっているわ。\nだからマルレーネさんとエトは\nきっとうまくいくはずよ……ね？		
-DATA_MAT2_MAT21_A2.PAC_3.145.16	town	エト	ナターシャ……ありがとう。		
-DATA_MAT2_MAT21_A2.PAC_3.146.0	town	エト	ナターシャだ。		
-DATA_MAT2_MAT21_A2.PAC_3.146.1	town	ナターシャ	……ウソ言わないで。		
-DATA_MAT2_MAT21_A2.PAC_3.146.3	town	ナターシャ	誰が見ても分かるわ‼		
-DATA_MAT2_MAT21_A2.PAC_3.146.4	town	ナターシャ	エトの心には私ではなくて\nマルレーネさんがいる事を……‼		
-DATA_MAT2_MAT21_A2.PAC_3.146.6	town	ナターシャ	それに私が好きなのはカケル、\nエトではないの‼		
-DATA_MAT2_MAT21_A2.PAC_3.146.7	town	ナターシャ	……エトじゃないのっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.146.8	town	エト	……泣いてるのか？		
-DATA_MAT2_MAT21_A2.PAC_3.146.9	town	ナターシャ	だ、誰が泣くもんですか……‼		
-DATA_MAT2_MAT21_A2.PAC_3.146.10	town	ナターシャ	私は強いんだもん……\n泣かない……わ……。		
-DATA_MAT2_MAT21_A2.PAC_3.146.11	town	エト	ナターシャ……すまない……。		
-DATA_MAT2_MAT21_A2.PAC_3.146.12	town	ナターシャ	私……エトの事、好きになりかけていた……\nでもそれはエトを通してカケルを……		
-DATA_MAT2_MAT21_A2.PAC_3.146.13	town	ナターシャ	カケルだけを\nずっと見てきた事に気づいたの……。		
-DATA_MAT2_MAT21_A2.PAC_3.146.15	town	ナターシャ	私……エトにひどい事をしてきたのよ。		
-DATA_MAT2_MAT21_A2.PAC_3.146.16	town	ナターシャ	でもエトがマルレーネさんが\n好きなんだと分かった時、\n正直ほっとしたわ。		
-DATA_MAT2_MAT21_A2.PAC_3.146.17	town	ナターシャ	そんな自分勝手な私が許せなくって……‼\nだって最低じゃない⁉		
-DATA_MAT2_MAT21_A2.PAC_3.146.19	town	ナターシャ	……今はエトに優しくされると、\nとってもつらいの……ごめんなさい……。		
-DATA_MAT2_MAT21_A2.PAC_3.147.1	town	ナターシャ	私には分かるの……エトの心の中には\nマルレーネさんがいるっていう事が。		
-DATA_MAT2_MAT21_A2.PAC_3.147.3	town	ナターシャ	私にあれだけ色々言ってくれたじゃない。\n今度は私がエトをはげます番ね。		
-DATA_MAT2_MAT21_A2.PAC_3.147.4	town	エト	わっはっはっ‼今度は逆だな。		
-DATA_MAT2_MAT21_A2.PAC_3.147.5	town	ナターシャ	うふふふ……うまくいくといいわね。		
-DATA_MAT2_MAT21_A2.PAC_3.147.7	town	ナターシャ	カケルがマルレーネさんの事を\n好きにならないように注意しなくっちゃ‼		
-DATA_MAT2_MAT21_A2.PAC_3.147.8	town	エト	大丈夫、カケルはナターシャだけさ。		
-DATA_MAT2_MAT21_A2.PAC_3.147.9	town	エト	私がカケルの時は\nナターシャだけだったのだから……。		
-DATA_MAT2_MAT21_A2.PAC_3.147.10	town	ナターシャ	結局またエトにはげまされてしまったわ。		
-DATA_MAT2_MAT21_A2.PAC_3.147.11	town	エト	じゃあ今度はナターシャに\nはげましてもらおうかな？		
-DATA_MAT2_MAT21_A2.PAC_3.147.12	town	ナターシャ	ええ‼まかせといて。		
-DATA_MAT2_MAT21_A2.PAC_3.148.0	town	エト	ネレイド、君から見て、カケルをどう思う？		
-DATA_MAT2_MAT21_A2.PAC_3.148.1	town	ネレイド	え、ええ⁉それ……どういう意味ですか？		
-DATA_MAT2_MAT21_A2.PAC_3.148.2	town	エト	どういう意味……って？		
-DATA_MAT2_MAT21_A2.PAC_3.148.3	town	ネレイド	私に……カケルさんと恋人になれって\nいうんですか？		
-DATA_MAT2_MAT21_A2.PAC_3.148.4	town	エト	ま、まて……ネレイド……。		
-DATA_MAT2_MAT21_A2.PAC_3.148.5	town	ネレイド	ひどい……私の気持ちは知ってるくせに‼		
-DATA_MAT2_MAT21_A2.PAC_3.148.6	town	エト	……私は、カケルの剣士としての闘いぶりは\nどうか、というつもりで聞いたんだが……。		
-DATA_MAT2_MAT21_A2.PAC_3.148.7	town	ネレイド	え？あ……そうなんですか……あはは。\n私、かんちがいしちゃいました。		
-DATA_MAT2_MAT21_A2.PAC_3.148.8	town	エト	……そうか。		...I see.
-DATA_MAT2_MAT21_A2.PAC_3.148.9	town	ネレイド	……帰ります。		
-DATA_MAT2_MAT21_A2.PAC_3.148.10	town	エト	もう帰るのか？		
-DATA_MAT2_MAT21_A2.PAC_3.148.11	town	ネレイド	それって……\nいい意味に取ってもいいんですか？		
-DATA_MAT2_MAT21_A2.PAC_3.148.12	town	エト	いい意味……というと？		
-DATA_MAT2_MAT21_A2.PAC_3.148.13	town	ネレイド	や、やだあ、エトさんってば。		
-DATA_MAT2_MAT21_A2.PAC_3.148.14	town	ネレイド	女の子の口から言うなんて\n恥ずかしいじゃないですか。		
-DATA_MAT2_MAT21_A2.PAC_3.148.15	town	エト	（……ネ、ネレイドって複雑な子だ……。）		
-DATA_MAT2_MAT21_A2.PAC_3.149.0	town	エト	さすがのネプチューンも闘いでつかれた\n様だな……ぐっすり寝ているんだろう。		
-DATA_MAT2_MAT21_A2.PAC_3.150.0	town	エト	ん？どうしたロザリンド、まだ元気そうで\n元気じゃない状態を続けているのか？		
-DATA_MAT2_MAT21_A2.PAC_3.150.1	town	エト	その状態は身体に悪いから、一週間に\n一回くらいにしておけとあれほど……		
-DATA_MAT2_MAT21_A2.PAC_3.150.3	town	エト	……様子が変だな。\n悩み事か？		
-DATA_MAT2_MAT21_A2.PAC_3.150.4	town	ロザリンド	エトだから言うわね……私、カケルの事を\n好きになっちゃったみたいなの。		
-DATA_MAT2_MAT21_A2.PAC_3.150.5	town	エト	ふむふむ……そういう時はだな……？		
-DATA_MAT2_MAT21_A2.PAC_3.150.7	town	エト	なにいぃぃ⁉		
-DATA_MAT2_MAT21_A2.PAC_3.150.8	town	ロザリンド	そんなに、大きな声を出さないでよ。		
-DATA_MAT2_MAT21_A2.PAC_3.150.9	town	エト	ろ、ろざりんどはせいるがすきなんじゃ\nなかったのか？		
-DATA_MAT2_MAT21_A2.PAC_3.150.10	town	ロザリンド	エト、セリフが全部ひらがなになってるわよ。		
-DATA_MAT2_MAT21_A2.PAC_3.150.11	town	エト	す、すまん。\nちょっと頭がこんらんしてしまった。		
-DATA_MAT2_MAT21_A2.PAC_3.150.12	town	ロザリンド	私ね、セイルも好きだけど、\nカケルも同じくらい好きなの。		
-DATA_MAT2_MAT21_A2.PAC_3.150.13	town	ロザリンド	……でね、こんな時はどうしたらいいのか\n教えてほしいの。		
-DATA_MAT2_MAT21_A2.PAC_3.150.14	town	エト	うーん、そういう時はだな。自分の事を\nよく見てくれている方を……。		
-DATA_MAT2_MAT21_A2.PAC_3.150.15	town	ロザリンド	だったらカケルかな。		
-DATA_MAT2_MAT21_A2.PAC_3.150.16	town	エト	じ、じゃなくてだな。		
-DATA_MAT2_MAT21_A2.PAC_3.150.17	town	エト	最初に自分が思っていた方を選んだほうが\nいいんじゃないか？		
-DATA_MAT2_MAT21_A2.PAC_3.150.18	town	ロザリンド	やっぱりセイルかなあ……。		
-DATA_MAT2_MAT21_A2.PAC_3.150.19	town	エト	そ、そうだよ。\nセイルだよ、君には彼しかいない‼		
-DATA_MAT2_MAT21_A2.PAC_3.150.20	town	ロザリンド	……なんかみょーに引っかかるけど、\nまあいいわ。		
-DATA_MAT2_MAT21_A2.PAC_3.150.21	town	ロザリンド	私、もう少し考えてみる。\n相談にのってくれてありがと、エト。		
-DATA_MAT2_MAT21_A2.PAC_3.150.22	town	エト	はっはっはっ。いつでも相談にきたまえ。\n（たっ大変な事になってしまったあ‼）		
-DATA_MAT2_MAT21_A2.PAC_3.151.0	town	エト	この闘いが終わったら、のんびり休みたい\nものだな。		
-DATA_MAT2_MAT21_A2.PAC_3.151.1	town	レア	そうね……エトさんとゆっくり話が\nしたいですね。		
-DATA_MAT2_MAT21_A2.PAC_3.151.2	town	レア	A：エッチな事でもするのか？\nB：ああ、つきあうとも。約束しよう。\nC：ああ……できたらいいな。		
-DATA_MAT2_MAT21_A2.PAC_3.152.1	town	レア	……エトさんっていつもそんな事を\n言っているんですか？		
-DATA_MAT2_MAT21_A2.PAC_3.152.2	town	エト	ほ、ほんのかるい冗談だ。そんなに怒るな。		
-DATA_MAT2_MAT21_A2.PAC_3.152.4	town	エト	そう怒るなって……なっ？		
-DATA_MAT2_MAT21_A2.PAC_3.152.5	town	レア	……エトさんの……スケベ。		
-DATA_MAT2_MAT21_A2.PAC_3.152.6	town	エト	う……いや、あのな……レア。\n今のはかるいジョークでだな。		
-DATA_MAT2_MAT21_A2.PAC_3.152.7	town	レア	そんなエトさん……嫌いです。		
-DATA_MAT2_MAT21_A2.PAC_3.152.8	town	エト	はっ……はは……は。		
-DATA_MAT2_MAT21_A2.PAC_3.152.9	town	エト	（レアにこの手の冗談は通じないみたいだな。\n……これからは気をつけよう。）		
-DATA_MAT2_MAT21_A2.PAC_3.153.3	town	エト	どうしたんだ？\nあまりうれしそうじゃないな。		
-DATA_MAT2_MAT21_A2.PAC_3.153.4	town	レア	……だって、エトさんって……		
-DATA_MAT2_MAT21_A2.PAC_3.153.5	town	レア	私の事なんて……どうでもいいんじゃ\nないかって……。		
-DATA_MAT2_MAT21_A2.PAC_3.153.6	town	エト	な、何を突然言い出すんだ、レア。		
-DATA_MAT2_MAT21_A2.PAC_3.153.7	town	エト	そんな事はない。君は私の大切な人だ。\n私を信じるんだ……。\nレア、さあ私の目を見て見ろ。		
-DATA_MAT2_MAT21_A2.PAC_3.153.8	town	レア	……ぷっ、ふふふふっ。		
-DATA_MAT2_MAT21_A2.PAC_3.153.9	town	レア	エトさんってよくそんな事を平気で\n言えますね。		
-DATA_MAT2_MAT21_A2.PAC_3.153.10	town	エト	……レア……もしかして\nしばいだった……ってか？		
-DATA_MAT2_MAT21_A2.PAC_3.153.11	town	レア	ふふふっ。あーおもしろかった。\nエトさん真剣になるんだもの。		
-DATA_MAT2_MAT21_A2.PAC_3.153.12	town	レア	……でも、忘れないでくださいね。\n今の約束……。		
-DATA_MAT2_MAT21_A2.PAC_3.153.13	town	エト	……レア。		
-DATA_MAT2_MAT21_A2.PAC_3.154.1	town	レア	エトさん‼……あなたが弱気になっちゃ\nだめですよ。		
-DATA_MAT2_MAT21_A2.PAC_3.154.2	town	エト	確かにそうだな。すまない……。		
-DATA_MAT2_MAT21_A2.PAC_3.154.3	town	レア	大丈夫、この闘いはそう長くは続きませんよ。		
-DATA_MAT2_MAT21_A2.PAC_3.154.5	town	レア	いいえ、長く続けるわけにはいきません。\n……この弓にかけて。		
-DATA_MAT2_MAT21_A2.PAC_3.154.6	town	エト	あ、ああ……そうだな。		
-DATA_MAT2_MAT21_A2.PAC_3.154.7	town	レア	さてと、そうと決まったら弓の練習でも\nしてきます。		
-DATA_MAT2_MAT21_A2.PAC_3.154.8	town	エト	練習熱心だな、レアは。\n私も少し剣の訓練でもしようかな……。		
-DATA_MAT2_MAT21_A2.PAC_3.155.1	town	エト	どうしたヘレネ？\n元気がないな。		
-DATA_MAT2_MAT21_A2.PAC_3.155.2	town	ヘレネ	あの、エトさん。\nこのごろ私……胸が苦しいんです。		
-DATA_MAT2_MAT21_A2.PAC_3.155.3	town	ヘレネ	別にけがをしたとかじゃないんですけど……\n私、病気なんでしょうか？		
-DATA_MAT2_MAT21_A2.PAC_3.155.4	town	エト	ふむ、それはだな……		
-DATA_MAT2_MAT21_A2.PAC_3.155.5	town	エト	A：実はウドンコ病っていうんだ。\nB：疲れているんじゃないか？\nC：私にもわからないな……。		
-DATA_MAT2_MAT21_A2.PAC_3.156.0	town	エト	実はウドンコ病っていうんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.156.2	town	エト	だから、ウドンコ病。		
-DATA_MAT2_MAT21_A2.PAC_3.156.3	town	ヘレネ	ウドンコ病って確か、しょくぶつの病気じゃ\nないですか？		
-DATA_MAT2_MAT21_A2.PAC_3.156.4	town	エト	そう、もう少し放っておくとヘレネの身体に\n白いはんてんができて……		
-DATA_MAT2_MAT21_A2.PAC_3.156.5	town	エト	そしていずれは、かれてしまうのだ。		
-DATA_MAT2_MAT21_A2.PAC_3.156.6	town	ヘレネ	か、かれるって……私、しょくぶつじゃ\nありません‼		
-DATA_MAT2_MAT21_A2.PAC_3.156.7	town	エト	今のうちに治しておかないと……		
-DATA_MAT2_MAT21_A2.PAC_3.156.8	town	ヘレネ	もういいです！エトさんに真面目な相談を\nしようとした私が馬鹿でした‼		
-DATA_MAT2_MAT21_A2.PAC_3.156.9	town	エト	さあ、今のうちに薬で……って、あれ？\nヘレネ？おーい、ヘレネーっ‼		
-DATA_MAT2_MAT21_A2.PAC_3.157.0	town	エト	疲れているんじゃないか？		
-DATA_MAT2_MAT21_A2.PAC_3.157.1	town	ヘレネ	……疲れですか？		
-DATA_MAT2_MAT21_A2.PAC_3.157.2	town	エト	ああ、君は今まで普通の女の子として\n生きてきた。		
-DATA_MAT2_MAT21_A2.PAC_3.157.3	town	エト	それがこんな闘いに巻き込まれて、\n精神的にも、身体的にも疲れが\n出てきているんじゃないか？		
-DATA_MAT2_MAT21_A2.PAC_3.157.4	town	ヘレネ	……そうなんでしょうか？		
-DATA_MAT2_MAT21_A2.PAC_3.157.5	town	エト	本当のところはわからないがな。\nともかく今日はゆっくり休むんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.157.6	town	エト	ヘレネは私達の大切な仲間だ。		
-DATA_MAT2_MAT21_A2.PAC_3.157.7	town	エト	そんな疲れた身体で闘いにおもむいて\nけがでもしたらみんな悲しむぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.157.9	town	エト	さあ、もう休んでおくんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.157.10	town	ヘレネ	でも、私を呼んだのってエトさん\nですけど……。		
-DATA_MAT2_MAT21_A2.PAC_3.157.11	town	エト	そ、そんな事もあったかな。		
-DATA_MAT2_MAT21_A2.PAC_3.157.13	town	エト	……忘れてくれ。		
-DATA_MAT2_MAT21_A2.PAC_3.158.0	town	エト	私にもわからないな……それは。		
-DATA_MAT2_MAT21_A2.PAC_3.158.1	town	ヘレネ	そうですか……エトさんにわからないなら\n誰にもわからないですね……。		
-DATA_MAT2_MAT21_A2.PAC_3.158.2	town	エト	ははっ。いや、意外とヘレネ自身\n気がついているのかもしれないぞ。		
-DATA_MAT2_MAT21_A2.PAC_3.158.3	town	ヘレネ	私、自身ですか？		
-DATA_MAT2_MAT21_A2.PAC_3.158.5	town	エト	もしかしたら……いや、たぶんその胸の\n苦しみを作っているのはヘレネ自身の心だと\n思うんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.158.6	town	ヘレネ	私の……心？		
-DATA_MAT2_MAT21_A2.PAC_3.158.7	town	エト	ああ、私にもはっきりとは言えないがな……。		
-DATA_MAT2_MAT21_A2.PAC_3.158.9	town	エト	だが、その苦しみを解き放てるのも\nヘレネ自身なんだ。		
-DATA_MAT2_MAT21_A2.PAC_3.158.11	town	エト	今はわからないかもしれないが……		
-DATA_MAT2_MAT21_A2.PAC_3.158.13	town	エト	えー君自身のだな……って、どうしたんだ？\nそんなに顔を赤らめて。		
-DATA_MAT2_MAT21_A2.PAC_3.158.14	town	ヘレネ	……え？\nあっ、ごめんなさい。		
-DATA_MAT2_MAT21_A2.PAC_3.158.15	town	ヘレネ	そうやって話をしてくれるエトさんって\nなんだかいいなあって思って。		
-DATA_MAT2_MAT21_A2.PAC_3.158.16	town	エト	い、いいなあって……何がいいんだ？		
-DATA_MAT2_MAT21_A2.PAC_3.158.17	town	ヘレネ	ふふっ、なんでもないです。		
-DATA_MAT2_MAT21_A2.PAC_3.158.18	town	ヘレネ	なんだか胸のわずらわしさが\nなくなりました。		
-DATA_MAT2_MAT21_A2.PAC_3.158.20	town	ヘレネ	それじゃ、私はもう失礼します。		
-DATA_MAT2_MAT21_A2.PAC_3.158.21	town	エト	ああ。またな……ヘレネ。		
+DATA_MAT2_MAT21_A2.PAC_3.1.0	town	セイル	エト……空からライムリン大陸を\n見てたんだけど、お城なんて\nどこにも見えなかったよ。	Eto... I was looking at the Limerin continent from the sky, but I couldn't see a castle anywhere.	
+DATA_MAT2_MAT21_A2.PAC_3.1.1	town	エト	たぶんライムリン王国は、大陸の\n東の果てにあるのだろう。	The Kingdom of Limerin is probably at the far eastern end of the continent.	
+DATA_MAT2_MAT21_A2.PAC_3.1.2	town	セイル	ということは、まだまだ\nルシフォン軍と闘わないと\nいけないんだね。	So that means we still have to fight Lushifon's army for a long while, huh.	
+DATA_MAT2_MAT21_A2.PAC_3.1.3	town	エト	まだルシフォン軍と闘うのが\n恐いのか？	Are you still scared of fighting Lushifon's army?	
+DATA_MAT2_MAT21_A2.PAC_3.1.4	town	セイル	ううん、恐くないと言えばウソに\nなるけど……最近、ドラゴンの\n背中に乗ってるのが楽しいんだ。	Nuh-uh... I'd be lying if I said I wasn't scared... but lately, riding on a dragon's back is fun.	
+DATA_MAT2_MAT21_A2.PAC_3.1.5	town	エト	さすがドラゴンナイトの子孫だ。	Spoken like a true descendant of the Dragon Knight.	
+DATA_MAT2_MAT21_A2.PAC_3.1.6	town	セイル	えっへん。	Ahem!	
+DATA_MAT2_MAT21_A2.PAC_3.2.0	town	エト	セイルも、最近は大人っぽく\nなったな。	Seil, you've grown quite grown-up lately.	Seil, you've grown quite grown-up lately.
+DATA_MAT2_MAT21_A2.PAC_3.2.1	town	セイル	……エトってさあ……女の子と\nキスしたことあるよね？	...Hey, Eto... you've kissed a girl before, right?	
+DATA_MAT2_MAT21_A2.PAC_3.2.2	town	エト	わっはっはっ‼もちろんだぞ。	Wahahaha!! Of course I have.	
+DATA_MAT2_MAT21_A2.PAC_3.2.3	town	セイル	最初からうまくいった？	Did it go well from the start?	Did it go well from the start?
+DATA_MAT2_MAT21_A2.PAC_3.2.4	town	エト	昔の話だから忘れてしまったが、\n……最初は女性にリードして\nもらった覚えがある。	It was long ago, so I've forgotten, but... I recall the lady took the lead the first time.	
+DATA_MAT2_MAT21_A2.PAC_3.2.5	town	セイル	そうなんだ……エトの最初の\n女の子って、どんな人なの？	Really... What was your first girl like, Eto?	
+DATA_MAT2_MAT21_A2.PAC_3.2.6	town	エト	……きれいな人だったな。\n……まぶしいぐらい、美しい人だ。	...She was lovely. ...A dazzlingly beautiful woman.	
+DATA_MAT2_MAT21_A2.PAC_3.2.7	town	セイル	うわあ……僕だったら\n緊張しちゃって声もだせないよ、\nきっと。	Wow... If it were me, I'd be so nervous I couldn't even make a sound, I bet.	Wow... If it were me, I'd be so nervous I couldn't even make a sound, I bet.
+DATA_MAT2_MAT21_A2.PAC_3.3.0	town	セイル	僕も女の子にリードして\nもらわないと……だめなのかなあ。	Maybe I need a girl to take the lead too... or I'm hopeless.	Maybe I need a girl to take the lead too... or I'm hopeless.
+DATA_MAT2_MAT21_A2.PAC_3.4.0	town	エト	カケル……寝るのか？	Kakeru... are you going to sleep?	
+DATA_MAT2_MAT21_A2.PAC_3.4.1	town	カケル	ううん、違うよ。	Nope, that's not it.	
+DATA_MAT2_MAT21_A2.PAC_3.4.2	town	エト	じゃあ……誰かを待ってるのか？	Then... are you waiting for someone?	
+DATA_MAT2_MAT21_A2.PAC_3.4.3	town	カケル	ううん、それも違うよ。	Nope, that's not it either.	
+DATA_MAT2_MAT21_A2.PAC_3.4.4	town	エト	じゃあ、食べるのか？	Then, are you going to eat?	
+DATA_MAT2_MAT21_A2.PAC_3.4.5	town	カケル	違うよ。	Nope.	
+DATA_MAT2_MAT21_A2.PAC_3.4.6	town	エト	じ、じゃあ、飲むのか？	Th-then, are you going to drink?	
+DATA_MAT2_MAT21_A2.PAC_3.4.8	town	エト	はあはあはあ……一体何を\nしようとしてるんだ⁉	Huff, huff, huff... What on earth are you trying to do?!	
+DATA_MAT2_MAT21_A2.PAC_3.4.9	town	カケル	ただ立っているだけだよ、エト。	I'm just standing here, Eto.	
+DATA_MAT2_MAT21_A2.PAC_3.5.0	town	カケル	あのね、エト……\n僕はマルレーネと。	Y'know, Eto... Marlene and I...	
+DATA_MAT2_MAT21_A2.PAC_3.5.1	town	エト	その話は聞きたくないな。	I don't want to hear about that.	I don't want to hear about that.
+DATA_MAT2_MAT21_A2.PAC_3.5.4	town	カケル	エト……変だよ。	Eto... you're acting weird.	
+DATA_MAT2_MAT21_A2.PAC_3.5.5	town	エト	変ではない。	I am not acting weird.	
+DATA_MAT2_MAT21_A2.PAC_3.5.6	town	カケル	マルレーネと、ルシフォンに\nついて話をしたのに……\nエトは聞きたくないんだね。	Marlene and I talked about Lushifon... but I guess you don't want to hear it, Eto.	Marlene and I talked about Lushifon... but I guess you don't want to hear it, Eto.
+DATA_MAT2_MAT21_A2.PAC_3.5.8	town	エト	聞きたいぞ\n聞きたくないな……	I want to hear it\nI don't want to hear it...	
+DATA_MAT2_MAT21_A2.PAC_3.6.0	town		聞きたいぞ、カケル。	I want to hear it, Kakeru.	I want to hear it, Kakeru.
+DATA_MAT2_MAT21_A2.PAC_3.6.1	town	カケル	もう遅いよ……エトと話をしてる\nうちに忘れちゃった。	Too late... I forgot while I was talking to you, Eto.	
+DATA_MAT2_MAT21_A2.PAC_3.6.2	town	エト	あ、あのなあ……。	N-now look here...	N-now look here...
+DATA_MAT2_MAT21_A2.PAC_3.7.0	town		き、聞きたくないな。\n……誰が聞くものか。	I-I don't want to hear it. ...As if I'd listen.	
+DATA_MAT2_MAT21_A2.PAC_3.7.1	town	カケル	なんか変だなあ……エトの態度。	Something's weird... the way Eto's acting.	Something's weird... the way Eto's acting.
+DATA_MAT2_MAT21_A2.PAC_3.8.0	town	カケル	エト……僕に何か用なの？	Eto... do you need something from me?	
+DATA_MAT2_MAT21_A2.PAC_3.9.4	town	カケル	ただ一生けん命に、相手の幸せを\n願う気持ち……	Just wishing with all your heart for the other person's happiness...	
+DATA_MAT2_MAT21_A2.PAC_3.9.5	town	カケル	相手のために一番いいようになる\nことを願うのが愛なんだって\nその人は言ってた。	That person said love is wishing for whatever's best for the one you care about.	That person said love is wishing for whatever's best for the one you care about.
+DATA_MAT2_MAT21_A2.PAC_3.9.6	town	カケル	うまく言えないんだけど……。	I can't really explain it well...	I can't really explain it well...
+DATA_MAT2_MAT21_A2.PAC_3.9.8	town	エト	（うーん、ほほえましい光景だ）	(Hmm, what a heartwarming sight.)	
+DATA_MAT2_MAT21_A2.PAC_3.10.3	town	エト	（……セイルが見たらヤキモチを\nやくかもしれないな）	(...Seil might get jealous if he saw this.)	
+DATA_MAT2_MAT21_A2.PAC_3.11.1	town	カケル	（……これでよかったの\nかなぁ？）	(...Was that the right thing to do?)	
+DATA_MAT2_MAT21_A2.PAC_3.12.1	town	エト	どうしたんだナターシャ、元気が\nないな……。	What's wrong, Natasha? You seem down...	
+DATA_MAT2_MAT21_A2.PAC_3.12.2	town	ナターシャ	やっぱりカケルは誤解してるわ。	Kakeru really does have the wrong idea.	
+DATA_MAT2_MAT21_A2.PAC_3.12.3	town	ナターシャ	……私が何か話をしようとすると、\n必ずエトと話してればって\n言うんですもの。	...Whenever I try to talk to him, he always says I should go talk to Eto instead.	
+DATA_MAT2_MAT21_A2.PAC_3.12.5	town	ナターシャ	このままだと今のカケルも……\nマルレーネさんが好きになって\nしまうのかしら？	If this goes on, will the Kakeru of now... fall in love with Marlene-san too?	If this goes on, will the Kakeru of now... fall in love with Marlene too?
+DATA_MAT2_MAT21_A2.PAC_3.12.7	town	エト	それは、今のカケルにしか\nわからない。	Only the Kakeru of now can know that.	Only the Kakeru of now can know that.
+DATA_MAT2_MAT21_A2.PAC_3.12.8	town	ナターシャ	ウソつき……あなたを信じれば\n平気だって言ったじゃない。	Liar... You said if I trusted you, everything would be fine.	
+DATA_MAT2_MAT21_A2.PAC_3.12.10	town	ナターシャ	私……どうしたらいいの？	What... should I do?	
+DATA_MAT2_MAT21_A2.PAC_3.12.11	town	ナターシャ	なんだかカケルをだましてる\nみたいで……私、いや。	It feels like I'm deceiving Kakeru... I hate it.	
+DATA_MAT2_MAT21_A2.PAC_3.12.12	town	エト	ナターシャ……がまんしてくれ。	Natasha... please bear with it.	
+DATA_MAT2_MAT21_A2.PAC_3.12.13	town	ナターシャ	いやいやっ……カケルが私を\n誤解してるなんて、絶対にいや‼\n[A8FF][A30F][A036][B3E6][B2E3]［エト］\nナターシャ……落ち着くんだ‼	No, no... Kakeru having the wrong idea about me, I absolutely hate it!!\n[A8FF][A30F][A036][B3E6][B2E3]［Eto］\nNatasha... calm down!!	
+DATA_MAT2_MAT21_A2.PAC_3.12.14	town	ナターシャ	エト、手を離して‼	Eto, let go of my hand!!	
+DATA_MAT2_MAT21_A2.PAC_3.12.15	town	エト	だめだ……私の言うことを聞け‼	No... listen to what I'm saying!!	
+DATA_MAT2_MAT21_A2.PAC_3.12.16	town	ナターシャ	エトって勝手なのね。	You're so selfish, Eto.	
+DATA_MAT2_MAT21_A2.PAC_3.12.17	town	ナターシャ	……あなたはマルレーネさんが好きだから、\n私達のことなんかどうでもいいんでしょ⁉	...You love Marlene-san, so you don't care what happens to us, do you?!	
+DATA_MAT2_MAT21_A2.PAC_3.12.18	town	エト	ば、馬鹿なことを……。	D-don't be foolish...	
+DATA_MAT2_MAT21_A2.PAC_3.12.19	town	ナターシャ	どうせ私は馬鹿ですよ‼でも馬鹿なりに\n誤解を解く方法を考えたんだから‼	Fine, I'm a fool!! But even a fool like me came up with a way to clear up the misunderstanding!!	
+DATA_MAT2_MAT21_A2.PAC_3.12.20	town	ナターシャ	ちゃんとカケルに話せば、彼だってわかって\nくれるはず……絶対にわかってくれるわ‼	If I just tell Kakeru properly, he'll understand too... I know he'll understand!!	
+DATA_MAT2_MAT21_A2.PAC_3.12.22	town	ナターシャ	このままカケルに誤解されてるのはいや。\n……絶対にいやなの‼	I don't want Kakeru to keep getting the wrong idea. ...I absolutely don't!!	
+DATA_MAT2_MAT21_A2.PAC_3.12.23	town	エト	ならば私達の最後を教えてやる‼	Then I'll tell you how we all end up!!	
+DATA_MAT2_MAT21_A2.PAC_3.12.24	town	エト	私はみんなが石像になって、ルシフォンの手\nで砕かれるのを見たんだ‼	I saw everyone turned to stone statues and smashed by Lushifon's hand!!	
+DATA_MAT2_MAT21_A2.PAC_3.12.26	town	ナターシャ	なんて……言ったの？	What... did you say?	
+DATA_MAT2_MAT21_A2.PAC_3.12.27	town	エト	私の目の前でみんな砕け散っていった。\n……ナターシャ、君もだ。	Right before my eyes, everyone shattered to pieces. ...You too, Natasha.	
+DATA_MAT2_MAT21_A2.PAC_3.12.30	town	ナターシャ	ルシフォンは……どうなったの？	What... happened to Lushifon?	What... happened to Lushifon?
+DATA_MAT2_MAT21_A2.PAC_3.12.31	town	エト	あいつにとって私達を殺すことは、\n虫を殺すよりも簡単なんだ。	For him, killing us is easier than killing a bug.	
+DATA_MAT2_MAT21_A2.PAC_3.12.32	town	エト	……やつには強力な魔力がある。	...He has tremendous magic power.	
+DATA_MAT2_MAT21_A2.PAC_3.12.33	town	ナターシャ	じ、じゃあ……。	Th-then...	Th-then...
+DATA_MAT2_MAT21_A2.PAC_3.12.34	town	エト	そう、またそうなることがわかっているのに、	Yes, even though I know it will happen again,	
+DATA_MAT2_MAT21_A2.PAC_3.12.35	town	エト	……どうしてライムリン大陸にきたのかと\n聞きたいんだろ？	...you want to ask why I came to the Limerin continent, right?	
+DATA_MAT2_MAT21_A2.PAC_3.12.37	town	エト	みんなが石像に変えられた時に、その場に\nいない人物がいた。	When everyone was turned into stone statues, there was one person who wasn't there.	
+DATA_MAT2_MAT21_A2.PAC_3.12.38	town	エト	……その人物がいれば、未来は変わるかも\n知れないのだ。	...If that person were there, the future might change.	
+DATA_MAT2_MAT21_A2.PAC_3.12.39	town	ナターシャ	もしかして……それがマルレーネさん？	Could it be... that's Marlene-san?	Could it be... that's Marlene?
+DATA_MAT2_MAT21_A2.PAC_3.12.40	town	エト	そう……彼女なんだ。	Yes... it's her.	Yes... it's her.
+DATA_MAT2_MAT21_A2.PAC_3.12.42	town	エト	ナターシャ、理解してほしい。	Natasha, I need you to understand.	
+DATA_MAT2_MAT21_A2.PAC_3.12.43	town	エト	……私がいなければ、再び同じことが\n繰り返される。	...If I'm not here, the same thing will happen all over again.	
+DATA_MAT2_MAT21_A2.PAC_3.12.44	town	エト	みんな殺され、カケルだけが魔法を\nかけられてろうやに閉じこめられるんだ。	Everyone gets killed, and only Kakeru is put under a spell and locked away in a prison.	
+DATA_MAT2_MAT21_A2.PAC_3.12.45	town	ナターシャ	カケルだけ……生き残るの？	Only Kakeru... survives?	
+DATA_MAT2_MAT21_A2.PAC_3.12.46	town	エト	そう……そして再びエトとなったカケルが、\nレイモンド王国に降り立つんだ。	Yes... and then Kakeru, having become Eto, sets foot in the Kingdom of Raymond once again.	
+DATA_MAT2_MAT21_A2.PAC_3.12.48	town	エト	どこかで過去を変えなければ、永遠に\n同じことの繰り返しだ。	Unless the past is changed somewhere, the same thing will repeat forever.	
+DATA_MAT2_MAT21_A2.PAC_3.12.49	town	エト	……あんな悲しい光景を見るのは、\n私だけでたくさんだ。\n[A0FF][A801][A900]［ナターシャ］\nごめんなさい……エト。	...It's enough that I had to see something that sad. No one else should ever have to.\n[A0FF][A801][A900]［Natasha］\nI'm sorry... Eto.	
+DATA_MAT2_MAT21_A2.PAC_3.12.50	town	エト	ナターシャ、わかって\nくれたんだね。	Natasha, you understand, then.	
+DATA_MAT2_MAT21_A2.PAC_3.12.51	town	ナターシャ	私、自分のことばかり考えてて、\n……あなたがそんな悲しい思いを\nしてるなんて知らなかった。	I was only thinking about myself... I never knew you were carrying such sad memories.	
+DATA_MAT2_MAT21_A2.PAC_3.12.52	town	エト	本当は言うべきことではなかった\nのだが……。	The truth is, I should never have told you...	The truth is, I should never have told you...
+DATA_MAT2_MAT21_A2.PAC_3.12.53	town	ナターシャ	安心して、エト……もう二度と\nカケルに話すなんて言わないわ。	Don't worry, Eto... I'll never talk about telling Kakeru again.	Don't worry, Eto... I won't say I'll tell Kakeru ever again.
+DATA_MAT2_MAT21_A2.PAC_3.13.0	town	ナターシャ	マルレーネさんがいなくなると、\n……私達はルシフォンに\n殺されるのね。	If Marlene-san leaves... we'll be killed by Lushifon, won't we?	
+DATA_MAT2_MAT21_A2.PAC_3.13.1	town	エト	しかし彼女がいなくなったと\nいって、そこから引き返すわけ\nにもいかないんだ……。	But even if she leaves, we can't just turn back from there...	
+DATA_MAT2_MAT21_A2.PAC_3.13.2	town	エト	石になるよりは、わずかな可能性\nにかけてでも、ライムリン城に\n乗り込んだ方がいい。	Rather than be turned to stone, it's better to storm Limerin Castle, even if we're betting on the slimmest chance.	
+DATA_MAT2_MAT21_A2.PAC_3.13.3	town	ナターシャ	あなたで……エトは何人目なの\nかしら？	I wonder... how many Etos have there been, counting you?	
+DATA_MAT2_MAT21_A2.PAC_3.13.4	town	エト	……わからない……私が知って\nいるのは、今のカケルと私自身の\n存在だけだ。	...I don't know... All I know of is the Kakeru of now and my own existence.	
+DATA_MAT2_MAT21_A2.PAC_3.14.0	town	ナターシャ	どうしてあなたが悲しい目を\nしているのか……その理由が\nやっとわかったわ。	I finally understand... why you have such sad eyes.	I finally understand... why you have such sad eyes.
+DATA_MAT2_MAT21_A2.PAC_3.15.1	town	エト	マルレーネ……海を見てるのか？	Marlene... watching the sea?	Marlene... watching the sea?
+DATA_MAT2_MAT21_A2.PAC_3.15.3	town	エト	口をきいてくれないんだな……。	So you won't talk to me...	So you won't talk to me...
+DATA_MAT2_MAT21_A2.PAC_3.15.4	town	マルレーネ	私と話す時間があったら、\nナターシャさんの所に\nいればいいでしょう。	If you have time to talk with me, you should be with Natasha-san instead.	
+DATA_MAT2_MAT21_A2.PAC_3.15.5	town	エト	私はマルレーネと一緒に\nいたいのだ。	I want to be with you, Marlene.	
+DATA_MAT2_MAT21_A2.PAC_3.15.6	town	マルレーネ	よくそんなことが言えますね。	How can you say such a thing?	
+DATA_MAT2_MAT21_A2.PAC_3.15.7	town	マルレーネ	……私と一緒にいることは、\nあなたの大事な仲間に対する\n裏切りですよ。	...Being with me is a betrayal of your precious comrades.	
+DATA_MAT2_MAT21_A2.PAC_3.15.8	town	エト	前にも言っただろう……私は君の\nことを信じていると。	I told you before, didn't I... that I believe in you.	
+DATA_MAT2_MAT21_A2.PAC_3.15.9	town	マルレーネ	私の瞳の色の話ですか？	You mean what you said about the color of my eyes?	You mean what you said about the color of my eyes?
+DATA_MAT2_MAT21_A2.PAC_3.15.10	town	マルレーネ	……私の瞳にあなたの言っている\n優しさやあたたかさなどあるとは\n思えませんが。	...I don't believe there is any of the kindness or warmth you speak of in my eyes.	
+DATA_MAT2_MAT21_A2.PAC_3.15.11	town	エト	それでも……私は君のことを\n信じるだろう。	Even so... I will still believe in you.	Even so... I will still believe in you.
+DATA_MAT2_MAT21_A2.PAC_3.15.12	town	マルレーネ	……ルシフォンは魔界の四天王の\n一人です。	...Lushifon is one of the Four Heavenly Kings of the Demon World.	
+DATA_MAT2_MAT21_A2.PAC_3.15.13	town	マルレーネ	……あなた達人間がまとめて\nかかっても、勝てる相手では\nありません。	...Even if all of you humans attacked him at once, he is not an opponent you could defeat.	
+DATA_MAT2_MAT21_A2.PAC_3.15.14	town	エト	ああ……ベイリットから聞いた。	Yes... I heard that from Bayrit.	
+DATA_MAT2_MAT21_A2.PAC_3.15.15	town	マルレーネ	それがわかっているなら……\nあなた達はここから引き返すべき\nです。	If you know that... then you should turn back from here.	
+DATA_MAT2_MAT21_A2.PAC_3.15.16	town	マルレーネ	……大事な仲間のためにも、\nそれ以外の道はありません。	...For the sake of your precious comrades, there is no other way.	
+DATA_MAT2_MAT21_A2.PAC_3.15.17	town	エト	ふ……ははは。	Heh... hahaha.	
+DATA_MAT2_MAT21_A2.PAC_3.15.18	town	マルレーネ	な、何がおかしいのですか⁉	Wh-what is so funny?!	
+DATA_MAT2_MAT21_A2.PAC_3.15.19	town	エト	どうして私達を助けようとする。	Why are you trying to save us?	
+DATA_MAT2_MAT21_A2.PAC_3.15.20	town	エト	……君はカケルをルシフォンの\n前に連れて行き、ルシフォンから\n愛されたいんじゃないのか？	...Don't you want to bring Kakeru before Lushifon and be loved by Lushifon?	
+DATA_MAT2_MAT21_A2.PAC_3.15.21	town	マルレーネ	そ、それは……カケルさんが\nいなくても、ルシフォンに\n愛される自信があるからです。	Th-that's... because I'm confident Lushifon will love me even without Kakeru-san.	Th-that's... because I'm confident Lushifon will love me even without Kakeru.
+DATA_MAT2_MAT21_A2.PAC_3.15.22	town	エト	ウソだ。	That's a lie.	That's a lie.
+DATA_MAT2_MAT21_A2.PAC_3.15.23	town	マルレーネ	ウソじゃありません。	It is not a lie.	
+DATA_MAT2_MAT21_A2.PAC_3.15.24	town	エト	いや、ウソをついている。	No, you're lying.	
+DATA_MAT2_MAT21_A2.PAC_3.15.25	town	マルレーネ	いいかげんにしてください……\nもうエトさんと話をすること\nなんかありませんっ‼	That's enough... I have nothing more to say to you, Eto-san!!	
+DATA_MAT2_MAT21_A2.PAC_3.16.1	town	エト	……どうしてそんな悲しそうな\n顔をする。	...Why do you look so sad?	
+DATA_MAT2_MAT21_A2.PAC_3.16.2	town	マルレーネ	……別に悲しくなんかありません。\n……もともとこういう顔です。	...I'm not sad at all. ...This is just how my face is.	
+DATA_MAT2_MAT21_A2.PAC_3.16.3	town	エト	ならば私が答えてあげよう……\nそれは君が優しい女性だからだ。	Then I'll tell you why... It's because you're a kind woman.	Then I'll tell you why... It's because you're a kind woman.
+DATA_MAT2_MAT21_A2.PAC_3.16.4	town	マルレーネ	優しくありませんっ‼	I am not kind!!	
+DATA_MAT2_MAT21_A2.PAC_3.16.5	town	エト	いいや、優しい。	No, you are kind.	
+DATA_MAT2_MAT21_A2.PAC_3.16.6	town	マルレーネ	魔界の王の娘である私が、\nどうして優しいのですかっ‼	How could I, the daughter of the King of the Demon World, be kind?!	
+DATA_MAT2_MAT21_A2.PAC_3.16.7	town	マルレーネ	……私のことを全て知っている\nように言わないでくださいっ‼	...Please don't talk as if you know everything about me!!	
+DATA_MAT2_MAT21_A2.PAC_3.16.8	town	エト	……魔界の王の娘⁉	...The daughter of the King of the Demon World?!	
+DATA_MAT2_MAT21_A2.PAC_3.16.9	town	マルレーネ	そうです……私は魔界の王\nミナクスの娘、イノ。	Yes... I am Ino, daughter of Minax, King of the Demon World.	
+DATA_MAT2_MAT21_A2.PAC_3.16.10	town	エト	そ、そうだったのか……。	S-so that's how it was...	S-so that's how it was...
+DATA_MAT2_MAT21_A2.PAC_3.16.11	town	マルレーネ	エトさん、私のことが大嫌いに\nなったでしょ？	Eto-san, you must hate me now, don't you?	
+DATA_MAT2_MAT21_A2.PAC_3.16.12	town	マルレーネ	……あなたは神の血を引く方\nですもの。	...After all, you carry the blood of the gods.	
+DATA_MAT2_MAT21_A2.PAC_3.17.0	town	マルレーネ	エトさん、これ以上何を話せと\nいうのですか？	Eto-san, what more do you want me to say?	
+DATA_MAT2_MAT21_A2.PAC_3.17.1	town	マルレーネ	……嫉妬深い魔族の娘と\n話していると、あなたの神の血が\n汚れますよ。	...If you keep talking with a jealous demon girl, your divine blood will be tainted.	
+DATA_MAT2_MAT21_A2.PAC_3.17.2	town	エト	汚れる？\n……どうして汚れるんだ？	Tainted? ...Why would it be tainted?	
+DATA_MAT2_MAT21_A2.PAC_3.17.3	town	マルレーネ	私が魔界の王の娘だからです。\n……神の血を引く方とは、\n水と油の存在です。	Because I am the daughter of the king of the Demon World. ...With one who carries divine blood, I am like oil to water.	
+DATA_MAT2_MAT21_A2.PAC_3.17.4	town	エト	君が魔族だろうが、悪魔だろうが\n関係ないな……	Demon or devil, it makes no difference to me...	
+DATA_MAT2_MAT21_A2.PAC_3.17.5	town	エト	信じるということは、相手の姿や\n立場で変わるものではない。	Trusting someone doesn't change with how they look or where they stand.	Believing in someone doesn't change with how they look or where they stand.
+DATA_MAT2_MAT21_A2.PAC_3.17.6	town	マルレーネ	……もうやめてください。\n……エトさん。	...Please, stop it. ...Eto-san.	
+DATA_MAT2_MAT21_A2.PAC_3.18.0	town	マルレーネ	私はミナクスの娘です。\n……優しいはずがありません。	I am Minax's daughter. ...There's no way I could be kind.	
+DATA_MAT2_MAT21_A2.PAC_3.19.0	town	ネレイド	エトさん、この港街の東には……\nマルクスの村があるそうです。	Eto-san, they say that east of this port town... lies the village of Marcus.	
+DATA_MAT2_MAT21_A2.PAC_3.19.1	town	エト	よく知っているな、ネレイドは。	You know a lot, Nereid.	
+DATA_MAT2_MAT21_A2.PAC_3.19.2	town	ネレイド	カケルさんから聞いたんです……\nカケルさんは、エトさんから\n聞いたって言ってましたけど。	I heard it from Kakeru-san... though Kakeru-san said he heard it from you, Eto-san.	
+DATA_MAT2_MAT21_A2.PAC_3.19.3	town	エト	……あれれ……カケルとそんな話\nをしたかな？	...Huh? ...Did I talk about that with Kakeru?	
+DATA_MAT2_MAT21_A2.PAC_3.20.1	town	エト	そうだな……ネレイドの胸と\nおなじくらいかな。	Let's see... about the same size as your chest, Nereid.	
+DATA_MAT2_MAT21_A2.PAC_3.20.3	town	ネレイド	じゃあ……小さいんですね。	Then... it's small, isn't it?	Then... it's small, isn't it?
+DATA_MAT2_MAT21_A2.PAC_3.21.0	town	ネレイド	ルシフォンって、どんな人\nなのかしら……？	I wonder what kind of person Lushifon is...?	I wonder what kind of person Lushifon is...?
+DATA_MAT2_MAT21_A2.PAC_3.22.0	town	カルタス	ようエト……とうとうライムリン\n大陸にこれたな。	Hey, Eto... we finally made it to the Limerin continent.	
+DATA_MAT2_MAT21_A2.PAC_3.22.2	town	カルタス	しかしまあ、長い船旅だったぜ。\n……陸地に上がった時、脚が\nふらふらしちまったよ。	Man, though, that was one long voyage. ...When I got on dry land, my legs were all wobbly.	
+DATA_MAT2_MAT21_A2.PAC_3.23.0	town	カルタス	エト、確かにここはライムリン\n大陸だけど、	Eto, sure, this is the Limerin continent, but	
+DATA_MAT2_MAT21_A2.PAC_3.23.2	town	エト	ライムリン王国は大陸の東の端さ。\n……まだまだ遠いが、少なくとも\n海を渡る必要はない。	The Kingdom of Limerin is at the eastern edge of the continent. ...It's still a long way, but at least we don't need to cross the sea.	
+DATA_MAT2_MAT21_A2.PAC_3.23.3	town	カルタス	そりゃあいい……もう船旅は\nこりごりなんだ。	That's good... I've had it with sea voyages.	
+DATA_MAT2_MAT21_A2.PAC_3.25.1	town	カロン	ライムリン大陸にこれたことは\nうれしいが……これでまた、\nカケル殿とお別れする日が\n近づいてしまった訳だ。	I am glad we've reached the Limerin continent... but it means the day I must part from Kakeru-dono has drawn that much nearer.	
+DATA_MAT2_MAT21_A2.PAC_3.26.0	town	カロン	私はカケル殿とずっと一緒に\nいたいのだ。	I wish to be with Kakeru-dono always.	
+DATA_MAT2_MAT21_A2.PAC_3.26.1	town	エト	一緒にいて……\nどうするつもりだ？	Be with him... and do what?	
+DATA_MAT2_MAT21_A2.PAC_3.26.2	town	カロン	決まっているではないか……\n一つの部屋で暮らすのだ。	Isn't it obvious...? We shall live together in one room.	
+DATA_MAT2_MAT21_A2.PAC_3.26.3	town	エト	お断りだ。	I decline.	I decline.
+DATA_MAT2_MAT21_A2.PAC_3.26.4	town	カロン	エト殿が答えることではない\nだろう……カケル殿であれば、\nきっと首をたてに振ってくれる。	It is not for you to answer, Eto-dono... Kakeru-dono would surely nod his head yes.	
+DATA_MAT2_MAT21_A2.PAC_3.27.0	town	カロン	ルシフォンを倒して、カケル殿と\nスイートホームを作るのだ。\n……ふふふふ。	Once Lushifon is defeated, Kakeru-dono and I shall make a sweet home together. ...Heh heh heh heh.	
+DATA_MAT2_MAT21_A2.PAC_3.28.0	town	ネプチューン	うーん……すうすうすう。	Mmm... zzz, zzz, zzz.	Mmm... zzz, zzz, zzz.
+DATA_MAT2_MAT21_A2.PAC_3.28.1	town	エト	ネプチューンは寝ている……\n疲れてるのだろう、きっと。	Neptune's asleep... She must be tired, no doubt.	
+DATA_MAT2_MAT21_A2.PAC_3.29.0	town	エト	ネプチューンは寝ている。\n……他の場所に行こう。	Neptune's asleep. ...Let's go somewhere else.	
+DATA_MAT2_MAT21_A2.PAC_3.30.0	town	ゴロンゴン	ひ、ひどい……ひどすぎる。	H-how cruel... too cruel.	H-how cruel... too cruel.
+DATA_MAT2_MAT21_A2.PAC_3.30.1	town	エト	ゴロンゴン、地面にバナナの皮を\n捨てたら危ないぞ。	Gorongon, it's dangerous to throw banana peels on the ground.	Gorongon, it's dangerous to throw banana peels on the ground.
+DATA_MAT2_MAT21_A2.PAC_3.30.2	town	ゴロンゴン	俺じゃないっ‼ライナスとかいう\n悪ガキがやりやがったんだ‼	It wasn't me!! Some brat called Linus did it!!	
+DATA_MAT2_MAT21_A2.PAC_3.31.0	town	ゴロンゴン	ふうふうふう……あいつも、\nバナナみたいに服をひんむいて、\nそのへんに放り捨ててやるうっ‼	Huff, huff, huff... I'm gonna peel that kid's clothes off like a banana and toss him aside!!	
+DATA_MAT2_MAT21_A2.PAC_3.32.0	town	パンドラ	カケルって、ナターシャのことが\n好きなのかしら？	Does Kakeru like Natasha, I wonder?	
+DATA_MAT2_MAT21_A2.PAC_3.32.1	town	エト	ああ、ナターシャもカケルが\n好きみたいだぞ。	Yeah, and it looks like Natasha likes Kakeru too.	Yeah, and it looks like Natasha likes Kakeru too.
+DATA_MAT2_MAT21_A2.PAC_3.32.2	town	パンドラ	ふーん、やっぱりねえ……。	Hmm, I knew it...	
+DATA_MAT2_MAT21_A2.PAC_3.33.0	town	パンドラ	あーあ、私も彼氏が欲しいわ。	Ahh, I want a boyfriend too.	
+DATA_MAT2_MAT21_A2.PAC_3.33.1	town	エト	パンドラだったら、素敵な彼氏が\nできそうだな。	Someone like you, Pandora, could land a great boyfriend.	
+DATA_MAT2_MAT21_A2.PAC_3.33.2	town	パンドラ	やだあ、エトったら……どんな\n彼氏ができると思うのお？	Oh stop it, Eto... So what kind of boyfriend do you think I'll get?	Oh stop it, Eto... So what kind of boyfriend do you think I'll get?
+DATA_MAT2_MAT21_A2.PAC_3.33.3	town	パンドラ	金持ちハゲ\n美男子\nとにかく神経のふといやつ	A rich bald guy\nA handsome guy\nSomeone really thick-skinned	
+DATA_MAT2_MAT21_A2.PAC_3.34.0	town		そりゃあ……金持ちハゲだろう。	Well... a rich bald guy, I'd say.	Well... a rich bald guy, I'd say.
+DATA_MAT2_MAT21_A2.PAC_3.34.1	town	パンドラ	……どうしてそうなるのよ。\n……金持ちハゲなんて、大っ嫌い。	...How do you figure that? ...I can't stand rich bald guys.	
+DATA_MAT2_MAT21_A2.PAC_3.35.0	town		そりゃあ……やっぱり美男子って\nやつじゃないか？	Well... a handsome guy, wouldn't you think?	
+DATA_MAT2_MAT21_A2.PAC_3.35.1	town	パンドラ	残念でした……私はそーゆーやつ\nは嫌いなの。	Too bad... I don't like that type.	
+DATA_MAT2_MAT21_A2.PAC_3.36.0	town		そりゃあ……とにかく神経の\nふといやつだろうな。	Well... someone really thick-skinned, I'd say.	
+DATA_MAT2_MAT21_A2.PAC_3.36.1	town	パンドラ	……どういう意味よ……わたしが、\nデリカシー皆無だとでも言うの？	...What's that supposed to mean...? Are you saying I have zero tact?	
+DATA_MAT2_MAT21_A2.PAC_3.37.0	town	パンドラ	私が彼氏にしたいタイプは……\nカケルがもう少し大人になった\nような感じの人かしら。	The type I'd want for a boyfriend... is someone like Kakeru, but a bit more grown up.	
+DATA_MAT2_MAT21_A2.PAC_3.37.1	town	エト	うれしいぞ、パンドラ。	I'm flattered, Pandora.	
+DATA_MAT2_MAT21_A2.PAC_3.37.3	town	パンドラ	あなたにお礼を言われるような\nことを言ったかしら？	Did I say anything you should be thanking me for?	
+DATA_MAT2_MAT21_A2.PAC_3.38.0	town	パンドラ	彼氏の話は、ルシフォンを倒した\n後にしましょうよ。	Let's save the boyfriend talk for after we defeat Lushifon.	
+DATA_MAT2_MAT21_A2.PAC_3.38.1	town	パンドラ	……そうじゃないと、なんとなく\n現実味がないわ。	...Otherwise, it somehow doesn't feel real.	
+DATA_MAT2_MAT21_A2.PAC_3.39.1	town	エト	メイフェアは寝てるな……。	Mayfair's asleep...	Mayfair's asleep...
+DATA_MAT2_MAT21_A2.PAC_3.41.1	town	エト	クラリスは寝てるな……。	Clarice is asleep...	Clarice is asleep...
+DATA_MAT2_MAT21_A2.PAC_3.43.0	town	サントス	ようエト……この港街は、\nだいぶ破壊されてるな。	Hey, Eto... this port town's been pretty badly wrecked.	
+DATA_MAT2_MAT21_A2.PAC_3.43.2	town	サントス	エト、俺達ががんばらないと\n……この世界はルシフォンの\nものになっちまうぜ。	Eto, if we don't give it our all... this world's gonna end up belonging to Lushifon.	
+DATA_MAT2_MAT21_A2.PAC_3.44.1	town	エト	がんばろうな、サントス。	Let's give it our all, Santos.	
+DATA_MAT2_MAT21_A2.PAC_3.44.2	town	サントス	おうよ、まかせろ‼	You bet, leave it to me!!	
+DATA_MAT2_MAT21_A2.PAC_3.45.0	town	サントス	ルシフォンにとどめを刺すのは\n俺様だ……ふっふっふっ。	I'm the one who'll finish off Lushifon... Heh heh heh.	
+DATA_MAT2_MAT21_A2.PAC_3.46.0	town	ガリバン	エト殿……この街はずいぶんと\n破壊されてるぞい。	Eto-dono... this town's been sorely wrecked, I tell ye.	
+DATA_MAT2_MAT21_A2.PAC_3.46.2	town	ガリバン	エト殿、我々ががんばらないと\n……この世界はルシフォンに\n乗っ取られてしまうのだろうぞい。	Eto-dono, if we don't give it our all... this world'll be taken over by Lushifon, I tell ye.	
+DATA_MAT2_MAT21_A2.PAC_3.48.0	town	ガリバン	ルシフォンにとどめを刺すのは\n私だぞい……ルシフォンに怒りを\nぶつけてやるぞい。	I'm the one who'll finish off Lushifon, I tell ye... I'll let him have all my fury, I tell ye.	
+DATA_MAT2_MAT21_A2.PAC_3.51.1	town	エト	話しかけるって……\nネクラマンサーは、ずっと\nげろげろしてたじゃないか。	Talk to you...? Necromancer, you were throwing up the whole time.	
+DATA_MAT2_MAT21_A2.PAC_3.51.2	town	ネクラマンサー	……それでも話しかけて\n欲しかったのだ……ふん。	...Even so, I wanted someone to talk to me... Hmph.	
+DATA_MAT2_MAT21_A2.PAC_3.52.0	town	ネクラマンサー	ぶつぶつぶつ……この港街でも、\n私には誰も話しかけてくれない。	Mutter, mutter, mutter... Even in this port town, nobody will talk to me.	
+DATA_MAT2_MAT21_A2.PAC_3.53.0	town	ネクラマンサー	ぶつぶつぶつ。\n……まだ気持ち悪いぞ。	Mutter, mutter, mutter. ...I still feel sick.	
+DATA_MAT2_MAT21_A2.PAC_3.54.0	town	セイラ	エト、ライナスってやつを\n知ってる？	Eto, do you know a guy called Linus?	Eto, do you know a guy called Linus?
+DATA_MAT2_MAT21_A2.PAC_3.54.1	town	エト	ああ、知ってるぞ……私達の後を\nつけ回してる小僧だ。	Yeah, I know him... He's the brat who keeps tailing us.	
+DATA_MAT2_MAT21_A2.PAC_3.54.2	town	セイラ	あいつ、すらりと伸びた脚の私を\nつけ回すのよ。\n……気味が悪いったらないわ。	That guy keeps following me and my long, slender legs around. ...It's so creepy.	
+DATA_MAT2_MAT21_A2.PAC_3.54.3	town	エト	ライナスは、セイラのことが気に\n入ったんじゃないか？	Maybe Linus has taken a liking to you, Sayla?	
+DATA_MAT2_MAT21_A2.PAC_3.54.4	town	セイラ	冗談じゃないわよ。	You've got to be kidding.	
+DATA_MAT2_MAT21_A2.PAC_3.54.5	town	セイラ	……すらりと伸びた脚と、知的な\n顔立ちの私が相手にして\n欲しいのはロイドンだけ。	...The only one I, with my long, slender legs and intelligent face, want attention from is Roydon.	
+DATA_MAT2_MAT21_A2.PAC_3.55.0	town	セイラ	エト……ロイドンって、真面目\nすぎると思わない？	Eto... don't you think Roydon's way too serious?	
+DATA_MAT2_MAT21_A2.PAC_3.55.1	town	セイラ	彼ったら冗談の一つも言わないの。\n……私と話してても、いつも本の\n話しかしないし。	He never cracks a single joke. ...Even when he's talking with me, all he ever talks about is books.	
+DATA_MAT2_MAT21_A2.PAC_3.56.0	town	セイラ	あーあ、もっと刺激的な\nおつき合いがしたいわあ。	Ahh, I want a more thrilling relationship.	
+DATA_MAT2_MAT21_A2.PAC_3.57.0	town	ロザリンド	押しの一手で、セイルに\nきっと私のことを振り返らせて\n見せるわっ！	I'll keep pushing, and I'll make Seil turn and look my way for sure!	I'll keep pushing, and I'll make Seil turn and look my way for sure!
+DATA_MAT2_MAT21_A2.PAC_3.58.0	town	ピエール	エト……早くルシフォンを\nやっつけて、英雄に\nなりたいよなあ。	Eto... I wanna beat Lushifon fast and become a hero.	Eto... I wanna beat Lushifon fast and become a hero.
+DATA_MAT2_MAT21_A2.PAC_3.58.1	town	エト	英雄になって……それから\nどうするんだ？	Become a hero... and then what?	
+DATA_MAT2_MAT21_A2.PAC_3.58.2	town	ピエール	英雄になれば、みんながちやほや\nしてくれるだろうし……女にも、\nもてもてだ。	Once I'm a hero, everybody will make a fuss over me... and the girls will be all over me.	Once I'm a hero, everybody will make a fuss over me... and the girls will be all over me.
+DATA_MAT2_MAT21_A2.PAC_3.58.3	town	エト	みんなにちやほやされて、女にも\nもてもてになって……それから\nどうするんだ？	Everyone makes a fuss over you, the girls are all over you... and then what?	
+DATA_MAT2_MAT21_A2.PAC_3.58.5	town	ピエール	そうなれば毎日が楽しく\n暮らせると思ったんだけど……\n違うのかな？	I figured then every day would be fun... Is that wrong?	
+DATA_MAT2_MAT21_A2.PAC_3.59.0	town	ピエール	そうか、わかったぞ。	Oh, I get it now.	
+DATA_MAT2_MAT21_A2.PAC_3.59.1	town	ピエール	……英雄になったら、また冒険の\n旅に出て……もっとすごい英雄に\nなればいいんだ。	...Once I'm a hero, I just set off on another adventure... and become an even greater hero.	
+DATA_MAT2_MAT21_A2.PAC_3.59.2	town	ピエール	……待てよ……そうなると俺は、\nずーっと冒険の旅を続けなきゃ\nいけないことになるな。	...Wait a sec... Then I'd have to keep going on adventures forever.	
+DATA_MAT2_MAT21_A2.PAC_3.60.0	town	ピエール	エト……英雄になんかならない方\nが、気が楽かも知れないな。	Eto... maybe it'd be easier not to become a hero at all.	Eto... maybe it'd be easier not to become a hero at all.
+DATA_MAT2_MAT21_A2.PAC_3.61.0	town	ジーナ	あーあ……壁に穴を開けちゃった。	Oh no... I blew a hole in the wall.	Oh no... I blew a hole in the wall.
+DATA_MAT2_MAT21_A2.PAC_3.61.1	town	エト	ジーナ、爆弾を使ったのか？	Gina, did you use a bomb?	Gina, did you use a bomb?
+DATA_MAT2_MAT21_A2.PAC_3.61.2	town	ジーナ	うん、新しい爆弾の実験をしたの。\n……でもまた失敗しちゃった。	Yeah, I was testing a new bomb. ...But it failed again.	
+DATA_MAT2_MAT21_A2.PAC_3.62.1	town	ジーナ	こんなに街をぼろぼろにする\nなんて……ひどいわあ。	Wrecking the town this badly... how awful.	
+DATA_MAT2_MAT21_A2.PAC_3.62.2	town	エト	おいおい、ジーナだって壁に穴を\n開けたじゃないか。	Hey now, Gina, you blew a hole in the wall yourself.	
+DATA_MAT2_MAT21_A2.PAC_3.64.0	town	ラビット	エトにょ……\nまたルシフォン軍との\n闘いが始まるにょ。	Eto, nyo... The fighting with Lushifon's army is starting again, nyo.	Eto, nyo... The fighting with Lushifon's army is starting again, nyo.
+DATA_MAT2_MAT21_A2.PAC_3.64.1	town	ラビット	僕はがんばるにょ……\nルシフォン軍なんか\n大嫌いだにょ。	I'll do my best, nyo... I hate Lushifon's army, nyo.	I'll do my best, nyo... I hate Lushifon's army, nyo.
+DATA_MAT2_MAT21_A2.PAC_3.65.1	town	エト	そうだラビット、自信を持てば\n強くなれるぞ。	That's right, Rabbit. Believe in yourself and you'll grow strong.	
+DATA_MAT2_MAT21_A2.PAC_3.65.2	town	ラビット	その必要はないにょ……自信を\n持たなくても、僕は十分に\n強いにょ。	No need for that, nyo... Even without believing in myself, I'm plenty strong, nyo.	
+DATA_MAT2_MAT21_A2.PAC_3.65.3	town	エト	……ラビット……自信の持ちすぎ\nは、命を落とすことになるぞ。	...Rabbit... Too much confidence will get you killed.	
+DATA_MAT2_MAT21_A2.PAC_3.66.0	town	ラビット	エト……次の戦闘で、僕が大活躍\nする予定だにょ。	Eto... in the next battle, I'm planning to be a big hero, nyo.	
+DATA_MAT2_MAT21_A2.PAC_3.67.0	town	パウエル	おお、エト殿……また闘いが\n始まるでござるな。	Ah, Eto-dono... the battle begins anew, does it not?	
+DATA_MAT2_MAT21_A2.PAC_3.67.1	town	パウエル	拙者、がんばるでござる。\n……エト殿、見ててくだされ。	I shall give it my all. ...Eto-dono, pray watch me.	
+DATA_MAT2_MAT21_A2.PAC_3.68.2	town	パウエル	拙者が、この街の住人達のかたき\nを討つでござる。\n……今日から拙者は羊の皮を\nかぶったウシになるでござるぞ。	I shall avenge the people of this town, good sir. ...From this day forth, I shall be an ox in sheep's clothing!	
+DATA_MAT2_MAT21_A2.PAC_3.68.3	town	エト	……羊の皮をかぶったウシ。\n……うーん、想像すらできない\n生き物だな。	...An ox in sheep's clothing. ...Hmm, I can't even picture a creature like that.	
+DATA_MAT2_MAT21_A2.PAC_3.71.0	town	ターニャン	エト、またルシフォン軍と\n闘うにゃん……お互いに気を\nつけるにゃん。	Eto, we're fighting Lushifon's army again, nya... Let's both be careful, nya.	Eto, we're fighting Lushifon's army again, nya... Let's both be careful, nya.
+DATA_MAT2_MAT21_A2.PAC_3.71.1	town	エト	ターニャン、ちゃんとつめの\n手入れをしとけよ。	Tanyan, make sure you keep your claws trimmed.	
+DATA_MAT2_MAT21_A2.PAC_3.71.2	town	ターニャン	……エト、私はネコじゃない\nにゃん。\n……人間だにゃん。	...Eto, I'm not a cat, nya. ...I'm a human, nya.	
+DATA_MAT2_MAT21_A2.PAC_3.72.0	town	ターニャン	ルシフォン軍のやつらから、\n色々と盗んでやるにゃん。	I'm gonna steal all kinds of stuff from Lushifon's army, nya.	
+DATA_MAT2_MAT21_A2.PAC_3.72.1	town	ターニャン	……でも、あいつらは大した物を\n持ってないにゃん。	...But those guys don't carry anything worth much, nya.	
+DATA_MAT2_MAT21_A2.PAC_3.73.0	town	バルカン	マルレーネ……海がきれいだな。	Marlene... the sea is beautiful.	Marlene... the sea is beautiful.
+DATA_MAT2_MAT21_A2.PAC_3.73.2	town	バルカン	マルレーネ……潮の香りがするな。	Marlene... I can smell the salt air.	Marlene... I can smell the salt air.
+DATA_MAT2_MAT21_A2.PAC_3.73.3	town	エト	バルカン、ここから話しかけても\n……マルレーネには聞こえないん\nじゃないか？	Vulcan, even if you talk from here... Marlene can't hear you, can she?	Vulcan, even if you talk from here... Marlene can't hear you, can she?
+DATA_MAT2_MAT21_A2.PAC_3.73.4	town	バルカン	ふん、どーせ側で話しかけても\n無視されるのだ……どこから\n話しかけても同じだぞ。	Hmph, she ignores me even when I talk to her up close... so it's all the same wherever I talk from.	
+DATA_MAT2_MAT21_A2.PAC_3.73.5	town	エト	か、悲しすぎる……。	Th-that's too sad...	Th-that's too sad...
+DATA_MAT2_MAT21_A2.PAC_3.74.0	town	バルカン	さっき冗談でな、マルレーネに\n言ってやったんだ。	A little while ago, I said something to Marlene as a joke.	
+DATA_MAT2_MAT21_A2.PAC_3.74.2	town	バルカン	マルレーネ……一晩一緒に\nいてくれってな。	"Marlene... spend one night with me," I said.	
+DATA_MAT2_MAT21_A2.PAC_3.74.3	town	エト	すごいことを言うな。	That's quite a thing to say.	
+DATA_MAT2_MAT21_A2.PAC_3.74.4	town	バルカン	そうしたら無視されるどころか、\n凍り付くような目でにらまれて\nしまった……ざまーみろ。	And then, instead of ignoring me, she glared at me with ice-cold eyes... So there.	
+DATA_MAT2_MAT21_A2.PAC_3.75.0	town	バルカン	こうなったらやけだ……\nマルレーネに思いっきり\n嫌われてやる。	Fine, I'll go all out... I'll make Marlene hate me as much as she possibly can.	Fine, I'll go all out... I'll make Marlene hate me as much as she possibly can.
+DATA_MAT2_MAT21_A2.PAC_3.76.0	town	トルル	エト……ライムリン王国って\nどこにあるの？	Eto... where's the Kingdom of Limerin?	Eto... where's the Kingdom of Limerin?
+DATA_MAT2_MAT21_A2.PAC_3.76.1	town	エト	だぶん、大陸の東端だろう。	Probably at the eastern tip of the continent.	
+DATA_MAT2_MAT21_A2.PAC_3.76.2	town	トルル	まだ遠いんだね……ちぇっ。	Still far away, huh... Tch.	Still far away, huh... Tch.
+DATA_MAT2_MAT21_A2.PAC_3.77.1	town	エト	トルル、一人で行ったら危ないぞ。\n……ルシフォン軍にはドラゴン\nナイトがたくさんいるんだ。	Torul, it's dangerous to go alone. ...Lushifon's army has lots of Dragon Knights.	
+DATA_MAT2_MAT21_A2.PAC_3.77.3	town	エト	とにかく一人で行かないでくれ。\n……トルルは私達にとって、\n大事な戦力なんだ。	Anyway, please don't go alone. ...You're an important part of our fighting strength, Torul.	
+DATA_MAT2_MAT21_A2.PAC_3.78.0	town	トルル	僕はセイルよりも、ドラゴンの\n乗り方がうまいんだ。\n……あいつには負けたくないな。	I'm better at riding dragons than Seil. ...I don't wanna lose to him.	
+DATA_MAT2_MAT21_A2.PAC_3.79.0	town	レア	エトさん……やっとライムリンに\nたどり着きましたね。	Eto-san... We've finally reached Limerin.	Eto... We've finally reached Limerin.
+DATA_MAT2_MAT21_A2.PAC_3.79.2	town	レア	この大陸のどこかに、ルシフォン\nはいるはずです。	Lushifon must be somewhere on this continent.	
+DATA_MAT2_MAT21_A2.PAC_3.79.3	town	レア	……そしてルシフォンと会えば、\n彼の目的もはっきりするでしょう。	...And once we meet Lushifon, his goal should become clear as well.	
+DATA_MAT2_MAT21_A2.PAC_3.80.0	town	レア	ルシフォンは、この世界を\n支配すること以外の目的が\nあるはずです……。	Lushifon must have some goal other than ruling this world...	Lushifon must have some goal other than ruling this world...
+DATA_MAT2_MAT21_A2.PAC_3.81.0	town	ヘレネ	あら、エトさん。こんにちは。	Oh, Eto-san. Hello.	
+DATA_MAT2_MAT21_A2.PAC_3.81.1	town	エト	やあ、ヘレネ。\n何をしているんだ？	Hi, Helene. What are you doing?	
+DATA_MAT2_MAT21_A2.PAC_3.81.2	town	ヘレネ	けがをした人の手当に使う薬や\n薬草を集めてるんですけど……\nなかなかみつかりません。	I'm gathering medicine and herbs to treat the wounded... but they're hard to find.	I'm gathering medicine and herbs to treat the wounded... but they're hard to find.
+DATA_MAT2_MAT21_A2.PAC_3.82.0	town	ヘレネ	……見つからないなあ……。	...I can't find any...	...I can't find any...
+DATA_MAT2_MAT21_A2.PAC_3.83.0	town	サラ	フ、フン！	H-hmph!	
+DATA_MAT2_MAT21_A2.PAC_3.84.0	town	エト	サラ……立ち聞きとは\nよくない趣味だな。	Sara... eavesdropping isn't a very nice hobby.	
+DATA_MAT2_MAT21_A2.PAC_3.84.1	town	サラ	……今のは……彼女の本心ね。\n……間違いなく。	...What she just said... was how she really feels. ...No doubt about it.	
+DATA_MAT2_MAT21_A2.PAC_3.84.2	town	エト	ああ。魔族にもまた人を愛する者\nがいる……人間の中に悪人が\nいるように。	Yes. There are demons who love people, too... just as there are wicked people among humans.	
+DATA_MAT2_MAT21_A2.PAC_3.84.3	town	サラ	アタシは……わからなくなって\nしまった……魔族もまた人を\n愛するのだとしたら……	I... I don't know anymore... If demons can love people too...	
+DATA_MAT2_MAT21_A2.PAC_3.84.4	town	サラ	あたしが今まで信じてきたことは\n間違いだったの？	then was everything I've believed until now wrong?	
+DATA_MAT2_MAT21_A2.PAC_3.85.0	town	サラ	ごめんなさい……\n一人にしておいて。	I'm sorry... Leave me alone for a while.	
+DATA_MAT2_MAT21_A2.PAC_3.86.0	town	エト	おや？サラとベイリットが一緒に\nいるとはめずらしいな。\n仲直りでもしたかな……？	Oh? Sara and Bayrit together, that's rare. Have they made up, I wonder...?	
+DATA_MAT2_MAT21_A2.PAC_3.86.1	town	ベイリット	……あたしはあんな軟弱な男が\n戦闘に参加するその神経が	...All I said was, I don't get how a wimp like that has the nerve	
+DATA_MAT2_MAT21_A2.PAC_3.86.2	town	ベイリット	わからないって言っただけ\nじゃない！	to join the fighting!	
+DATA_MAT2_MAT21_A2.PAC_3.86.3	town	サラ	[AF3C]……だぁかぁらぁ！	[AF3C]...Like I SAID!	
+DATA_MAT2_MAT21_A2.PAC_3.86.4	town	サラ	なぜ魔族のアンタがそんなこと\n心配する必要があるのかって\n言ってんのよ！	Why would a demon like you need to worry about that?!	
+DATA_MAT2_MAT21_A2.PAC_3.86.5	town	ベイリット	あんなやつが闘いに\n参加したところで\n戦力になると思ってるの⁉	You really think a guy like that will be any use in a fight?!	
+DATA_MAT2_MAT21_A2.PAC_3.86.6	town	サラ	あたし達の戦力がへって\nうれしいのはアンタ達\nルシフォン軍でしょうが！	If our fighting strength drops, the ones who'd be happy are you lot in Lushifon's army!	
+DATA_MAT2_MAT21_A2.PAC_3.86.7	town	サラ	ロイドンが死んだら大変なのは\nアタシ達の方でしょ！	If Roydon dies, we're the ones in big trouble!	
+DATA_MAT2_MAT21_A2.PAC_3.86.8	town	ベイリット	どこが大変なのよ、あんな\n役たたずが死んだところで！	What trouble?! So what if a useless guy like that dies!	
+DATA_MAT2_MAT21_A2.PAC_3.86.9	town	サラ	困るわよ！	It'd be a real problem!	
+DATA_MAT2_MAT21_A2.PAC_3.86.10	town	ベイリット	どうしてっ⁉	Why?!	
+DATA_MAT2_MAT21_A2.PAC_3.86.11	town	サラ	セーブができなくなるっっ！\n（きっぱり）	We wouldn't be able to save anymore!! (Firmly)	
+DATA_MAT2_MAT21_A2.PAC_3.86.12	town	エト	（……おいおい）	(...Hey now.)	
+DATA_MAT2_MAT21_A2.PAC_3.87.0	town	エト	……ロイドン？	...Roydon?	...Roydon?
+DATA_MAT2_MAT21_A2.PAC_3.87.1	town	ベイリット	そんなわけのわからないことで、	Over some nonsense like that,	
+DATA_MAT2_MAT21_A2.PAC_3.87.2	town	ベイリット	小説のために戦闘に参加したい\nっていう彼の希望をやめさせよう\nってわけ⁉\nあんた、それでも仲間なの⁉	you want to make him give up on joining the fighting for his novel?! And you call yourself his friend?!	
+DATA_MAT2_MAT21_A2.PAC_3.87.3	town	サラ	アンタに言われたかあないわよ！	You're the last one I want to hear that from!	
+DATA_MAT2_MAT21_A2.PAC_3.87.4	town	サラ	だいたいアンタ、ロイドンを戦闘\nに参加させたいの⁉\nやめさせたいのっ⁉言ってること\nが支離滅裂じゃないのっ‼	Anyway, do you WANT Roydon in the fighting?! Or do you want him out?! You're not making any sense at all!!	
+DATA_MAT2_MAT21_A2.PAC_3.88.0	town	エト	あ！ま……待て、ロイドン！\n今きてはいかん！	Ah! W... wait, Roydon! Don't come over now!	
+DATA_MAT2_MAT21_A2.PAC_3.88.1	town	サラ	まったく……なんなの、そのよく\nわかんない精神構造は……\nこれだから魔族ってゆーのはっ‼	Honestly... what's with that baffling way of thinking... This is why demons are so...!!	
+DATA_MAT2_MAT21_A2.PAC_3.88.2	town	ロイドン	……魔族？	...Demons?	
+DATA_MAT2_MAT21_A2.PAC_3.88.3	town	ベイリット	……あ⁉	...Ah?!	
+DATA_MAT2_MAT21_A2.PAC_3.88.4	town	ロイドン	誰が魔族なんだい？	Who's a demon?	
+DATA_MAT2_MAT21_A2.PAC_3.88.5	town	サラ	あ……それは……。	Ah... well, that's...	
+DATA_MAT2_MAT21_A2.PAC_3.88.6	town	ベイリット	や……やめ……！	D... don't...!	
+DATA_MAT2_MAT21_A2.PAC_3.88.7	town	サラ	フンっ、このベイリットよ！	Hmph, it's her, Bayrit!	
+DATA_MAT2_MAT21_A2.PAC_3.89.0	town	エト	よせ！やめないかサラ！	Enough! Stop it, Sara!	
+DATA_MAT2_MAT21_A2.PAC_3.89.1	town	サラ	くっ……。	Ngh...	
+DATA_MAT2_MAT21_A2.PAC_3.90.2	town	エト	ロ、ロイドン……実はな……。	R-Roydon... the truth is...	
+DATA_MAT2_MAT21_A2.PAC_3.90.3	town	ベイリット	よしてよ！自分のことくらい\n自分で説明できるわよ！	Don't! I can explain myself well enough on my own!	
+DATA_MAT2_MAT21_A2.PAC_3.90.4	town	ロイドン	……それで、どういうこと\nなんだい？	...So, what's this all about?	
+DATA_MAT2_MAT21_A2.PAC_3.90.5	town	ベイリット	……さ、サラの言ってたことは\n……本当よ……あたしは……	...Wh-what Sara said... is true... I'm...	
+DATA_MAT2_MAT21_A2.PAC_3.90.6	town	ベイリット	魔界四天王・ルシフォンの\n配下なのよっ！	a servant of Lushifon, one of the Four Heavenly Kings of the Demon World!	
+DATA_MAT2_MAT21_A2.PAC_3.90.7	town	ロイドン	ほ、本当かい⁉	R-really?!	
+DATA_MAT2_MAT21_A2.PAC_3.90.8	town	ベイリット	ほ、本当よ……。\n驚いたでしょう？	Y-yes, really... You're shocked, aren't you?	
+DATA_MAT2_MAT21_A2.PAC_3.90.10	town	ロイドン	ああ、驚いたとも！\nすごいぞ！こんなこと予想も\nしてなかった！	Yes, I'm shocked all right! This is amazing! I never saw this coming!	
+DATA_MAT2_MAT21_A2.PAC_3.90.11	town	ロイドン	これはすごい小説が書けそうだ‼	I could write an amazing novel out of this!!	
+DATA_MAT2_MAT21_A2.PAC_3.90.13	town	ベイリット	ろ……ロイドン？	R... Roydon?	
+DATA_MAT2_MAT21_A2.PAC_3.90.14	town	ロイドン	なんだい？ベイリット。	What is it, Bayrit?	
+DATA_MAT2_MAT21_A2.PAC_3.90.15	town	ベイリット	あの……あたしのこと……\n怖くない……の？	Um... you're not... scared of me...?	
+DATA_MAT2_MAT21_A2.PAC_3.90.16	town	ロイドン	怖い？……どうして？	Scared? ...Why?	
+DATA_MAT2_MAT21_A2.PAC_3.90.17	town	ベイリット	どうして……って……あたしは\n魔族なのよ！	Why...? Because... I'm a demon!	
+DATA_MAT2_MAT21_A2.PAC_3.90.18	town	ベイリット	それも、あなた達の敵、\nルシフォンの配下で、あなた達の\n心を乱すために仲間のふりをして\nもぐりこんでいたのよ！	And not just that, I serve your enemy Lushifon! I pretended to be your comrade and snuck in to throw your hearts into turmoil!	
+DATA_MAT2_MAT21_A2.PAC_3.90.19	town	ベイリット	そんな女……。	A woman like that...	
+DATA_MAT2_MAT21_A2.PAC_3.90.20	town	ロイドン	でも、今は違うんだろう？	But that's not who you are now, right?	
+DATA_MAT2_MAT21_A2.PAC_3.90.21	town	ロイドン	今の君は、僕達の仲間だ。\nそうなんだろう、エト君？	Right now, you're one of our comrades. Isn't that so, Eto-kun?	
+DATA_MAT2_MAT21_A2.PAC_3.90.22	town	エト	ああ……ロイドンの言う\nとおりだとも。	Yes... Roydon's absolutely right.	
+DATA_MAT2_MAT21_A2.PAC_3.90.23	town	ベイリット	あたしを……嫌いにならないの？	You don't... hate me?	
+DATA_MAT2_MAT21_A2.PAC_3.90.24	town	ロイドン	嫌う理由なんかないさ。君は僕達\nの大切な仲間なんだから。	There's no reason to hate you. You're a precious comrade to us.	
+DATA_MAT2_MAT21_A2.PAC_3.90.26	town	ロイドン	じゃあ、僕はノートの整理を\nしなくちゃならないから。\nエト、また後で話にきてくれよ。	Well, I need to go sort out my notebooks. Eto, come by and talk again later.	
+DATA_MAT2_MAT21_A2.PAC_3.90.27	town	エト	ああ、わかった。	Yes, I will.	
+DATA_MAT2_MAT21_A2.PAC_3.91.0	town	ベイリット	ロイドン……あなたって人は……。	Roydon... you really are...	
+DATA_MAT2_MAT21_A2.PAC_3.92.0	town	ベイリット	ああ……あたしは……\nロイドンが好き……	Ah... I... I love Roydon...	
+DATA_MAT2_MAT21_A2.PAC_3.92.1	town	ベイリット	では……ルシフォン様に対する\n気持ちは⁉この気持ちは……\nうそだというの？わからない……。	Then... what about my feelings for Lushifon-sama?! Are those feelings... a lie? I don't know...	
+DATA_MAT2_MAT21_A2.PAC_3.92.2	town	エト	（魔族といっても……人を愛する\n気持ちは我々と変わりはしない。\n……そうだとも）	(Demon or not... the feeling of loving someone is no different from ours. ...That's right.)	
+DATA_MAT2_MAT21_A2.PAC_3.93.0	town	ロイドン	エト……僕は決心したよ。	Eto... I've made up my mind.	Eto... I've made up my mind.
+DATA_MAT2_MAT21_A2.PAC_3.93.1	town	エト	決心したって……何をだ？	Made up your mind... about what?	
+DATA_MAT2_MAT21_A2.PAC_3.93.2	town	ロイドン	決まってるじゃないか。\n僕も君達と一緒に闘うんだ。	Isn't it obvious? I'm going to fight alongside you all.	
+DATA_MAT2_MAT21_A2.PAC_3.93.3	town	エト	ほ、本気かロイドン⁉	A-are you serious, Roydon?!	
+DATA_MAT2_MAT21_A2.PAC_3.94.0	town	ロイドン	もちろん本気さ……正直言って恐いけど、\nセイラと相談して決めたことなんだ。	Of course I'm serious... Honestly, I'm scared, but I decided it after talking it over with Sayla.	Of course I'm serious... Honestly, I'm scared, but I talked it over with Sayla and decided.
+DATA_MAT2_MAT21_A2.PAC_3.95.0	town	ロイドン	もちろん本気さ……正直言って恐いけど、\n自分で考えて決めたことなんだ。	Of course I'm serious... Honestly, I'm scared, but it's what I decided for myself.	Of course I'm serious... Honestly, I'm scared, but I thought it over and decided myself.
+DATA_MAT2_MAT21_A2.PAC_3.96.0	town	ロイドン	ベイリットのこともあったしね。	There was the business with Bayrit, too.	
+DATA_MAT2_MAT21_A2.PAC_3.96.1	town	ロイドン	この冒険をもっと深く書きこんでいくには、\n自分自身がもう一歩ふみこむ必要があると\n思うんだ。	To write about this adventure in more depth, I think I need to get more involved in it myself.	
+DATA_MAT2_MAT21_A2.PAC_3.97.0	town		……もっとリアルな文章を書くためには、\nみんなと一緒に闘うしか方法がないことに\n気づいたんだ。	...I realized that the only way to write more realistic prose is to fight alongside everyone.	
+DATA_MAT2_MAT21_A2.PAC_3.97.1	town	エト	ロイドン、君一人じゃ部隊は\n作れないだろう？	Roydon, you can't form a squad all by yourself, can you?	
+DATA_MAT2_MAT21_A2.PAC_3.97.2	town	ロイドン	この街に隠れてた連中を見つけたよ。	I found some folks who were hiding in this town.	
+DATA_MAT2_MAT21_A2.PAC_3.97.4	town	ロイドン	これでさらにリアルな冒険小説が書けるぞ。\n……エト君、期待しててくれ‼	Now I can write an even more realistic adventure novel. ...Eto-kun, look forward to it!!	
+DATA_MAT2_MAT21_A2.PAC_3.98.1	town	エト	大丈夫かな……。	Will he be all right...	Will he be all right...
+DATA_MAT2_MAT21_A2.PAC_3.98.2	town	ロイドン	エト君に迷惑をかけるつもりはないよ……\n自分の命は、自分で守るつもりさ。	I don't intend to be a burden to you, Eto-kun... I plan to protect my own life.	I don't intend to be a burden to you, Eto... I plan to protect my own life.
+DATA_MAT2_MAT21_A2.PAC_3.98.3	town	ロイドン	さあさあエト君、そんな顔をしてないで船旅\nのことを僕に話してくれよ。\n……今日は何色のノートがいい？	Come on, Eto-kun, don't make that face. Tell me about the voyage. ...What color notebook would you like today?	
+DATA_MAT2_MAT21_A2.PAC_3.99.0	town	ロイドン	やあ、エト君。\nまた話を聞かせてくれるんだね。	Hi, Eto-kun. You're going to tell me another story, right?	
+DATA_MAT2_MAT21_A2.PAC_3.99.1	town	ロイドン	さあて……エト君、何色がいい？	Now then... Eto-kun, what color would you like?	
+DATA_MAT2_MAT21_A2.PAC_3.100.0	town	ライナス	ちっ……あの脚のきれーな\nねーちゃんは、どこに\n行ったんだろ？	Tch... Where'd that babe with the pretty legs go?	
+DATA_MAT2_MAT21_A2.PAC_3.101.0	town	ライナス	ちっ、誰かをいぢめてやりたい\nなあ。	Tch, I wanna bully somebody.	
+DATA_MAT2_MAT21_A2.PAC_3.102.2	town	エト	お前がそこにいるからだ。	Because you're there.	Because you're there.
+DATA_MAT2_MAT21_A2.PAC_3.102.3	town	ライナス	俺がここにいるのは、\n俺様の勝手だい‼	Where I hang out is my own business!!	
+DATA_MAT2_MAT21_A2.PAC_3.103.0	town	ライナス	……お前なんか大嫌いだっ‼	...I hate you!!	
+DATA_MAT2_MAT21_A2.PAC_3.104.0	town	ラスカス	ライムリン大陸には初めてきたが\n……人間の匂いが充満してて、\n気分が悪くなってくる。	This is my first time on the Limerin continent, but... the stench of humans is everywhere, and it's making me sick.	This is my first time on the Limerin continent... The whole place reeks of humans. It's making me sick.
+DATA_MAT2_MAT21_A2.PAC_3.105.1	town	ラスカス	私に話しかけるな……ついつい\nしゃべってしまうではないか。	Don't talk to me... You'll make me start chatting despite myself.	Don't talk to me... You'll make me start chatting despite myself.
+DATA_MAT2_MAT21_A2.PAC_3.107.0	town	サイレス	私に近づくなと言っているだろう。\n……人間の匂いがつくと、砦に\n戻った時に嫌われるからな。	I told you to stay away from me. ...If I get the human smell on me, they'll shun me when I go back to the fortress.	
+DATA_MAT2_MAT21_A2.PAC_3.108.5	town	ベンガル	……悪いやつの懐に飛び込み、\nあることないこと、\n重箱のすみをほじくるように\n暴きたててやるうっ‼	...I'll leap into the villains' midst and expose everything, true or not, digging into every last nook and cranny!!	
+DATA_MAT2_MAT21_A2.PAC_3.108.6	town	エト	こいつ……変なやつだな。	This guy... is a strange one.	
+DATA_MAT2_MAT21_A2.PAC_3.108.8	town	ベンガル	……私の仲間は、\nこの港街で木箱の中にじーっと\n隠れていたんだぞ‼	...My comrades hid in crates in this port town, staying perfectly still!!	
+DATA_MAT2_MAT21_A2.PAC_3.108.9	town	エト	別に……\nいばることじゃないと思うが。	Well... I don't think that's anything to brag about.	
+DATA_MAT2_MAT21_A2.PAC_3.111.0	town	エト	よーし、みんな‼\nまたルシフォン軍と\n闘う時がきた‼	All right, everyone!! It's time to fight Lushifon's army again!!	
+DATA_MAT2_MAT21_A2.PAC_3.112.0	town	ナターシャ	エト、出発するのね。	Eto, we're setting out?	Eto, we're setting out?
+DATA_MAT2_MAT21_A2.PAC_3.112.1	town	エト	ナターシャ、みんなを\n集めてくれ‼マルクスの村に\n向かって出発するぞ‼	Natasha, gather everyone!! We're setting out for the village of Marcus!!	
+DATA_MAT2_MAT21_A2.PAC_3.113.0	town	エト	いや……まだ出発はしないぞ。	No... we're not setting out yet.	
+DATA_MAT2_MAT21_A2.PAC_3.114.0	town	エト	まだだ……もう少し、休んでから\n出発しよう。	Not yet... Let's rest a little longer before we set out.	Not yet... Let's rest a little longer before we set out.
+DATA_MAT2_MAT21_A2.PAC_3.115.1	town	エト	本もぼろぼろだ……タイトルすら\n読むことができない。	The books are in tatters too... I can't even read the titles.	
+DATA_MAT2_MAT21_A2.PAC_3.117.0	town	エト	絵まで破くとは……ルシフォン軍\nもひどいことをするな。	Even tearing up the paintings... Lushifon's army does some awful things.	
+DATA_MAT2_MAT21_A2.PAC_3.118.0	town		エトは力の種を8個見つけた‼	Eto found Seed of Power x8!!	
+DATA_MAT2_MAT21_A2.PAC_3.121.0	town		エトは守りの種を8個見つけた‼	Eto found Seed of Defense x8!!	
+DATA_MAT2_MAT21_A2.PAC_3.124.0	town	エト	やっと海をこえたな……次は……\nいや、闘いの事を考えるのは今は\nよそう。	We've finally crossed the sea... Next... no, let's not think about fighting right now.	
+DATA_MAT2_MAT21_A2.PAC_3.124.1	town	エト	さてと……おや、なんだ？\nああ……誰かを呼んで\nデート出来る場所だったな……	Now then... Oh, what's this? Ah... this was a place where I can invite someone on a date...	
+DATA_MAT2_MAT21_A2.PAC_3.124.2	town	エト	ここで呼ばない手は\n無いではないか。	I'd be a fool not to invite someone here.	
+DATA_MAT2_MAT21_A2.PAC_3.127.0	town	エト	よかったな、ベイリット。	I'm glad for you, Bayrit.	
+DATA_MAT2_MAT21_A2.PAC_3.127.1	town	ベイリット	エト……あたし、分からないのよ。	Eto... I don't understand myself.	
+DATA_MAT2_MAT21_A2.PAC_3.127.3	town	ベイリット	ルシフォン様に忠誠をちかい……\n愛されたいと思っていた気持ち……。	I swore loyalty to Lushifon-sama... and wanted him to love me... those feelings...	
+DATA_MAT2_MAT21_A2.PAC_3.127.4	town	エト	ベイリットはロイドンが好きなのでは\nなかったのか？	Bayrit, weren't you in love with Roydon?	
+DATA_MAT2_MAT21_A2.PAC_3.127.5	town	ベイリット	あたしはロイドンが好き……\nでもルシフォン様は……	I love Roydon... but Lushifon-sama...	
+DATA_MAT2_MAT21_A2.PAC_3.127.6	town	ベイリット	ああ……分からない‼	Ah... I don't understand!!	
+DATA_MAT2_MAT21_A2.PAC_3.127.7	town	エト	ルシフォンとロイドンをくらべても\n仕方がないだろう。	There's no point comparing Lushifon and Roydon.	
+DATA_MAT2_MAT21_A2.PAC_3.127.9	town	エト	ベイリット……君の心の中には一人しか\nいないからだ。	Bayrit... because there's only one person in your heart.	
+DATA_MAT2_MAT21_A2.PAC_3.127.10	town	エト	それは君自身が一番よく知っているだろ？	You know that better than anyone, don't you?	
+DATA_MAT2_MAT21_A2.PAC_3.127.12	town	エト	ルシフォンに対する以前の君の気持ちは\n消えたんだ。	The feelings you used to have for Lushifon are gone.	
+DATA_MAT2_MAT21_A2.PAC_3.127.13	town	エト	ベイリット……君は今日生まれ変わったんだ。\nそう思えばいい。	Bayrit... today you were reborn. Think of it that way.	
+DATA_MAT2_MAT21_A2.PAC_3.127.14	town	ベイリット	生まれ……変わった……。	Reborn...	
+DATA_MAT2_MAT21_A2.PAC_3.127.15	town	エト	そう……それから自分の気持ちを考えるんだ。\n答えはそこにあるはずだ。	Yes... and then think about your own feelings. The answer should be there.	
+DATA_MAT2_MAT21_A2.PAC_3.127.16	town	ベイリット	……‼\n何かが分かった気がする……‼	...!! I feel like I understand something...!!	
+DATA_MAT2_MAT21_A2.PAC_3.127.17	town	エト	ベイリットはただの女の子なんだな。\nかわいいよ。	You're just an ordinary girl, Bayrit. You're cute.	
+DATA_MAT2_MAT21_A2.PAC_3.127.18	town	ベイリット	あたしが……？	Me...?	
+DATA_MAT2_MAT21_A2.PAC_3.127.19	town	エト	私には恋に悩むただの女の子に見えるぞ。	To me, you look like an ordinary girl troubled by love.	
+DATA_MAT2_MAT21_A2.PAC_3.127.20	town	ベイリット	てれるなあ……エト。\n……今日話せてうれしかった。	You're making me blush... Eto. ...I'm glad we talked today.	
+DATA_MAT2_MAT21_A2.PAC_3.128.1	town	マルレーネ	……どうしたんですか？\n急に黙りこんで。	...What's wrong? You've gone quiet all of a sudden.	
+DATA_MAT2_MAT21_A2.PAC_3.128.2	town	エト	ああ……考えていたんだ。	Ah... I was thinking.	
+DATA_MAT2_MAT21_A2.PAC_3.128.3	town	マルレーネ	……何をですか？	...About what?	
+DATA_MAT2_MAT21_A2.PAC_3.128.4	town	エト	私達も……いつかは別れ別れになる日が\n来るのだ……ということを。	That someday... the day will come when we all go our separate ways.	
+DATA_MAT2_MAT21_A2.PAC_3.128.6	town	エト	例えルシフォンを倒せたとしても……\n私にはその先というものはないのだからな。	Even if we manage to defeat Lushifon... there's no "after" for me.	
+DATA_MAT2_MAT21_A2.PAC_3.128.7	town	マルレーネ	エトさん……まさか、ルシフォンとの\n闘いで死ぬつもりなの⁉	Eto-san... you don't mean you intend to die in the battle with Lushifon?!	
+DATA_MAT2_MAT21_A2.PAC_3.128.8	town	エト	いや……そんな気はない。\nただ、そう感じただけの事だ。	No... I have no such intention. It's just a feeling I had.	
+DATA_MAT2_MAT21_A2.PAC_3.128.10	town	エト	私達はルシフォンを倒すために集まった。	We gathered together to defeat Lushifon.	
+DATA_MAT2_MAT21_A2.PAC_3.128.11	town	エト	だから、目的を果たせば、\nみんな去っていく……。	So once that goal is achieved, everyone will go their own way...	
+DATA_MAT2_MAT21_A2.PAC_3.128.12	town	マルレーネ	エトさん……私……。	Eto-san... I...	
+DATA_MAT2_MAT21_A2.PAC_3.128.13	town	エト	そう、マルレーネ……君とも別れることに\nなるのだろうね……きっと。	Yes, Marlene... I suppose I'll part ways with you too... surely.	
+DATA_MAT2_MAT21_A2.PAC_3.128.15	town	エト	もし、ルシフォンを倒せなかったら……\nいや、よそう。	If we can't defeat Lushifon... no, never mind.	
+DATA_MAT2_MAT21_A2.PAC_3.128.16	town	エト	こんな事は言うべきではなかった。	I shouldn't have said that.	
+DATA_MAT2_MAT21_A2.PAC_3.128.17	town	マルレーネ	‼エトさん……‼	!! Eto-san...!!	
+DATA_MAT2_MAT21_A2.PAC_3.128.18	town	エト	今となっては、君の正体が何であっても\nいい……	At this point, I don't care what you truly are...	
+DATA_MAT2_MAT21_A2.PAC_3.128.19	town	エト	ただ、ここまで仲間としてやってきて\nくれた事……感謝している。	I'm just grateful that you've stood with us as a comrade all this way.	
+DATA_MAT2_MAT21_A2.PAC_3.128.20	town	マルレーネ	あなたは……あなたっていう人は……。	You... you really are...	
+DATA_MAT2_MAT21_A2.PAC_3.128.21	town	エト	マ、マルレーネ……⁉	M-Marlene...?!	
+DATA_MAT2_MAT21_A2.PAC_3.128.22	town	マルレーネ	どうして……どうして私の前に現われたの\nですか‼どうして……‼	Why... why did you appear before me?! Why...!!	
+DATA_MAT2_MAT21_A2.PAC_3.128.24	town	マルレーネ	う……うっ……ううっ……。	Nn... sniff... *sob*...	
+DATA_MAT2_MAT21_A2.PAC_3.128.25	town	エト	……そうではないだろう。	...That's not how it was.	
+DATA_MAT2_MAT21_A2.PAC_3.128.27	town	エト	君が……私達の前に現われたのだ。	It was you... who appeared before us.	
+DATA_MAT2_MAT21_A2.PAC_3.128.30	town	マルレーネ	……ああ……なぜ？どうしてあなたなの？	...Ah... why? Why does it have to be you?	
+DATA_MAT2_MAT21_A2.PAC_3.128.31	town	マルレーネ	あの時私の前に立ったのが……\nあなたでなければよかったのに……‼	If only the one who stood before me that day... hadn't been you...!!	
+DATA_MAT2_MAT21_A2.PAC_3.128.32	town	エト	君はそう思っているのか？	Is that what you think?	
+DATA_MAT2_MAT21_A2.PAC_3.128.34	town	エト	私は……神と運命に感謝している。	I... am grateful to the gods and to fate.	
+DATA_MAT2_MAT21_A2.PAC_3.128.35	town	マルレーネ	どうして⁉何を……感謝していると言うの⁉	Why?! What is it... you're grateful for?!	
+DATA_MAT2_MAT21_A2.PAC_3.128.36	town	エト	こうして……君と再び出会えた事を。	That I've been able to meet you again... like this.	
+DATA_MAT2_MAT21_A2.PAC_3.128.37	town	マルレーネ	ああ……‼あなたは……ひどい人です‼	Ah...!! You're... a cruel man!!	
+DATA_MAT2_MAT21_A2.PAC_3.128.38	town	マルレーネ	私が魔族の女である事も……\nなぜここにいるのかも知っているくせに、\nそんな事を言うんですね‼	You know I'm a demon woman... and you know why I'm here, and still you say such things!!	
+DATA_MAT2_MAT21_A2.PAC_3.128.40	town	マルレーネ	私は……どうすればいいの？\n……うっ……ううっ……。	What... should I do? ...Sniff... *sob*...	
+DATA_MAT2_MAT21_A2.PAC_3.129.0	town	エト	おーい……ビアンカーっ。\n……寝ているんだな。	Hey... Biancaaa. ...She's asleep, then.	
+DATA_MAT2_MAT21_A2.PAC_3.129.1	town	エト	すごいいびきをかいていたりして……。\nいかん、ビアンカに失礼だな。	Maybe she's snoring up a storm... No, that's rude to Bianca.	
+DATA_MAT2_MAT21_A2.PAC_3.129.2	town	エト	またの機会にする……か。	Another time, then... I suppose.	
+DATA_MAT2_MAT21_A2.PAC_3.130.0	town	エト	ふむ……クラリスは寝ている様だ。\n次の街では話せるとよいのだが。	Hmm... Clarice seems to be asleep. I hope I can talk with her in the next town.	
+DATA_MAT2_MAT21_A2.PAC_3.130.1	town	エト	さてどうしたものか……。\nたまには一人でいるのもいいものだが……。\nやっぱりつまらんな。	Now what should I do...? Being alone now and then isn't bad... but it really is boring.	
+DATA_MAT2_MAT21_A2.PAC_3.131.0	town	エト	ふむ……メイフェアは寝ている様だ。\n次の街では話せるとよいのだが。	Hmm... Mayfair seems to be asleep. I hope I can talk with her in the next town.	
+DATA_MAT2_MAT21_A2.PAC_3.132.0	town	エト	今度の闘いが終わったら、\n少しはのんびり休みたいものだな。	Once this next battle is over, I'd like to rest and take it easy for a bit.	
+DATA_MAT2_MAT21_A2.PAC_3.132.1	town	ジーナ	そうね……少しゆっくりしたいな……。	Yeah... I'd like to relax a little too...	
+DATA_MAT2_MAT21_A2.PAC_3.132.2	town	エト	ジーナには、何か目的がありそうだな。	Gina, it looks like you've got something in mind.	
+DATA_MAT2_MAT21_A2.PAC_3.132.3	town	ジーナ	うん……あのね、\nカケルとゆっくりお話ししたいの。	Yeah... um, you see, I want to have a nice long talk with Kakeru.	
+DATA_MAT2_MAT21_A2.PAC_3.132.4	town	ジーナ	A：エッチな事でもするのか？\nB：ハイキングにでもいくのか？\nC：さあ……できるかな。	A: Gonna do something naughty?\nB: Going on a hike or something?\nC: Well... who knows if you can.	
+DATA_MAT2_MAT21_A2.PAC_3.133.1	town	ジーナ	……エト、そういう発言はおじさんの証拠よ。	...Eto, saying stuff like that proves you're an old man.	
+DATA_MAT2_MAT21_A2.PAC_3.133.2	town	エト	お……おじさん⁉	O... old man?!	
+DATA_MAT2_MAT21_A2.PAC_3.133.3	town	ジーナ	そうよ。下品な冗談はやめてよね。	That's right. Quit it with the dirty jokes.	
+DATA_MAT2_MAT21_A2.PAC_3.133.4	town	エト	おじさんはないだろ？	Isn't "old man" a bit much?	
+DATA_MAT2_MAT21_A2.PAC_3.133.5	town	ジーナ	だってそうなんだもん。エトって\nエッチでやらしーおじさんなんだわっ‼	But it's true. Eto, you're a dirty, pervy old man!!	
+DATA_MAT2_MAT21_A2.PAC_3.133.6	town	エト	おにーさんだっ‼	I'm a young man!!	
+DATA_MAT2_MAT21_A2.PAC_3.133.7	town	ジーナ	いーだっ‼エトのばかっ‼	Nyeh!! Eto, you dummy!!	
+DATA_MAT2_MAT21_A2.PAC_3.133.8	town	エト	まったくこれだから子供は……。\n冗談が通じないではないか。	Honestly, this is why kids are... They can't take a joke.	
+DATA_MAT2_MAT21_A2.PAC_3.134.0	town	エト	ハイキングにでもいくのか？	Going on a hike or something?	
+DATA_MAT2_MAT21_A2.PAC_3.134.1	town	ジーナ	そうなの！野原とか丘の上で\nおべんとう食べながら、	That's right! Out in a meadow or up on a hill, eating our packed lunches,	
+DATA_MAT2_MAT21_A2.PAC_3.134.2	town	ジーナ	いろんなお話をしたいの……。\nすてきだろうな……。	I want to talk about all kinds of things... It'd be so wonderful...	
+DATA_MAT2_MAT21_A2.PAC_3.134.3	town	エト	いつかできるようになるさ……	You'll be able to someday...	
+DATA_MAT2_MAT21_A2.PAC_3.134.4	town	エト	ルシフォンさえ倒せば、平和が来る。\nそうしたら……。	As long as we defeat Lushifon, peace will come. And then...	
+DATA_MAT2_MAT21_A2.PAC_3.134.5	town	ジーナ	そうね……いつか、そうできたらなあ……。	Yeah... I hope I can do that someday...	
+DATA_MAT2_MAT21_A2.PAC_3.134.6	town	エト	そう遠い事でもないさ。	It's not so far off.	
+DATA_MAT2_MAT21_A2.PAC_3.134.7	town	ジーナ	うん、がんばらなきゃ。その日のためにも‼	Yeah, I've gotta do my best. For that day, too!!	
+DATA_MAT2_MAT21_A2.PAC_3.134.8	town	エト	その意気だ、ジーナ。	That's the spirit, Gina.	
+DATA_MAT2_MAT21_A2.PAC_3.134.9	town	エト	未来は自分で切り開くものだからな。\nそれにはまず今の自分をそうなる様に\n変えていかなきゃならないからな。	The future is something you carve out yourself. And to do that, first you have to change who you are now so you can get there.	
+DATA_MAT2_MAT21_A2.PAC_3.134.10	town	ジーナ	そうね。ハイキングのためにがんばろっと‼	Right. I'll do my best for the hike!!	
+DATA_MAT2_MAT21_A2.PAC_3.134.11	town	エト	（少し違う気がするが……。）	(I feel like that's a little different...)	
+DATA_MAT2_MAT21_A2.PAC_3.135.0	town	エト	さあ……できるかな。	Well... who knows if you can.	
+DATA_MAT2_MAT21_A2.PAC_3.135.1	town	ジーナ	……そうよね……カケルがOKして\nくれなかったら……できないもんね。	...Yeah, I guess... If Kakeru doesn't say OK... I can't, can I.	
+DATA_MAT2_MAT21_A2.PAC_3.135.2	town	エト	あ、いや、ジーナ……そういう意味じゃない。	Ah, no, Gina... that's not what I meant.	
+DATA_MAT2_MAT21_A2.PAC_3.135.4	town	エト	それだけ時間が取れるかどうか、\nという意味で言ったんだ。誤解しないでくれ。	I meant whether you'd be able to find that much time. Don't get the wrong idea.	
+DATA_MAT2_MAT21_A2.PAC_3.135.5	town	ジーナ	そうだよね……うん、みんな一生けん命\n闘っている最中に、	Yeah, I guess... while everyone's fighting as hard as they can,	
+DATA_MAT2_MAT21_A2.PAC_3.135.6	town	ジーナ	私だけがうかれていても……\n周りに悪いもんね……。	if I'm the only one getting all giddy... that's not fair to everyone else...	
+DATA_MAT2_MAT21_A2.PAC_3.135.9	town	エト	そう気を落とすなよ。ルシフォンを倒せば\nいくらだって遊べるんだから。	Don't be so down. Once we defeat Lushifon, you can have all the fun you want.	
+DATA_MAT2_MAT21_A2.PAC_3.135.10	town	エト	ジーナだってルシフォンを倒さなければ\nならない理由があるから、\n私達とこうして闘っているんだろ？	You've got your own reason to defeat Lushifon too, Gina. That's why you're fighting with us like this, right?	
+DATA_MAT2_MAT21_A2.PAC_3.135.12	town	エト	じゃあがんばればいい。\nそれからでも遅くはないさ。	Then just do your best. It won't be too late after that.	
+DATA_MAT2_MAT21_A2.PAC_3.135.13	town	ジーナ	そうね、そうだよね、\nあせらなくてもいいよね？	Yeah, you're right. I don't have to rush, do I?	
+DATA_MAT2_MAT21_A2.PAC_3.135.14	town	ジーナ	私……何をあせってたんだろう？\nエト、変な事言ってごめんね。もう大丈夫。\n私、がんばるからね。	What... was I rushing for? Eto, sorry for saying weird stuff. I'm fine now. I'll do my best.	
+DATA_MAT2_MAT21_A2.PAC_3.136.0	town	エト	パンドラ……何か悩み事でもあるのか？	Pandora... is something troubling you?	
+DATA_MAT2_MAT21_A2.PAC_3.136.1	town	パンドラ	別にないわよ。	Not really.	
+DATA_MAT2_MAT21_A2.PAC_3.136.2	town	エト	そうか……ならいいのだが。	I see... Then that's fine.	
+DATA_MAT2_MAT21_A2.PAC_3.136.3	town	パンドラ	あら……心配してくれてるの？	Oh... are you worried about me?	
+DATA_MAT2_MAT21_A2.PAC_3.136.4	town	エト	当たり前じゃないか。	Of course I am.	
+DATA_MAT2_MAT21_A2.PAC_3.136.6	town	エト	だって私達は仲間だろ？	We're comrades, aren't we?	
+DATA_MAT2_MAT21_A2.PAC_3.136.7	town	パンドラ	……仲間……だけ？	...Just... comrades?	
+DATA_MAT2_MAT21_A2.PAC_3.136.8	town	エト	パンドラ……私に何を言ってほしいのだ？	Pandora... what do you want me to say?	
+DATA_MAT2_MAT21_A2.PAC_3.136.9	town	パンドラ	いいのよ……仲間なら仲間として\n心配してくれてる……それだけで。	It's fine... As long as you worry about me as a comrade... that's enough.	
+DATA_MAT2_MAT21_A2.PAC_3.136.10	town	エト	……パンドラ、私がなぜこうやって君だけと\n話をしていると思っているんだ？	...Pandora, why do you think I'm here talking with you alone like this?	
+DATA_MAT2_MAT21_A2.PAC_3.136.12	town	エト	仲間として……という言葉に間違いはない。	I meant it when I said "as a comrade."	
+DATA_MAT2_MAT21_A2.PAC_3.136.13	town	エト	しかし仲間の中でも私にとって大切な人は\nいるんだ。\nな、パンドラ？	But even among my comrades, there is someone especially dear to me. Right, Pandora?	
+DATA_MAT2_MAT21_A2.PAC_3.136.14	town	パンドラ	エト……。\n私……うれしい……。	Eto... I'm... so happy...	
+DATA_MAT2_MAT21_A2.PAC_3.137.1	town	サラ	何よ？話がないなら帰るわよ。\n忙しいんだから。	What? If you've got nothing to say, I'm leaving. I'm busy, you know.	
+DATA_MAT2_MAT21_A2.PAC_3.137.2	town	エト	私はサラと話がしたいのだ。\nそれだけの理由ではいけないか？	I want to talk with you, Sara. Is that not reason enough?	
+DATA_MAT2_MAT21_A2.PAC_3.137.3	town	サラ	別にいいけどね……。	I don't mind, I guess...	
+DATA_MAT2_MAT21_A2.PAC_3.137.4	town	エト	……前から聞こうと思っていたのだが、\nその数珠はどうしたのだ？	...I've been meaning to ask you for a while. What's the story with those prayer beads?	
+DATA_MAT2_MAT21_A2.PAC_3.137.5	town	サラ	ああ……これ？\nこれは私の父の形見なのよ。	Oh... these? They're a keepsake from my late father.	
+DATA_MAT2_MAT21_A2.PAC_3.137.6	town	エト	サラのお父さん？形見……？\nす、すまない、悪い事を聞いてしまったな。	Your father, Sara? Your late father...? S-sorry, I shouldn't have asked.	
+DATA_MAT2_MAT21_A2.PAC_3.137.8	town	サラ	父様が世界にあるといわれる7つの宝玉を\n手に入れるため、旅にでたのよ。	Father set out on a journey to obtain the seven Orbs said to exist in the world.	
+DATA_MAT2_MAT21_A2.PAC_3.137.9	town	サラ	その宝玉を7つ持つ者は、1つだけ何でも\n望みをかなえてくれるって……	They say whoever holds all seven Orbs will have any one wish granted...	
+DATA_MAT2_MAT21_A2.PAC_3.137.10	town	サラ	そんな言い伝えだけを頼りに、\n父様は旅だったわ。	With nothing but that legend to go on, Father set out.	
+DATA_MAT2_MAT21_A2.PAC_3.137.11	town	エト	サラのお父さんは立派な人だったんだな。	Your father must have been a fine man, Sara.	
+DATA_MAT2_MAT21_A2.PAC_3.137.12	town	サラ	……で結局集まったはいいけど、最後の\n1つの宝玉を守っている	...Well, he did manage to collect all seven. But he was wounded fighting the monster guarding the last Orb...	
+DATA_MAT2_MAT21_A2.PAC_3.137.20	town	サラ	ごめんなさいね、ヘンな話して……。	I'm sorry, telling you such a weird story...	
+DATA_MAT2_MAT21_A2.PAC_3.137.21	town	エト	いや、かまわないさ。\nサラの違う一面が見れてうれしかったよ。	No, it's fine. I'm glad I got to see a different side of you, Sara.	
+DATA_MAT2_MAT21_A2.PAC_3.137.22	town	サラ	い、いやねえ……。\n照れちゃうじゃない。	O-oh, stop it... You're making me blush.	
+DATA_MAT2_MAT21_A2.PAC_3.138.0	town	エト	（あ、そうか……サラのお父さんは……。）	(Ah, that's right... Sara's father...)	
+DATA_MAT2_MAT21_A2.PAC_3.138.1	town	サラ	私の父はね……ばかな人だったわ……。	My father, you see... was a foolish man...	
+DATA_MAT2_MAT21_A2.PAC_3.138.2	town	サラ	世界にあるといわれる7つの宝玉を\n手に入れるため、旅にでたのよ。	He set out on a journey to obtain the seven Orbs said to exist in the world.	
+DATA_MAT2_MAT21_A2.PAC_3.138.13	town	エト	（だから必要以上に\n魔族をにくむのか……。）	(So that's why she hates demons more than she needs to...)	
+DATA_MAT2_MAT21_A2.PAC_3.139.0	town	エト	最近ロイドンとはどうなんだ？	How are things with Roydon lately?	
+DATA_MAT2_MAT21_A2.PAC_3.139.1	town	セイラ	なんだか忙しいみたい……\nずっとつくえに向かって書いてるわ。	He seems kind of busy... He's always at his desk, writing.	
+DATA_MAT2_MAT21_A2.PAC_3.139.2	town	エト	そうか……ところでセイラは\nロイドンの本を読んだ事があるかい？	I see... By the way, Sayla, have you ever read any of Roydon's books?	
+DATA_MAT2_MAT21_A2.PAC_3.139.3	town	セイラ	そういえばこの前……なんだったっけ……	Now that you mention it, the other day... what was it called...	
+DATA_MAT2_MAT21_A2.PAC_3.139.4	town	セイラ	とにかくヘンな名前の本を\nすすめられたんだけど、\n途中で寝ちゃったわ。	Anyway, he recommended some book with a weird title, but I fell asleep halfway through.	
+DATA_MAT2_MAT21_A2.PAC_3.139.5	town	エト	わっはっはっ‼\nセイラには読書は向かないのかな。	Wahahaha!! Maybe reading just isn't for you, Sayla.	
+DATA_MAT2_MAT21_A2.PAC_3.139.6	town	セイラ	そうじゃなくて‼\nつまんなかったの‼	That's not it!! It was boring!!	
+DATA_MAT2_MAT21_A2.PAC_3.139.7	town	エト	ロイドンの書いた本がか？	A book Roydon wrote?	
+DATA_MAT2_MAT21_A2.PAC_3.139.8	town	セイラ	……私には理解できないだけかもしれない\nけど……	...Maybe I just can't understand it, but...	
+DATA_MAT2_MAT21_A2.PAC_3.139.9	town	セイラ	とにかく難し過ぎるのよね、\n彼の書いた本って。	anyway, the books he writes are way too difficult.	
+DATA_MAT2_MAT21_A2.PAC_3.139.10	town	エト	でも彼は私達の冒険小説を\n書いているんだろ？	But he's writing an adventure novel about us, isn't he?	
+DATA_MAT2_MAT21_A2.PAC_3.139.11	town	セイラ	ええそうよ。でもロイドンは好きでも\nロイドンの書いた本は別ね。	Yes, he is. But loving Roydon is one thing, and the books Roydon writes are another.	
+DATA_MAT2_MAT21_A2.PAC_3.139.12	town	セイラ	A：ロイドンが泣くぞ。\nB：ロイドンが好きなら1さつぐらい……\nC：本までは理解出来ない様だな。	A: Roydon will cry.\nB: If you love Roydon, at least one book...\nC: Seems you can't understand his books.	
+DATA_MAT2_MAT21_A2.PAC_3.140.0	town	エト	そんな事ではロイドンが泣くぞ。	Talk like that will make Roydon cry.	
+DATA_MAT2_MAT21_A2.PAC_3.140.1	town	セイラ	だって……本当に難しいのよ。	But... they really are hard.	
+DATA_MAT2_MAT21_A2.PAC_3.140.2	town	エト	しかしロイドンにとっては自分で書いた本は\nもう一人の自分だ……	But to Roydon, a book he's written is another version of himself...	
+DATA_MAT2_MAT21_A2.PAC_3.140.3	town	エト	とまで言っていたがな……。	or so he even told me...	
+DATA_MAT2_MAT21_A2.PAC_3.140.4	town	セイラ	だめなものはだめなのっ‼\nエトも一度読んでみたらいいわ‼	No means no!! You should try reading one yourself, Eto!!	
+DATA_MAT2_MAT21_A2.PAC_3.140.5	town	セイラ	はい、これ。	Here, take this.	
+DATA_MAT2_MAT21_A2.PAC_3.140.6	town	エト	……ぱらぱらぱら……	...Flip flip flip...	
+DATA_MAT2_MAT21_A2.PAC_3.140.7	town	セイラ	ねえちょっと……ちゃんと読んでるの？	Hey, wait a minute... are you actually reading it?	
+DATA_MAT2_MAT21_A2.PAC_3.140.8	town	エト	（よ、読めないのだが……）	(I-I can't read it...)	
+DATA_MAT2_MAT21_A2.PAC_3.140.9	town	セイラ	彼の書き方ってすごく難しいのよ……。	The way he writes is really hard...	
+DATA_MAT2_MAT21_A2.PAC_3.140.10	town	セイラ	特にそこの23ページ目なんかね……って\nエト、聞いてるの⁉	Especially page 23 there... Hey, Eto, are you listening?!	
+DATA_MAT2_MAT21_A2.PAC_3.140.11	town	エト	……難しいな。	...It is difficult.	
+DATA_MAT2_MAT21_A2.PAC_3.140.12	town	セイラ	でしょ？私には無理よ、\nロイドンの本を理解する事は‼	Right? There's no way I can understand Roydon's books!!	
+DATA_MAT2_MAT21_A2.PAC_3.140.13	town	エト	……。\n（これ……何の本なんだろ？）	...... (What is this book even about?)	
+DATA_MAT2_MAT21_A2.PAC_3.141.0	town	エト	ロイドンが好きなら\n1さつぐらいは読んだらどうだ？	If you love Roydon, why not read at least one book?	
+DATA_MAT2_MAT21_A2.PAC_3.141.1	town	セイラ	そう思って読んでみたんだけど……\n私、本って苦手で……。	That's what I thought, so I tried... but I'm no good with books...	
+DATA_MAT2_MAT21_A2.PAC_3.141.2	town	エト	……そうだ、セイラのしゅみをロイドンに\n教えてあげる……というのはどうだ？	...I know, how about teaching Roydon your hobby, Sayla?	
+DATA_MAT2_MAT21_A2.PAC_3.141.3	town	セイラ	脚のお手入れ？ロイドンには無理よ。	Leg care? That's impossible for Roydon.	
+DATA_MAT2_MAT21_A2.PAC_3.141.4	town	エト	セイラは脚が全てだったな……。	For you, Sayla, legs are everything, aren't they...	
+DATA_MAT2_MAT21_A2.PAC_3.142.0	town	エト	本までは理解出来ない様だな。	Seems you can't understand his books.	
+DATA_MAT2_MAT21_A2.PAC_3.142.1	town	セイラ	私達って全然しゅみが違うのよね。	Our hobbies are totally different, you know.	
+DATA_MAT2_MAT21_A2.PAC_3.142.2	town	エト	つき合っているからといって、\n何もしゅみまで真似る必要はないさ。	Just because you're going out doesn't mean you have to copy each other's hobbies.	
+DATA_MAT2_MAT21_A2.PAC_3.142.4	town	エト	相手が自分にないものをもっているから……\n魅力を感じる事だってあるぜ。	Sometimes you're drawn to someone because they have what you don't.	
+DATA_MAT2_MAT21_A2.PAC_3.142.5	town	セイラ	そうよね……あ、じゃあこれはどうかしら？	That's true... Oh, then how about this?	
+DATA_MAT2_MAT21_A2.PAC_3.142.7	town	セイラ	交かん日記っ‼	A shared diary!!	
+DATA_MAT2_MAT21_A2.PAC_3.143.0	town	エト	ん？どうしたんだターニャン。\nやけに機嫌が良さそうだな。	Hm? What's up, Tanyan? You seem awfully cheerful.	
+DATA_MAT2_MAT21_A2.PAC_3.143.1	town	ターニャン	にゃにゃにゃ。\nにゃんにゃんにゃん。	Nyanyanya. Nyan nyan nyan.	
+DATA_MAT2_MAT21_A2.PAC_3.143.2	town	エト	ど……どうしたんだターニャン‼\nおちついて人間の言葉を話すんだ‼	Wh... what's wrong, Tanyan?! Calm down and speak human language!!	
+DATA_MAT2_MAT21_A2.PAC_3.143.3	town	ターニャン	今のは歌ってただけにゃん。	I was just singing, nya.	
+DATA_MAT2_MAT21_A2.PAC_3.143.4	town	エト	あ、そう……って違う‼	Oh, I see... wait, no!!	
+DATA_MAT2_MAT21_A2.PAC_3.143.5	town	エト	なぜそんなに機嫌がいいのかというのを\n聞いていたんだ。	I was asking why you're in such a good mood.	
+DATA_MAT2_MAT21_A2.PAC_3.143.6	town	ターニャン	にゃんにゃん。\nカケルが私の事をほめてくれたにゃん。	Nyan nyan. Kakeru praised me, nya.	
+DATA_MAT2_MAT21_A2.PAC_3.143.7	town	ターニャン	なんだか知らないけど私はカケルに\nほめられるとすごくうれしいにゃん。	I don't know why, but when Kakeru praises me, I get really happy, nya.	
+DATA_MAT2_MAT21_A2.PAC_3.143.8	town	エト	（ふむ、ターニャンはカケルの事が\n好きみたいだな。）	(Hmm, looks like Tanyan likes Kakeru.)	
+DATA_MAT2_MAT21_A2.PAC_3.143.9	town	エト	それはよかったじゃにゃいか。	Well, isn't that nyice for you.	
+DATA_MAT2_MAT21_A2.PAC_3.143.10	town	ターニャン	……エト、なんだか言葉使いが変だにゃん。	...Eto, the way you're talking is weird, nya.	
+DATA_MAT2_MAT21_A2.PAC_3.143.11	town	エト	そうか？私はターニャンに合わせている\nつもりにゃのだが？	Is it? I was trying to match the way you talk, nya know?	
+DATA_MAT2_MAT21_A2.PAC_3.143.12	town	ターニャン	私はそんなに変な言葉使いじゃないにゃん。	I don't talk that weird, nya.	
+DATA_MAT2_MAT21_A2.PAC_3.143.13	town	エト	うーん、私なりに多少アレンジして\nみたのだが、気に入らなかったみたいだな。	Hmm, I tried giving it my own little twist, but it seems you didn't like it.	
+DATA_MAT2_MAT21_A2.PAC_3.143.14	town	ターニャン	……あたりまえだにゃん。	...Of course not, nya.	
+DATA_MAT2_MAT21_A2.PAC_3.144.0	town	エト	ナターシャ、どうしたんだ？	Natasha, what's wrong?	
+DATA_MAT2_MAT21_A2.PAC_3.144.2	town	エト	……にしては元気がないぞ？	...You don't seem very lively, though.	
+DATA_MAT2_MAT21_A2.PAC_3.144.3	town	ナターシャ	エト……あなたの心のつらさを少しでも\n分かってあげられたら……って思うけど……。	Eto... I wish I could understand even a little of the pain in your heart... but...	
+DATA_MAT2_MAT21_A2.PAC_3.144.4	town	エト	……思うけど？	...But?	
+DATA_MAT2_MAT21_A2.PAC_3.144.5	town	ナターシャ	でもきっとその役目は、\n私よりマルレーネさんの方がいいのね。	But that role is surely better suited to Marlene-san than to me.	
+DATA_MAT2_MAT21_A2.PAC_3.144.7	town	ナターシャ	本当は……誰が好きなの？	Who... do you really love?	
+DATA_MAT2_MAT21_A2.PAC_3.144.8	town	ナターシャ	A：マルレーネ\nB：ナターシャ\nC：……。	A: Marlene\nB: Natasha\nC: ......	
+DATA_MAT2_MAT21_A2.PAC_3.145.0	town	エト	マルレーネ……なのかな。	Marlene... I suppose.	
+DATA_MAT2_MAT21_A2.PAC_3.145.1	town	ナターシャ	やっぱりそうなの……。	So it's true...	
+DATA_MAT2_MAT21_A2.PAC_3.145.2	town	エト	私はカケルとは違うんだ、\n分かってくれるな、ナターシャ？	I'm not the same as Kakeru. You understand that, don't you, Natasha?	
+DATA_MAT2_MAT21_A2.PAC_3.145.3	town	ナターシャ	そのつもりなんだけど……	I'm trying to, but...	
+DATA_MAT2_MAT21_A2.PAC_3.145.4	town	ナターシャ	でもエトがマルレーネさんを好きという\n事は……って……私、またバカな事を\n考えちゃうわ……。	if you love Marlene-san, Eto, then that means... Oh... I'm thinking silly things again...	
+DATA_MAT2_MAT21_A2.PAC_3.145.6	town	ナターシャ	ううん、でももう大丈夫‼\n心配しないで‼	No, but I'm fine now!! Don't worry!!	
+DATA_MAT2_MAT21_A2.PAC_3.145.7	town	エト	そうか、分かってくれるか。	I see. So you do understand.	
+DATA_MAT2_MAT21_A2.PAC_3.145.8	town	ナターシャ	私が好きなのはカケル……\nエトではないのね？	The one I love is Kakeru... not you, Eto, right?	
+DATA_MAT2_MAT21_A2.PAC_3.145.9	town	エト	そうやっていわれると傷つくな……。	It hurts to hear it put that way...	
+DATA_MAT2_MAT21_A2.PAC_3.145.10	town	ナターシャ	い、いやだわ、エト……。	O-oh, stop it, Eto...	
+DATA_MAT2_MAT21_A2.PAC_3.145.11	town	エト	本当さ。	I mean it.	
+DATA_MAT2_MAT21_A2.PAC_3.145.12	town	ナターシャ	……でもエトの事、マルレーネさんにも\n理解してもらえるといいのにね。	...But I hope Marlene-san can come to understand you too, Eto.	
+DATA_MAT2_MAT21_A2.PAC_3.145.14	town	ナターシャ	そんな悲しい目をしないで。	Don't look at me with such sad eyes.	
+DATA_MAT2_MAT21_A2.PAC_3.145.15	town	ナターシャ	大丈夫よ、未来は変わっているわ。\nだからマルレーネさんとエトは\nきっとうまくいくはずよ……ね？	It's all right, the future has changed. So Marlene-san and you, Eto, will surely work out... right?	
+DATA_MAT2_MAT21_A2.PAC_3.145.16	town	エト	ナターシャ……ありがとう。	Natasha... thank you.	
+DATA_MAT2_MAT21_A2.PAC_3.146.0	town	エト	ナターシャだ。	It's Natasha.	
+DATA_MAT2_MAT21_A2.PAC_3.146.1	town	ナターシャ	……ウソ言わないで。	...Don't lie to me.	
+DATA_MAT2_MAT21_A2.PAC_3.146.3	town	ナターシャ	誰が見ても分かるわ‼	Anyone can see it!!	
+DATA_MAT2_MAT21_A2.PAC_3.146.4	town	ナターシャ	エトの心には私ではなくて\nマルレーネさんがいる事を……‼	That it's Marlene-san in your heart, Eto, not me...!!	
+DATA_MAT2_MAT21_A2.PAC_3.146.6	town	ナターシャ	それに私が好きなのはカケル、\nエトではないの‼	Besides, the one I love is Kakeru, not you, Eto!!	
+DATA_MAT2_MAT21_A2.PAC_3.146.7	town	ナターシャ	……エトじゃないのっ‼	...It's not you, Eto!!	
+DATA_MAT2_MAT21_A2.PAC_3.146.8	town	エト	……泣いてるのか？	...Are you crying?	
+DATA_MAT2_MAT21_A2.PAC_3.146.9	town	ナターシャ	だ、誰が泣くもんですか……‼	Wh-who'd ever cry...!!	
+DATA_MAT2_MAT21_A2.PAC_3.146.10	town	ナターシャ	私は強いんだもん……\n泣かない……わ……。	I'm strong... I won't... cry...	
+DATA_MAT2_MAT21_A2.PAC_3.146.11	town	エト	ナターシャ……すまない……。	Natasha... I'm sorry...	
+DATA_MAT2_MAT21_A2.PAC_3.146.12	town	ナターシャ	私……エトの事、好きになりかけていた……\nでもそれはエトを通してカケルを……	I... was starting to fall for you, Eto... But I was seeing Kakeru through you...	
+DATA_MAT2_MAT21_A2.PAC_3.146.13	town	ナターシャ	カケルだけを\nずっと見てきた事に気づいたの……。	I realized I'd only ever been looking at Kakeru, all along...	
+DATA_MAT2_MAT21_A2.PAC_3.146.15	town	ナターシャ	私……エトにひどい事をしてきたのよ。	I... I've been so cruel to you, Eto.	
+DATA_MAT2_MAT21_A2.PAC_3.146.16	town	ナターシャ	でもエトがマルレーネさんが\n好きなんだと分かった時、\n正直ほっとしたわ。	But when I found out you love Marlene-san, Eto, honestly, I was relieved.	
+DATA_MAT2_MAT21_A2.PAC_3.146.17	town	ナターシャ	そんな自分勝手な私が許せなくって……‼\nだって最低じゃない⁉	I can't forgive myself for being so selfish...!! I mean, isn't that the worst?!	
+DATA_MAT2_MAT21_A2.PAC_3.146.19	town	ナターシャ	……今はエトに優しくされると、\nとってもつらいの……ごめんなさい……。	...Right now, when you're kind to me, Eto, it really hurts... I'm sorry...	
+DATA_MAT2_MAT21_A2.PAC_3.147.1	town	ナターシャ	私には分かるの……エトの心の中には\nマルレーネさんがいるっていう事が。	I can tell... that it's Marlene-san in your heart, Eto.	
+DATA_MAT2_MAT21_A2.PAC_3.147.3	town	ナターシャ	私にあれだけ色々言ってくれたじゃない。\n今度は私がエトをはげます番ね。	You said so many things to me, didn't you? Now it's my turn to cheer you up, Eto.	
+DATA_MAT2_MAT21_A2.PAC_3.147.4	town	エト	わっはっはっ‼今度は逆だな。	Wahahaha!! The tables have turned this time.	
+DATA_MAT2_MAT21_A2.PAC_3.147.5	town	ナターシャ	うふふふ……うまくいくといいわね。	Hee hee hee... I hope it works out.	
+DATA_MAT2_MAT21_A2.PAC_3.147.7	town	ナターシャ	カケルがマルレーネさんの事を\n好きにならないように注意しなくっちゃ‼	I'll have to be careful Kakeru doesn't fall for Marlene-san!!	
+DATA_MAT2_MAT21_A2.PAC_3.147.8	town	エト	大丈夫、カケルはナターシャだけさ。	Don't worry, Kakeru only has eyes for you, Natasha.	
+DATA_MAT2_MAT21_A2.PAC_3.147.9	town	エト	私がカケルの時は\nナターシャだけだったのだから……。	After all, when I was Kakeru, there was only you, Natasha...	
+DATA_MAT2_MAT21_A2.PAC_3.147.10	town	ナターシャ	結局またエトにはげまされてしまったわ。	In the end, Eto, you cheered me up again.	
+DATA_MAT2_MAT21_A2.PAC_3.147.11	town	エト	じゃあ今度はナターシャに\nはげましてもらおうかな？	Then maybe next time I'll have you cheer me up, Natasha?	
+DATA_MAT2_MAT21_A2.PAC_3.147.12	town	ナターシャ	ええ‼まかせといて。	Yes!! Leave it to me.	
+DATA_MAT2_MAT21_A2.PAC_3.148.0	town	エト	ネレイド、君から見て、カケルをどう思う？	Nereid, what do you think of Kakeru?	
+DATA_MAT2_MAT21_A2.PAC_3.148.1	town	ネレイド	え、ええ⁉それ……どういう意味ですか？	Wh-what?! What... do you mean by that?	
+DATA_MAT2_MAT21_A2.PAC_3.148.2	town	エト	どういう意味……って？	What do I mean...?	
+DATA_MAT2_MAT21_A2.PAC_3.148.3	town	ネレイド	私に……カケルさんと恋人になれって\nいうんですか？	Are you telling me... to become Kakeru-san's girlfriend?	
+DATA_MAT2_MAT21_A2.PAC_3.148.4	town	エト	ま、まて……ネレイド……。	W-wait... Nereid...	
+DATA_MAT2_MAT21_A2.PAC_3.148.5	town	ネレイド	ひどい……私の気持ちは知ってるくせに‼	That's cruel... when you know how I feel!!	
+DATA_MAT2_MAT21_A2.PAC_3.148.6	town	エト	……私は、カケルの剣士としての闘いぶりは\nどうか、というつもりで聞いたんだが……。	...I only meant to ask what you thought of how Kakeru fights as a swordsman...	
+DATA_MAT2_MAT21_A2.PAC_3.148.7	town	ネレイド	え？あ……そうなんですか……あはは。\n私、かんちがいしちゃいました。	Huh? Oh... is that all... Ahaha. I got the wrong idea.	
+DATA_MAT2_MAT21_A2.PAC_3.148.8	town	エト	……そうか。	...I see.	...I see.
+DATA_MAT2_MAT21_A2.PAC_3.148.9	town	ネレイド	……帰ります。	...I'm going back.	
+DATA_MAT2_MAT21_A2.PAC_3.148.10	town	エト	もう帰るのか？	Leaving already?	
+DATA_MAT2_MAT21_A2.PAC_3.148.11	town	ネレイド	それって……\nいい意味に取ってもいいんですか？	Is it... all right if I take that the good way?	
+DATA_MAT2_MAT21_A2.PAC_3.148.12	town	エト	いい意味……というと？	The good way... meaning?	
+DATA_MAT2_MAT21_A2.PAC_3.148.13	town	ネレイド	や、やだあ、エトさんってば。	O-oh, stop it, Eto-san.	
+DATA_MAT2_MAT21_A2.PAC_3.148.14	town	ネレイド	女の子の口から言うなんて\n恥ずかしいじゃないですか。	It's embarrassing to make a girl say it herself.	
+DATA_MAT2_MAT21_A2.PAC_3.148.15	town	エト	（……ネ、ネレイドって複雑な子だ……。）	(...N-Nereid is a complicated girl...)	
+DATA_MAT2_MAT21_A2.PAC_3.149.0	town	エト	さすがのネプチューンも闘いでつかれた\n様だな……ぐっすり寝ているんだろう。	Even Neptune seems worn out from the fighting... She must be fast asleep.	
+DATA_MAT2_MAT21_A2.PAC_3.150.0	town	エト	ん？どうしたロザリンド、まだ元気そうで\n元気じゃない状態を続けているのか？	Hm? What's up, Rosalind? Are you still keeping up that "looks fine but isn't" state of yours?	
+DATA_MAT2_MAT21_A2.PAC_3.150.1	town	エト	その状態は身体に悪いから、一週間に\n一回くらいにしておけとあれほど……	I told you over and over, that state is bad for your health, so keep it to about once a week...	
+DATA_MAT2_MAT21_A2.PAC_3.150.3	town	エト	……様子が変だな。\n悩み事か？	...You're acting strange. Something on your mind?	
+DATA_MAT2_MAT21_A2.PAC_3.150.4	town	ロザリンド	エトだから言うわね……私、カケルの事を\n好きになっちゃったみたいなの。	I'm only telling you because it's you, Eto... I think I've fallen for Kakeru.	
+DATA_MAT2_MAT21_A2.PAC_3.150.5	town	エト	ふむふむ……そういう時はだな……？	Hmm, hmm... At a time like that, you should...?	
+DATA_MAT2_MAT21_A2.PAC_3.150.7	town	エト	なにいぃぃ⁉	Whaaaat?!	
+DATA_MAT2_MAT21_A2.PAC_3.150.8	town	ロザリンド	そんなに、大きな声を出さないでよ。	Don't shout so loud.	
+DATA_MAT2_MAT21_A2.PAC_3.150.9	town	エト	ろ、ろざりんどはせいるがすきなんじゃ\nなかったのか？	b-b-but rosalind, i thought you liked seil?	
+DATA_MAT2_MAT21_A2.PAC_3.150.10	town	ロザリンド	エト、セリフが全部ひらがなになってるわよ。	Eto, your lines have gone all lowercase.	
+DATA_MAT2_MAT21_A2.PAC_3.150.11	town	エト	す、すまん。\nちょっと頭がこんらんしてしまった。	S-sorry. My head got a little scrambled.	
+DATA_MAT2_MAT21_A2.PAC_3.150.12	town	ロザリンド	私ね、セイルも好きだけど、\nカケルも同じくらい好きなの。	You see, I like Seil, but I like Kakeru just as much.	
+DATA_MAT2_MAT21_A2.PAC_3.150.13	town	ロザリンド	……でね、こんな時はどうしたらいいのか\n教えてほしいの。	...So, I want you to tell me what to do at a time like this.	
+DATA_MAT2_MAT21_A2.PAC_3.150.14	town	エト	うーん、そういう時はだな。自分の事を\nよく見てくれている方を……。	Hmm, at a time like that... the one who pays closer attention to you...	
+DATA_MAT2_MAT21_A2.PAC_3.150.15	town	ロザリンド	だったらカケルかな。	Then I guess Kakeru.	
+DATA_MAT2_MAT21_A2.PAC_3.150.16	town	エト	じ、じゃなくてだな。	N-no, what I mean is...	
+DATA_MAT2_MAT21_A2.PAC_3.150.17	town	エト	最初に自分が思っていた方を選んだほうが\nいいんじゃないか？	Wouldn't it be better to pick the one you had feelings for first?	
+DATA_MAT2_MAT21_A2.PAC_3.150.18	town	ロザリンド	やっぱりセイルかなあ……。	I guess it's Seil after all...	
+DATA_MAT2_MAT21_A2.PAC_3.150.19	town	エト	そ、そうだよ。\nセイルだよ、君には彼しかいない‼	Th-that's right. Seil it is, he's the only one for you!!	
+DATA_MAT2_MAT21_A2.PAC_3.150.20	town	ロザリンド	……なんかみょーに引っかかるけど、\nまあいいわ。	...Something about that feels weirdly off, but fine.	
+DATA_MAT2_MAT21_A2.PAC_3.150.21	town	ロザリンド	私、もう少し考えてみる。\n相談にのってくれてありがと、エト。	I'll think it over a bit more. Thanks for the advice, Eto.	
+DATA_MAT2_MAT21_A2.PAC_3.150.22	town	エト	はっはっはっ。いつでも相談にきたまえ。\n（たっ大変な事になってしまったあ‼）	Hahaha. Come to me for advice anytime. (Th-this has turned into a huge mess!!)	
+DATA_MAT2_MAT21_A2.PAC_3.151.0	town	エト	この闘いが終わったら、のんびり休みたい\nものだな。	Once this battle is over, I'd like to rest and take it easy.	
+DATA_MAT2_MAT21_A2.PAC_3.151.1	town	レア	そうね……エトさんとゆっくり話が\nしたいですね。	Yes... I'd like to have a nice long talk with you, Eto-san.	
+DATA_MAT2_MAT21_A2.PAC_3.151.2	town	レア	A：エッチな事でもするのか？\nB：ああ、つきあうとも。約束しよう。\nC：ああ……できたらいいな。	A: Gonna do something naughty?\nB: Sure, I'll keep you company. I promise.\nC: Yes... it'd be nice if we could.	
+DATA_MAT2_MAT21_A2.PAC_3.152.1	town	レア	……エトさんっていつもそんな事を\n言っているんですか？	...Do you always say things like that, Eto-san?	
+DATA_MAT2_MAT21_A2.PAC_3.152.2	town	エト	ほ、ほんのかるい冗談だ。そんなに怒るな。	J-just a little joke. Don't get so angry.	
+DATA_MAT2_MAT21_A2.PAC_3.152.4	town	エト	そう怒るなって……なっ？	Come on, don't be mad... okay?	
+DATA_MAT2_MAT21_A2.PAC_3.152.5	town	レア	……エトさんの……スケベ。	...Eto-san... you pervert.	
+DATA_MAT2_MAT21_A2.PAC_3.152.6	town	エト	う……いや、あのな……レア。\n今のはかるいジョークでだな。	Ugh... no, look... Rhea. That was just a little joke.	
+DATA_MAT2_MAT21_A2.PAC_3.152.7	town	レア	そんなエトさん……嫌いです。	When you're like that, Eto-san... I don't like you.	
+DATA_MAT2_MAT21_A2.PAC_3.152.8	town	エト	はっ……はは……は。	Ha... haha... ha.	
+DATA_MAT2_MAT21_A2.PAC_3.152.9	town	エト	（レアにこの手の冗談は通じないみたいだな。\n……これからは気をつけよう。）	(Seems this kind of joke doesn't work on Rhea. ...I'll be careful from now on.)	
+DATA_MAT2_MAT21_A2.PAC_3.153.3	town	エト	どうしたんだ？\nあまりうれしそうじゃないな。	What's wrong? You don't look very happy.	
+DATA_MAT2_MAT21_A2.PAC_3.153.4	town	レア	……だって、エトさんって……	...Well, Eto-san...	
+DATA_MAT2_MAT21_A2.PAC_3.153.5	town	レア	私の事なんて……どうでもいいんじゃ\nないかって……。	I thought maybe... you don't care about me at all...	
+DATA_MAT2_MAT21_A2.PAC_3.153.6	town	エト	な、何を突然言い出すんだ、レア。	Wh-what's this all of a sudden, Rhea?	
+DATA_MAT2_MAT21_A2.PAC_3.153.7	town	エト	そんな事はない。君は私の大切な人だ。\n私を信じるんだ……。\nレア、さあ私の目を見て見ろ。	That's not true. You're precious to me. Trust me... Rhea, come on, look me in the eyes.	
+DATA_MAT2_MAT21_A2.PAC_3.153.8	town	レア	……ぷっ、ふふふふっ。	...Pfft, hee hee hee hee.	
+DATA_MAT2_MAT21_A2.PAC_3.153.9	town	レア	エトさんってよくそんな事を平気で\n言えますね。	You can say things like that with a straight face, Eto-san.	
+DATA_MAT2_MAT21_A2.PAC_3.153.10	town	エト	……レア……もしかして\nしばいだった……ってか？	...Rhea... don't tell me... that was an act?	
+DATA_MAT2_MAT21_A2.PAC_3.153.11	town	レア	ふふふっ。あーおもしろかった。\nエトさん真剣になるんだもの。	Hee hee. Ahh, that was fun. You got so serious, Eto-san.	
+DATA_MAT2_MAT21_A2.PAC_3.153.12	town	レア	……でも、忘れないでくださいね。\n今の約束……。	...But please don't forget. The promise you just made...	
+DATA_MAT2_MAT21_A2.PAC_3.153.13	town	エト	……レア。	...Rhea.	
+DATA_MAT2_MAT21_A2.PAC_3.154.1	town	レア	エトさん‼……あなたが弱気になっちゃ\nだめですよ。	Eto-san!! ...You mustn't lose heart.	
+DATA_MAT2_MAT21_A2.PAC_3.154.2	town	エト	確かにそうだな。すまない……。	You're right. I'm sorry...	
+DATA_MAT2_MAT21_A2.PAC_3.154.3	town	レア	大丈夫、この闘いはそう長くは続きませんよ。	It's all right. This fight won't go on much longer.	
+DATA_MAT2_MAT21_A2.PAC_3.154.5	town	レア	いいえ、長く続けるわけにはいきません。\n……この弓にかけて。	No, we can't let it go on much longer. ...I swear it on this bow.	
+DATA_MAT2_MAT21_A2.PAC_3.154.6	town	エト	あ、ああ……そうだな。	R-right... that's true.	
+DATA_MAT2_MAT21_A2.PAC_3.154.7	town	レア	さてと、そうと決まったら弓の練習でも\nしてきます。	Well then, now that that's settled, I'll go practice my archery.	
+DATA_MAT2_MAT21_A2.PAC_3.154.8	town	エト	練習熱心だな、レアは。\n私も少し剣の訓練でもしようかな……。	You really are dedicated to practice, Rhea. Maybe I'll do a little sword training too...	
+DATA_MAT2_MAT21_A2.PAC_3.155.1	town	エト	どうしたヘレネ？\n元気がないな。	What's wrong, Helene? You seem down.	
+DATA_MAT2_MAT21_A2.PAC_3.155.2	town	ヘレネ	あの、エトさん。\nこのごろ私……胸が苦しいんです。	Um, Eto-san. Lately... my chest feels tight.	
+DATA_MAT2_MAT21_A2.PAC_3.155.3	town	ヘレネ	別にけがをしたとかじゃないんですけど……\n私、病気なんでしょうか？	It's not like I got hurt or anything... Am I sick?	
+DATA_MAT2_MAT21_A2.PAC_3.155.4	town	エト	ふむ、それはだな……	Hmm, that would be...	
+DATA_MAT2_MAT21_A2.PAC_3.155.5	town	エト	A：実はウドンコ病っていうんだ。\nB：疲れているんじゃないか？\nC：私にもわからないな……。	A: It's actually called powdery mildew.\nB: Aren't you just tired?\nC: I don't know either...	
+DATA_MAT2_MAT21_A2.PAC_3.156.0	town	エト	実はウドンコ病っていうんだ。	It's actually called powdery mildew.	
+DATA_MAT2_MAT21_A2.PAC_3.156.2	town	エト	だから、ウドンコ病。	Like I said, powdery mildew.	
+DATA_MAT2_MAT21_A2.PAC_3.156.3	town	ヘレネ	ウドンコ病って確か、しょくぶつの病気じゃ\nないですか？	Isn't powdery mildew a disease that plants get?	
+DATA_MAT2_MAT21_A2.PAC_3.156.4	town	エト	そう、もう少し放っておくとヘレネの身体に\n白いはんてんができて……	Yes. Leave it a little longer and white spots will appear on your body, Helene...	
+DATA_MAT2_MAT21_A2.PAC_3.156.5	town	エト	そしていずれは、かれてしまうのだ。	and eventually, you'll wither away.	
+DATA_MAT2_MAT21_A2.PAC_3.156.6	town	ヘレネ	か、かれるって……私、しょくぶつじゃ\nありません‼	W-wither?! I'm not a plant!!	
+DATA_MAT2_MAT21_A2.PAC_3.156.7	town	エト	今のうちに治しておかないと……	If we don't treat it now...	
+DATA_MAT2_MAT21_A2.PAC_3.156.8	town	ヘレネ	もういいです！エトさんに真面目な相談を\nしようとした私が馬鹿でした‼	That's enough! I was an idiot for trying to ask you something seriously, Eto-san!!	
+DATA_MAT2_MAT21_A2.PAC_3.156.9	town	エト	さあ、今のうちに薬で……って、あれ？\nヘレネ？おーい、ヘレネーっ‼	Now, while there's still time, some medicine... Huh? Helene? Hey, Heleeene!!	
+DATA_MAT2_MAT21_A2.PAC_3.157.0	town	エト	疲れているんじゃないか？	Aren't you just tired?	
+DATA_MAT2_MAT21_A2.PAC_3.157.1	town	ヘレネ	……疲れですか？	...Tired?	
+DATA_MAT2_MAT21_A2.PAC_3.157.2	town	エト	ああ、君は今まで普通の女の子として\n生きてきた。	Yes. Until now you've lived your life as an ordinary girl.	
+DATA_MAT2_MAT21_A2.PAC_3.157.3	town	エト	それがこんな闘いに巻き込まれて、\n精神的にも、身体的にも疲れが\n出てきているんじゃないか？	Then you got dragged into a war like this. Isn't the fatigue catching up with you, both mentally and physically?	
+DATA_MAT2_MAT21_A2.PAC_3.157.4	town	ヘレネ	……そうなんでしょうか？	...Do you think so?	
+DATA_MAT2_MAT21_A2.PAC_3.157.5	town	エト	本当のところはわからないがな。\nともかく今日はゆっくり休むんだ。	I can't say for sure. Anyway, get some good rest today.	
+DATA_MAT2_MAT21_A2.PAC_3.157.6	town	エト	ヘレネは私達の大切な仲間だ。	You're a precious comrade to us, Helene.	
+DATA_MAT2_MAT21_A2.PAC_3.157.7	town	エト	そんな疲れた身体で闘いにおもむいて\nけがでもしたらみんな悲しむぞ。	If you head into battle worn out like this and get hurt, everyone will be sad.	
+DATA_MAT2_MAT21_A2.PAC_3.157.9	town	エト	さあ、もう休んでおくんだ。	Now, go get some rest.	
+DATA_MAT2_MAT21_A2.PAC_3.157.10	town	ヘレネ	でも、私を呼んだのってエトさん\nですけど……。	But, Eto-san, you're the one who called me here...	
+DATA_MAT2_MAT21_A2.PAC_3.157.11	town	エト	そ、そんな事もあったかな。	Wh-was that how it went?	
+DATA_MAT2_MAT21_A2.PAC_3.157.13	town	エト	……忘れてくれ。	...Forget it.	
+DATA_MAT2_MAT21_A2.PAC_3.158.0	town	エト	私にもわからないな……それは。	I don't know either... what that is.	
+DATA_MAT2_MAT21_A2.PAC_3.158.1	town	ヘレネ	そうですか……エトさんにわからないなら\n誰にもわからないですね……。	I see... If you don't know, Eto-san, then nobody does...	
+DATA_MAT2_MAT21_A2.PAC_3.158.2	town	エト	ははっ。いや、意外とヘレネ自身\n気がついているのかもしれないぞ。	Haha. No, maybe you've noticed it yourself, Helene, more than you think.	
+DATA_MAT2_MAT21_A2.PAC_3.158.3	town	ヘレネ	私、自身ですか？	Me, myself?	
+DATA_MAT2_MAT21_A2.PAC_3.158.5	town	エト	もしかしたら……いや、たぶんその胸の\n苦しみを作っているのはヘレネ自身の心だと\n思うんだ。	Maybe... no, I think it's probably your own heart that's causing that ache in your chest, Helene.	
+DATA_MAT2_MAT21_A2.PAC_3.158.6	town	ヘレネ	私の……心？	My... heart?	
+DATA_MAT2_MAT21_A2.PAC_3.158.7	town	エト	ああ、私にもはっきりとは言えないがな……。	Yes, though I can't say for certain...	
+DATA_MAT2_MAT21_A2.PAC_3.158.9	town	エト	だが、その苦しみを解き放てるのも\nヘレネ自身なんだ。	But you're also the one who can free yourself from that pain, Helene.	
+DATA_MAT2_MAT21_A2.PAC_3.158.11	town	エト	今はわからないかもしれないが……	You may not understand it now, but...	
+DATA_MAT2_MAT21_A2.PAC_3.158.13	town	エト	えー君自身のだな……って、どうしたんだ？\nそんなに顔を赤らめて。	Er, your own... wait, what's wrong? Your face is all red.	
+DATA_MAT2_MAT21_A2.PAC_3.158.14	town	ヘレネ	……え？\nあっ、ごめんなさい。	...Huh? Oh, I'm sorry.	
+DATA_MAT2_MAT21_A2.PAC_3.158.15	town	ヘレネ	そうやって話をしてくれるエトさんって\nなんだかいいなあって思って。	I was just thinking how nice you are, Eto-san, talking with me like this.	
+DATA_MAT2_MAT21_A2.PAC_3.158.16	town	エト	い、いいなあって……何がいいんだ？	N-nice...? What's nice?	
+DATA_MAT2_MAT21_A2.PAC_3.158.17	town	ヘレネ	ふふっ、なんでもないです。	Hee hee, it's nothing.	
+DATA_MAT2_MAT21_A2.PAC_3.158.18	town	ヘレネ	なんだか胸のわずらわしさが\nなくなりました。	Somehow that heavy feeling in my chest is gone.	
+DATA_MAT2_MAT21_A2.PAC_3.158.20	town	ヘレネ	それじゃ、私はもう失礼します。	Well then, I'll be going now.	
+DATA_MAT2_MAT21_A2.PAC_3.158.21	town	エト	ああ。またな……ヘレネ。	Yes. See you, Helene.	

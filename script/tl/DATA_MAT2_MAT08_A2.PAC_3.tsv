@@ -2,7 +2,7 @@ id	box	speaker	jp	en	snes
 DATA_MAT2_MAT08_A2.PAC_3.0.1	town	エト	……みんな、闘いの疲れ\nをいやすんだ‼	...Everyone, heal the fatigue of battle!!	
 DATA_MAT2_MAT08_A2.PAC_3.1.0	town	セイル	エト、カケルったらひどいんだよ。	Eto, Kakeru is so mean.	Eto, Kakeru is so mean.
 DATA_MAT2_MAT08_A2.PAC_3.1.1	town	セイル	僕が真剣に相談しようとしたのに、\nカケルったら少年の純情な心を\nふみにじるようなことばかり\n言うんだ。	I tried to ask him for advice, all serious, but Kakeru just kept saying stuff that trampled all over a boy's pure, innocent heart.	
-DATA_MAT2_MAT08_A2.PAC_3.1.2	town	エト	わっはっはっはっ‼あの時は\nすまなかったな。	Wahahahaha!! Sorry about that time.	
+DATA_MAT2_MAT08_A2.PAC_3.1.2	town	エト	わっはっはっはっ‼あの時は\nすまなかったな。	Wahahahaha!! I'm sorry about what I said back then.	
 DATA_MAT2_MAT08_A2.PAC_3.1.5	town	エト	い、いや、本当にカケルは仕方の\nないやつだ……私でよかったら、\nいつでも相談にのるぞ。	I-I mean, really, Kakeru is a hopeless one... If I'll do, I'm always willing to hear you out.	
 DATA_MAT2_MAT08_A2.PAC_3.1.6	town	セイル	ありがとうエト。	Thanks, Eto.	
 DATA_MAT2_MAT08_A2.PAC_3.1.7	town	エト	しかし、自分で自分のことを\n純情だなんて言わないほうが\nいいぞ。	Still, you'd better not call yourself "pure and innocent."	
@@ -20,7 +20,7 @@ DATA_MAT2_MAT08_A2.PAC_3.2.0	town	セイル	もし女の人が自分の好きな
 DATA_MAT2_MAT08_A2.PAC_3.2.1	town	セイル	きれいな女の人って、たくさん\n好きな人がいるんだろうね。	Then pretty women must have lots of people they love, huh.	
 DATA_MAT2_MAT08_A2.PAC_3.2.2	town	エト	セイル……いきなり複雑なことを\n言うなよ。	Seil... don't go saying complicated things all of a sudden.	
 DATA_MAT2_MAT08_A2.PAC_3.2.3	town	セイル	だって……エトが言ったことって、\nそういうことでしょ？	But... that's what you meant, isn't it, Eto?	
-DATA_MAT2_MAT08_A2.PAC_3.2.4	town	エト	わっはっはっ‼だから、八方美人\nという言葉があるのだ。	Wahahaha!! That's why a woman who's sweet to everyone is called a "beauty from every angle."	
+DATA_MAT2_MAT08_A2.PAC_3.2.4	town	エト	わっはっはっ‼だから、八方美人\nという言葉があるのだ。	Wahahaha!! That's why they say a beauty has a smile for everyone!	
 DATA_MAT2_MAT08_A2.PAC_3.3.0	town	セイル	そうか……マルレーネさんって、\n好きな人がたくさんいるんだな。	I see... so Marlene-san likes lots of people.	
 DATA_MAT2_MAT08_A2.PAC_3.4.0	town	エト	（あれ……カケルとナターシャが一緒に\nいるなんてめずらしいな）	(Huh... Kakeru and Natasha together? That's rare.)	
 DATA_MAT2_MAT08_A2.PAC_3.4.4	town	エト	（なんか二人とも……肩に力が入ってる\nような？）	(Somehow they both seem... kind of tense?)	
@@ -100,7 +100,7 @@ DATA_MAT2_MAT08_A2.PAC_3.16.18	town	ナターシャ	ねえ……どうして？	
 DATA_MAT2_MAT08_A2.PAC_3.16.20	town	エト	話を聞いていた\n今日はいい天気だ\nカケルから聞いた	I overheard you\nNice weather today\nKakeru told me	
 DATA_MAT2_MAT08_A2.PAC_3.17.0	town		君達が話してるのを聞いてたんだ。\n……うん。	I heard you two talking. ...Yes.	
 DATA_MAT2_MAT08_A2.PAC_3.18.0	town		今日は……いい天気だねえ。	Nice... weather today, huh?	
-DATA_MAT2_MAT08_A2.PAC_3.19.0	town		カケルから前に聞いたことがある。\n……ナターシャからお守りを\n貰ったって。	Kakeru told me once before. ...That he got a charm from Natasha.	
+DATA_MAT2_MAT08_A2.PAC_3.19.0	town		カケルから前に聞いたことがある。\n……ナターシャからお守りを\n貰ったって。	Kakeru told me once before. ...That you gave him a charm, Natasha.	
 DATA_MAT2_MAT08_A2.PAC_3.20.2	town	エト	さ、さてと……俺はみんなの様子\nを見に行ってくるか。	W-well, then... guess I'll go check on everyone.	W-well, then... I suppose I'll go check on everyone.
 DATA_MAT2_MAT08_A2.PAC_3.21.0	town	ナターシャ	私……カケルと話をすると、\nいつもケンカになってしまうの。	Whenever I talk with Kakeru... we always end up fighting.	
 DATA_MAT2_MAT08_A2.PAC_3.21.1	town	エト	カケルだって同じことを\n思ってるさ……	Kakeru feels the same way...	
@@ -250,7 +250,7 @@ DATA_MAT2_MAT08_A2.PAC_3.68.3	town	エト	無口だな……魔法の腕が確�
 DATA_MAT2_MAT08_A2.PAC_3.69.1	town	エト	私の名前はエト……よろしく\n頼むよ。	My name is Eto... I'm counting on you.	
 DATA_MAT2_MAT08_A2.PAC_3.70.0	town	ネクラマンサー	……ふん。	...Hmph.	...Hmph.
 DATA_MAT2_MAT08_A2.PAC_3.71.0	town	セイラ	私の名前はセイラ……\n一緒に闘いたかったら、訓練所に\n行くがいいわ。	My name is Sayla... If you want to fight alongside me, go to the training ground.	
-DATA_MAT2_MAT08_A2.PAC_3.72.0	town	エト	こんな私と一緒に闘いたかったら、\n訓練所に行けって言うんだろ？	"If you want to fight alongside the likes of me, go to the training ground," right?	
+DATA_MAT2_MAT08_A2.PAC_3.72.0	town	エト	こんな私と一緒に闘いたかったら、\n訓練所に行けって言うんだろ？	"If you want to fight alongside someone like me, go to the training ground," right?	
 DATA_MAT2_MAT08_A2.PAC_3.72.2	town	セイラ	私のセリフを取らないでよ……\n失礼な人ね。	Don't steal my lines... How rude.	Don't steal my lines... How rude.
 DATA_MAT2_MAT08_A2.PAC_3.73.0	town	エト	ずいぶんとナルシストな\nおねーちゃんだな。	What a narcissist this lady is.	What a narcissist this lady is.
 DATA_MAT2_MAT08_A2.PAC_3.73.2	town	セイラ	ただのナルシストじゃないわよ、\n私の言ってることにウソは\nないんだから。	I'm not just any narcissist. Everything I say is the truth, you know.	I'm not just any narcissist. Everything I say is the truth, you know.
@@ -276,7 +276,7 @@ DATA_MAT2_MAT08_A2.PAC_3.85.0	town	トルヘス	いやあ、エト……みご�
 DATA_MAT2_MAT08_A2.PAC_3.85.1	town	エト	だんだんルシフォン軍も\n強くなってきている……	Lushifon's army is gradually getting stronger...	
 DATA_MAT2_MAT08_A2.PAC_3.85.2	town	エト	これからも厳しい闘いとなるだろう。	The battles ahead will be tough as well.	
 DATA_MAT2_MAT08_A2.PAC_3.85.3	town	トルヘス	わかってるよ、新しい部隊だろ？	I know, you want a new squad, right?	
-DATA_MAT2_MAT08_A2.PAC_3.85.4	town	エト	しかし、この街の様子だと……\n誰も登録してないのではないか？	But from the look of this town... hasn't anyone signed up?	
+DATA_MAT2_MAT08_A2.PAC_3.85.4	town	エト	しかし、この街の様子だと……\n誰も登録してないのではないか？	But from the look of this town... I doubt anyone has signed up, have they?	
 DATA_MAT2_MAT08_A2.PAC_3.85.5	town	トルヘス	安心しろ、この街にもちゃんと\n登録している部隊がいるぜ……	Relax, there are squads signed up in this town too...	
 DATA_MAT2_MAT08_A2.PAC_3.85.6	town	トルヘス	一人はスタイルのいい女の子で、\nもう一人は無口な男だったな。	One was a girl with a great figure, and the other was a quiet guy.	
 DATA_MAT2_MAT08_A2.PAC_3.86.0	town	トルヘス	エト……今度こそちゃんと選んで\nくれよ。	Eto... make sure you pick properly this time.	
@@ -304,8 +304,8 @@ DATA_MAT2_MAT08_A2.PAC_3.105.2	town	剣士マスカ	私達、ルシフォンの�
 DATA_MAT2_MAT08_A2.PAC_3.105.3	town	剣士マスカ	この街にくれば仲間が集まると\n思ってたんだけど……	I thought if I came to this town I could gather some comrades, but...	
 DATA_MAT2_MAT08_A2.PAC_3.106.0	town		セイラとかいう女も、\nネクラマンサーとかいう根暗野郎\nも、	That Sayla woman, and that gloomy creep Necromancer too,	
 DATA_MAT2_MAT08_A2.PAC_3.106.1	town		私の軍隊じゃいやだって\n言うのよお。	they both said they don't want to be in my army!	
-DATA_MAT2_MAT08_A2.PAC_3.107.0	town		ネクラマンサーとかいう根暗な\n魔導師隊しか仲間にできなかった\nのお。	All I could get was that gloomy Necromancer and his sorcerers!	
-DATA_MAT2_MAT08_A2.PAC_3.108.0	town		セイラとかいう忍者隊しか仲間に\nできなかったのお。	All I could get was that Sayla woman and her ninjas!	
+DATA_MAT2_MAT08_A2.PAC_3.107.0	town		ネクラマンサーとかいう根暗な\n魔導師隊しか仲間にできなかった\nのお。	All I could get was that gloomy Necromancer and his Sorcerer Squad!	
+DATA_MAT2_MAT08_A2.PAC_3.108.0	town		セイラとかいう忍者隊しか仲間に\nできなかったのお。	All I could get was that Sayla woman and her Ninja Squad!	
 DATA_MAT2_MAT08_A2.PAC_3.109.0	town	剣士マスカ	仕方がないわねえ……他の街に\n仲間を捜しに行くわあ。	Oh well, it can't be helped... I'll go look for comrades in some other town.	
 DATA_MAT2_MAT08_A2.PAC_3.109.1	town	エト	おい、東にはルシフォンの軍隊が\nうじゃうじゃいるぞ。	Hey, the east is crawling with Lushifon's army.	
 DATA_MAT2_MAT08_A2.PAC_3.109.2	town	剣士マスカ	心配しなくても大丈夫よお……\n私、オカマだから相手に\nされないのお。	Don't you worry about me... I'm a total queen, so they won't give me a second look!	
@@ -441,8 +441,8 @@ DATA_MAT2_MAT08_A2.PAC_3.135.9	town	ナターシャ	何よ……エトまでカ�
 DATA_MAT2_MAT08_A2.PAC_3.135.10	town	エト	そういう問題じゃないだろ？\nナターシャが意地っ張りだから言ったんだ。	That's not the point, is it? I said it because you're being stubborn, Natasha.	
 DATA_MAT2_MAT08_A2.PAC_3.135.11	town	エト	自分でも思い当たるから腹が立つんだろ？	You're angry because you know it's true, aren't you?	
 DATA_MAT2_MAT08_A2.PAC_3.135.13	town	エト	お、おい……ナターシャ……。\n（言い過ぎたかな……。）	H-hey... Natasha... (Did I say too much...?)	
-DATA_MAT2_MAT08_A2.PAC_3.135.14	town	ナターシャ	自分でもどうしようもないの‼	I can't help it myself!!	
-DATA_MAT2_MAT08_A2.PAC_3.135.15	town	ナターシャ	カケルの事を好きになればなるほど……\nどうしようもないのよ‼\n私……どうしたら……‼	The more I fall for Kakeru... the less I can help it!! What... what should I do...?!	
+DATA_MAT2_MAT08_A2.PAC_3.135.14	town	ナターシャ	自分でもどうしようもないの‼	I can't help it!!	
+DATA_MAT2_MAT08_A2.PAC_3.135.15	town	ナターシャ	カケルの事を好きになればなるほど……\nどうしようもないのよ‼\n私……どうしたら……‼	The more I love Kakeru... the harder it is to stop myself!! What... what am I supposed to do...?!	
 DATA_MAT2_MAT08_A2.PAC_3.135.17	town	ナターシャ	ご、ごめんなさい……ヘンね私……\nこんなに弱くなかったのに……。	I-I'm sorry... I'm being strange... I never used to be this weak...	
 DATA_MAT2_MAT08_A2.PAC_3.135.18	town	エト	……かわいいな。	...You're cute.	
 DATA_MAT2_MAT08_A2.PAC_3.135.19	town	ナターシャ	えっ⁉今……なんて？	Huh?! What... did you just say?	
@@ -463,7 +463,7 @@ DATA_MAT2_MAT08_A2.PAC_3.137.9	town	ネプチューン	……剣士としてね�
 DATA_MAT2_MAT08_A2.PAC_3.137.10	town	エト	……。\n（一体どうしたんだろう……。）	...... (What on earth is wrong with her...?)	
 DATA_MAT2_MAT08_A2.PAC_3.138.0	town	エト	なあ、ロザリンド？	Say, Rosalind?	
 DATA_MAT2_MAT08_A2.PAC_3.138.1	town	ロザリンド	なあに、エト。	What is it, Eto?	
-DATA_MAT2_MAT08_A2.PAC_3.138.2	town	エト	ロザリンドは大砲隊だったよな。	You're the Cannon Squad, right, Rosalind?	
+DATA_MAT2_MAT08_A2.PAC_3.138.2	town	エト	ロザリンドは大砲隊だったよな。	You're with the Cannon Squad, right, Rosalind?	
 DATA_MAT2_MAT08_A2.PAC_3.138.4	town	エト	いや……大砲は重いだろうから\n戦場では大丈夫かと思ってな。	Well... cannons must be heavy, so I wondered if you're all right on the battlefield.	
 DATA_MAT2_MAT08_A2.PAC_3.138.5	town	ロザリンド	あははっ、大丈夫よ。	Ahaha, I'm fine.	
 DATA_MAT2_MAT08_A2.PAC_3.138.6	town	ロザリンド	これでも生まれた時から大砲にかこまれて\n育ったのよ、この大砲をあやつるくらい\nカンタンなんだから。	I may not look it, but I grew up surrounded by cannons since the day I was born. Handling this cannon is a piece of cake.	

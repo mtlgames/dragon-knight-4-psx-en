@@ -1,12 +1,12 @@
 id	box	speaker	jp	en	snes
-DATA_MAT2_SHIN2.DAT_14.0.0	town	マルレーネ	エトさん……いまがどんなときか\nわかってるんですか⁉		
-DATA_MAT2_SHIN2.DAT_14.1.0	town	マルレーネ	どうしたんですか？\nわざわざ呼びだしたりして……。		
-DATA_MAT2_SHIN2.DAT_14.2.0	town	マルレーネ	エトさん……私になにか\nお話があるのですか？		
-DATA_MAT2_SHIN2.DAT_14.3.0	town	マルレーネ	エトさん……今日はどうしたのですか？		
-DATA_MAT2_SHIN2.DAT_14.4.0	town	マルレーネ	エトさん……こんなところで\n何してるんですか？		
-DATA_MAT2_SHIN2.DAT_14.4.1	town	エト	……マルレーネ……どうしたんだ？		
-DATA_MAT2_SHIN2.DAT_14.4.2	town	マルレーネ	今の人……\nあの方はきれいですものね……。		
-DATA_MAT2_SHIN2.DAT_14.4.3	town	エト	おいおい……\n別にそういうわけじゃ……。		
-DATA_MAT2_SHIN2.DAT_14.4.5	town	エト	……まいった……。		
-DATA_MAT2_SHIN2.DAT_14.5.0	town	エト	いや……\nちょっと話がしたかったんだが……。		
-DATA_MAT2_SHIN2.DAT_14.5.2	town	エト	さ、さけられてる‼		
+DATA_MAT2_SHIN2.DAT_14.0.0	town	マルレーネ	エトさん……いまがどんなときか\nわかってるんですか⁉	Eto-san... do you understand what sort of time this is?!	
+DATA_MAT2_SHIN2.DAT_14.1.0	town	マルレーネ	どうしたんですか？\nわざわざ呼びだしたりして……。	What's the matter? Going to the trouble of calling me out...	
+DATA_MAT2_SHIN2.DAT_14.2.0	town	マルレーネ	エトさん……私になにか\nお話があるのですか？	Eto-san... is there something you wish to talk to me about?	
+DATA_MAT2_SHIN2.DAT_14.3.0	town	マルレーネ	エトさん……今日はどうしたのですか？	Eto-san... what's the matter today?	
+DATA_MAT2_SHIN2.DAT_14.4.0	town	マルレーネ	エトさん……こんなところで\n何してるんですか？	Eto-san... what are you doing in a place like this?	
+DATA_MAT2_SHIN2.DAT_14.4.1	town	エト	……マルレーネ……どうしたんだ？	...Marlene... what's wrong?	
+DATA_MAT2_SHIN2.DAT_14.4.2	town	マルレーネ	今の人……\nあの方はきれいですものね……。	That woman just now... She is beautiful, after all...	
+DATA_MAT2_SHIN2.DAT_14.4.3	town	エト	おいおい……\n別にそういうわけじゃ……。	Hey now... It's not like that...	
+DATA_MAT2_SHIN2.DAT_14.4.5	town	エト	……まいった……。	...What a fix...	
+DATA_MAT2_SHIN2.DAT_14.5.0	town	エト	いや……\nちょっと話がしたかったんだが……。	Well... I just wanted to talk a little...	
+DATA_MAT2_SHIN2.DAT_14.5.2	town	エト	さ、さけられてる‼	Sh-she's avoiding me!!	

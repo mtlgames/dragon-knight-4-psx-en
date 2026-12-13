@@ -216,7 +216,7 @@ DATA_ETC_MWSET.PAC_2.216.0	menu		忍者隊	Ninja Squad
 DATA_ETC_MWSET.PAC_2.217.0	menu		戦斧隊	Axe Squad	
 DATA_ETC_MWSET.PAC_2.218.0	menu		格闘隊	Brawler Squad	
 DATA_ETC_MWSET.PAC_2.219.0	menu		工作隊	Sapper Squad	
-DATA_ETC_MWSET.PAC_2.220.0	menu		ルシフォン隊	Lushifon Squad	
+DATA_ETC_MWSET.PAC_2.220.0	menu		ルシフォン隊	Lushifon's Squad	
 DATA_ETC_MWSET.PAC_2.221.0	menu		ストーンゴーレム隊	Stone Golem Squad	
 DATA_ETC_MWSET.PAC_2.222.0	menu		僧侶隊	Priest Squad	
 DATA_ETC_MWSET.PAC_2.223.0	menu		ライトフォール	Light Fall	
@@ -226,9 +226,9 @@ DATA_ETC_MWSET.PAC_2.226.0	menu		リバウンドアタック	Rebound Attack
 DATA_ETC_MWSET.PAC_2.227.0	menu		グレートスピン	Great Spin	
 DATA_ETC_MWSET.PAC_2.228.0	menu		風神剣	Wind God Sword	
 DATA_ETC_MWSET.PAC_2.229.0	menu		雷神剣	Thunder God Sword	
-DATA_ETC_MWSET.PAC_2.230.0	menu		四天輪聖剣	Four Heavens Holy Sword	
+DATA_ETC_MWSET.PAC_2.230.0	menu		四天輪聖剣	Four Rings Holy Sword	
 DATA_ETC_MWSET.PAC_2.231.0	menu		壊塵斬	Ruin Slash	
-DATA_ETC_MWSET.PAC_2.232.0	menu		鋼針剣	Needle Sword	
+DATA_ETC_MWSET.PAC_2.232.0	menu		鋼針剣	Steel Needle Sword	
 DATA_ETC_MWSET.PAC_2.233.0	menu		覇王斬	King Slash	
 DATA_ETC_MWSET.PAC_2.234.0	menu		トルネード	Tornado	
 DATA_ETC_MWSET.PAC_2.235.0	menu		ヒートストーム	Heat Storm	
@@ -241,10 +241,10 @@ DATA_ETC_MWSET.PAC_2.241.0	menu		ブラッディローズ	Bloody Rose
 DATA_ETC_MWSET.PAC_2.242.0	menu		グランドローズ	Grand Rose	
 DATA_ETC_MWSET.PAC_2.243.0	menu		針槍	Needle Spear	
 DATA_ETC_MWSET.PAC_2.244.0	menu		流星槍	Meteor Spear	
-DATA_ETC_MWSET.PAC_2.245.0	menu		猛虎撃滅槍	Annihilation Spear	
+DATA_ETC_MWSET.PAC_2.245.0	menu		猛虎撃滅槍	Fierce Tiger Doom Spear	
 DATA_ETC_MWSET.PAC_2.246.0	menu		海烈剣	Raging Sea Sword	
 DATA_ETC_MWSET.PAC_2.247.0	menu		深青波三段	Deep Blue Triple Wave	
-DATA_ETC_MWSET.PAC_2.248.0	menu		龍神剣	Divine Sword	
+DATA_ETC_MWSET.PAC_2.248.0	menu		龍神剣	Dragon God Sword	
 DATA_ETC_MWSET.PAC_2.249.0	menu		二本射ち	Double Shot	
 DATA_ETC_MWSET.PAC_2.250.0	menu		静雲の矢	Still Cloud Arrow	
 DATA_ETC_MWSET.PAC_2.251.0	menu		エルフの願い	Elf's Wish	
@@ -253,19 +253,19 @@ DATA_ETC_MWSET.PAC_2.255.0	menu		スターライト	Starlight
 DATA_ETC_MWSET.PAC_2.256.0	menu		デッドリーダンス	Deadly Dance	
 DATA_ETC_MWSET.PAC_2.257.0	menu		ラストステージ	Last Stage	
 DATA_ETC_MWSET.PAC_2.258.0	menu		五投手裏剣	Five Shuriken Throw	
-DATA_ETC_MWSET.PAC_2.259.0	menu		霞分身	Shadow Clone	
-DATA_ETC_MWSET.PAC_2.260.0	menu		鬼神晃滅斬	Demon God Slash	
+DATA_ETC_MWSET.PAC_2.259.0	menu		霞分身	Mist Clone	
+DATA_ETC_MWSET.PAC_2.260.0	menu		鬼神晃滅斬	Demon God Flash Slash	
 DATA_ETC_MWSET.PAC_2.261.0	menu		爆撃砲	Blast Cannon	
 DATA_ETC_MWSET.PAC_2.262.0	menu		爆天砲	Sky Blast Cannon	
 DATA_ETC_MWSET.PAC_2.263.0	menu		爆滅砲	Doom Blast Cannon	
 DATA_ETC_MWSET.PAC_2.264.0	menu		ヒートソード	Heat Sword	
 DATA_ETC_MWSET.PAC_2.265.0	menu		ムーンサルトソード	Moonsault Sword	
 DATA_ETC_MWSET.PAC_2.266.0	menu		ソーラーレイソード	Solar Ray Sword	
-DATA_ETC_MWSET.PAC_2.267.0	menu		氷撃嵐	Ice Strike	
+DATA_ETC_MWSET.PAC_2.267.0	menu		氷撃嵐	Ice Strike Storm	
 DATA_ETC_MWSET.PAC_2.268.0	menu		凍風撃	Frost Wind Strike	
-DATA_ETC_MWSET.PAC_2.269.0	menu		氷簾昇	Ice Tempest	
-DATA_ETC_MWSET.PAC_2.270.0	menu		桜		
-DATA_ETC_MWSET.PAC_2.271.0	menu		霞		
+DATA_ETC_MWSET.PAC_2.269.0	menu		氷簾昇	Rising Ice Curtain	
+DATA_ETC_MWSET.PAC_2.270.0	menu		桜	Cherry Blossom	
+DATA_ETC_MWSET.PAC_2.271.0	menu		霞	Mist	
 DATA_ETC_MWSET.PAC_2.272.0	menu		紅連	Crimson Lotus	
 DATA_ETC_MWSET.PAC_2.273.0	menu		すごいたいほうこうげき	Super Cannon Attack	
 DATA_ETC_MWSET.PAC_2.274.0	menu		すぺしゃるぼんばー	Special Bomber	
@@ -279,7 +279,7 @@ DATA_ETC_MWSET.PAC_2.281.0	menu		ジーナ特製撃滅爆弾	Gina's Special Doom
 DATA_ETC_MWSET.PAC_2.282.0	menu		ファイアーシャット	Fire Shut	
 DATA_ETC_MWSET.PAC_2.283.0	menu		ライジングブラスト	Rising Blast	
 DATA_ETC_MWSET.PAC_2.284.0	menu		カーネルエクスプロージョン	Kernel Explosion	
-DATA_ETC_MWSET.PAC_2.285.0	menu		炎霞弾	Flame Shell	
+DATA_ETC_MWSET.PAC_2.285.0	menu		炎霞弾	Flame Haze Shell	
 DATA_ETC_MWSET.PAC_2.286.0	menu		震烈弾	Quake Shell	
 DATA_ETC_MWSET.PAC_2.287.0	menu		滅烈爆撃弾	Doom Blast Shell	
 DATA_ETC_MWSET.PAC_2.288.0	menu		シルフィードアロー	Sylphid Arrow	
@@ -297,14 +297,14 @@ DATA_ETC_MWSET.PAC_2.299.0	menu		アイスシールブレス	Ice Seal Breath
 DATA_ETC_MWSET.PAC_2.300.0	menu		ファーブニルサンダー	Fafnir Thunder	
 DATA_ETC_MWSET.PAC_2.301.0	menu		ライトニングフレアー	Lightning Flare	
 DATA_ETC_MWSET.PAC_2.302.0	menu		火炎の書	Book of Flame	
-DATA_ETC_MWSET.PAC_2.303.0	menu		水撃の書	Book of Water	
+DATA_ETC_MWSET.PAC_2.303.0	menu		水撃の書	Book of Water Strikes	
 DATA_ETC_MWSET.PAC_2.304.0	menu		黒魔術の書	Book of Black Magic	
 DATA_ETC_MWSET.PAC_2.305.0	menu		レ・ラルス・ラピス	Re Lars Lapis	
 DATA_ETC_MWSET.PAC_2.306.0	menu		メレ・ラルス・ビアル	Mele Lars Bial	
 DATA_ETC_MWSET.PAC_2.307.0	menu		カレ・ラルス・シンテ	Kare Lars Shinte	
 DATA_ETC_MWSET.PAC_2.308.0	menu		邪黒波	Evil Black Wave	
 DATA_ETC_MWSET.PAC_2.309.0	menu		狂影拳	Mad Shadow Fist	
-DATA_ETC_MWSET.PAC_2.310.0	menu		夜魔狼撃拳	Night Demon Fist	
+DATA_ETC_MWSET.PAC_2.310.0	menu		夜魔狼撃拳	Night Demon Wolf Fist	
 DATA_ETC_MWSET.PAC_2.311.0	menu		ドラゴシュート	Drago Shoot	
 DATA_ETC_MWSET.PAC_2.312.0	menu		ドラゴライズシュート	Drago Rise Shoot	
 DATA_ETC_MWSET.PAC_2.313.0	menu		ウィバーショット	Wyver Shot	

@@ -101,8 +101,8 @@ DATA_MAT1_MAT14_A.PAC_3.17.3	town	マルレーネ	またドラゴンナイトに
 DATA_MAT1_MAT14_A.PAC_3.17.4	town	セイル	そ、そうだよカケル！サラは大丈夫だよ、\nきっと！	Th-that's right, Kakeru! Sara will be okay, I'm sure!	
 DATA_MAT1_MAT14_A.PAC_3.17.5	town	ザム船長	まあそっちの小僧の言いぐさはともかく、\nそっちのネエちゃんの言うのはもっともだ。	Well, never mind what that kid there says, but the young lady's got a point.	
 DATA_MAT1_MAT14_A.PAC_3.17.6	town	ザム船長	出航するのは一刻も早くしなきゃな。	We've gotta set sail as soon as we possibly can.	
-DATA_MAT1_MAT14_A.PAC_3.17.7	town	カケル	でもっ！仲間を見捨てるなんて……！	But! Abandoning a friend is...!	
-DATA_MAT1_MAT14_A.PAC_3.17.8	town	エト	そのために、他の全ての仲間を危険に\nさらすのか⁉	And for that, you'd put every other comrade in danger?!	
+DATA_MAT1_MAT14_A.PAC_3.17.7	town	カケル	でもっ！仲間を見捨てるなんて……！	But we can't just abandon one of our friends...!	
+DATA_MAT1_MAT14_A.PAC_3.17.8	town	エト	そのために、他の全ての仲間を危険に\nさらすのか⁉	And you'd put all your other friends in danger for her?!	
 DATA_MAT1_MAT14_A.PAC_3.17.9	town	ザム船長	大丈夫だ。俺がそのうちおりを見て、迎えに\n来てやるよ。	Don't worry. I'll come pick her up when I get the chance.	
 DATA_MAT1_MAT14_A.PAC_3.17.10	town	マルレーネ	カケルさん……行きましょう。あの人は\nきっと大丈夫ですよ。	Kakeru-san... let's go. I'm sure she'll be all right.	
 DATA_MAT1_MAT14_A.PAC_3.17.12	town	ザム船長	よおし、今度こそ出航だ！\n野郎ども、船を出せえっ！	All right, this time we really set sail! Men, cast off!	
@@ -125,7 +125,7 @@ DATA_MAT1_MAT14_A.PAC_3.18.19	town	カケル	……ルシフォンの望むと�
 DATA_MAT1_MAT14_A.PAC_3.18.21	town	エト	カケル……なんだか大人になったな。	Kakeru... You've grown up somehow.	Kakeru... You've grown up somehow.
 DATA_MAT1_MAT14_A.PAC_3.18.23	town	カケル	僕がいくら大人になっても……\nきっとエトにはかなわないよ。	No matter how grown-up I get... I'll never beat you, Eto.	No matter how grown-up I get... I'll never beat you, Eto.
 DATA_MAT1_MAT14_A.PAC_3.18.24	town	エト	どうしてだ？	Why's that?	Why's that?
-DATA_MAT1_MAT14_A.PAC_3.18.26	town	カケル	ナターシャは……エトが好きだもの。	'Cause... Natasha likes you, Eto.	
+DATA_MAT1_MAT14_A.PAC_3.18.26	town	カケル	ナターシャは……エトが好きだもの。	'Cause... Natasha's in love with you, Eto.	
 DATA_MAT1_MAT14_A.PAC_3.18.28	town	カケル	さてと、明日の朝にはドラゴニア大陸に\n着くんだよね……エト、僕はもう寝るよ。	So, we reach the Dragonia continent tomorrow morning, right...? Eto, I'm off to bed.	So, we reach the Dragonia continent tomorrow morning... Eto, I'm off to bed.
 DATA_MAT1_MAT14_A.PAC_3.18.30	town	カケル	おやすみ、エト。	Good night, Eto.	
 DATA_MAT1_MAT14_A.PAC_3.18.31	town	エト	おやすみ……カケル。	Good night... Kakeru.	

@@ -1,14 +1,14 @@
 id	box	speaker	jp	en	snes
-DATA_MAT2_SHIN2.DAT_15.0.1	town	ヘレネ	私、薬を集めないと\nいけないんですけど。		
-DATA_MAT2_SHIN2.DAT_15.1.0	town	ヘレネ	どうしたんです？\n急に呼びだしたりして		
-DATA_MAT2_SHIN2.DAT_15.2.1	town	ヘレネ	エトさんが呼んでくれるなんて、\nとてもうれしいです。		
-DATA_MAT2_SHIN2.DAT_15.3.0	town	ヘレネ	おまたせしましたエトさん……。		
-DATA_MAT2_SHIN2.DAT_15.4.1	town	ヘレネ	だめ！エトさんは私と\nお話しするんです‼		
-DATA_MAT2_SHIN2.DAT_15.4.2	town	エト	どうしたんだ……ヘレネ。		
-DATA_MAT2_SHIN2.DAT_15.4.3	town	ヘレネ	ごめんなさい……でも……		
-DATA_MAT2_SHIN2.DAT_15.4.4	town	ヘレネ	エトさんが他の女の子と話を\nするのはいやなんです。		
-DATA_MAT2_SHIN2.DAT_15.4.5	town	ヘレネ	他の……女の子なんて見ないで\n……お願いです。		
-DATA_MAT2_SHIN2.DAT_15.4.6	town	エト	（ふむ……困ったものだな……）		
-DATA_MAT2_SHIN2.DAT_15.5.0	town	エト	いや……ちょっと話がしたかったんだが？		
-DATA_MAT2_SHIN2.DAT_15.5.1	town	ヘレネ	用がないなら後にしてください。\n薬の調達ができなかったら困るでしょ‼		
-DATA_MAT2_SHIN2.DAT_15.5.2	town	エト	あ、ヘレネ‼		
+DATA_MAT2_SHIN2.DAT_15.0.1	town	ヘレネ	私、薬を集めないと\nいけないんですけど。	I have to gather medicine, though.	
+DATA_MAT2_SHIN2.DAT_15.1.0	town	ヘレネ	どうしたんです？\n急に呼びだしたりして	What's the matter? Calling me out all of a sudden.	
+DATA_MAT2_SHIN2.DAT_15.2.1	town	ヘレネ	エトさんが呼んでくれるなんて、\nとてもうれしいです。	I'm so happy you called me, Eto-san.	
+DATA_MAT2_SHIN2.DAT_15.3.0	town	ヘレネ	おまたせしましたエトさん……。	Sorry to keep you waiting, Eto-san...	
+DATA_MAT2_SHIN2.DAT_15.4.1	town	ヘレネ	だめ！エトさんは私と\nお話しするんです‼	No! Eto-san is going to talk with me!!	
+DATA_MAT2_SHIN2.DAT_15.4.2	town	エト	どうしたんだ……ヘレネ。	What's the matter... Helene?	
+DATA_MAT2_SHIN2.DAT_15.4.3	town	ヘレネ	ごめんなさい……でも……	I'm sorry... but...	
+DATA_MAT2_SHIN2.DAT_15.4.4	town	ヘレネ	エトさんが他の女の子と話を\nするのはいやなんです。	I don't like it when you talk with other girls, Eto-san.	
+DATA_MAT2_SHIN2.DAT_15.4.5	town	ヘレネ	他の……女の子なんて見ないで\n……お願いです。	Please... don't look at... other girls.	
+DATA_MAT2_SHIN2.DAT_15.4.6	town	エト	（ふむ……困ったものだな……）	(Hmm... this is a fine mess...)	
+DATA_MAT2_SHIN2.DAT_15.5.0	town	エト	いや……ちょっと話がしたかったんだが？	Well... I just wanted to talk a little...?	
+DATA_MAT2_SHIN2.DAT_15.5.1	town	ヘレネ	用がないなら後にしてください。\n薬の調達ができなかったら困るでしょ‼	If you don't need anything, make it later. It'd be trouble if I couldn't get the medicine, wouldn't it!!	
+DATA_MAT2_SHIN2.DAT_15.5.2	town	エト	あ、ヘレネ‼	Ah, Helene!!	

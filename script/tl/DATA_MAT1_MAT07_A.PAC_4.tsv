@@ -436,7 +436,7 @@ DATA_MAT1_MAT07_A.PAC_4.108.5	town	ハーディス	……面目ありません�
 DATA_MAT1_MAT07_A.PAC_4.108.6	town	ルシフォン	フ、なにもわびることはあるまい。	Heh, there is no need to apologize.	
 DATA_MAT1_MAT07_A.PAC_4.108.7	town	ルシフォン	すでに三度まで軍をひきい剣を交えながら、\nやつらを一度たりとも止められず、	Three times now you have led an army and crossed swords with them, without stopping them even once,	
 DATA_MAT1_MAT07_A.PAC_4.108.8	town	ルシフォン	三つの街を失うとは、\nいや、なかなかどうして大した戦果だとも。	and lost three towns. Why, what a fine record of war that is.	
-DATA_MAT1_MAT07_A.PAC_4.108.10	town	ルシフォン	魔界の者が、神の血を引くとはいえ、\n人間ごときにこうも度々遅れをとるとはな。	That one of the Demon World, though he bears the blood of the gods, should fall behind mere humans so often...	
+DATA_MAT1_MAT07_A.PAC_4.108.10	town	ルシフォン	魔界の者が、神の血を引くとはいえ、\n人間ごときにこうも度々遅れをとるとはな。	That one of the Demon World should fall behind mere humans so often, even if one of them bears the blood of the gods...	
 DATA_MAT1_MAT07_A.PAC_4.108.11	town	ルシフォン	それとも、貴様にカケルが倒せると思った\nのは、この私のまちがいということか？	Or was it my mistake to think that you could defeat Kakeru?	
 DATA_MAT1_MAT07_A.PAC_4.108.12	town	ハーディス	そ、そのようなことは決して……。	N-never, my lord, that is not so at all...	
 DATA_MAT1_MAT07_A.PAC_4.108.13	town	ルシフォン	まさか貴様、内通などしておるのでは\nあるまいな？	Surely you have not been colluding with the enemy?	
@@ -488,9 +488,9 @@ DATA_MAT1_MAT07_A.PAC_4.114.3	town	カケル	どうして……って？	What do
 DATA_MAT1_MAT07_A.PAC_4.114.4	town	マルレーネ	私は……カケルさんとは会ったばかりじゃ\nありませんか。	We've only just met, haven't we, Kakeru-san?	
 DATA_MAT1_MAT07_A.PAC_4.114.5	town	マルレーネ	どうして、そんなに人を好きに\nなれるんですか……？	How can you come to like someone so much...?	
 DATA_MAT1_MAT07_A.PAC_4.114.6	town	カケル	人を好きになるのに時間なんて関係ないよ。\n僕はマルレーネが好きになった。	Time doesn't matter when it comes to liking someone. I've come to like you, Marlene.	
-DATA_MAT1_MAT07_A.PAC_4.114.7	town	カケル	なら、それでいいんだ。\n理屈なんて要らないよ。	So that's all there is to it. I don't need any logic.	
+DATA_MAT1_MAT07_A.PAC_4.114.7	town	カケル	なら、それでいいんだ。\n理屈なんて要らないよ。	So that's all there is to it. It doesn't have to make sense.	
 DATA_MAT1_MAT07_A.PAC_4.114.9	town	カケル	それに理由……って言われると困るんだ。\nだってないんだもの。	Besides, if you ask me for a reason, I'm stuck. 'Cause there isn't one.	
-DATA_MAT1_MAT07_A.PAC_4.114.10	town	カケル	どこ……って聞かれても、マルレーネという\n人が好きになったんだし……\nうーん……全部って言うしかないかなあ？	Even if you ask me what part, I just came to like the person named Marlene... Hmm... I guess all I can say is "everything"?	
+DATA_MAT1_MAT07_A.PAC_4.114.10	town	カケル	どこ……って聞かれても、マルレーネという\n人が好きになったんだし……\nうーん……全部って言うしかないかなあ？	Even if you ask me what part, I just like you for who you are, Marlene... Hmm... I guess all I can say is "everything"?	
 DATA_MAT1_MAT07_A.PAC_4.114.11	town	マルレーネ	全部……ですか？	Everything...?	
 DATA_MAT1_MAT07_A.PAC_4.114.12	town	マルレーネ	私……そんな風に言ってもらったのって……\n初めてなんです。\nうれしい……。	It's... the first time anyone's ever said something like that to me. I'm so happy...	
 DATA_MAT1_MAT07_A.PAC_4.115.0	town	カケル	これからもよろしくね、ビアンカ。	Looking forward to fighting with you, Bianca.	

@@ -1,13 +1,13 @@
 id	box	speaker	jp	en	snes
-DATA_MAT2_SHIN2.DAT_4.0.0	town	クラリス	なんだよ、こんな所に呼び出して‼		
-DATA_MAT2_SHIN2.DAT_4.1.0	town	クラリス	よっ‼今日は天気がいいな。\nで……一体なんの用だ？		
-DATA_MAT2_SHIN2.DAT_4.2.0	town	クラリス	エト……どうしたんだ？		
-DATA_MAT2_SHIN2.DAT_4.3.0	town	クラリス	エト……呼んでくれてうれしいよ。\n今日はどうしたんだ？		
-DATA_MAT2_SHIN2.DAT_4.4.1	town	エト	どわわわわっ‼\nク、クラリス⁉		
-DATA_MAT2_SHIN2.DAT_4.4.2	town	クラリス	また他の女にちょっかい出してるな⁉		
-DATA_MAT2_SHIN2.DAT_4.4.3	town	エト	クラリス……これには海より深いわけが……。		
-DATA_MAT2_SHIN2.DAT_4.4.4	town	クラリス	いいわけ無用っ‼\n後でぜーーーーったい呼んでくれよなっ‼		
-DATA_MAT2_SHIN2.DAT_4.4.5	town	エト	クラリスを怒らすとは……私とした事が……。		
-DATA_MAT2_SHIN2.DAT_4.5.1	town	クラリス	あれだけ私を怒らせておいて\nまだそんな事言ってるのか？		
-DATA_MAT2_SHIN2.DAT_4.5.2	town	エト	ク、クラリス……。		
-DATA_MAT2_SHIN2.DAT_4.5.3	town	クラリス	エトなんか……もう知らないからな‼		
+DATA_MAT2_SHIN2.DAT_4.0.0	town	クラリス	なんだよ、こんな所に呼び出して‼	What is it, callin' me out to a place like this!!	
+DATA_MAT2_SHIN2.DAT_4.1.0	town	クラリス	よっ‼今日は天気がいいな。\nで……一体なんの用だ？	Yo!! Nice weather today. So... what the heck do you want?	
+DATA_MAT2_SHIN2.DAT_4.2.0	town	クラリス	エト……どうしたんだ？	Eto... what's up?	
+DATA_MAT2_SHIN2.DAT_4.3.0	town	クラリス	エト……呼んでくれてうれしいよ。\n今日はどうしたんだ？	Eto... I'm glad you called me. What's up today?	
+DATA_MAT2_SHIN2.DAT_4.4.1	town	エト	どわわわわっ‼\nク、クラリス⁉	Whoa-whoa-whoa!! C-Clarice?!	
+DATA_MAT2_SHIN2.DAT_4.4.2	town	クラリス	また他の女にちょっかい出してるな⁉	You're messin' around with other women again, huh?!	
+DATA_MAT2_SHIN2.DAT_4.4.3	town	エト	クラリス……これには海より深いわけが……。	Clarice... there's a reason for this deeper than the sea...	
+DATA_MAT2_SHIN2.DAT_4.4.4	town	クラリス	いいわけ無用っ‼\n後でぜーーーーったい呼んでくれよなっ‼	No excuses!! You'd better call me later, abso-luuutely!!	
+DATA_MAT2_SHIN2.DAT_4.4.5	town	エト	クラリスを怒らすとは……私とした事が……。	To have angered Clarice... how careless of me...	
+DATA_MAT2_SHIN2.DAT_4.5.1	town	クラリス	あれだけ私を怒らせておいて\nまだそんな事言ってるのか？	After makin' me that mad, you're still sayin' that?	
+DATA_MAT2_SHIN2.DAT_4.5.2	town	エト	ク、クラリス……。	C-Clarice...	
+DATA_MAT2_SHIN2.DAT_4.5.3	town	クラリス	エトなんか……もう知らないからな‼	I don't care about you anymore, Eto!!	

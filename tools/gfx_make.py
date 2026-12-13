@@ -50,10 +50,113 @@ JOBS = [
     # title copyright line: the elf and Banpre Kikaku parts (BANPRESTO 1996 is already Latin)
     dict(name='title_copyright', src=('DATA/ETC/TITLE.PAC', '.00'), rect=(8, 204, 180, 26), rgb=True,
          white_min=150, lines=[('©elf 1994   ©Banpre Kikaku 1996', 3, 9)], ink=(248, 248, 248), shadow=(32, 32, 40)),
+    # map-battle unit box: the name mini-font (HEX.BIN draws names from these cells) and the unit-type strips
+    dict(name='hex_minifont', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(104, 200, 128, 48), cells=True),
+    dict(name='hex_units_a', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(104, 168, 152, 8),
+         strips=[('Sword', 0, 32), ('Dragon:A', 32, 72), ('Ninja', 104, 48)]),
+    dict(name='hex_units_b', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(104, 176, 152, 8),
+         strips=[('Magic', 0, 32), ('Dragon:G', 32, 72), ('Golem', 104, 48)]),
+    dict(name='hex_units_c', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(104, 184, 128, 8),
+         strips=[('Rider', 0, 32), ('Sapper', 32, 40), ('M.Sword', 72, 56)]),
+    dict(name='hex_units_d', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(104, 192, 120, 8),
+         strips=[('Axe', 0, 40), ('Cannon', 40, 40), ('Priest', 80, 40)]),
+    dict(name='hex_units_e', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(0, 144, 168, 8),
+         strips=[('Bow', 0, 32), ('Brawl', 32, 40), ('Ninja', 72, 48), ('Golem', 120, 48)]),
 ]
 
 
 COPYRIGHT = ['..###..', '.#...#.', '#..##.#', '#.#...#', '#.#...#', '#..##.#', '.#...#.', '..###..', '.......']
+
+# Battle mini-font (8x8 cells, HEX.BIN's name drawer): 5x7 capitals; lowercase are small caps (rows 0,2,3,5,6 of the
+# capital, drawn 2 rows lower), so names read without descenders. Ink 8, shadow 2 right/below, as the kana cells.
+MINI = dict(zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', (s.split() for s in '''
+.###. #...# #...# ##### #...# #...# #...#|####. #...# #...# ####. #...# #...# ####.|.###. #...# #.... #.... #.... #...# .###.
+####. #...# #...# #...# #...# #...# ####.|##### #.... #.... ####. #.... #.... #####|##### #.... #.... ####. #.... #.... #....
+.###. #...# #.... #.### #...# #...# .####|#...# #...# #...# ##### #...# #...# #...#|.###. ..#.. ..#.. ..#.. ..#.. ..#.. .###.
+..### ...#. ...#. ...#. ...#. #..#. .##..|#...# #..#. #.#.. ##... #.#.. #..#. #...#|#.... #.... #.... #.... #.... #.... #####
+#...# ##.## #.#.# #.#.# #...# #...# #...#|#...# ##..# ##..# #.#.# #..## #..## #...#|.###. #...# #...# #...# #...# #...# .###.
+####. #...# #...# ####. #.... #.... #....|.###. #...# #...# #...# #.#.# #..#. .##.#|####. #...# #...# ####. #.#.. #..#. #...#
+.#### #.... #.... .###. ....# ....# ####.|##### ..#.. ..#.. ..#.. ..#.. ..#.. ..#..|#...# #...# #...# #...# #...# #...# .###.
+#...# #...# #...# #...# #...# .#.#. ..#..|#...# #...# #...# #.#.# #.#.# #.#.# .#.#.|#...# #...# .#.#. ..#.. .#.#. #...# #...#
+#...# #...# .#.#. ..#.. ..#.. ..#.. ..#..|##### ....# ...#. ..#.. .#... #.... #####|.###. #...# #..## #.#.# ##..# #...# .###.
+..#.. .##.. ..#.. ..#.. ..#.. ..#.. .###.|.###. #...# ....# ...#. ..#.. .#... #####|####. ....# ....# .###. ....# ....# ####.
+...#. ..##. .#.#. #..#. ##### ...#. ...#.|##### #.... ####. ....# ....# #...# .###.|.###. #.... #.... ####. #...# #...# .###.
+##### ....# ...#. ..#.. .#... .#... .#...|.###. #...# #...# .###. #...# #...# .###.|.###. #...# #...# .#### ....# ....# .###.
+'''.strip().replace('\n', '|').split('|'))))
+MINI.update({c: [r.replace('x', '#') for r in s.split()] for c, s in {
+    '!': '..x.. ..x.. ..x.. ..x.. ..x.. ..... ..x..', "'": '..x.. ..x.. .x... ..... ..... ..... .....',
+    '-': '..... ..... ..... .xxx. ..... ..... .....', '.': '..... ..... ..... ..... ..... ..... ..x..',
+    ',': '..... ..... ..... ..... ..... ..x.. .x...', ':': '..... ..x.. ..... ..... ..... ..x.. .....',
+    '?': '.xxx. x...x ....x ...x. ..x.. ..... ..x..', '/': '....x ....x ...x. ..x.. .x... x.... x....',
+    '(': '...x. ..x.. .x... .x... .x... ..x.. ...x.', ')': '.x... ..x.. ...x. ...x. ...x. ..x.. .x...',
+    '&': '.xx.. x..x. x.x.. .x... x.x.x x..x. .xx.x', '+': '..... ..x.. ..x.. xxxxx ..x.. ..x.. .....',
+}.items()})
+# Cells: 16 a row from (104, 200), index = row * 16 + col. The unit box's number drawer uses cells 0-9 (digits) and
+# 19-22 (+, signs) directly, and cell 95 is the I of IPT: those keep their art. HEX.BIN maps each code through
+# mini_table() (insert.MINIFONT_PATCH): letters and punctuation to free cells, English digits to the game's digits.
+MINI_KEEP = set(range(10)) | set(range(19, 23)) | {95}
+MINI_FREE = [c for c in range(96) if c not in MINI_KEEP]
+MINI_LO, MINI_HI = 0x32, 0x99  # table covers codes MINI_LO..MINI_HI-1; others draw MINI_FREE[-1], left blank
+
+
+def mini_map():
+    """{char: cell} for every English char the mini-font draws."""
+    chars = [chr(c) for c in range(65, 91)] + [chr(c) for c in range(97, 123)] + [c for c in MINI if not c.isalnum()]
+    out = dict(zip(chars, MINI_FREE))
+    assert len(chars) < len(MINI_FREE)
+    out.update({str(d): d for d in range(10)})
+    return out
+
+
+def mini_table():
+    """bytes: cell for each code MINI_LO..MINI_HI-1 (enfont codes)."""
+    cell = mini_map()
+    by_code = {code: cell[ch] for ch, code in enfont.CHARS.items() if ch in cell}
+    return bytes(by_code.get(c, MINI_FREE[-1]) for c in range(MINI_LO, MINI_HI))
+
+
+def mini_glyph(c):
+    if c.islower():
+        g = MINI[c.upper()]
+        return ['.....'] * 2 + [g[i] for i in (0, 2, 3, 5, 6)]
+    return MINI[c]
+
+
+def mini_put(out, c, x, y):
+    """Draw one mini glyph into out (index array) at x, y: ink 8, shadow 2 right, below and diagonal."""
+    g = mini_glyph(c)
+    for yy, row in enumerate(g):
+        for i, ch in enumerate(row):
+            if ch == '#':
+                for dy, dx in ((0, 1), (1, 0), (1, 1)):
+                    if out[y + yy + dy, x + i + dx] == 0:
+                        out[y + yy + dy, x + i + dx] = 2
+    for yy, row in enumerate(g):
+        for i, ch in enumerate(row):
+            if ch == '#':
+                out[y + yy, x + i] = 8
+
+
+def mini_cells(px, x0, y0, w, h):
+    """The HEX mini-font area redrawn per mini_map(); MINI_KEEP cells keep the original art."""
+    out = px[y0:y0 + h, x0:x0 + w].astype(int).copy()
+    for k in MINI_FREE:
+        out[k // 16 * 8:k // 16 * 8 + 8, k % 16 * 8:k % 16 * 8 + 8] = 0
+    for ch, k in mini_map().items():
+        if k not in MINI_KEEP:
+            mini_put(out, ch, k % 16 * 8, k // 16 * 8)
+    return out
+
+
+def mini_strips(strips, w):
+    """One row of unit-type strips: [(text, x, width)] each drawn left-aligned (6 px a letter) in its own width."""
+    out = np.zeros((8, w), int)
+    for s, x, sw in strips:
+        assert len(s) * 6 - 1 <= sw, '%s: %d px, room %d' % (s, len(s) * 6 - 1, sw)
+        for i, c in enumerate(s):
+            if c != ' ':
+                mini_put(out, c, x + i * 6, 0)
+    return out
 
 
 def make_rgb(job, tim, px):
@@ -90,8 +193,13 @@ def make(job):
     if job.get('rgb'):
         return make_rgb(job, tim, px)
     x0, y0, w, h = job['rect']
-    patch = np.full((h, w), job['paper'], int)
-    for s, dx, dy in job['lines']:
+    if job.get('cells'):
+        patch = mini_cells(px, x0, y0, w, h)
+    elif job.get('strips'):
+        patch = mini_strips(job['strips'], w)
+    else:
+        patch = np.full((h, w), job['paper'], int)
+    for s, dx, dy in job.get('lines', []):
         t = text(s, job['grad'], job['shadow'])
         dx = (w - t.shape[1]) // 2 if dx is None else dx  # None = centred
         th, tw = min(t.shape[0], h - dy), min(t.shape[1], w - dx)

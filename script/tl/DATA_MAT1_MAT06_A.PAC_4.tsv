@@ -107,7 +107,7 @@ DATA_MAT1_MAT06_A.PAC_4.21.0	town	ナターシャ	カケル、シーボーズの
 DATA_MAT1_MAT06_A.PAC_4.21.1	town	ナターシャ	私達も、あの霧に包まれると石に\nなっちゃうのかしら？	If that mist swallows us too, will we turn to stone?	
 DATA_MAT1_MAT06_A.PAC_4.21.2	town	カケル	平気だよ、きっと。	We'll be fine, I bet.	We'll be fine, I bet.
 DATA_MAT1_MAT06_A.PAC_4.21.3	town	ナターシャ	カケルは楽天家よね。\n……でも、私は石になんか\nなりたくない。	You're such an optimist, Kakeru. ...But I don't want to turn to stone.	
-DATA_MAT1_MAT06_A.PAC_4.21.4	town	ナターシャ	私はまだやりたいことがたくさん\nあるの……だから絶対にいや。	There are still so many things I want to do... So I absolutely refuse.	
+DATA_MAT1_MAT06_A.PAC_4.21.4	town	ナターシャ	私はまだやりたいことがたくさん\nあるの……だから絶対にいや。	There are still so many things I want to do... I really, really don't want that.	
 DATA_MAT1_MAT06_A.PAC_4.21.5	town	カケル	ナターシャのやりたいことって\nなあに？	What kind of things do you want to do, Natasha?	What kind of things do you want to do, Natasha?
 DATA_MAT1_MAT06_A.PAC_4.21.7	town	ナターシャ	カケルと……もごもごもご。	With you, Kakeru... *mumble mumble*.	
 DATA_MAT1_MAT06_A.PAC_4.21.8	town	カケル	僕と……なんだって？	With me... what?	
@@ -206,9 +206,9 @@ DATA_MAT1_MAT06_A.PAC_4.46.7	town	カケル	一緒に闘う仲間で、嫌いな
 DATA_MAT1_MAT06_A.PAC_4.46.8	town	カロン	私も一緒に闘う仲間だから\n……好きなのだな？	And I am also a friend you fight alongside... So you like me, yes?	
 DATA_MAT1_MAT06_A.PAC_4.46.9	town	カケル	うん、好きだよ。	Yeah, I like you.	
 DATA_MAT1_MAT06_A.PAC_4.46.10	town	カロン	そうかそうか、わっはっはっ。\n……今日はいい夢が見られ\nそうだな。	I see, I see, wahahaha. ...I believe I shall have sweet dreams tonight.	
-DATA_MAT1_MAT06_A.PAC_4.47.1	town	カケル	あれれ……寝ちゃってら。	Huh... He's fallen asleep.	
+DATA_MAT1_MAT06_A.PAC_4.47.1	town	カケル	あれれ……寝ちゃってら。	Huh... She's fallen asleep.	
 DATA_MAT1_MAT06_A.PAC_4.47.2	town	カロン	ぱちっ。	*Blink*	
-DATA_MAT1_MAT06_A.PAC_4.47.5	town	カケル	め、目を開けたまま寝てる。\n……器用だなあ。	H-he's sleeping with his eyes open. ...Now that's talent...	
+DATA_MAT1_MAT06_A.PAC_4.47.5	town	カケル	め、目を開けたまま寝てる。\n……器用だなあ。	Sh-she's sleeping with her eyes open. ...Now that's talent...	
 DATA_MAT1_MAT06_A.PAC_4.48.1	town	カケル	気持ち悪いなあ……。	That's creepy...	That's creepy...
 DATA_MAT1_MAT06_A.PAC_4.49.0	town	ネプチューン	ねえカケル、これを見て……。\n海の守り神・ポセイドンよ。	Hey, Kakeru, look at this... It's Poseidon, guardian god of the sea.	
 DATA_MAT1_MAT06_A.PAC_4.49.2	town	ネプチューン	私は港街で生まれ育って、\n物心ついた時にはパパと一緒に\n漁師をしていたの。	I was born and raised in a port town, and for as long as I can remember I fished with my papa.	

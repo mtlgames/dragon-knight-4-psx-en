@@ -1,17 +1,17 @@
 id	box	speaker	jp	en	snes
-DATA_MAT2_SHIN2.DAT_10.0.0	town	レア	何です、エトさん。\n私にはまだ用事が残ってるんです。		
-DATA_MAT2_SHIN2.DAT_10.1.0	town	レア	エトさん？どうしたんです、\nこんな所に呼び出したりして。		
-DATA_MAT2_SHIN2.DAT_10.2.0	town	レア	ふふっ、うれしいです。エトさん\nが私を呼んでくれるなんて。		
-DATA_MAT2_SHIN2.DAT_10.3.0	town	レア	……あ……エ、エト……さん。		
-DATA_MAT2_SHIN2.DAT_10.4.0	town	レア	……エトさん？\nこんな所で何をしてるんです⁉		
-DATA_MAT2_SHIN2.DAT_10.4.1	town	エト	どわわわっ……レアっ⁉		
-DATA_MAT2_SHIN2.DAT_10.4.3	town	レア	……エトさん。\n「ウィリアムテル」って\nご存じですか？		
-DATA_MAT2_SHIN2.DAT_10.4.4	town	エト	あ、ああ……知っているが……。		
-DATA_MAT2_SHIN2.DAT_10.4.5	town	エト	何をするんだレア、弓に矢を\nつがえたりして……		
-DATA_MAT2_SHIN2.DAT_10.4.6	town	レア	確かあの物語りは頭のリンゴに\n矢が当たるんですよねえ？		
-DATA_MAT2_SHIN2.DAT_10.4.7	town	レア	エトさんの頭には\n何がのっているのかしらあん？		
-DATA_MAT2_SHIN2.DAT_10.4.8	town	エト	うわわわっ、次はレアを呼ぶから。\n許してくれえ‼		
-DATA_MAT2_SHIN2.DAT_10.5.0	town	エト	いや……少し話がしたかったのだが。		
-DATA_MAT2_SHIN2.DAT_10.5.1	town	レア	どんな用かと思ってきてみたら、\n少し話がしたいですって⁉		
-DATA_MAT2_SHIN2.DAT_10.5.2	town	レア	そんなことはルシフォンを倒してからに\nしてください。		
-DATA_MAT2_SHIN2.DAT_10.5.3	town	エト	あっ、ちょっと待ってくれレア‼		
+DATA_MAT2_SHIN2.DAT_10.0.0	town	レア	何です、エトさん。\n私にはまだ用事が残ってるんです。	What is it, Eto-san? I still have things to take care of.	
+DATA_MAT2_SHIN2.DAT_10.1.0	town	レア	エトさん？どうしたんです、\nこんな所に呼び出したりして。	Eto-san? What's the matter, calling me out to a place like this?	
+DATA_MAT2_SHIN2.DAT_10.2.0	town	レア	ふふっ、うれしいです。エトさん\nが私を呼んでくれるなんて。	Hee hee, I'm so happy. To think you'd call for me, Eto-san.	
+DATA_MAT2_SHIN2.DAT_10.3.0	town	レア	……あ……エ、エト……さん。	...Ah... E-Eto-san...	
+DATA_MAT2_SHIN2.DAT_10.4.0	town	レア	……エトさん？\nこんな所で何をしてるんです⁉	...Eto-san? What are you doing here?!	
+DATA_MAT2_SHIN2.DAT_10.4.1	town	エト	どわわわっ……レアっ⁉	Whoa-whoa-whoa... Rhea?!	
+DATA_MAT2_SHIN2.DAT_10.4.3	town	レア	……エトさん。\n「ウィリアムテル」って\nご存じですか？	...Eto-san. Have you heard of 'William Tell'?	
+DATA_MAT2_SHIN2.DAT_10.4.4	town	エト	あ、ああ……知っているが……。	Y-yes... I know of it...	
+DATA_MAT2_SHIN2.DAT_10.4.5	town	エト	何をするんだレア、弓に矢を\nつがえたりして……	What are you doing, Rhea, nocking an arrow to your bow...	
+DATA_MAT2_SHIN2.DAT_10.4.6	town	レア	確かあの物語りは頭のリンゴに\n矢が当たるんですよねえ？	If I remember right, in that story the arrow hits the apple on his head, doesn't it?	
+DATA_MAT2_SHIN2.DAT_10.4.7	town	レア	エトさんの頭には\n何がのっているのかしらあん？	I wonder what's sitting on your head, Eto-san~?	
+DATA_MAT2_SHIN2.DAT_10.4.8	town	エト	うわわわっ、次はレアを呼ぶから。\n許してくれえ‼	Whoa-whoa-whoa, I'll call you next, Rhea, I promise. Forgive meee!!	
+DATA_MAT2_SHIN2.DAT_10.5.0	town	エト	いや……少し話がしたかったのだが。	Well... I just wanted to talk a little.	
+DATA_MAT2_SHIN2.DAT_10.5.1	town	レア	どんな用かと思ってきてみたら、\n少し話がしたいですって⁉	I came wondering what you needed, and you say you just want to talk a little?!	
+DATA_MAT2_SHIN2.DAT_10.5.2	town	レア	そんなことはルシフォンを倒してからに\nしてください。	Save that sort of thing for after we've defeated Lushifon.	
+DATA_MAT2_SHIN2.DAT_10.5.3	town	エト	あっ、ちょっと待ってくれレア‼	Ah, wait a moment, Rhea!!	

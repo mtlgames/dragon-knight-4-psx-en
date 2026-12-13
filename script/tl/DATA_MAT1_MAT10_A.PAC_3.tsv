@@ -569,7 +569,7 @@ DATA_MAT1_MAT10_A.PAC_3.155.30	town	カケル	それだけって……。	What d
 DATA_MAT1_MAT10_A.PAC_3.155.31	town	マルレーネ	じゃあ、ナターシャさんと私と……\nどっちが好き？	Then, Natasha-san or me... which do you like more?	
 DATA_MAT1_MAT10_A.PAC_3.155.33	town	カケル	マルレーネ……僕のこと、\nからかってない？	Marlene... are you teasing me?	
 DATA_MAT1_MAT10_A.PAC_3.155.34	town	マルレーネ	ふふっ……。	Hee hee...	Hee hee...
-DATA_MAT1_MAT10_A.PAC_3.156.4	town	ザム船長	ドラゴンナイトの攻撃だあっ‼\nこのままじゃ船を\n沈められちまうぞっ‼	It's the Dragon Knight, attackin'!! At this rate they'll sink the ship!!	
+DATA_MAT1_MAT10_A.PAC_3.156.4	town	ザム船長	ドラゴンナイトの攻撃だあっ‼\nこのままじゃ船を\n沈められちまうぞっ‼	It's a Dragon Knight attack!! At this rate they'll sink the ship!!	
 DATA_MAT1_MAT10_A.PAC_3.157.0	town	カケル	マルレーネ、エトと仲いいんだね。	Marlene, you and Eto sure are close.	
 DATA_MAT1_MAT10_A.PAC_3.157.1	town	マルレーネ	そんな事ないですよ。\nただお話をしていただけです。	That's not so. We were only talking.	
 DATA_MAT1_MAT10_A.PAC_3.157.2	town	カケル	……ならいいんだけど。	...Well, if that's all.	
@@ -614,19 +614,19 @@ DATA_MAT1_MAT10_A.PAC_3.159.1	town	カケル	あれれ？クラリスーっ‼	H
 DATA_MAT1_MAT10_A.PAC_3.159.2	town	カケル	……こりゃ寝てるな。\n寝かしておいてあげよっと。	...Yep, she's asleep. I'll let her sleep.	
 DATA_MAT1_MAT10_A.PAC_3.160.1	town	カケル	あれれ？メイフェアーっ‼	Huh? Mayfair!!	
 DATA_MAT1_MAT10_A.PAC_3.161.0	town	カケル	……ジーナ？	...Gina?	
-DATA_MAT1_MAT10_A.PAC_3.161.1	town	ジーナ	うっふん……うふ、うふふふふ。	Mmm-hmm... hee, hee hee hee hee.	
+DATA_MAT1_MAT10_A.PAC_3.161.1	town	ジーナ	うっふん……うふ、うふふふふ。	Ooh, la la... Hee, hee hee hee hee.	
 DATA_MAT1_MAT10_A.PAC_3.161.2	town	カケル	目つきがヘンなんだけど……。	The look in your eyes is kinda weird...	
 DATA_MAT1_MAT10_A.PAC_3.161.3	town	ジーナ	うふふふふ。	Hee hee hee hee.	
 DATA_MAT1_MAT10_A.PAC_3.161.4	town	カケル	なんかヘンなんだよね……今日のジーナ。	Something's weird about Gina today...	
 DATA_MAT1_MAT10_A.PAC_3.161.5	town	ジーナ	あはは……ふふふふ……そんな事ない……。	Ahaha... hee hee hee... no it isn't...	
 DATA_MAT1_MAT10_A.PAC_3.161.6	town	ジーナ	ねえカケル……うふふふふ。	Hey, Kakeru... hee hee hee hee.	
 DATA_MAT1_MAT10_A.PAC_3.161.7	town	カケル	な、なに？	Wh-what?	
-DATA_MAT1_MAT10_A.PAC_3.161.8	town	ジーナ	うっふん……私の事……好き？	Mmm-hmm... do you... like me?	
+DATA_MAT1_MAT10_A.PAC_3.161.8	town	ジーナ	うっふん……私の事……好き？	Ooh, la la... do you... like me?	
 DATA_MAT1_MAT10_A.PAC_3.161.9	town	カケル	す……好きだよ。	I... I like you.	
-DATA_MAT1_MAT10_A.PAC_3.161.10	town	ジーナ	うっふん……ふふふ……うれしい……。	Mmm-hmm... hee hee... I'm so happy...	
+DATA_MAT1_MAT10_A.PAC_3.161.10	town	ジーナ	うっふん……ふふふ……うれしい……。	Ooh, la la... Hee hee... I'm so happy...	
 DATA_MAT1_MAT10_A.PAC_3.161.11	town	カケル	そう……ジーナは？	Okay... what about you, Gina?	
 DATA_MAT1_MAT10_A.PAC_3.161.12	town	ジーナ	ふふふ……好き……。\nうふふふふ。	Hee hee... I like you... Hee hee hee hee.	
-DATA_MAT1_MAT10_A.PAC_3.161.13	town	カケル	今日のジーナはこわれてる……。	Gina's busted today...	
+DATA_MAT1_MAT10_A.PAC_3.161.13	town	カケル	今日のジーナはこわれてる……。	Gina's really lost it today...	
 DATA_MAT1_MAT10_A.PAC_3.162.0	town	カケル	パンドラ……エトの事どう思う？	Pandora... what do you think of Eto?	
 DATA_MAT1_MAT10_A.PAC_3.162.1	town	パンドラ	そうね……いい男だと思うわよ。\nでもどうしてそんな事聞くの？	Let's see... I think he's a fine man. But why do you ask?	
 DATA_MAT1_MAT10_A.PAC_3.162.2	town	カケル	えっ……⁉エトってもてるからさ……\nパンドラはどうかな……と思って。	Huh...?! W-well, Eto's a hit with the ladies... so I wondered about you, Pandora.	
@@ -668,12 +668,12 @@ DATA_MAT1_MAT10_A.PAC_3.166.3	town	カケル	どうしたの？誰かにもら�
 DATA_MAT1_MAT10_A.PAC_3.166.4	town	サラ	……父の形見なの……これ。	...They're my father's... a keepsake.	
 DATA_MAT1_MAT10_A.PAC_3.166.5	town	カケル	ごめん……悪い事聞いちゃったね。	Sorry... I shouldn't have asked.	
 DATA_MAT1_MAT10_A.PAC_3.166.6	town	サラ	いいわよ別に。もうずいぶん前の話だしね。	It's fine, really. It was a long time ago.	
-DATA_MAT1_MAT10_A.PAC_3.166.7	town	サラ	父様が世界にあると言われる七つの宝玉を\n手に入れるため、旅に出たのよ。	Father went off on a journey to get the seven jewels that are said to exist in this world.	
-DATA_MAT1_MAT10_A.PAC_3.166.8	town	サラ	その宝玉を七つ持つ者は、一つだけ何でも\n望みをかなえてくれるって……	Whoever holds all seven of those jewels gets any one wish granted, they say...	
+DATA_MAT1_MAT10_A.PAC_3.166.7	town	サラ	父様が世界にあると言われる七つの宝玉を\n手に入れるため、旅に出たのよ。	Father went off on a journey to get the seven Orbs that are said to exist in this world.	
+DATA_MAT1_MAT10_A.PAC_3.166.8	town	サラ	その宝玉を七つ持つ者は、一つだけ何でも\n望みをかなえてくれるって……	Whoever holds all seven of those Orbs gets any one wish granted, they say...	
 DATA_MAT1_MAT10_A.PAC_3.166.9	town	サラ	そんな言い伝えだけを頼りに、\n父様は旅立ったわ。	With nothing but that old legend to go on, Father set off.	
 DATA_MAT1_MAT10_A.PAC_3.166.10	town	カケル	へえーっ。すごいな、サラのお父さんって。\nかっこいいなあ。	Wow! Your dad's amazing, Sara. That's so cool.	
-DATA_MAT1_MAT10_A.PAC_3.166.11	town	サラ	……で結局集まったはいいけど、最後の\n一つの宝玉を守っている、	...So in the end he got them all together, sure, but from the monster guarding the very last jewel,	
-DATA_MAT1_MAT10_A.PAC_3.166.12	town	サラ	魔物との闘いで負った傷が元で……\n死んじゃったのよね。	he took a wound in the fight... and it killed him.	
+DATA_MAT1_MAT10_A.PAC_3.166.11	town	サラ	……で結局集まったはいいけど、最後の\n一つの宝玉を守っている、	...Well, he did manage to collect all seven. But he was wounded fighting the monster guarding the last Orb...	
+DATA_MAT1_MAT10_A.PAC_3.166.12	town	サラ	魔物との闘いで負った傷が元で……\n死んじゃったのよね。	And those wounds... killed him.	
 DATA_MAT1_MAT10_A.PAC_3.166.14	town	サラ	そんな物を集めて\n一体何になるっていうのよ⁉	What good is collecting stuff like that, anyway?!	
 DATA_MAT1_MAT10_A.PAC_3.166.15	town	サラ	年中家を留守にしててさ‼	He was away from home all year round!!	
 DATA_MAT1_MAT10_A.PAC_3.166.16	town	サラ	父の事なんかちっとも覚えてないのよ、\nアタシ。死んでしまった今でも\n私はあの人を許さないわ‼	I don't remember a thing about my father. Even now that he's dead, I will never forgive him!!	

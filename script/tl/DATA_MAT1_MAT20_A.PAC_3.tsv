@@ -46,7 +46,7 @@ DATA_MAT1_MAT20_A.PAC_3.11.3	town	エト	……何度となくつらいことも
 DATA_MAT1_MAT20_A.PAC_3.12.0	town	カケル	（あれ……一人で何をしてるん\nだろう？）	(Huh... what's he doing all by himself?)	
 DATA_MAT1_MAT20_A.PAC_3.12.1	town	エト	……私のせいだ……こうなると\nわかっていながら……なぜ彼らを\n行かせてしまったんだ……！	...It's my fault... I knew this would happen... so why did I let them go...!	
 DATA_MAT1_MAT20_A.PAC_3.12.2	town	カケル	（……え？今……何だって？）	(...Huh? What did he just say?)	
-DATA_MAT1_MAT20_A.PAC_3.12.3	town	エト	あの時、あの時もっと強く止めて\nおけば……くそっ、エト！\nこの大馬鹿者め‼	If only I'd stopped them harder back then... Damn it, Eto! You utter fool!!	
+DATA_MAT1_MAT20_A.PAC_3.12.3	town	エト	あの時、あの時もっと強く止めて\nおけば……くそっ、エト！\nこの大馬鹿者め‼	If only... if only I'd tried harder to stop them back then... Damn it, Eto! You utter fool!!	
 DATA_MAT1_MAT20_A.PAC_3.12.4	town	カケル	（……顔が見えないけど……\nまさか……泣いてる⁉\nエトが……）	(...I can't see his face, but... no way... is he crying?! Eto...?)	
 DATA_MAT1_MAT20_A.PAC_3.12.5	town	カケル	（わかっていたって……どういう\n事だろう？）	(He knew... what does he mean?)	
 DATA_MAT1_MAT20_A.PAC_3.13.1	town	カケル	あ……ナターシャ、どうしたの？	Ah... Natasha, what's wrong?	Ah... Natasha, what's wrong?
@@ -350,7 +350,7 @@ DATA_MAT1_MAT20_A.PAC_3.103.14	town	ハーディス	貴様の仲間が我が手�
 DATA_MAT1_MAT20_A.PAC_3.103.15	town	エト	ハーディス。お前はなかなかの武人だと\n思っていたが……	Hardis. I thought you were quite the warrior...	
 DATA_MAT1_MAT20_A.PAC_3.103.16	town	エト	人質を取るとは見そこなったぞ。	but taking a hostage? You disappoint me.	
 DATA_MAT1_MAT20_A.PAC_3.103.17	town	ハーディス	ふっ……ふふ、何とでも言え！	Heh... heh heh, say what you like!	
-DATA_MAT1_MAT20_A.PAC_3.103.18	town	ハーディス	人間ごとき下とうなヤツを相手にするのに\nひきょうも何もない！\nこんな闘いは勝てばいいのだ、勝てばなっ！	Against lowly scum like humans, there's no such thing as cowardly! In a fight like this, all that counts is winning, winning!	
+DATA_MAT1_MAT20_A.PAC_3.103.18	town	ハーディス	人間ごとき下とうなヤツを相手にするのに\nひきょうも何もない！\nこんな闘いは勝てばいいのだ、勝てばなっ！	Against lowly scum like humans, there's no such thing as cowardice! In a fight like this, all that counts is winning, winning!	
 DATA_MAT1_MAT20_A.PAC_3.103.19	town	ハーディス	そうさ、マノを救うためならば、\n俺はひきょうな事にでもこの手をそめよう！	That's right, if it will save Mano, I'll dirty my hands with any cowardly deed!	
 DATA_MAT1_MAT20_A.PAC_3.103.20	town	エト	マノ？	Mano?	Mano?
 DATA_MAT1_MAT20_A.PAC_3.103.23	town	ハーディス	邪魔なやつは伝説の勇者タケルだろうと、\nルシフォンだろうと……全てはい除する！\nお、俺は……‼	Anyone in my way, be it the legendary hero Takeru or Lushifon himself... I'll eliminate them all! I... I...!!	
@@ -361,10 +361,10 @@ DATA_MAT1_MAT20_A.PAC_3.103.30	town	ハーディス	そ、その声……ルシ�
 DATA_MAT1_MAT20_A.PAC_3.103.31	town	リディア	『それに貴様がマノを抱きしめることは\n永久にありえんのだよ。なぜなら……』	'Besides, you will never, ever hold Mano in your arms. Because...'	'Besides, you will never, ever hold Mano in your arms. Because...'
 DATA_MAT1_MAT20_A.PAC_3.103.32	town	リディア	『お前は、今ここで死ぬからだ』	'You die here and now.'	
 DATA_MAT1_MAT20_A.PAC_3.103.33	town	ハーディス	ル、ルシフォン……\n最初から俺を利用するつもりで……‼	L-Lushifon... you meant to use me from the very start...!!	
-DATA_MAT1_MAT20_A.PAC_3.103.34	town	リディア	『利用？利用とは、使えるものを使うことだ。\n貴様は利用するにも値しない。	'Use you? To use something is to make use of what is useful. You are not even worth using.	
+DATA_MAT1_MAT20_A.PAC_3.103.34	town	リディア	『利用？利用とは、使えるものを使うことだ。\n貴様は利用するにも値しない。	'Use you? One uses only what is of use. You are not even worth using.	
 DATA_MAT1_MAT20_A.PAC_3.103.35	town	リディア	ただ、マノを呼び捨てにしたことと、\nその無能ぶりは万死に値する』	But for daring to call Mano by her name alone, and for your incompetence, you deserve ten thousand deaths.'	
 DATA_MAT1_MAT20_A.PAC_3.103.36	town	リディア	『消えよ、ハーディス。黄泉の国へゆけ‼』	'Begone, Hardis. Go to the land of the dead!!'	
-DATA_MAT1_MAT20_A.PAC_3.103.37	town	ハーディス	む、無念だ……マ、マ…ノ……。	S-such regret... M-Ma...no...	
+DATA_MAT1_MAT20_A.PAC_3.103.37	town	ハーディス	む、無念だ……マ、マ…ノ……。	I-I have failed... M-Ma...no...	
 DATA_MAT1_MAT20_A.PAC_3.103.38	town	カケル	ハ、ハーディス……。	H-Hardis...	H-Hardis...
 DATA_MAT1_MAT20_A.PAC_3.103.39	town	ルシフォン	『フ……カケルと言ったな。\nなかなかやるではないか。	'Heh... Kakeru, was it? You're quite good.	
 DATA_MAT1_MAT20_A.PAC_3.103.40	town	ルシフォン	本当にハーディスを敗るとはな』	To think you actually defeated Hardis.'	
@@ -602,7 +602,7 @@ DATA_MAT1_MAT20_A.PAC_3.118.22	town	カケル	……ターニャン、寂しか�
 DATA_MAT1_MAT20_A.PAC_3.119.0	town	カケル	ナターシャ……あんまり自分を\n責めないでね。	Natasha... don't blame yourself so much, okay?	
 DATA_MAT1_MAT20_A.PAC_3.119.1	town	ナターシャ	ええ……ありがとう、カケル。	Okay... thank you, Kakeru.	
 DATA_MAT1_MAT20_A.PAC_3.119.2	town	カケル	ナターシャのせいじゃないんだ。\n僕のせいかもしれないし……。	It's not your fault, Natasha. It might even be mine...	
-DATA_MAT1_MAT20_A.PAC_3.119.3	town	ナターシャ	カケル……お互い責め合うのはよしましょ？\nそれよりこれからの事考えなきゃ……。	Kakeru... let's not blame each other, okay? We need to think about what comes next...	
+DATA_MAT1_MAT20_A.PAC_3.119.3	town	ナターシャ	カケル……お互い責め合うのはよしましょ？\nそれよりこれからの事考えなきゃ……。	Kakeru... let's both stop blaming ourselves, okay? We need to think about what comes next...	
 DATA_MAT1_MAT20_A.PAC_3.119.4	town	カケル	うん……そうだね。	Yeah... you're right.	
 DATA_MAT1_MAT20_A.PAC_3.119.5	town	ナターシャ	でないと……やり切れないもん……\nぐずっ……。	Otherwise... I just can't bear it... *sniff*...	
 DATA_MAT1_MAT20_A.PAC_3.119.6	town	カケル	な、泣かないでよ……。\n（困っちゃったな。）	D-don't cry... (What do I do now?)	

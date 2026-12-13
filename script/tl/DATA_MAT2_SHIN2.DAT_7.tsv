@@ -1,11 +1,11 @@
 id	box	speaker	jp	en	snes
-DATA_MAT2_SHIN2.DAT_7.0.0	town	セイラ	今ロイドンの本を読んでるから\n忙しいんだけど……。		
-DATA_MAT2_SHIN2.DAT_7.1.0	town	セイラ	あらエト……何の用なの？		
-DATA_MAT2_SHIN2.DAT_7.2.0	town	セイラ	エト……私も話がしたかったの。		
-DATA_MAT2_SHIN2.DAT_7.3.0	town	セイラ	エ、エト……こまるわ……		
-DATA_MAT2_SHIN2.DAT_7.4.0	town	セイラ	あらあエト……\n私の話をきいてくれるんじゃなかったのお？		
-DATA_MAT2_SHIN2.DAT_7.4.2	town	セイラ	エトがちっとも話を聞いてくれないん\nだったらこっちにも考えがあるわ。		
-DATA_MAT2_SHIN2.DAT_7.4.3	town	エト	な、何だ……⁉		
-DATA_MAT2_SHIN2.DAT_7.4.5	town	エト	（さ、さむいぞ……‼）		
-DATA_MAT2_SHIN2.DAT_7.5.0	town	エト	あ、あのなセイラ……。		
-DATA_MAT2_SHIN2.DAT_7.5.2	town	エト	私ではロイドンに負けるのか……。		
+DATA_MAT2_SHIN2.DAT_7.0.0	town	セイラ	今ロイドンの本を読んでるから\n忙しいんだけど……。	I'm reading Roydon's book right now, so I'm busy...	
+DATA_MAT2_SHIN2.DAT_7.1.0	town	セイラ	あらエト……何の用なの？	Oh, Eto... what do you want?	
+DATA_MAT2_SHIN2.DAT_7.2.0	town	セイラ	エト……私も話がしたかったの。	Eto... I wanted to talk too.	
+DATA_MAT2_SHIN2.DAT_7.3.0	town	セイラ	エ、エト……こまるわ……	E-Eto... you're putting me on the spot...	
+DATA_MAT2_SHIN2.DAT_7.4.0	town	セイラ	あらあエト……\n私の話をきいてくれるんじゃなかったのお？	Oh my, Eto... weren't you going to listen to what I had to say?	
+DATA_MAT2_SHIN2.DAT_7.4.2	town	セイラ	エトがちっとも話を聞いてくれないん\nだったらこっちにも考えがあるわ。	If you won't listen to me at all, Eto, then I'll just have to take matters into my own hands.	
+DATA_MAT2_SHIN2.DAT_7.4.3	town	エト	な、何だ……⁉	Wh-what...?!	
+DATA_MAT2_SHIN2.DAT_7.4.5	town	エト	（さ、さむいぞ……‼）	(I-I've got chills...!!)	
+DATA_MAT2_SHIN2.DAT_7.5.0	town	エト	あ、あのなセイラ……。	Um, look, Sayla...	
+DATA_MAT2_SHIN2.DAT_7.5.2	town	エト	私ではロイドンに負けるのか……。	So I lose out to Roydon...	

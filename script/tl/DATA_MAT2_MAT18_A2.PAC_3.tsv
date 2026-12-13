@@ -69,7 +69,7 @@ DATA_MAT2_MAT18_A2.PAC_3.46.2	town	レア	ロンボニ王国にはまだ帰れ�
 DATA_MAT2_MAT18_A2.PAC_3.47.0	town	レア	ヘレネ……。	Helene...	
 DATA_MAT2_MAT18_A2.PAC_3.48.0	town	サラ	……ぐうぐう。\n……いけえ聖こーばくれーつ……\nぐうぐう……。	...Snore. ...Go, Holy Light Buuurst... snore...	
 DATA_MAT2_MAT18_A2.PAC_3.48.1	town	サラ	……すやすや……エト……\n思い知ったか……すやすや……。	...Zzz... Eto... how d'you like that... zzz...	
-DATA_MAT2_MAT18_A2.PAC_3.48.2	town	エト	……人を勝手に夢の中で\n倒さないでほしいぞ。	...I'd rather she didn't go defeating people in her dreams without asking.	
+DATA_MAT2_MAT18_A2.PAC_3.48.2	town	エト	……人を勝手に夢の中で\n倒さないでほしいぞ。	...I'd rather she didn't go defeating me in her dreams without asking.	
 DATA_MAT2_MAT18_A2.PAC_3.49.0	town	ベイリット	……すうすう。\n……ルシフォンさまぁ……。	...Zzz. ...Lushifon-samaaa...	
 DATA_MAT2_MAT18_A2.PAC_3.49.1	town	ベイリット	……あ、そんな、いけませんわぁ。\n……すうすう……。	...Ah, no, we mustn't, not like thaaat... zzz...	
 DATA_MAT2_MAT18_A2.PAC_3.49.2	town	エト	……なんとゆー夢をみてるんだ、\nこいつは……。	...What kind of dream is she having...?	
@@ -119,11 +119,11 @@ DATA_MAT2_MAT18_A2.PAC_3.70.6	town	パンドラ	十分訓練をつんで、戦�
 DATA_MAT2_MAT18_A2.PAC_3.70.7	town	エト	……わかったよ、パンドラ。	...All right, Pandora.	
 DATA_MAT2_MAT18_A2.PAC_3.71.0	town	カルタス	エト、ちょっとまって\nくれないか？	Eto, could you wait a moment?	Eto, could you wait a moment?
 DATA_MAT2_MAT18_A2.PAC_3.71.1	town	エト	ん？どうした、カルタス。	Hm? What is it, Cartas?	
-DATA_MAT2_MAT18_A2.PAC_3.71.2	town	カルタス	ゆうべ考えたんだが……今の俺は\nこれから先の闘いでは\n戦力にならない。	I thought it over last night... As I am now, I won't be much use in the battles ahead.	
-DATA_MAT2_MAT18_A2.PAC_3.71.3	town	カルタス	……ほかのみんなとくらべると、\n力に差がありすぎるんだ。	...Compared to everyone else, the gap in strength is just too big.	
-DATA_MAT2_MAT18_A2.PAC_3.71.4	town	カルタス	だから、この砦の近くで、\n少し腕をみがいていこうと\n思うんだ。	So I'm thinking of staying near this fortress to hone my skills a little.	
-DATA_MAT2_MAT18_A2.PAC_3.71.5	town	カルタス	ここなら訓練する場所には\nこまらないし、何よりここなら\nルシフォンの軍隊が\n近づきっこない。	There's no shortage of places to train here, and above all, there's no way Lushifon's army will come near this place.	
-DATA_MAT2_MAT18_A2.PAC_3.71.6	town	カルタス	十分に訓練をつんで、戦力に\nなってみんなの役に立ちたいんだ。\n……頼む、エト。	I want to train hard, become someone you can count on, and be of use to everyone. ...I'm asking you, Eto.	
+DATA_MAT2_MAT18_A2.PAC_3.71.2	town	カルタス	ゆうべ考えたんだが……今の俺は\nこれから先の闘いでは\n戦力にならない。	I gave it some thought last night... The way I am now, I won't pull my weight in the battles ahead.	
+DATA_MAT2_MAT18_A2.PAC_3.71.3	town	カルタス	……ほかのみんなとくらべると、\n力に差がありすぎるんだ。	...Next to everyone else, I'm just too far behind.	
+DATA_MAT2_MAT18_A2.PAC_3.71.4	town	カルタス	だから、この砦の近くで、\n少し腕をみがいていこうと\n思うんだ。	So I figure I'll stick around this fortress and sharpen my skills a bit.	
+DATA_MAT2_MAT18_A2.PAC_3.71.5	town	カルタス	ここなら訓練する場所には\nこまらないし、何よりここなら\nルシフォンの軍隊が\n近づきっこない。	There's plenty of room to train here, and best of all, there's no way Lushifon's army will come near this place.	
+DATA_MAT2_MAT18_A2.PAC_3.71.6	town	カルタス	十分に訓練をつんで、戦力に\nなってみんなの役に立ちたいんだ。\n……頼む、エト。	I wanna train hard, get strong enough to pull my weight, and be some use to everyone. ...I'm counting on you, Eto.	
 DATA_MAT2_MAT18_A2.PAC_3.71.7	town	エト	……わかったよ、カルタス。	...All right, Cartas.	
 DATA_MAT2_MAT18_A2.PAC_3.72.0	town		ほかに、ここで修業していきたい\nという者はいるか？	Does anyone else want to stay here and train?	
 DATA_MAT2_MAT18_A2.PAC_3.74.0	town		最大三人まで、修業させることが\nできます。（あと二人）	Up to three people can stay to train. (Two more)	

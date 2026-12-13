@@ -7,8 +7,8 @@ small for sheet scale. Phase 8 tours must confirm each row on screen.
 
 | Ids | Source (first place) | Japanese | Plan |
 |---|---|---|---|
-| 505 | `ETC/MWSET.PAC.00.00` | font atlas: digits, full-width Latin, punctuation, 12 px + 16 px kana (codes 0x20-0x17f), battle labels (AT DF .. EXP, already Latin) | the English font goes here / half-width path |
-| 506 | MWSET | large digits/Latin | none |
+| 505 | `ETC/MWSET.PAC.00.00` | font atlas: digits, full-width Latin, punctuation, 12 px + 16 px kana (codes 0x20-0x17f), battle labels (AT DF .. EXP, already Latin) | done: English VWF font drawn here (phase 5, `tools/enfont.py`) |
+| 506 | MWSET | large digits/Latin | keep: no Japanese |
 | 1-51 (odd ids on sheets 0-1) | unit banners in battle textures | unit-type names `ケンシ隊 ドラゴン:A隊 ニンジャ隊 マホウ隊 ゴーレム隊 キバ隊 コウサク隊 カクトウ隊 センプ隊 タイホウ隊 ソウリョ隊 ユミヤ隊 マホウケンシ隊` + their kana glyph rows | redraw (one strip per unit/colour) |
 | 552 | `HEX1/HEX00A.PAC.03.04` | `ユニットをえらんで下さい` + OK, unit-type name strips, kana glyph rows | redraw |
 | 512 | title assets | `©エルフ1994 ©バンプレ企画1996` | redraw (D5) |

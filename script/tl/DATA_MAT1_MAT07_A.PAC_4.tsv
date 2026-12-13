@@ -11,7 +11,7 @@ DATA_MAT1_MAT07_A.PAC_4.1.2	town	ヘレネ	ルシフォンの軍隊が引き上�
 DATA_MAT1_MAT07_A.PAC_4.1.3	town	エト	連れ去られたって言うと……当然、東の方に\nだな？	Taken away... east, naturally?	
 DATA_MAT1_MAT07_A.PAC_4.1.4	town	ヘレネ	ええ、姉はこのロンボニ王国一番の弓使い\nなんです。	Yes. My sister is the best archer in the whole Kingdom of Romboni.	
 DATA_MAT1_MAT07_A.PAC_4.1.5	town	ヘレネ	……きっと姉の腕を利用しようとして、\n連れ去ったに違いありません。	...I'm sure they took her to make use of her skill.	
-DATA_MAT1_MAT07_A.PAC_4.1.6	town	エト	ロンボニ王国一番の弓使いか……敵に\nしたくない女だな。	The best archer in Romboni, eh... Not a woman I'd want for an enemy.	
+DATA_MAT1_MAT07_A.PAC_4.1.6	town	エト	ロンボニ王国一番の弓使いか……敵に\nしたくない女だな。	The best archer in the Kingdom of Romboni, eh... Not a woman I'd want for an enemy.	
 DATA_MAT1_MAT07_A.PAC_4.1.7	town	カケル	エト、どうするの？	Eto, what do we do?	Eto, what do we do?
 DATA_MAT1_MAT07_A.PAC_4.1.8	town	エト	みんな疲れてるからな……すぐに\n出発するのは無理だ。	Everyone's worn out... We can't set off right away.	Everyone's worn out... We can't set off right away.
 DATA_MAT1_MAT07_A.PAC_4.1.9	town	ヘレネ	そ、そんな……。	B-but...	B-but...
@@ -114,7 +114,7 @@ DATA_MAT1_MAT07_A.PAC_4.29.6	town	ライナス	だめでちゅー……僕はも
 DATA_MAT1_MAT07_A.PAC_4.29.7	town	ネプチューン	あ……ん、そんなとこ\n触っちゃ……。	Ahh... d-don't touch me there...	
 DATA_MAT1_MAT07_A.PAC_4.29.8	town	カケル	ねーちゃん、ええ体しとり\nまんなあ‼	Ooh, missy, ya got a mighty fine body there!!	
 DATA_MAT1_MAT07_A.PAC_4.29.9	town	ネプチューン	え⁉……何ですって⁉	Huh?! ...What did you say?!	
-DATA_MAT1_MAT07_A.PAC_4.29.10	town	ライナス	何でちゅか？	What is it?	
+DATA_MAT1_MAT07_A.PAC_4.29.10	town	ライナス	何でちゅか？	Wut ish it?	
 DATA_MAT1_MAT07_A.PAC_4.29.11	town	ネプチューン	今……ええ体とか？	Just now... something about a "fine body"?	
 DATA_MAT1_MAT07_A.PAC_4.29.12	town	ライナス	僕はそんなこと、\n言ってないでちゅよ。	I didn't say anything wike that.	
 DATA_MAT1_MAT07_A.PAC_4.29.13	town	ネプチューン	そうよね、こんないたいけな\nボウヤが……あんな下品な事を\n言うはずがないわ。	Of course not. An innocent little boy like this... would never say something so vulgar.	
@@ -126,14 +126,14 @@ DATA_MAT1_MAT07_A.PAC_4.29.19	town	ネプチューン	サービスがどうし�
 DATA_MAT1_MAT07_A.PAC_4.29.20	town	ライナス	ぼ、僕はそんなこと……\n言ってないでちゅよ。	I-I didn't... say anything wike that.	
 DATA_MAT1_MAT07_A.PAC_4.29.21	town	ネプチューン	いーや言った‼……\n確かに聞こえたよ‼	Oh yes you did!! ...I heard it loud and clear!!	
 DATA_MAT1_MAT07_A.PAC_4.29.22	town	ネプチューン	おう……\n調子にのってるんじゃないよ⁉	Listen up... Don't get cocky with me, got it?!	
-DATA_MAT1_MAT07_A.PAC_4.29.23	town	ライナス	ぼ、僕は何も言ってまちぇんよ。	I-I didn't say anything.	
+DATA_MAT1_MAT07_A.PAC_4.29.23	town	ライナス	ぼ、僕は何も言ってまちぇんよ。	I-I didn't say anyfing!	
 DATA_MAT1_MAT07_A.PAC_4.29.24	town	ネプチューン	こら……このネプチューン様を\nからかうとは、いい根性してる\nじゃないか。	Well now... You've got some nerve, making fun of the great Neptune-sama.	
 DATA_MAT1_MAT07_A.PAC_4.29.25	town	ライナス	そ、そんな恐い顔をしなくても\n……ね？	Th-there's no need to make such a scary face... right?	
 DATA_MAT1_MAT07_A.PAC_4.29.26	town	ライナス	いってえじゃねーか、このアマ‼	Ow, that hurts, you witch!!	
 DATA_MAT1_MAT07_A.PAC_4.29.27	town	ネプチューン	このアマだって⁉\n……とうとう本性をあらわしたな、\nこのガキ。	"You witch," huh?! ...So you finally show your true colors, you brat.	
-DATA_MAT1_MAT07_A.PAC_4.29.28	town	ライナス	だって、おねーさんったら\n乱暴なんですもの。	But big sister, you're so rough with me.	
-DATA_MAT1_MAT07_A.PAC_4.29.29	town	ネプチューン	……言葉使いを間違えてるよ。	...You're talking wrong again.	
-DATA_MAT1_MAT07_A.PAC_4.29.30	town	ライナス	そうでちゅた。	Oopsie, so I was.	
+DATA_MAT1_MAT07_A.PAC_4.29.28	town	ライナス	だって、おねーさんったら\n乱暴なんですもの。	But honestly, big sister, you're being simply frightfully rough with me!	
+DATA_MAT1_MAT07_A.PAC_4.29.29	town	ネプチューン	……言葉使いを間違えてるよ。	...That's the wrong voice again.	
+DATA_MAT1_MAT07_A.PAC_4.29.30	town	ライナス	そうでちゅた。	Oopsie, so it wuz.	
 DATA_MAT1_MAT07_A.PAC_4.29.31	town	ネプチューン	この……乙女の母性本能を\n刺激しやがって‼	You little... Toying with a maiden's motherly instincts!!	
 DATA_MAT1_MAT07_A.PAC_4.29.32	town	ライナス	か、かんべんちてくだちゃい\nまちぇ。	P-pwease fowgive me, pwetty pwease.	P-pwease fowgive me, pwetty pwease.
 DATA_MAT1_MAT07_A.PAC_4.29.33	town	ネプチューン	もう遅いんだよっ‼	Too late for that!!	
@@ -151,7 +151,7 @@ DATA_MAT1_MAT07_A.PAC_4.31.5	town	カケル	バナナを食べれば、もっと
 DATA_MAT1_MAT07_A.PAC_4.31.6	town	ゴロンゴン	ありゃりゃ……どうして\nわかったの？	Whoa whoa... how'd you know?	Whoa whoa... how'd you know?
 DATA_MAT1_MAT07_A.PAC_4.31.7	town	カケル	わかるさ……ゴロンゴンは、\nいつも同じ事を言ってるもの。	Of course I know... You always say the same thing, Gorongon.	
 DATA_MAT1_MAT07_A.PAC_4.32.0	town	ゴロンゴン	私はな、この闘いが終ったら\nバナナ屋さんをやるんだ……。	Y'know, when this war's over, I'm gonna open a banana shop...	
-DATA_MAT1_MAT07_A.PAC_4.32.1	town	ゴロンゴン	バナナだけしか売ってない、\nバナナのための、バナナのため\nだけのでっかい店さ。	A huge shop that sells nothing but bananas, of the bananas, for the bananas and only the bananas.	
+DATA_MAT1_MAT07_A.PAC_4.32.1	town	ゴロンゴン	バナナだけしか売ってない、\nバナナのための、バナナのため\nだけのでっかい店さ。	A great big shop that sells nothing but bananas! A shop for bananas, and for bananas alone!	
 DATA_MAT1_MAT07_A.PAC_4.33.0	town	パンドラ	らんらんらん……らーん。	La la la... laaa.	La la la... laaa.
 DATA_MAT1_MAT07_A.PAC_4.33.1	town	カケル	パンドラ、何をしてるの？	Pandora, what are you doing?	
 DATA_MAT1_MAT07_A.PAC_4.33.2	town	パンドラ	ふふふ、台所を借りてお料理を\nしてるの。	Hee hee hee, I borrowed the kitchen to do some cooking.	Hee hee hee, I borrowed the kitchen to do some cooking.
@@ -274,11 +274,11 @@ DATA_MAT1_MAT07_A.PAC_4.54.2	town	ロイドン	僕は闘うことができない
 DATA_MAT1_MAT07_A.PAC_4.54.3	town	ロイドン	……君達が勝ち進んでくれないと、\n僕の小説だって途中で終ってしまうんだ。	...If you all don't keep winning, my novel will end halfway through, too.	
 DATA_MAT1_MAT07_A.PAC_4.54.4	town	ロイドン	さあ、今日も協力してくれるんだろ？\n……カケル君、何色のノートに書けば\nいいかな？	So, you'll help me out today too, right? ...Kakeru-kun, which color notebook should I write in?	
 DATA_MAT1_MAT07_A.PAC_4.55.0	town	カケル	（あれれ……ライナスのやつ、\nこんなとこで何をやってるん\nだろ？）	(Huh... what's Linus doing in a place like this?)	
-DATA_MAT1_MAT07_A.PAC_4.55.1	town	ライナス	くそっ……この部屋に女の子を\n連れてきて何かイタズラして\nやろうと思ったのに、	Dammit... I was gonna bring a girl to this room and get up to some mischief with her,	
+DATA_MAT1_MAT07_A.PAC_4.55.1	town	ライナス	くそっ……この部屋に女の子を\n連れてきて何かイタズラして\nやろうと思ったのに、	Dammit... I was gonna bring a girl to this room and play some naughty tricks on her,	
 DATA_MAT1_MAT07_A.PAC_4.55.2	town	ライナス	全部逃げられちまった。	but every last one got away.	
 DATA_MAT1_MAT07_A.PAC_4.55.3	town	カケル	（あははははっ……何だ、\nそういうことか）	(Ahahahaha... Oh, so that's it.)	
 DATA_MAT1_MAT07_A.PAC_4.56.0	town	カケル	（ライナスのやつ……\nまだいるぞ）	(Linus... he's still here.)	(Linus... he's still here.)
-DATA_MAT1_MAT07_A.PAC_4.56.1	town	ライナス	うーん、この部屋は女の子に\nイタズラをするのにうってつけ\nだな。	Mmm, this room is perfect for getting up to mischief with a girl.	
+DATA_MAT1_MAT07_A.PAC_4.56.1	town	ライナス	うーん、この部屋は女の子に\nイタズラをするのにうってつけ\nだな。	Mmm, this room is perfect for playing naughty tricks on a girl.	
 DATA_MAT1_MAT07_A.PAC_4.56.2	town	ライナス	……狭いし、逃げ場もないし。	...It's cramped, and there's nowhere to run.	
 DATA_MAT1_MAT07_A.PAC_4.56.4	town	ライナス	俺……どうやってこの部屋に\n入ったんだろ？	Wait... how did I even get into this room?	
 DATA_MAT1_MAT07_A.PAC_4.57.0	town	ライナス	けっけっけっ……カケルのやつ、\n覚えてろよ。	Heh heh heh... Kakeru, you just wait.	
@@ -411,7 +411,7 @@ DATA_MAT1_MAT07_A.PAC_4.101.50	town	ロンボニ王	カケル、がんばるん�
 DATA_MAT1_MAT07_A.PAC_4.101.51	town	ロンボニ王	……我が国にはもはや軍隊は存在せぬが、\nせめてゆっくり身体を休めていって\nおくれ。	...My kingdom no longer has an army to speak of, but at least stay and rest your body a while.	
 DATA_MAT1_MAT07_A.PAC_4.101.52	town	カケル	ありがとう、王様。	Thanks, Your Majesty.	Thanks, Your Majesty.
 DATA_MAT1_MAT07_A.PAC_4.101.53	town	ロンボニ王	うんうん……よい男の子に育ったの。	Mm-hm... you've grown into a fine young lad.	Mm-hm... you've grown into a fine young lad.
-DATA_MAT1_MAT07_A.PAC_4.102.0	town	ロンボニ王	そうじゃ、ワシにも年頃の娘\nがおるのじゃよ。	Oh yes, I too have a daughter of a certain age.	
+DATA_MAT1_MAT07_A.PAC_4.102.0	town	ロンボニ王	そうじゃ、ワシにも年頃の娘\nがおるのじゃよ。	Oh yes, I too have a daughter of marriageable age.	
 DATA_MAT1_MAT07_A.PAC_4.102.1	town	ロンボニ王	……名前はビアンカというの\nじゃが。	...Her name is Bianca.	
 DATA_MAT1_MAT07_A.PAC_4.102.2	town	ロンボニ王	ルシフォンの軍勢に占領\nされている時は、衛兵に化け\nさせておったのじゃ。	While Lushifon's forces occupied us, I had her disguised as a guard.	
 DATA_MAT1_MAT07_A.PAC_4.102.3	town	ロンボニ王	……しかしもうその必要は\nないじゃろ？	...But there's no need for that anymore, is there?	
@@ -436,7 +436,7 @@ DATA_MAT1_MAT07_A.PAC_4.108.5	town	ハーディス	……面目ありません�
 DATA_MAT1_MAT07_A.PAC_4.108.6	town	ルシフォン	フ、なにもわびることはあるまい。	Heh, there is no need to apologize.	
 DATA_MAT1_MAT07_A.PAC_4.108.7	town	ルシフォン	すでに三度まで軍をひきい剣を交えながら、\nやつらを一度たりとも止められず、	Three times now you have led an army and crossed swords with them, without stopping them even once,	
 DATA_MAT1_MAT07_A.PAC_4.108.8	town	ルシフォン	三つの街を失うとは、\nいや、なかなかどうして大した戦果だとも。	and lost three towns. Why, what a fine record of war that is.	
-DATA_MAT1_MAT07_A.PAC_4.108.10	town	ルシフォン	魔界の者が、神の血を引くとはいえ、\n人間ごときにこうも度々遅れをとるとはな。	That one of the Demon World should fall behind mere humans so often, even one with the blood of the gods.	
+DATA_MAT1_MAT07_A.PAC_4.108.10	town	ルシフォン	魔界の者が、神の血を引くとはいえ、\n人間ごときにこうも度々遅れをとるとはな。	That one of the Demon World, though he bears the blood of the gods, should fall behind mere humans so often...	
 DATA_MAT1_MAT07_A.PAC_4.108.11	town	ルシフォン	それとも、貴様にカケルが倒せると思った\nのは、この私のまちがいということか？	Or was it my mistake to think that you could defeat Kakeru?	
 DATA_MAT1_MAT07_A.PAC_4.108.12	town	ハーディス	そ、そのようなことは決して……。	N-never, my lord, that is not so at all...	
 DATA_MAT1_MAT07_A.PAC_4.108.13	town	ルシフォン	まさか貴様、内通などしておるのでは\nあるまいな？	Surely you have not been colluding with the enemy?	
@@ -508,7 +508,7 @@ DATA_MAT1_MAT07_A.PAC_4.117.0	town	カケル	そこまでして僕らと闘い�
 DATA_MAT1_MAT07_A.PAC_4.117.1	town	ビアンカ	剣技なら誰にも負けない自信があるのです。\nですからそれを試してみたい……だい。	I am confident no one can best me with the sword. So I wish to put it to the test... see.	
 DATA_MAT1_MAT07_A.PAC_4.117.2	town	カケル	ふーん……でもエトも強いよ？	Hmm... But Eto's strong too, you know?	
 DATA_MAT1_MAT07_A.PAC_4.117.3	town	ビアンカ	私はどんな敵にも、エトという方にも……\n決して負けないわってくらあ。	I shall never lose to any foe, nor to this person called Eto... and that's that, pal.	
-DATA_MAT1_MAT07_A.PAC_4.117.4	town	カケル	無理だと思うけどなあ。	I don't think you can, though.	
+DATA_MAT1_MAT07_A.PAC_4.117.4	town	カケル	無理だと思うけどなあ。	I don't think you can beat Eto, though.	
 DATA_MAT1_MAT07_A.PAC_4.117.5	town	ビアンカ	ひどいわ……あんまりですわっ‼ってんだ。	How cruel... That is simply too much!! ...see.	
 DATA_MAT1_MAT07_A.PAC_4.117.6	town	カケル	傷つけちゃったんだけど、\nいまいち実感が……。	I hurt her feelings, but somehow it doesn't really feel like it...	
 DATA_MAT1_MAT07_A.PAC_4.118.0	town	ビアンカ	やはり分かります？どうしてもこの\n私の高貴さは、かくしきれ……	So you can tell? Indeed, my nobility simply cannot be hidden...	

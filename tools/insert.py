@@ -27,6 +27,7 @@ sys.path.insert(0, HERE)
 import dk4tbl  # noqa: E402
 import enfont  # noqa: E402
 import filetable  # noqa: E402
+import gfx  # noqa: E402
 import isols  # noqa: E402
 import pac  # noqa: E402
 import pages  # noqa: E402
@@ -332,6 +333,8 @@ def apply(tree, marker=True):
     edits = {MWSET: font_pac(orig(MWSET))}
     for rel, sites in SPACE_SITES.items():
         edits[rel] = space_patch(orig(rel), sites)
+    if not marker:
+        edits = gfx.files(edits)  # redrawn graphics text (gfx/index.tsv)
     files, rows = script_files(marker, edits)
     edits.update(files)
     sizes = {}

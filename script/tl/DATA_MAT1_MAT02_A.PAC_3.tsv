@@ -102,7 +102,7 @@ DATA_MAT1_MAT02_A.PAC_3.22.3	town	スニファニ	じゃあね、ぼうや……
 DATA_MAT1_MAT02_A.PAC_3.23.0	town	ミンメイ	このおにーさん、私のことを\nくどいてばかりいるの……	This guy here keeps hitting on me...	
 DATA_MAT1_MAT02_A.PAC_3.23.1	town	ミンメイ	この街を解放してくれた人だって\nいうから、邪険にもできないし。	They say he's one of the people who freed this town, so I can't exactly brush him off.	
 DATA_MAT1_MAT02_A.PAC_3.23.2	town	エト	ありゃありゃ⁉	Whoops?!	
-DATA_MAT1_MAT02_A.PAC_3.23.3	town	ミンメイ	気がついたら、こんな所に\nいたのよ……まったくもう。	Before I knew it, he'd ended up in here with me... Honestly.	
+DATA_MAT1_MAT02_A.PAC_3.23.3	town	ミンメイ	気がついたら、こんな所に\nいたのよ……まったくもう。	Before I knew it, I'd ended up in a place like this... Honestly.	
 DATA_MAT1_MAT02_A.PAC_3.24.0	town	ミンメイ	レイモンド王国から逃げてきた\n人々は、ことごとくルシフォンの\n軍勢に殺されたみたい……	It seems the people who fled the Kingdom of Raymond were all killed by Lushifon's forces...	
 DATA_MAT1_MAT02_A.PAC_3.24.1	town	ミンメイ	無事だったのは、あなた達だけ\nみたいね。	Looks like you're the only ones who made it.	
 DATA_MAT1_MAT02_A.PAC_3.24.2	town	ミンメイ	ルシフォンの軍隊は引き上げて\nくれたし、\nこれでこの街も安全ね……\nえ⁉違うの⁉	Lushifon's army has pulled out, so this town is safe now... Huh?! It isn't?!	
@@ -127,7 +127,7 @@ DATA_MAT1_MAT02_A.PAC_3.28.6	town	カケル	話は変わるけど……おじさ
 DATA_MAT1_MAT02_A.PAC_3.28.7	town	トルヘス	私は逃げたのではない……\n気がついたらこの街にいたのだ。	I did not run away... I simply found myself in this town.	
 DATA_MAT1_MAT02_A.PAC_3.28.8	town	カケル	すっごい言いわけの仕方だね。	Wow, that's some excuse.	
 DATA_MAT1_MAT02_A.PAC_3.28.9	town	トルヘス	そんなことより小僧、仲間をさがしてるって\n言ったな……	Never mind that, kid. You said you're looking for companions...	
-DATA_MAT1_MAT02_A.PAC_3.28.10	town	トルヘス	どわっはっはっ‼よく言うぜ‼	Bwahahaha!! Listen to you!!	
+DATA_MAT1_MAT02_A.PAC_3.28.10	town	トルヘス	どわっはっはっ‼よく言うぜ‼	Bwahahaha!! You've gotta be joking!!	
 DATA_MAT1_MAT02_A.PAC_3.28.11	town	カケル	あっはっはっ‼ジョーダンは\nおじさんの顔でしょ？	Ahahaha!! The only joke around here is your face, right, mister?	
 DATA_MAT1_MAT02_A.PAC_3.28.14	town	トルヘス	もしかして、この街を解放したって\nいうのは……お前らか？	Wait, the ones who freed this town... was that you lot?	
 DATA_MAT1_MAT02_A.PAC_3.28.15	town	カケル	うん、僕とセイルとエトでやっつけたんだ。\n……これでも僕は部隊長なんだよ。	Yep, Seil, Eto and I beat them. ...Believe it or not, I'm a unit commander.	
@@ -230,7 +230,7 @@ DATA_MAT1_MAT02_A.PAC_3.63.0	town	ライナス	ふっ‼俺の事を忘れたと
 DATA_MAT1_MAT02_A.PAC_3.63.1	town	カケル	あ……ライナスだ。	Oh... it's Linus.	Oh... it's Linus.
 DATA_MAT1_MAT02_A.PAC_3.63.2	town	ライナス	覚えてろよ……絶対に仕返し\nしてやるからな‼	You'll pay for this... I'll get my revenge for sure!!	
 DATA_MAT1_MAT02_A.PAC_3.64.0	town	カケル	……。\nどうせ行くなら、ルシフォン\nの軍隊がいる東だな……。	...... If I'm gonna go anywhere, it should be east, where Lushifon's army is...	
-DATA_MAT1_MAT02_A.PAC_3.65.0	town	カケル	西に行っても、ルシフォンの\n軍隊はいない……\nつまんないや。	There's no Lushifon army if I go west... Boring.	
+DATA_MAT1_MAT02_A.PAC_3.65.0	town	カケル	西に行っても、ルシフォンの\n軍隊はいない……\nつまんないや。	Even if I go west, Lushifon's army won't be there... Boring.	
 DATA_MAT1_MAT02_A.PAC_3.66.0	town	カケル	え⁉……一人でこの街を\n出るの⁉	Huh?! ...Leave this town all by myself?!	
 DATA_MAT1_MAT02_A.PAC_3.67.0	town	エト	おーい、カケルうっ‼	Heeey, Kakeruuu!!	
 DATA_MAT1_MAT02_A.PAC_3.67.1	town	エト	はあはあ……まだ出発しない\nぞ、もう少し休んでからだ。	Huff, huff... We're not leaving yet. Not until we've rested a bit more.	
@@ -266,8 +266,8 @@ DATA_MAT1_MAT02_A.PAC_3.72.5	town	カケル	この人はエト……僕達の仲
 DATA_MAT1_MAT02_A.PAC_3.72.6	town	ナターシャ	あなたが……私を助けてくれたの？	Was it you... who saved me?	Was it you... who saved me?
 DATA_MAT1_MAT02_A.PAC_3.72.7	town	エト	いいや、カロンという騎士が君を\n助けてくれたんだ……。	No, a knight named Charon saved you...	No, a knight named Charon saved you....
 DATA_MAT1_MAT02_A.PAC_3.72.8	town	カケル	ナターシャ……どうしてこの大陸にいるの？	Natasha... what are you doing on this continent?	Natasha... what are you doing on this continent?
-DATA_MAT1_MAT02_A.PAC_3.72.9	town	ナターシャ	私……カケルを……。	I... came for Kakeru...	I... came for Kakeru....
-DATA_MAT1_MAT02_A.PAC_3.72.10	town	カケル	僕を？……どうしたの？	For me? ...What is it?	
+DATA_MAT1_MAT02_A.PAC_3.72.9	town	ナターシャ	私……カケルを……。	I... for Kakeru...	I... came for Kakeru....
+DATA_MAT1_MAT02_A.PAC_3.72.10	town	カケル	僕を？……どうしたの？	For me? ...What about me?	
 DATA_MAT1_MAT02_A.PAC_3.72.11	town	エト	まあいいじゃないか……\nこうして無事だったわけだしな。	Well, let's leave it at that... She's safe and sound, after all.	
 DATA_MAT1_MAT02_A.PAC_3.72.12	town	ナターシャ	カケル、そんなことより……	Kakeru, never mind that...	Kakeru, never mind that...
 DATA_MAT1_MAT02_A.PAC_3.72.13	town	ナターシャ	私達が住んでいた大陸は、\n黒い霧に包まれてしまったわ。	The continent where we lived has been swallowed by the Black Mist.	
@@ -348,7 +348,7 @@ DATA_MAT1_MAT02_A.PAC_3.90.3	town	ナターシャ	A：そんなのわかんな�
 DATA_MAT1_MAT02_A.PAC_3.91.0	town	カケル	そんなのわかんないや。	How should I know?	
 DATA_MAT1_MAT02_A.PAC_3.91.1	town	ナターシャ	カケルっていつもいいかげんね‼\nはげましてくれてもいいでしょ⁉	You're always so careless, Kakeru!! You could at least cheer me up, couldn't you?!	
 DATA_MAT1_MAT02_A.PAC_3.91.2	town	カケル	どうして僕がナターシャを\nはげまさなきゃならないんだよ‼	Why should I have to cheer you up, Natasha?!	
-DATA_MAT1_MAT02_A.PAC_3.91.3	town	ナターシャ	せっかくカケルをおいか……と、とにかく、\nもういいわ‼	Kakeru, and after I went to all the trouble of chasing... A-anyway, forget it!!	
+DATA_MAT1_MAT02_A.PAC_3.91.3	town	ナターシャ	せっかくカケルをおいか……と、とにかく、\nもういいわ‼	And after I came all this way chasing after Kakeru... A-anyway, forget it!!	
 DATA_MAT1_MAT02_A.PAC_3.91.4	town	ナターシャ	カケルにはぜーったい負けない自信が\nついたからっ‼\nべーっだ‼	Now I'm totally sure I'll never, ever lose to you, Kakeru!! Nyeh!!	
 DATA_MAT1_MAT02_A.PAC_3.91.5	town	カケル	ふんふんふんっ‼\n（ナターシャのおこりんぼ‼）	Hmph hmph hmph!! (Natasha, you grump!!)	
 DATA_MAT1_MAT02_A.PAC_3.92.0	town	カケル	ナターシャの闘う姿って\n想像出来ないなあ……。	I can't picture you fighting, Natasha...	
@@ -357,8 +357,8 @@ DATA_MAT1_MAT02_A.PAC_3.92.2	town	カケル	僕は剣士だよ。ナターシャ
 DATA_MAT1_MAT02_A.PAC_3.92.3	town	ナターシャ	あら、そんな事ないわよ。カケルの\n足手まといにはならない自信はあるし。	Oh, that's not true. I'm sure I won't hold you back, Kakeru.	
 DATA_MAT1_MAT02_A.PAC_3.92.4	town	カケル	ふーん……そういえばナターシャって\n魔導師の修業のために旅してたんでしょ。	Hmm... Come to think of it, you were traveling to train as a sorceress, right, Natasha?	
 DATA_MAT1_MAT02_A.PAC_3.92.5	town	ナターシャ	え、ええそうよ……だから大丈夫よ、\n闘えるわ。	Y-yes, that's right... So I'll be fine. I can fight.	
-DATA_MAT1_MAT02_A.PAC_3.92.6	town	ナターシャ	私……もう行くわね。\n（あせっちゃったわ。）	I'll... be going now. (That was close.)	
-DATA_MAT1_MAT02_A.PAC_3.92.7	town	カケル	……強くなったんだろうな、ナターシャ。	...I bet she's gotten stronger, Natasha.	
+DATA_MAT1_MAT02_A.PAC_3.92.6	town	ナターシャ	私……もう行くわね。\n（あせっちゃったわ。）	I'll... be going now. (Whew, I got all flustered.)	
+DATA_MAT1_MAT02_A.PAC_3.92.7	town	カケル	……強くなったんだろうな、ナターシャ。	...I bet Natasha's gotten stronger.	
 DATA_MAT1_MAT02_A.PAC_3.93.0	town	カケル	ナターシャなら大丈夫だよ。	You'll be fine, Natasha.	
 DATA_MAT1_MAT02_A.PAC_3.93.1	town	ナターシャ	えっ……カケル、なんかヘンよ。\nだってカケルがそんな事言うはずないもの。	Huh... Kakeru, you're acting weird. You'd never say something like that.	
 DATA_MAT1_MAT02_A.PAC_3.93.2	town	カケル	ち、違うやいっ‼敵の方が逃げていくから\n大丈夫って言ってるんだ‼	Th-that's not it!! I'm saying you'll be fine 'cause the enemy will run away from you!!	

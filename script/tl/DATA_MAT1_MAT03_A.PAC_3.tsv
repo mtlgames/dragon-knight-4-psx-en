@@ -96,7 +96,7 @@ DATA_MAT1_MAT03_A.PAC_3.23.0	town	ネプチューン	ねえ、いつになった
 DATA_MAT1_MAT03_A.PAC_3.24.0	town	ゴロンゴン	さあ、いらっしゃい‼	Step right up!!	
 DATA_MAT1_MAT03_A.PAC_3.24.1	town	ゴロンゴン	……ここにあるバナナは、\nただのバナナとはちょっと\n違うよ‼	...These bananas here are a cut above your ordinary bananas!!	
 DATA_MAT1_MAT03_A.PAC_3.24.2	town	ゴロンゴン	このバナナを食べれば、言語道断、\n五里霧中ってもんだ‼	Eat one of these bananas and you'll be beyond the pale, lost in a fog!!	
-DATA_MAT1_MAT03_A.PAC_3.24.3	town	ゴロンゴン	ついでに八方美人に焼肉定食と\nきた日にゃあ……	And throw in all things to all men plus a side of fries, and then you've really...	
+DATA_MAT1_MAT03_A.PAC_3.24.3	town	ゴロンゴン	ついでに八方美人に焼肉定食と\nきた日にゃあ……	And once you throw in 'jack of all trades' and 'surf and turf'...	
 DATA_MAT1_MAT03_A.PAC_3.24.4	town	カケル	こんな時に、\nよくバナナなんか売ってるなあ。	Selling bananas at a time like this? Wow.	Selling bananas at a time like this? Wow.
 DATA_MAT1_MAT03_A.PAC_3.24.5	town	ゴロンゴン	ふっふっふっ、俺をただの\nバナナ売りだと思うなよ……	Heh heh heh, don't take me for some ordinary banana seller...	
 DATA_MAT1_MAT03_A.PAC_3.24.6	town	ゴロンゴン	俺はこれでも、訓練所に\n登録してる騎士隊の隊長なんだ。	Believe it or not, I'm the captain of a Knight Squad registered at the training ground.	
@@ -264,7 +264,7 @@ DATA_MAT1_MAT03_A.PAC_3.81.11	town	カケル	（ベッドに……戻ろうっ�
 DATA_MAT1_MAT03_A.PAC_3.82.0	town	ルシフォン	ハーディス。\nそろそろ貴様にはたらいてもらおう。	Hardis. It is time I put you to work.	
 DATA_MAT1_MAT03_A.PAC_3.82.1	town	ハーディス	はっ、人間の勇者一行のしまつ……ですね。	Yes, sir. Disposing of the human hero and his band... is it?	
 DATA_MAT1_MAT03_A.PAC_3.82.2	town	ルシフォン	そうだ。もう少し遊ばせてやるつもり\nだったが……	Indeed. I had meant to let them play a while longer...	
-DATA_MAT1_MAT03_A.PAC_3.82.3	town	ルシフォン	勇者様のご活躍というのもそろそろ\n見飽きてきたので、な。	but I have grown rather weary of watching the heroes' glorious exploits.	but I have grown rather weary of watching the heroes' glorious exploits.
+DATA_MAT1_MAT03_A.PAC_3.82.3	town	ルシフォン	勇者様のご活躍というのもそろそろ\n見飽きてきたので、な。	but I have grown rather weary of watching the great hero's glorious exploits.	but I have grown rather weary of watching the heroes' glorious exploits.
 DATA_MAT1_MAT03_A.PAC_3.82.4	town	ルシフォン	フフフ、私が自ら出てもかまわんが……？	Heh heh heh, I would not mind going out myself, though...?	Heh heh heh, I would not mind going out myself, though...?
 DATA_MAT1_MAT03_A.PAC_3.82.5	town	ハーディス	いえっ！	No, sir!	No, sir!
 DATA_MAT1_MAT03_A.PAC_3.82.6	town	ハーディス	人間ごときを相手にするのに、\nルシフォン様がわざわざ出向くことは\nありません‼	There is no need for Lushifon-sama to trouble himself with the likes of mere humans!!	
@@ -331,7 +331,7 @@ DATA_MAT1_MAT03_A.PAC_3.88.5	town	ナターシャ	じゃあどういうつもり
 DATA_MAT1_MAT03_A.PAC_3.88.6	town	カケル	だ……だからナターシャには闘うのって\nなんだか似合わないし……	W-well... fighting just kinda doesn't suit you, Natasha...	
 DATA_MAT1_MAT03_A.PAC_3.88.7	town	カケル	ほら、ナターシャって守ってあげたくなる\n感じだから……。\n（僕、何言ってるんだろ？）	Like, Natasha, you're the kind of girl who makes people wanna protect you... (What am I even saying?)	
 DATA_MAT1_MAT03_A.PAC_3.88.8	town	ナターシャ	……本当？	...Really?	...Really?
-DATA_MAT1_MAT03_A.PAC_3.88.9	town	カケル	う……ん。	Mm... mm.	Mm... mm.
+DATA_MAT1_MAT03_A.PAC_3.88.9	town	カケル	う……ん。	Y-yeah...	Mm... mm.
 DATA_MAT1_MAT03_A.PAC_3.88.10	town	ナターシャ	でも信じられないわ、カケルがそんな\n気のきいた事言うなんて……。	But I can't believe it, Kakeru saying something so sweet...	
 DATA_MAT1_MAT03_A.PAC_3.88.11	town	カケル	せ、せっかく元気づけてあげようとして\n言ってるのに……	A-and here I was going out of my way to cheer you up...	
 DATA_MAT1_MAT03_A.PAC_3.88.12	town	カケル	ナターシャったらひどいやっ‼	Natasha, you're so mean!!	
@@ -352,9 +352,9 @@ DATA_MAT1_MAT03_A.PAC_3.91.0	town	カケル	エトの事なんだけど……。
 DATA_MAT1_MAT03_A.PAC_3.91.1	town	ネレイド	い、いきなり何ですか⁉……どうして\nエトさんの事を？	Wh-what's this all of a sudden?! ...Why are you asking about Eto-san?	
 DATA_MAT1_MAT03_A.PAC_3.91.2	town	カケル	ううん、ただ聞いてみただけだよ。\nほ、ほら、エトってかっこいいし。	Nah, I was just asking. Y-y'know, 'cause Eto's cool.	
 DATA_MAT1_MAT03_A.PAC_3.91.3	town	ネレイド	……ぽっ。	......*blush*	......*blush*
-DATA_MAT1_MAT03_A.PAC_3.91.4	town	カケル	あれれ……もしかしてネレイドって……	Huh... don't tell me Nereid...	
+DATA_MAT1_MAT03_A.PAC_3.91.4	town	カケル	あれれ……もしかしてネレイドって……	Huh... Nereid, don't tell me you're...	
 DATA_MAT1_MAT03_A.PAC_3.91.5	town	ネレイド	ますますぽっ。	Even more *blush*.	
-DATA_MAT1_MAT03_A.PAC_3.91.6	town	カケル	かぜひいてるんじゃない？	You're not catching a cold, are you?	
+DATA_MAT1_MAT03_A.PAC_3.91.6	town	カケル	かぜひいてるんじゃない？	...coming down with a cold?	
 DATA_MAT1_MAT03_A.PAC_3.91.8	town	ネレイド	失礼します。	Excuse me.	
 DATA_MAT1_MAT03_A.PAC_3.91.9	town	カケル	僕……何かまずい事言った？	Did I... say something wrong?	
 DATA_MAT1_MAT03_A.PAC_3.92.0	town	カケル	ネレイドの魔法ってすごいんだ。	Your magic is amazing, Nereid.	

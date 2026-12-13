@@ -5,7 +5,7 @@ DATA_MAT1_MAT06_A.PAC_4.0.2	town	エト	わっはっはっ、きっと私達が�
 DATA_MAT1_MAT06_A.PAC_4.0.3	town	カケル	そうかなあ……。	I wonder...	I wonder...
 DATA_MAT1_MAT06_A.PAC_4.0.4	town	エト	みんな、3週間ぶりの地面だ。\n……と言っても、あまりゆっくり\nしてられないぞ‼	Everyone, it's our first solid ground in three weeks. ...That said, we can't take it too easy!!	
 DATA_MAT1_MAT06_A.PAC_4.0.5	town	エト	少し休んで、すぐに東に行くぞ‼\n……この街の東にはロンボニ王国\nがあるはずだ‼	We rest a little, then head straight east!! ...East of this town should lie the Kingdom of Romboni!!	
-DATA_MAT1_MAT06_A.PAC_4.1.0	town	セイル	カケル、隣にいるおにーさんはね、\n小説家の卵なんだって。	Kakeru, the big brother next to me is a budding novelist.	Kakeru, the big brother next to me is a budding novelist.
+DATA_MAT1_MAT06_A.PAC_4.1.0	town	セイル	カケル、隣にいるおにーさんはね、\n小説家の卵なんだって。	Kakeru, the guy next to me says he's a budding novelist.	Kakeru, the big brother next to me is a budding novelist.
 DATA_MAT1_MAT06_A.PAC_4.1.1	town	セイル	話がすっごく面白いんだ。\n……きっとこの人、有名な小説家\nになるよ。	His stories are super interesting. ...I bet he'll become a famous novelist.	
 DATA_MAT1_MAT06_A.PAC_4.2.0	town	セイル	僕ね、昔から本を読むのが\n好きだったんだ。	You know, I've loved reading books ever since I was little.	
 DATA_MAT1_MAT06_A.PAC_4.2.1	town	カケル	ふーん……どんな本を読んで\nたの？	Huh... What kind of books did you read?	
@@ -13,7 +13,7 @@ DATA_MAT1_MAT06_A.PAC_4.2.2	town	セイル	『イソップ物語』とか。	Lik
 DATA_MAT1_MAT06_A.PAC_4.2.3	town	カケル	『ウソップ物語』？	'Aesop's Fibbles'?	
 DATA_MAT1_MAT06_A.PAC_4.2.4	town	セイル	僕はそーゆーギャグが大嫌い\nなんだ。	I really hate jokes like that.	
 DATA_MAT1_MAT06_A.PAC_4.2.5	town	セイル	……カケルとはもう話をしたく\nないよ。	...I don't want to talk to you anymore, Kakeru.	
-DATA_MAT1_MAT06_A.PAC_4.3.0	town	セイル	カケル、僕は隣のおにーさんと\n話してるんだ。	Kakeru, I'm talking with the big brother next to me.	
+DATA_MAT1_MAT06_A.PAC_4.3.0	town	セイル	カケル、僕は隣のおにーさんと\n話してるんだ。	Kakeru, I'm talking with the guy next to me.	
 DATA_MAT1_MAT06_A.PAC_4.4.0	town	エト	カケル、私は忙しいのだ。	Kakeru, I am busy.	Kakeru, I am busy.
 DATA_MAT1_MAT06_A.PAC_4.5.0	town	カケル	（あれれれっ⁉）	(Huh, what's this?!)	
 DATA_MAT1_MAT06_A.PAC_4.5.1	town	メイフェア	すうすう……すうすう……。	Zzz... zzz...	Zzz... zzz...
@@ -208,7 +208,7 @@ DATA_MAT1_MAT06_A.PAC_4.46.9	town	カケル	うん、好きだよ。	Yeah, I lik
 DATA_MAT1_MAT06_A.PAC_4.46.10	town	カロン	そうかそうか、わっはっはっ。\n……今日はいい夢が見られ\nそうだな。	I see, I see, wahahaha. ...I believe I shall have sweet dreams tonight.	
 DATA_MAT1_MAT06_A.PAC_4.47.1	town	カケル	あれれ……寝ちゃってら。	Huh... He's fallen asleep.	
 DATA_MAT1_MAT06_A.PAC_4.47.2	town	カロン	ぱちっ。	*Blink*	
-DATA_MAT1_MAT06_A.PAC_4.47.5	town	カケル	め、目を開けたまま寝てる。\n……器用だなあ。	H-he's sleeping with his eyes open. ...How handy...	
+DATA_MAT1_MAT06_A.PAC_4.47.5	town	カケル	め、目を開けたまま寝てる。\n……器用だなあ。	H-he's sleeping with his eyes open. ...Now that's talent...	
 DATA_MAT1_MAT06_A.PAC_4.48.1	town	カケル	気持ち悪いなあ……。	That's creepy...	That's creepy...
 DATA_MAT1_MAT06_A.PAC_4.49.0	town	ネプチューン	ねえカケル、これを見て……。\n海の守り神・ポセイドンよ。	Hey, Kakeru, look at this... It's Poseidon, guardian god of the sea.	
 DATA_MAT1_MAT06_A.PAC_4.49.2	town	ネプチューン	私は港街で生まれ育って、\n物心ついた時にはパパと一緒に\n漁師をしていたの。	I was born and raised in a port town, and for as long as I can remember I fished with my papa.	
@@ -298,7 +298,7 @@ DATA_MAT1_MAT06_A.PAC_4.69.10	town	トルヘス	すまん……この街の住�
 DATA_MAT1_MAT06_A.PAC_4.69.11	town	トルヘス	あとはシーボーズの港街から逃げてきた\n連中ばかりだからな。	The rest are all folks who fled from the port town of Seaboze.	
 DATA_MAT1_MAT06_A.PAC_4.69.12	town	トルヘス	……残念だが、今のところ誰も登録してない\nようだ。	...Too bad, but looks like nobody's signed up so far.	
 DATA_MAT1_MAT06_A.PAC_4.69.13	town	カケル	なんだ……役にたたないおじさんだな。	Geez... You're a useless old guy.	
-DATA_MAT1_MAT06_A.PAC_4.69.14	town	トルヘス	お前……かわいくないなあ。	You... You're not cute at all.	You... You're not cute at all.
+DATA_MAT1_MAT06_A.PAC_4.69.14	town	トルヘス	お前……かわいくないなあ。	You... You're a real brat, you know that?	You... You're not cute at all.
 DATA_MAT1_MAT06_A.PAC_4.70.0	town	トルヘス	そうそう、カケル恐い話を\n聞きたいか？	Oh yeah, Kakeru, wanna hear a scary story?	
 DATA_MAT1_MAT06_A.PAC_4.71.0	town	カケル	恐い話ってなあに？	What kind of scary story?	What kind of scary story?
 DATA_MAT1_MAT06_A.PAC_4.71.1	town	トルヘス	実はな、この街にポセイドンの像\nがあるだろ？	See, there's a statue of Poseidon in this town, right?	
@@ -306,7 +306,7 @@ DATA_MAT1_MAT06_A.PAC_4.71.2	town	トルヘス	……その像を眺めていた
 DATA_MAT1_MAT06_A.PAC_4.71.3	town	カケル	誰が？	Who did?	
 DATA_MAT1_MAT06_A.PAC_4.71.4	town	トルヘス	だからあ、ポセイドンの像がだよ。\n……な、恐い話だろ？	I told you, the statue of Poseidon did. ...See? Scary, huh?	
 DATA_MAT1_MAT06_A.PAC_4.71.5	town	カケル	ちっとも恐くないよ、そんな話。	That's not scary at all.	That's not scary at all.
-DATA_MAT1_MAT06_A.PAC_4.71.6	town	トルヘス	お前……本当にかわいくないなあ。	You... You really aren't cute at all.	You... You really aren't cute at all.
+DATA_MAT1_MAT06_A.PAC_4.71.6	town	トルヘス	お前……本当にかわいくないなあ。	You... You really are a brat, aren't you?	You... You really aren't cute at all.
 DATA_MAT1_MAT06_A.PAC_4.72.0	town	カケル	聞きたくないよ、恐い話なんか。	I don't wanna hear any scary story.	I don't wanna hear any scary story.
 DATA_MAT1_MAT06_A.PAC_4.73.0	town	カケル	おじさん、誰か登録してる？	Mister, has anybody signed up?	
 DATA_MAT1_MAT06_A.PAC_4.73.1	town	トルヘス	わっはっはっはっは‼	Wahahahahaha!!	
@@ -390,7 +390,7 @@ DATA_MAT1_MAT06_A.PAC_4.93.1	town	セイル	カケルーーーーっ‼	Kakeruuu
 DATA_MAT1_MAT06_A.PAC_4.94.0	town	セイル	はあはあはあ……だめだよ、\n一人で外に出たら。	Huff huff huff... You can't go outside alone.	
 DATA_MAT1_MAT06_A.PAC_4.94.1	town	カケル	わかってるよ。\n……ちょっと外の様子を見ようと\nしただけさ。	I know. ...I just wanted to take a peek outside, that's all.	
 DATA_MAT1_MAT06_A.PAC_4.94.2	town	セイル	だったらいいけど……。	Then fine...	Then fine...
-DATA_MAT1_MAT06_A.PAC_4.95.0	town	カケル	ちょっと外に出てみようかな……。	Maybe I'll just take a little peek outside...	Maybe I'll just take a little peek outside...
+DATA_MAT1_MAT06_A.PAC_4.95.0	town	カケル	ちょっと外に出てみようかな……。	Maybe I'll just step outside for a bit...	Maybe I'll just take a little peek outside...
 DATA_MAT1_MAT06_A.PAC_4.95.1	town	セイル	おーい、カケルっっ‼	Heeey, Kakeru!!	
 DATA_MAT1_MAT06_A.PAC_4.96.0	town	セイル	はあはあはあ。\n……ちょっと目を離すと、すぐに\n一人で行こうとするんだから。	Huff huff huff. ...The moment I take my eyes off you, you try to go off alone.	
 DATA_MAT1_MAT06_A.PAC_4.96.1	town	カケル	だって……退屈なんだもの。	But... I'm bored.	But... I'm bored.
@@ -458,7 +458,7 @@ DATA_MAT1_MAT06_A.PAC_4.115.9	town	カケル	？？？\n（一体何が言いた
 DATA_MAT1_MAT06_A.PAC_4.116.0	town	カケル	最近、ナターシャってエトと仲がいいね……。	Lately you and Eto seem pretty close, Natasha...	
 DATA_MAT1_MAT06_A.PAC_4.116.1	town	ナターシャ	……そんな事ないわよ。\nでもどうしてそんな事聞くの？	...That's not true. But why do you ask?	
 DATA_MAT1_MAT06_A.PAC_4.116.2	town	カケル	え……その……よく一緒にいるから……。	Uh... well... you're together a lot...	
-DATA_MAT1_MAT06_A.PAC_4.116.3	town	ナターシャ	ふーん……ひょっとしてカケル、\n気にしてくれてるの？	Hmm... Kakeru, could it be you're worried about me?	
+DATA_MAT1_MAT06_A.PAC_4.116.3	town	ナターシャ	ふーん……ひょっとしてカケル、\n気にしてくれてるの？	Hmm... Kakeru, could it be that it bothers you?	
 DATA_MAT1_MAT06_A.PAC_4.116.4	town	カケル	そういうわけじゃないよ……エトと\nつき合ってるってうわさを聞いたからね……。	It's not like that... I just heard a rumor that you and Eto are going out...	
 DATA_MAT1_MAT06_A.PAC_4.116.5	town	ナターシャ	そんなうわさたってるの⁉	There's a rumor like that going around?!	
 DATA_MAT1_MAT06_A.PAC_4.116.6	town	カケル	もうみんな知ってるよ。	Everybody knows already.	

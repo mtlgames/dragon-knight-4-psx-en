@@ -1,427 +1,427 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_MAT17_A.PAC_3.0.0	town	カケル	あれ……？誰か倒れてるよ！		
-DATA_MAT1_MAT17_A.PAC_3.1.0	town	レア	う……うう……。		
-DATA_MAT1_MAT17_A.PAC_3.1.1	town	カケル	……レア⁉レアじゃないか！\nしっかり！		
-DATA_MAT1_MAT17_A.PAC_3.1.2	town	レア	……うぅん……あ、カケルさん。		
-DATA_MAT1_MAT17_A.PAC_3.1.3	town	カケル	よかった、気がついたね。		
-DATA_MAT1_MAT17_A.PAC_3.1.4	town	レア	……ヘレネをさがしていたら、\nルシフォンの軍隊に見つかって、		
-DATA_MAT1_MAT17_A.PAC_3.1.5	town	レア	……やっとの思いで逃げて\n来たんです……。		
-DATA_MAT1_MAT17_A.PAC_3.1.6	town	カケル	それはそうだよ、今この大陸を\n一人で歩き回るのは危ないよ。		
-DATA_MAT1_MAT17_A.PAC_3.1.7	town	レア	ええ……ですから……いまさら\nこんなことを申し上げるのは\n恥ずかしいんですけど、		
-DATA_MAT1_MAT17_A.PAC_3.1.8	town	レア	ヘレネをさがすのを手伝って\nいただけませんか？		
-DATA_MAT1_MAT17_A.PAC_3.1.9	town	レア	お礼といってはなんですけど……\n私にあなた方の闘いをお手伝い\nさせて下さい。		
-DATA_MAT1_MAT17_A.PAC_3.1.10	town	レア	これでも弓には自信が\nありますから、お役に立てると\n思います。		
-DATA_MAT1_MAT17_A.PAC_3.1.11	town	カケル	ほんと⁉それなら喜んで\n手伝わせてもらうよ！		
-DATA_MAT1_MAT17_A.PAC_3.1.12	town	カケル	レアが仲間に加わった！		Rhea joined the party!
-DATA_MAT1_MAT17_A.PAC_3.3.9	town	エト	……それは無理だな。我々には\n一刻も早くルシフォンを倒すと\nいう目的がある。		
-DATA_MAT1_MAT17_A.PAC_3.3.11	town	カケル	それは確かにそうだけど。\n……エト、手伝ってあげようよ。		
-DATA_MAT1_MAT17_A.PAC_3.3.12	town	レア	ほ、本当ですか⁉		
-DATA_MAT1_MAT17_A.PAC_3.3.13	town	カケル	うん、もちろんさ。\nたぶんヘレネさんも東の方に\n向かったはずだよ。		
-DATA_MAT1_MAT17_A.PAC_3.3.14	town	カケル	僕達と一緒に旅しながら\nさがしてれば、きっと見つかるよ。		
-DATA_MAT1_MAT17_A.PAC_3.4.0	town	レア	ありがとうございます！		Thank you so much!
-DATA_MAT1_MAT17_A.PAC_3.4.1	town	カケル	さあて、それじゃあ先に\n進もうか！		Alrighty then, let's move on!
-DATA_MAT1_MAT17_A.PAC_3.4.2	town	カケル	いててててっ‼……だ、誰だっ⁉		
-DATA_MAT1_MAT17_A.PAC_3.5.0	town	カケル	お、お前だな、僕に石を投げたのはっ‼		
-DATA_MAT1_MAT17_A.PAC_3.5.1	town	エト	ドラゴンの砦に、どうして人間の子供が\nいるんだ⁉		
-DATA_MAT1_MAT17_A.PAC_3.5.2	town	トルル	ここは神聖なドラゴンの砦だいっ‼\n人間なんか帰れっ‼		
-DATA_MAT1_MAT17_A.PAC_3.5.3	town	カケル	ちぇっ、お前だって人間じゃないか。		
-DATA_MAT1_MAT17_A.PAC_3.5.4	town	トルル	僕は人間の姿をしてるけど、心はドラゴン\nなんだいっ‼		
-DATA_MAT1_MAT17_A.PAC_3.5.5	town	トルル	……ルシフォン軍なんか大嫌いだ、\n帰れ、帰れっ‼		
-DATA_MAT1_MAT17_A.PAC_3.5.6	town	エト	私達はルシフォン軍ではないぞ。\n……そのルシフォン軍と闘っているのだ。\n[A0FF][A801][A903]［ラスカス］\nトルル、もうよせ……こいつらは\nルシフォン軍ではない。		
-DATA_MAT1_MAT17_A.PAC_3.5.7	town	エト	人間よ、我々はお前達に危がいを\n加えるつもりはない……\n一刻も早くここを立ち去るのだ。		
-DATA_MAT1_MAT17_A.PAC_3.5.8	town	エト	私達だって、お前達に危がいを\n加えるつもりはないぞ。		
-DATA_MAT1_MAT17_A.PAC_3.5.9	town	エト	……ただ少しだけ休ませてくれ、\nルシフォン軍との闘いでみんな\n疲れ果てている。		
-DATA_MAT1_MAT17_A.PAC_3.5.10	town	ラスカス	断る……我々は闘いに\n巻き込まれたくない。		I refuse... We do not wish to be dragged into your battle.
-DATA_MAT1_MAT17_A.PAC_3.5.11	town	カケル	何を言ってるんだい……\nお前達ドラゴンは、ルシフォン軍\nの仲間じゃないか。		
-DATA_MAT1_MAT17_A.PAC_3.5.12	town	トルル	お前、馬鹿じゃないのか⁉		
-DATA_MAT1_MAT17_A.PAC_3.5.13	town	トルル	……あの汚い色をしたドラゴン達\nと、ホワイトドラゴンを一緒に\nするなっ‼		
-DATA_MAT1_MAT17_A.PAC_3.5.14	town	ラスカス	トルル、あっちに行ってろ……\n話は私がつける。		
-DATA_MAT1_MAT17_A.PAC_3.5.15	town	トルル	ちぇっ……わかったよ、ラスカス。		
-DATA_MAT1_MAT17_A.PAC_3.6.0	town	ラスカス	我々ホワイトドラゴンは、\nルシフォン軍の味方など\nしていない。		
-DATA_MAT1_MAT17_A.PAC_3.6.1	town	ラスカス	……やつらが利用してるのは、\n我々とは違う種族のドラゴン達だ。		
-DATA_MAT1_MAT17_A.PAC_3.6.2	town	ラスカス	我々は誇り高きドラゴンだ。\n……人間などには仕えん。		
-DATA_MAT1_MAT17_A.PAC_3.6.3	town	ラスカス	もし我々が人間に仕えるとすれば、\nそれはドラゴンナイト様だけだ。		
-DATA_MAT1_MAT17_A.PAC_3.6.4	town	ラスカス	……それ以外の人間など、\n見られることすら汚らわしいと\n思っている。		
-DATA_MAT1_MAT17_A.PAC_3.6.5	town	カケル	ほーら、僕の言った通りさ。		
-DATA_MAT1_MAT17_A.PAC_3.6.6	town	カケル	ルシフォンはドラゴンナイトだ、\nだからルシフォン軍に\n仕えてるんだろ？		Lushifon's a Dragon Knight, so you serve Lushifon's army, right?
-DATA_MAT1_MAT17_A.PAC_3.6.7	town	ラスカス	はっきり言っておこう、\nルシフォンはドラゴンナイトでは\nない。		
-DATA_MAT1_MAT17_A.PAC_3.6.8	town	ラスカス	……我々ホワイトドラゴンの\n一族は、本物のドラゴンナイト様\nをかぎわける能力を持っている。		
-DATA_MAT1_MAT17_A.PAC_3.6.9	town	カケル	じゃあどうして、あいつらは\nドラゴンの背中に乗ってるんだよ。		
-DATA_MAT1_MAT17_A.PAC_3.6.10	town	ラスカス	だから違う種族だと言ったのだ。		
-DATA_MAT1_MAT17_A.PAC_3.6.11	town	ラスカス	……やつらにとって、ルシフォン\nがドラゴンナイトであろうが\nなかろうが関係ない事なのだ。		
-DATA_MAT1_MAT17_A.PAC_3.6.12	town	ラスカス	どうせあの下品なドラゴン達の\nことだ……ルシフォン軍の味方に\nついて、おこぼれでも貰おうと\nいう考えなのだろう。		
-DATA_MAT1_MAT17_A.PAC_3.6.13	town	エト	もう一度言わせてもらう、我々は\nお前達に危がいは加えない。		
-DATA_MAT1_MAT17_A.PAC_3.6.14	town	エト	……我々は大人しく休ませて\nもらうだけだ。		
-DATA_MAT1_MAT17_A.PAC_3.6.16	town	エト	見てのとおり、我々の仲間には\nドラゴンを攻撃できる部隊もいる。		
-DATA_MAT1_MAT17_A.PAC_3.6.17	town	エト	……いくら誇り高きドラゴン\nとはいえ、ゆうずうを利かせた方\nがいい場合もあるぞ。		
-DATA_MAT1_MAT17_A.PAC_3.6.19	town	ラスカス	ふん、勝手にするがいい……\nただし、お前達がここにいられる\nのは一夜だけだ。		
-DATA_MAT1_MAT17_A.PAC_3.6.20	town	ラスカス	それ以上ここに留まろうとした\n場合は……我々の誇りをかけて、\nお前達全員を焼き尽くしてくれる。		
-DATA_MAT1_MAT17_A.PAC_3.6.21	town	エト	明日の朝にはここを出て行くさ。\n……私達だって、こんな場所に\n長くはいたくない。		
-DATA_MAT1_MAT17_A.PAC_3.6.22	town	ラスカス	ふん……お前は汚らわしいだけ\nでなく、生意気な人間だな。		
-DATA_MAT1_MAT17_A.PAC_3.7.0	town	エト	よーし……話はついたぞ‼		
-DATA_MAT1_MAT17_A.PAC_3.7.1	town	エト	みんな、ここで身体を休めてくれ。\n……明日の朝には出発するぞ‼		
-DATA_MAT1_MAT17_A.PAC_3.7.2	town	セイル	カケル……僕達は歓迎されてない\nみたいだね。		
-DATA_MAT1_MAT17_A.PAC_3.7.3	town	カケル	気にすることはないよ、とにかく\nここで休めることになったんだ。		
-DATA_MAT1_MAT17_A.PAC_3.7.4	town	セイル	なんか恐いなあ……カケル、僕と\n一緒にいてよ。		
-DATA_MAT1_MAT17_A.PAC_3.7.5	town	カケル	あははははっ……今まで\nルシフォン軍と闘ってきたのに、\nまだそんな事を言ってるの？		
-DATA_MAT1_MAT17_A.PAC_3.7.6	town	セイル	だ、だって……。		
-DATA_MAT1_MAT17_A.PAC_3.7.7	town	カケル	平気だよセイル……僕達が何も\nしなければ、ドラゴン達だって\n何もしやしないさ。		
-DATA_MAT1_MAT17_A.PAC_3.8.0	town	セイル	あ……ま、待ってよ‼		
-DATA_MAT1_MAT17_A.PAC_3.9.0	town	カケル	やあ、セイル……あそこにいる\nドラゴンが邪魔で、洞窟の中に\n入れないんだ。		
-DATA_MAT1_MAT17_A.PAC_3.9.1	town	セイル	ど、洞窟の中に入るなんて\nやめたほうがいいよ。		
-DATA_MAT1_MAT17_A.PAC_3.9.2	town	セイル	……ドラゴンが怒り出したら\nどうするつもり？		
-DATA_MAT1_MAT17_A.PAC_3.9.3	town	カケル	あはははは。\n……その時はその時だよ。		
-DATA_MAT1_MAT17_A.PAC_3.10.1	town	カケル	セイル、いいことを教えて\nあげるね。		
-DATA_MAT1_MAT17_A.PAC_3.10.2	town	カケル	……トルルとホワイトドラゴンの\n長老がいる洞窟は、ラスカスが\n邪魔をして入れないんだ。		
-DATA_MAT1_MAT17_A.PAC_3.10.4	town	カケル	でもね、何度か行けば……きっと\n入れるような気がする。		But y'know, if I go there a few times... I've got a feeling I'll get in.
-DATA_MAT1_MAT17_A.PAC_3.11.0	town	カケル	なんとかして、洞窟の中に\n入れないかなあ……。		
-DATA_MAT1_MAT17_A.PAC_3.12.0	town	エト	よう、セイル……ちゃんと身体を\n休めてるかい？		
-DATA_MAT1_MAT17_A.PAC_3.12.1	town	セイル	エト、ドラゴンの砦で身体が\n休まるはずがないよ。		
-DATA_MAT1_MAT17_A.PAC_3.12.2	town	セイル	……いつ彼らが怒り出すか\nわからないじゃないか。		
-DATA_MAT1_MAT17_A.PAC_3.12.3	town	エト	わっはっはっ‼\n私達が明日の朝に出発すれば、\n何事も起こらないさ。		
-DATA_MAT1_MAT17_A.PAC_3.13.0	town	エト	明日の朝には砦を出るぞ。\n……ちゃんと身体を休めておけよ。		
-DATA_MAT1_MAT17_A.PAC_3.14.0	town	マルレーネ	あら……セイルさん。		Oh... Seil.
-DATA_MAT1_MAT17_A.PAC_3.14.1	town	セイル	こ、こ、こんにちは。\n……マルレーネさん。		
-DATA_MAT1_MAT17_A.PAC_3.14.2	town	マルレーネ	私はてっきり、この砦で闘いが\n始まるのかと思ってました。		
-DATA_MAT1_MAT17_A.PAC_3.14.3	town	マルレーネ	……でもホワイトドラゴンは、\nルシフォン軍が操ってる\nドラゴン達と違うのですね。		
-DATA_MAT1_MAT17_A.PAC_3.14.5	town	マルレーネ	セイルさん、明日の朝には砦を\n出るそうです……ゆっくり身体を\n休めましょうね。		
-DATA_MAT1_MAT17_A.PAC_3.14.6	town	セイル	は、はい……休めます。		Y-yes... I'll rest.
-DATA_MAT1_MAT17_A.PAC_3.15.0	town	マルレーネ	しばふの上で横になろう\nかしら……。		
-DATA_MAT1_MAT17_A.PAC_3.15.1	town	セイル	だ、だったら僕がアリンコや\nバッタやノミからマルレーネさん\nを守ります。		
-DATA_MAT1_MAT17_A.PAC_3.15.2	town	マルレーネ	ふふふ……セイルさんって\n面白い人なんですね。		
-DATA_MAT1_MAT17_A.PAC_3.16.0	town	マルレーネ	セイルさん、がんばって\nライムリン大陸に行きましょう。		Seil, let's do our best and make it to the Limerin continent.
-DATA_MAT1_MAT17_A.PAC_3.17.0	town	ネレイド	セイルさん……いい景色だと\n思いません？		Seil... Don't you think the view is lovely?
-DATA_MAT1_MAT17_A.PAC_3.17.1	town	セイル	ぞぞぞぞーっ‼……ぼ、僕は\n高い所が苦手なんだ。		
-DATA_MAT1_MAT17_A.PAC_3.18.0	town	ネレイド	あ……私がこうして景色を\n眺めてても、エトさんは横に\n来てくれないのね。		
-DATA_MAT1_MAT17_A.PAC_3.18.1	town	セイル	つらいよねえ……片思いって。		
-DATA_MAT1_MAT17_A.PAC_3.18.2	town	ネレイド	ふふふっ。\n……マルレーネさんでしょ？		
-DATA_MAT1_MAT17_A.PAC_3.18.3	town	セイル	ど、どうしてわかるの⁉		
-DATA_MAT1_MAT17_A.PAC_3.18.4	town	ネレイド	セイルさんの態度を見ていれば\nわかります。		Anyone can tell just by watching how you act, Seil.
-DATA_MAT1_MAT17_A.PAC_3.18.5	town	セイル	そんなものなのかなあ……。		Is that how it works...?
-DATA_MAT1_MAT17_A.PAC_3.19.0	town	ネレイド	セイルさん……マルレーネさんと\nうまくいくといいですね。		Seil... I hope things work out between you and Marlene.
-DATA_MAT1_MAT17_A.PAC_3.20.0	town	カルタス	よう、セイル……ここに立ってる\nと気持ちがいいぜ。		Hey, Seil... standing up here feels great.
-DATA_MAT1_MAT17_A.PAC_3.20.1	town	セイル	ぞぞぞぞぞっ‼……ぼ、僕は\n高い所が苦手なんだ。		
-DATA_MAT1_MAT17_A.PAC_3.20.2	town	カルタス	なんだい……だらしがねーな。		
-DATA_MAT1_MAT17_A.PAC_3.21.0	town	カルタス	へっへっへっ、実はさ……俺が\nここにいるのは、景色を眺める\nためじゃなくてな。		
-DATA_MAT1_MAT17_A.PAC_3.21.1	town	カルタス	ほれ、そこを見てみろよ。\n……世界一美しい女性が\n立ってるだろ？		
-DATA_MAT1_MAT17_A.PAC_3.21.2	town	セイル	カルタスも……マルレーネさんが\n好きなの？		Cartas... you like Marlene too?
-DATA_MAT1_MAT17_A.PAC_3.21.3	town	カルタス	まあ、なんて言うかな……。		
-DATA_MAT1_MAT17_A.PAC_3.21.4	town	カルタス	好きって言うか、触りたいって\n言うか、エッチしたいって言うか。\n……あわわわわっ‼		
-DATA_MAT1_MAT17_A.PAC_3.21.5	town	セイル	どうしたの……カルタス？		
-DATA_MAT1_MAT17_A.PAC_3.21.6	town	カルタス	お、お前……俺の背中を\n押さなかったか？		Y-you... didn't you just push me in the back?
-DATA_MAT1_MAT17_A.PAC_3.21.7	town	セイル	ううん、押してないよ。		Nope, I didn't push you.
-DATA_MAT1_MAT17_A.PAC_3.21.8	town	カルタス	ああびっくりした……心臓が\n止まるかと思ったぜ。		
-DATA_MAT1_MAT17_A.PAC_3.22.0	town	カルタス	マルレーネさんって……\nきれいだよなあ。		
-DATA_MAT1_MAT17_A.PAC_3.22.2	town	カルタス	なんか興奮してくるなあ……。		
-DATA_MAT1_MAT17_A.PAC_3.22.4	town	カルタス	セイル……俺の背後に回るのは\nよせ。		
-DATA_MAT1_MAT17_A.PAC_3.23.0	town	カルタス	もうマルレーネさんの話は\nしないぜ……俺の直感がよせって\nさけんでるんだ。		
-DATA_MAT1_MAT17_A.PAC_3.24.0	town	カロン	おお、セイルではないか。\n……一人で退屈してるのか？		
-DATA_MAT1_MAT17_A.PAC_3.24.1	town	セイル	別に退屈はしてないよ。\n……ただ散歩してるだけ。		
-DATA_MAT1_MAT17_A.PAC_3.24.2	town	カロン	私と一緒に散歩をするか？		
-DATA_MAT1_MAT17_A.PAC_3.24.3	town	セイル	ううん、やめとくよ……カロンの\nうわさは、カケルから聞いてる\nから。		
-DATA_MAT1_MAT17_A.PAC_3.25.1	town	セイル	なあに、カロン？		
-DATA_MAT1_MAT17_A.PAC_3.25.2	town	カロン	ドラゴンの肉は……食えるのか？		
-DATA_MAT1_MAT17_A.PAC_3.25.4	town	セイル	カロン……少なくともこの砦では、\nそんな事を言わない方がいいよ。		
-DATA_MAT1_MAT17_A.PAC_3.26.0	town	カロン	なにがホワイトドラゴンだ。\n……コーヒーだって、ブラックの\n方がうまいぞ。		
-DATA_MAT1_MAT17_A.PAC_3.26.1	town	セイル	カロン……お腹が空いてるの？		
-DATA_MAT1_MAT17_A.PAC_3.26.3	town	カロン	うむ……ちょっとだけな。		
-DATA_MAT1_MAT17_A.PAC_3.27.0	town	カロン	早く明日になればいい……私は\nホワイトドラゴンなど嫌いだ。		I wish tomorrow would hurry up and come... I can't stand White Dragons.
-DATA_MAT1_MAT17_A.PAC_3.28.0	town	ネプチューン	あらセイル……たきの水は\n冷たくて、気持ちいいわよ。		
-DATA_MAT1_MAT17_A.PAC_3.28.1	town	セイル	ネプチューン。\n……下着が見えてるよ。		
-DATA_MAT1_MAT17_A.PAC_3.28.2	town	ネプチューン	いいじゃない、誰が見るわけじゃ\nないし。		
-DATA_MAT1_MAT17_A.PAC_3.28.3	town	セイル	僕が見てるじゃないか。		I'M looking!
-DATA_MAT1_MAT17_A.PAC_3.28.5	town	ネプチューン	そうだったわね。\n……ああ、恥ずかしい。		
-DATA_MAT1_MAT17_A.PAC_3.28.6	town	セイル	ネプチューン……僕の事を馬鹿に\nしてるでしょ？		
-DATA_MAT1_MAT17_A.PAC_3.29.0	town	ネプチューン	ああ、気持ちいい……セイルも\n一緒にどう？		
-DATA_MAT1_MAT17_A.PAC_3.30.0	town	ゴロンゴン	うむむむ……不満だ。		Hmmmm... I am dissatisfied.
-DATA_MAT1_MAT17_A.PAC_3.30.1	town	セイル	どうしたの、ゴロンゴン？		What's wrong, Gorongon?
-DATA_MAT1_MAT17_A.PAC_3.30.2	town	ゴロンゴン	おお、セイルではないか……私は\nとっても機嫌が悪いぞ。		
-DATA_MAT1_MAT17_A.PAC_3.30.3	town	ゴロンゴン	この砦を見ろ……どこにも、\nバナナを置く台がないではないか。		Look at this fortress... there isn't a single stand to put bananas on anywhere.
-DATA_MAT1_MAT17_A.PAC_3.30.4	town	セイル	いっつも思ってたんだけど、\nバナナの台が置いてある事の方が\n不思議だと思うけど……。		
-DATA_MAT1_MAT17_A.PAC_3.30.5	town	ゴロンゴン	なんて事を言うんだ……バナナは\n台の上に置いてこそ、\nバナナなんだぞ。		
-DATA_MAT1_MAT17_A.PAC_3.30.6	town	セイル	僕はバナナのせんもん家じゃ\nないからわからないよ。\n……じゃあね、ゴロンゴン。		
-DATA_MAT1_MAT17_A.PAC_3.30.7	town	ゴロンゴン	あ、待てっ……最後まで話を\n聞くのだ。		
-DATA_MAT1_MAT17_A.PAC_3.31.0	town	ゴロンゴン	バナナの台を作ろうにも、この砦\nに生えている木は使えそうにない。\n……まったく、なんという砦だ。		
-DATA_MAT1_MAT17_A.PAC_3.32.0	town	ゴロンゴン	明日の朝などと言わず、俺は\nすぐにでも出発したいぞ。		Forget tomorrow morning, I want to set out right this minute.
-DATA_MAT1_MAT17_A.PAC_3.33.0	town	パンドラ	あら、セイル……しばふの上に\nいると気持ちいいわよ。		
-DATA_MAT1_MAT17_A.PAC_3.33.1	town	セイル	よくそんなことが言えるなあ。\n……ドラゴンがいきなり襲って\nきたらどうするの？		
-DATA_MAT1_MAT17_A.PAC_3.33.2	town	パンドラ	あははははっ、エトがちゃんと\n話をつけたじゃない。		
-DATA_MAT1_MAT17_A.PAC_3.33.3	town	パンドラ	……やつらにかまわなければ、\n何事も起こらないわよ。		
-DATA_MAT1_MAT17_A.PAC_3.34.0	town	パンドラ	セイル、誇り高きドラゴンなら\nウソをつかないわよ。		
-DATA_MAT1_MAT17_A.PAC_3.34.1	town	パンドラ	……私達は、明日の朝にここを\n出発すればいいだけよ。		
-DATA_MAT1_MAT17_A.PAC_3.35.0	town	セイル	メイフェア……この砦の東には、\nちゃんとした街があるのかな？		
-DATA_MAT1_MAT17_A.PAC_3.35.1	town	メイフェア	ふふふ、みんな同じ事を考えてる\nと思いますよ……。		
-DATA_MAT1_MAT17_A.PAC_3.35.2	town	セイル	……今度こそちゃんとした街が\nあればいいなあ。		
-DATA_MAT1_MAT17_A.PAC_3.36.0	town	メイフェア	セイルさんは……マルレーネさん\nが好きなんですよね？		
-DATA_MAT1_MAT17_A.PAC_3.36.2	town	メイフェア	私も好きな人がいるんです。		
-DATA_MAT1_MAT17_A.PAC_3.36.3	town	メイフェア	……片思いはつらいですけど、\n好きな人がいないよりはいいと\n思いませんか？		
-DATA_MAT1_MAT17_A.PAC_3.37.0	town	メイフェア	私達、しばふの上で寝るの\nかしら？		
-DATA_MAT1_MAT17_A.PAC_3.38.0	town	クラリス	ようセイル……相変わらずシケた\n顔をしてやがんなあ。		
-DATA_MAT1_MAT17_A.PAC_3.38.1	town	セイル	クラリスも、相変わらず口が\n悪いね。		
-DATA_MAT1_MAT17_A.PAC_3.38.2	town	クラリス	へっへっへっ、顔がきれいな女は\n口が悪いんだよ。		
-DATA_MAT1_MAT17_A.PAC_3.38.3	town	クラリス	……なんだよ、セイル……\n私の顔に文句があるのか？		
-DATA_MAT1_MAT17_A.PAC_3.39.0	town	クラリス	セイルは、マルレーネが好き\nなんだよな……お前の態度を\n見てればわかるぜ。		
-DATA_MAT1_MAT17_A.PAC_3.39.1	town	セイル	クラリスは好きな人がいないの？		Clarice, isn't there anyone you like?
-DATA_MAT1_MAT17_A.PAC_3.39.2	town	クラリス	ばっか野郎、こう見えても思春期\nの乙女だぜ……好きなやつぐらい\nいるさ。		
-DATA_MAT1_MAT17_A.PAC_3.39.3	town	セイル	もしかして……カケル？		
-DATA_MAT1_MAT17_A.PAC_3.39.4	town	クラリス	はっはっはっ、あんなやつを\n好きになるなんて……そう、\nツリガネ虫ぐらいだろうな。		
-DATA_MAT1_MAT17_A.PAC_3.39.6	town	セイル	ま、まさか……僕の事を\n好きとか？		
-DATA_MAT1_MAT17_A.PAC_3.39.7	town	クラリス	お前……いい性格してるな。		
-DATA_MAT1_MAT17_A.PAC_3.40.0	town	クラリス	たとえ片思いでも……好きなやつ\nがいないよりはマシさ。		
-DATA_MAT1_MAT17_A.PAC_3.41.0	town	サントス	セイル……この砦のドラゴンは、\nずいぶんとタカビーだな。		
-DATA_MAT1_MAT17_A.PAC_3.41.1	town	サントス	この世界では人間が一番\n偉いんだぜ……やつら、火を\n吹けると思っていい気になってる\nんじゃないか？		
-DATA_MAT1_MAT17_A.PAC_3.42.0	town	サントス	何がホワイトドラゴンだよ……。		
-DATA_MAT1_MAT17_A.PAC_3.42.1	town	サントス	俺達にとっちゃあ、白かろうが\n黒かろうが、ドラゴンは\nドラゴンさ。		
-DATA_MAT1_MAT17_A.PAC_3.43.0	town	ガリバン	セイル殿……この砦のドラゴン達\nは気品があるぞい……\nそうは思わないか、セイル殿？		
-DATA_MAT1_MAT17_A.PAC_3.43.1	town	セイル	僕はよくわからないよ。\n……恐いから、なるべく\n見ないようにしてるし。		
-DATA_MAT1_MAT17_A.PAC_3.43.2	town	ガリバン	ドラゴン達も、我々人間は全て\n同じに見えるのだろうぞい。		
-DATA_MAT1_MAT17_A.PAC_3.43.3	town	ガリバン	……私達が、ドラゴンを全て同じ\nだと思うようにだぞい。		
-DATA_MAT1_MAT17_A.PAC_3.44.0	town	ガリバン	セイル殿、あまり歩き回らないで\n身体を休めた方がいいぞい……。		Master Seil, you'd best not wander about too much and rest your body, I tell ye...
-DATA_MAT1_MAT17_A.PAC_3.44.1	town	ガリバン	明日の朝には、またルシフォン軍\nと闘わなければならんぞい。		
-DATA_MAT1_MAT17_A.PAC_3.45.0	town	ビアンカ	セイルさん……ここはホワイト\nドラゴンの砦だったのですね。		
-DATA_MAT1_MAT17_A.PAC_3.45.2	town	ビアンカ	私、お父様に聞いた事があります。		
-DATA_MAT1_MAT17_A.PAC_3.45.3	town	ビアンカ	……ホワイトドラゴンは、\nドラゴン一族の中でも、一番気品\nがあって誇り高いそうです。		
-DATA_MAT1_MAT17_A.PAC_3.46.0	town	ビアンカ	そう言えば……セイルさんは\nドラゴンナイトなんですよね。		
-DATA_MAT1_MAT17_A.PAC_3.46.2	town	ビアンカ	あら……私、変な事を\n言いましたか？		
-DATA_MAT1_MAT17_A.PAC_3.46.3	town	セイル	できれば、僕がドラゴンナイトの\n血を引いてることを言わないで\n欲しいんだ……特にこの場所では。		
-DATA_MAT1_MAT17_A.PAC_3.46.4	town	ビアンカ	まあ……どうしてですの？		My... why ever not?
-DATA_MAT1_MAT17_A.PAC_3.46.6	town	セイル	……どうしても。		...I just don't.
-DATA_MAT1_MAT17_A.PAC_3.47.0	town	ビアンカ	日かげにいても暑いですわ……。		
-DATA_MAT1_MAT17_A.PAC_3.47.1	town	ビアンカ	もっとすずしい街に行きたい\nですわ……私、暑い所が苦手\nですの。		
-DATA_MAT1_MAT17_A.PAC_3.48.0	town	ネクラマンサー	ぶつぶつぶつ……ここを飛び\n下りれば……死ねるな。		
-DATA_MAT1_MAT17_A.PAC_3.48.1	town	セイル	ネクラマンサー……魔法の練習？		
-DATA_MAT1_MAT17_A.PAC_3.48.2	town	ネクラマンサー	ぶつぶつぶつ……違う、死ぬ練習\nをしようとしてるのだ。		
-DATA_MAT1_MAT17_A.PAC_3.48.3	town	セイル	さすが魔導師だなあ……死んでも\n生き返ることができるんだね。		Wow, you really are a sorcerer... you can come back to life even after you die.
-DATA_MAT1_MAT17_A.PAC_3.48.4	town	セイル	でもさあ……自分が死んだら、\n誰が自分を生き返らせて\nくれるの？		
-DATA_MAT1_MAT17_A.PAC_3.49.0	town	ネクラマンサー	ぶつぶつぶつ……やっぱり\n死にたくない。		Mutter mutter mutter... I don't want to die after all.
-DATA_MAT1_MAT17_A.PAC_3.50.0	town	セイル	あれ？……セイラと……\nベイリットかな？なんかもめてる\nみたいだぞ？		
-DATA_MAT1_MAT17_A.PAC_3.50.1	town	ベイリット	何よ……ヤケにつっかかるじゃ\nない？あたしがあなたに何か\nしたっていうの？		
-DATA_MAT1_MAT17_A.PAC_3.50.2	town	セイラ	しらじらしい……人の恋人に手を\n出さないでちょうだい、この\nドロボウネコ！		
-DATA_MAT1_MAT17_A.PAC_3.50.3	town	ベイリット	は？……何の事言ってんのよ。		
-DATA_MAT1_MAT17_A.PAC_3.50.4	town	セイラ	……あくまでしらばっくれる気\nなの……ロイドンの事よ！		
-DATA_MAT1_MAT17_A.PAC_3.50.5	town	ベイリット	ロイドン？あはははっ！\nよしてよ……あたしはひ弱な人間\nの男になんて興味ないわよ。		
-DATA_MAT1_MAT17_A.PAC_3.50.6	town	セイラ	……人間の……男に？		
-DATA_MAT1_MAT17_A.PAC_3.50.7	town	ベイリット	（あ……しまった！）		
-DATA_MAT1_MAT17_A.PAC_3.50.8	town	セイラ	あなた……		
-DATA_MAT1_MAT17_A.PAC_3.50.9	town	セイラ	……ひょっとして……ドラゴンの\nほうがイイとか？		
-DATA_MAT1_MAT17_A.PAC_3.50.10	town	ベイリット	だああああぁっ！		
-DATA_MAT1_MAT17_A.PAC_3.50.11	town	セイル	……人って……ホントにみかけに\nよらないなあ。		
-DATA_MAT1_MAT17_A.PAC_3.51.0	town	セイル	（あ……まだもめてる）		
-DATA_MAT1_MAT17_A.PAC_3.51.1	town	セイラ	いくらなんでもドラゴンはやめた\n方がいいと思うけど……。\nサイズが違いすぎるわよ。		
-DATA_MAT1_MAT17_A.PAC_3.51.2	town	ベイリット	だーかーらー、そーじゃないん\nだってばっ！		
-DATA_MAT1_MAT17_A.PAC_3.52.0	town	ロザリンド	セイルぅ……私を一人にして、\nどこに行ってたの？		
-DATA_MAT1_MAT17_A.PAC_3.52.1	town	セイル	別にいいじゃないか……僕がどこ\nに行こうと。		
-DATA_MAT1_MAT17_A.PAC_3.52.4	town	ロザリンド	ぐっすん……ぐすぐす。		Sniff... sniffle sniffle.
-DATA_MAT1_MAT17_A.PAC_3.52.5	town	セイル	な、泣かないでよ……ロザリンド。		D-don't cry... Rosalind.
-DATA_MAT1_MAT17_A.PAC_3.52.6	town	ロザリンド	だって、セイルったら冷たいん\nですもの……ぐっすん。		
-DATA_MAT1_MAT17_A.PAC_3.52.7	town	ロザリンド	……もう私の\n事が嫌いになったんだわ。		
-DATA_MAT1_MAT17_A.PAC_3.52.8	town	ロザリンド	そんなことはない\nその通り、嫌いだ		
-DATA_MAT1_MAT17_A.PAC_3.53.0	town	セイル	そうなんだ……僕はロザリンドが\n嫌いなんだよ。		
-DATA_MAT1_MAT17_A.PAC_3.53.2	town	ロザリンド	もう一度言って、セイル。		
-DATA_MAT1_MAT17_A.PAC_3.53.3	town	セイル	僕が好きなのは、ロザリンドじゃ\nなくて……マルレーネさんなんだ。		
-DATA_MAT1_MAT17_A.PAC_3.53.6	town	ロザリンド	セイル……もう何も聞きたくない。\n……あっちに行って。		
-DATA_MAT1_MAT17_A.PAC_3.54.0	town	セイル	嫌いじゃないよ。		I don't hate you.
-DATA_MAT1_MAT17_A.PAC_3.54.1	town	ロザリンド	嫌いじゃないって事は……好き\nって事よね？		
-DATA_MAT1_MAT17_A.PAC_3.54.2	town	セイル	ど、どうしてそういう言い方を\nするの？		
-DATA_MAT1_MAT17_A.PAC_3.54.3	town	ロザリンド	だって、嫌いじゃないなら好き\nって事でしょう？		
-DATA_MAT1_MAT17_A.PAC_3.54.5	town	ロザリンド	よかった……私達は今、永遠の愛\nをちかい合ったのよ。		
-DATA_MAT1_MAT17_A.PAC_3.54.6	town	セイル	じゃ、じゃあねロザリンド。\n……僕はこれから、カケルと話が\nあるんだ。		
-DATA_MAT1_MAT17_A.PAC_3.54.7	town	ロザリンド	あ……待ってよ、セイルうっ‼		
-DATA_MAT1_MAT17_A.PAC_3.56.0	town	ロザリンド	セイル……この闘いが終ったら、\n結婚しましょうね。		
-DATA_MAT1_MAT17_A.PAC_3.56.1	town	セイル	えーーーーっ⁉		
-DATA_MAT1_MAT17_A.PAC_3.56.2	town	ロザリンド	やだ……そんなにうれしいの？		
-DATA_MAT1_MAT17_A.PAC_3.57.0	town	セイル	げっ‼……またここに来ちゃった。		
-DATA_MAT1_MAT17_A.PAC_3.57.1	town	ロザリンド	ちょ、ちょっと……せっかく来た\nんだから、話ぐらいして\n行きなさいよおっ‼		
-DATA_MAT1_MAT17_A.PAC_3.58.0	town	ピエール	ようセイル……カケルに石を\nぶつけたガキは、トルルっていう\n名前だそうだ。		Hey Seil... the brat who threw a rock at Kakeru, his name's Torul, apparently.
-DATA_MAT1_MAT17_A.PAC_3.58.1	town	ピエール	どうしてドラゴンの砦に、人間の\nガキがまざってるんだろうな。		
-DATA_MAT1_MAT17_A.PAC_3.59.0	town	ピエール	さてと、明日の朝には\n出発するんだ……セイルも身体を\n休めておいた方がいいぜ。		Well then, we leave tomorrow morning... you'd better get some rest too, Seil.
-DATA_MAT1_MAT17_A.PAC_3.60.0	town	ジーナ	セイル……カケルの頭に、石を\n投げた男の子のことを覚えてる？\nあの子、トルルって言うんだって。		
-DATA_MAT1_MAT17_A.PAC_3.60.2	town	ジーナ	もしかしたら……ぽっ。		Maybe he's... *blush*.
-DATA_MAT1_MAT17_A.PAC_3.60.3	town	セイル	ど、どうしたの？\n……ほおを赤くして。		
-DATA_MAT1_MAT17_A.PAC_3.60.4	town	ジーナ	う、ううん……何でもない。		
-DATA_MAT1_MAT17_A.PAC_3.61.0	town	ジーナ	きっとそうよ……あのトルルって\n男の子が、白いドラゴンに乗った\n少年なんだわ。		I just know it... that boy Torul is the boy who rode the white dragon.
-DATA_MAT1_MAT17_A.PAC_3.62.0	town	ラビット	にょにょにょ……なんか落ち\n着かないにょ。		Nyo nyo nyo... I can't settle down, nyo.
-DATA_MAT1_MAT17_A.PAC_3.62.1	town	ラビット	なんか、ドラゴンに見張られてる\n気がするにょ。\n……いやな気分だにょ。		
-DATA_MAT1_MAT17_A.PAC_3.62.2	town	セイル	ラビットもそう思うのかい？\n……実は僕もそうなんだ。		
-DATA_MAT1_MAT17_A.PAC_3.63.0	town	ラビット	ドラゴニア大陸には、ロクな街が\nないにょ。		There aren't any decent towns on the Dragonia continent, nyo.
-DATA_MAT1_MAT17_A.PAC_3.64.0	town	パウエル	セイル殿、ドラゴン達に\n見張られてるようで……\nとっても気分が悪いでござる。		
-DATA_MAT1_MAT17_A.PAC_3.64.1	town	セイル	パウエルもそうなんだ……実は\n僕も、同じ事を考えてた。		
-DATA_MAT1_MAT17_A.PAC_3.65.0	town	パウエル	ドラゴニア大陸には、ロクな街が\nないでござる。		
-DATA_MAT1_MAT17_A.PAC_3.66.0	town	ターニャン	にゃんにゃん、セイルだにゃん。		Nyan nyan, it's Seil, nyan.
-DATA_MAT1_MAT17_A.PAC_3.66.1	town	セイル	カケルから聞いたよ。\n……ターニャンって手くせが\n悪いんだって？		
-DATA_MAT1_MAT17_A.PAC_3.66.2	town	ターニャン	ずいぶんとはっきり言うにゃん。\n……私はにゃん、手くせが\n悪いんじゃないにゃん。		
-DATA_MAT1_MAT17_A.PAC_3.66.3	town	セイル	じゃあ……なんなの？		
-DATA_MAT1_MAT17_A.PAC_3.66.4	town	ターニャン	脚くせが悪いにゃん……ちょっと\n前まで、私は四足で歩いてた\nにゃん。		
-DATA_MAT1_MAT17_A.PAC_3.67.0	town	ターニャン	にゃんにゃん……さすがに\nドラゴンからは、何も盗めない\nにゃん。		
-DATA_MAT1_MAT17_A.PAC_3.68.0	town	バルカン	おお、ちょうどよかった……実は\n相談したいことがあったのだ。		
-DATA_MAT1_MAT17_A.PAC_3.68.1	town	セイル	僕に相談したいこと？		
-DATA_MAT1_MAT17_A.PAC_3.68.2	town	バルカン	そうだとも、実はマルレーネの\nことなんだが……彼女には彼氏が\nいないのだな？		
-DATA_MAT1_MAT17_A.PAC_3.68.3	town	セイル	いるよ。		She does.
-DATA_MAT1_MAT17_A.PAC_3.68.4	town	バルカン	な、何⁉ナターシャにはエト\nという彼氏がいることは\n知っているが……		
-DATA_MAT1_MAT17_A.PAC_3.68.5	town	バルカン	マルレーネにもいるのか⁉		
-DATA_MAT1_MAT17_A.PAC_3.68.7	town	バルカン	……本当か？		
-DATA_MAT1_MAT17_A.PAC_3.68.8	town	セイル	ほ、本当だよ。		
-DATA_MAT1_MAT17_A.PAC_3.68.9	town	バルカン	では、そいつの名前を教えてくれ。		
-DATA_MAT1_MAT17_A.PAC_3.68.10	town	セイル	えーと……カケルだよ。		
-DATA_MAT1_MAT17_A.PAC_3.68.11	town	バルカン	カ、カケルがそうなのか⁉		
-DATA_MAT1_MAT17_A.PAC_3.68.13	town	セイル	……だからマルレーネさんに\n変なことをしちゃだめだよ、\n絶対にだめだからね。		
-DATA_MAT1_MAT17_A.PAC_3.68.14	town	バルカン	むむむっ。\n……一目ぼれだったのにぃ。		
-DATA_MAT1_MAT17_A.PAC_3.69.0	town	バルカン	今夜は……一人まくらをぬらす\nことになるだろう。		
-DATA_MAT1_MAT17_A.PAC_3.69.1	town	セイル	バルカン……そんなごつい顔\nしてるのに、似合わないよ。		
-DATA_MAT1_MAT17_A.PAC_3.69.2	town	バルカン	失礼なやつだな……私の顔は\n確かにごつい、しかし私の心は\n少年のように純すいなのだ。		
-DATA_MAT1_MAT17_A.PAC_3.70.1	town	バルカン	私はあきらめないぞ。\n……マルレーネを我が物に\nするまでは。		
-DATA_MAT1_MAT17_A.PAC_3.71.0	town	セイル	レア……一人で何をしてるの？		
-DATA_MAT1_MAT17_A.PAC_3.71.1	town	レア	ドラゴンの様子をうかがってたん\nです。		
-DATA_MAT1_MAT17_A.PAC_3.71.2	town	レア	……彼らは、我々と接触しない\nように、洞窟に閉じこもってる\nみたいですね。		
-DATA_MAT1_MAT17_A.PAC_3.71.3	town	セイル	どうしてそんなに人間が\n嫌いなんだろ。		Why do they hate humans so much?
-DATA_MAT1_MAT17_A.PAC_3.71.5	town	レア	人間が嫌いな訳ではなく、\n人間のする事が嫌いなんじゃ\nないですか？		
-DATA_MAT1_MAT17_A.PAC_3.71.6	town	レア	……その証拠に、トルルという\n男の子はこの砦で暮らしてる\nみたいですし。		
-DATA_MAT1_MAT17_A.PAC_3.72.0	town	レア	私達さえ大人しくしてれば、彼ら\nは危がいを加えないと思います。		
-DATA_MAT1_MAT17_A.PAC_3.72.1	town	レア	……もっとも、誰かがホワイト\nドラゴンの誇りを傷つけなければ、\nですが。		
-DATA_MAT1_MAT17_A.PAC_3.72.2	town	セイル	そうなると、一番危ないのは……。		In that case, the most dangerous one is...
-DATA_MAT1_MAT17_A.PAC_3.72.3	town	レア	ふふ……カケルさんですね。		Hee hee... Kakeru, isn't it.
-DATA_MAT1_MAT17_A.PAC_3.73.0	town	レア	私……カケルさんを見張ってよう\nかしら。		Maybe I should... keep watch over Kakeru.
-DATA_MAT1_MAT17_A.PAC_3.74.0	town	セイル	（あれ……何ぶつぶつ言ってるの\nかな？）		
-DATA_MAT1_MAT17_A.PAC_3.74.1	town	ベイリット	……あー、ホワイトドラゴン\nくさい……こういう場所は気に\nくわないわ。		
-DATA_MAT1_MAT17_A.PAC_3.74.2	town	ベイリット	アイツら、あたしにつっかかって\nきたりしないでしょうね……？		
-DATA_MAT1_MAT17_A.PAC_3.75.0	town	ロイドン	やあ、セイル君。\n……ここがドラゴンの砦なんだね。		
-DATA_MAT1_MAT17_A.PAC_3.75.2	town	ロイドン	せっかくドラゴン達と話が出来る\nと思ったんだけど……、		
-DATA_MAT1_MAT17_A.PAC_3.75.3	town	ロイドン	ラスカスとかいうドラゴンの\n雰囲気じゃ、とても無理みたい\nだね。		
-DATA_MAT1_MAT17_A.PAC_3.75.4	town	セイル	うん……ホワイトドラゴン達は、\n僕達を歓迎してないから。		
-DATA_MAT1_MAT17_A.PAC_3.75.5	town	ロイドン	ドラゴン達から話を聞ければ、\nカケル君の物語がすごく面白い\nものになりそうなんだけどな……。		
-DATA_MAT1_MAT17_A.PAC_3.75.6	town	セイル	ロイドンさんは、カケルの物語を\n書いてるの？		Roydon, are you writing Kakeru's story?
-DATA_MAT1_MAT17_A.PAC_3.75.7	town	ロイドン	ああ、彼の話は面白いし。\n……なんとなく魅力があるじゃ\nないか、カケル君って。		
-DATA_MAT1_MAT17_A.PAC_3.75.9	town	ロイドン	も、もちろんセイル君だって\n魅力的だよ。		
-DATA_MAT1_MAT17_A.PAC_3.75.10	town	セイル	いいんだ、ロイドンさん……僕も\nカケルにはかなわないって\n思ってるから。		
-DATA_MAT1_MAT17_A.PAC_3.75.11	town	ロイドン	ふーん……どこがかなわないん\nだい？		
-DATA_MAT1_MAT17_A.PAC_3.75.14	town	セイル	あれれ……自分でもわからないや。		
-DATA_MAT1_MAT17_A.PAC_3.75.15	town	ロイドン	だろう？……そのわからない所が\nカケル君の魅力的な所なんだよ。		
-DATA_MAT1_MAT17_A.PAC_3.75.16	town	ロイドン	どこがいいとか、悪いとかじゃ\nなくて……なんて言えばいいの\nかな。		
-DATA_MAT1_MAT17_A.PAC_3.75.17	town	セイル	わかるよ……カケルとはよく\nケンカをするけど、一緒にいると\n安心するんだ。		
-DATA_MAT1_MAT17_A.PAC_3.75.18	town	ロイドン	そうそう、彼と一緒にいたい。\n……僕も同じ気持ちさ。		
-DATA_MAT1_MAT17_A.PAC_3.76.0	town	ロイドン	そう言えば、カケル君の姿が\n見えないね……今日は話をして\nくれないのかな？		
-DATA_MAT1_MAT17_A.PAC_3.77.0	town	トルル	あーっ‼お前、洞窟に入って\n来たな‼		
-DATA_MAT1_MAT17_A.PAC_3.77.1	town	セイル	だ、だって……入口に誰も\nいないから。		
-DATA_MAT1_MAT17_A.PAC_3.77.2	town	トルル	ウソつけっ‼入口にはラスカスが\nいるはずだいっ‼		
-DATA_MAT1_MAT17_A.PAC_3.78.0	town	トルル	出てけっ‼おじいちゃんは\n寝てるんだ……起こしたら\n許さないぞっ‼		
-DATA_MAT1_MAT17_A.PAC_3.78.1	town	セイル	だったら君も、そんな大きい声を\n出さないほうがいいよ。		Then maybe you shouldn't be shouting so loud either.
-DATA_MAT1_MAT17_A.PAC_3.78.3	town	トルル	君の言ったことは正しい。\n……大きな声を出すのはよすよ。		
-DATA_MAT1_MAT17_A.PAC_3.79.0	town	セイル	ねえ……君は人間なんでしょ？		
-DATA_MAT1_MAT17_A.PAC_3.79.1	town	トルル	僕はドラゴンだい。		
-DATA_MAT1_MAT17_A.PAC_3.79.2	town	セイル	だって……僕達と同じ姿を\nしてるじゃないか。		
-DATA_MAT1_MAT17_A.PAC_3.79.3	town	トルル	うるさいなあ。\n……僕はドラゴンなのっ‼		
-DATA_MAT1_MAT17_A.PAC_3.80.0	town	トルル	しーーーーっ‼……おじいちゃん\nが起きちゃうだろ。		
-DATA_MAT1_MAT17_A.PAC_3.81.1	town	長老ヤコブ	むう……この匂いは⁉		
-DATA_MAT1_MAT17_A.PAC_3.82.0	town	セイル	あ……起きちゃった。		Ah... he woke up.
-DATA_MAT1_MAT17_A.PAC_3.82.5	town	長老ヤコブ	あ、あなた様は……ま、まさか⁉		
-DATA_MAT1_MAT17_A.PAC_3.82.6	town	セイル	ご、ごめんなさい……勝手に洞窟に入って。		
-DATA_MAT1_MAT17_A.PAC_3.82.7	town	長老ヤコブ	な、何をおっしゃいます……私には\nわかりますぞ。		
-DATA_MAT1_MAT17_A.PAC_3.82.8	town	長老ヤコブ	おお、確かにあなた様は\nドラゴンナイト様じゃ。		
-DATA_MAT1_MAT17_A.PAC_3.82.9	town	長老ヤコブ	……ルシフォンのような偽者ではない、\n正真正銘のドラゴンナイト様‼		
-DATA_MAT1_MAT17_A.PAC_3.82.10	town	セイル	ひ、人違いだよ……僕はただの人間なんだ。		
-DATA_MAT1_MAT17_A.PAC_3.82.11	town	長老ヤコブ	このヤコブをごまかすおつもりですか⁉		
-DATA_MAT1_MAT17_A.PAC_3.82.13	town	長老ヤコブ	どうか正直にお答え下さい……もしや、\nあなた様のお父上のお名前は？		
-DATA_MAT1_MAT17_A.PAC_3.82.14	town	セイル	……バーン。		...Bahn.
-DATA_MAT1_MAT17_A.PAC_3.82.15	town	長老ヤコブ	おお‼……やはりそうでしたか‼		
-DATA_MAT1_MAT17_A.PAC_3.82.16	town	長老ヤコブ	これでやっと、トルルを人間達にお返しする\nことができますじゃ。		
-DATA_MAT1_MAT17_A.PAC_3.82.17	town	長老ヤコブ	……じいもようやく、安心してこの世と\nお別れができるというものですじゃ。		
-DATA_MAT1_MAT17_A.PAC_3.82.18	town	トルル	ぼ、僕を返すって……どういうこと⁉		
-DATA_MAT1_MAT17_A.PAC_3.82.19	town	長老ヤコブ	トルルや、お前は自分が人間であることは\n知っておるじゃろう？		
-DATA_MAT1_MAT17_A.PAC_3.82.20	town	トルル	違うやいっ‼僕はおじいちゃんと同じ\nドラゴンなんだ‼		
-DATA_MAT1_MAT17_A.PAC_3.82.21	town	長老ヤコブ	……じいを困らせないでおくれ……トルル。		
-DATA_MAT1_MAT17_A.PAC_3.82.22	town	長老ヤコブ	セイル様……このトルルは、いたずら者の\nラスカスが15年前にミシエルの街から\nさらってきてしまった子なのじゃ。		
-DATA_MAT1_MAT17_A.PAC_3.82.23	town	トルル	違うっ‼僕はここで生まれたんだい‼		
-DATA_MAT1_MAT17_A.PAC_3.82.24	town	長老ヤコブ	たとえ人間でも、一緒に暮らすと情が移って\nしまってな。		
-DATA_MAT1_MAT17_A.PAC_3.82.25	town	長老ヤコブ	……できるだけよい人間に返そうと機会を\n待っていたが、とうとう15年の月日が\n経ってしまったわい。		
-DATA_MAT1_MAT17_A.PAC_3.82.26	town	長老ヤコブ	ドラゴンナイト様であれば、安心して\nトルルをお返しできますじゃ。		
-DATA_MAT1_MAT17_A.PAC_3.82.27	town	長老ヤコブ	……セイル様、どうかこのヤコブの願いを\n聞きとどけて下され。		
-DATA_MAT1_MAT17_A.PAC_3.82.28	town	セイル	で、でも……。		B-but...
-DATA_MAT1_MAT17_A.PAC_3.82.29	town	長老ヤコブ	もちろんお礼はいたしますじゃ。		
-DATA_MAT1_MAT17_A.PAC_3.82.30	town	長老ヤコブ	我がホワイトドラゴン一族の力を使って\n下され……もちろん、トルルもドラゴンに\n乗り、お役に立つことができるじゃろう。		
-DATA_MAT1_MAT17_A.PAC_3.82.31	town	長老ヤコブ	ただしドラゴンに乗れるのは、トルルと\nあなた様だけですじゃ……これだけは\nお約束していただきたいのじゃが……。		
-DATA_MAT1_MAT17_A.PAC_3.82.32	town	セイル	ぼ、僕がドラゴンに乗るの⁉		
-DATA_MAT1_MAT17_A.PAC_3.82.33	town	長老ヤコブ	当たり前ですじゃ……あなた様は本物の\nドラゴンナイト様ですからな。		
-DATA_MAT1_MAT17_A.PAC_3.82.34	town	セイル	そ、そんなあ……。		
-DATA_MAT1_MAT17_A.PAC_3.82.35	town	長老ヤコブ	連れて行かれるドラゴンは……\nそう、ラスカスとサイレスがよかろう。		
-DATA_MAT1_MAT17_A.PAC_3.82.37	town	長老ヤコブ	そうじゃった……我が一族にごあいさつを\nさせねば。		
-DATA_MAT1_MAT17_A.PAC_3.82.38	town	長老ヤコブ	ドラゴンナイト様がおいで下さったのに、\nごあいさつをしないとあっては……我が一族\nの永遠の恥となりますじゃ。		
-DATA_MAT1_MAT17_A.PAC_3.82.39	town	セイル	き、気を使わなくていいよ……ね？		
-DATA_MAT1_MAT17_A.PAC_3.82.40	town	長老ヤコブ	そうはいきませぬ……これトルル、皆の者を\n広場に集めるのじゃっ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.0	town	長老ヤコブ	皆の者、よく聞くのじゃ‼\n我々は今まで、中立の立場を\nとってきた‼		
-DATA_MAT1_MAT17_A.PAC_3.83.1	town	ホワイトドラゴン一同	そうだ、我々は中立の立場をとってきた‼\nルシフォン軍の味方をする気などないぞ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.2	town	長老ヤコブ	しかし、ドラゴンナイト様が\n我々の目の前に現れた以上。		
-DATA_MAT1_MAT17_A.PAC_3.83.3	town	長老ヤコブ	……もはや中立の立場などと\n言ってはおられん‼		
-DATA_MAT1_MAT17_A.PAC_3.83.4	town	ホワイトドラゴン一同	そうだ、もはや中立の立場などとは\n言ってられない‼		
-DATA_MAT1_MAT17_A.PAC_3.83.5	town	長老ヤコブ	ドラゴンナイト様のお力に\nなれなくて、一体誰の力になると\n言うのじゃ⁉		
-DATA_MAT1_MAT17_A.PAC_3.83.6	town	ホワイトドラゴン一同	そうだ、我々はドラゴンナイト様\nのお力になるのだ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.7	town	長老ヤコブ	我々の仲間だったトルルも、\nドラゴンナイト様と一緒に闘う\nのじゃ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.8	town	ホワイトドラゴン一同	トルルは、ドラゴンナイト様と\n一緒に闘うんだ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.9	town	長老ヤコブ	そしてラスカスとサイレスも、\nドラゴンナイト様にお供するの\nじゃ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.10	town	ホワイトドラゴン一同	ラスカスとサイレスも、ドラゴン\nナイト様にお供するんだ‼\nルシフォン軍なんかやっつけろ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.11	town	長老ヤコブ	ラスカスとサイレスよ、お前達は\nそれぞれ手下を連れて行くが\nよいぞ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.12	town	ホワイトドラゴン一同	ラスカスとサイレスは、手下を\n連れて行くんだ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.13	town	長老ヤコブ	さあ皆の者‼我らが主、ドラゴン\nナイト様にごあいさつだ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.14	town	ホワイトドラゴン一同	ドラゴンナイト様、御機嫌うるわしゅう\nございます‼		
-DATA_MAT1_MAT17_A.PAC_3.83.15	town	セイル	ははは……こ、こんにちは。		Ha ha ha... h-hello.
-DATA_MAT1_MAT17_A.PAC_3.83.16	town	長老ヤコブ	よいか皆の者、ドラゴンナイト様のお仲間も\n歓迎しようではないか。		
-DATA_MAT1_MAT17_A.PAC_3.83.17	town	長老ヤコブ	……彼らは人間だが、ドラゴンナイト様と\n一緒に闘っておるのじゃ‼		
-DATA_MAT1_MAT17_A.PAC_3.83.18	town	ホワイトドラゴン一同	そうだ、彼らも歓迎しよう‼		
-DATA_MAT1_MAT17_A.PAC_3.83.19	town	長老ヤコブ	ぜいぜいぜい……ドラゴンナイト様、\nこんなものでいかがかな？		Huff, huff, huff... Lord Dragon Knight, how was that?
-DATA_MAT1_MAT17_A.PAC_3.83.20	town	セイル	じゅ、十分です……。		Th-that's plenty...
-DATA_MAT1_MAT17_A.PAC_3.83.21	town	セイル	トルルが仲間に加わった‼\n[AC96][A8FD][A820]セイルがドラゴンナイトになった‼		
-DATA_MAT1_MAT17_A.PAC_3.84.0	town	ラスカス	人間は洞窟に入ってはいけない。		Humans must not enter the caves.
-DATA_MAT1_MAT17_A.PAC_3.84.1	town	セイル	ご、ごめんなさい……\n入ろうとしたわけじゃないんだ。		S-sorry... I wasn't trying to go in.
-DATA_MAT1_MAT17_A.PAC_3.84.2	town	ラスカス	わかったのなら、\nここから立ち去ることだ。		If you understand, then leave this place.
-DATA_MAT1_MAT17_A.PAC_3.85.0	town	ラスカス	なんだ……またお前か。		
-DATA_MAT1_MAT17_A.PAC_3.85.2	town	ラスカス	お前……何者だ？		
-DATA_MAT1_MAT17_A.PAC_3.85.4	town	ラスカス	ふん、何かの間違いだろう。\n……あっちに行ってくれ。		
-DATA_MAT1_MAT17_A.PAC_3.86.1	town	ラスカス	お前は……ただの人間なのか？		You... are you merely a human?
-DATA_MAT1_MAT17_A.PAC_3.86.2	town	セイル	う、うん……そうだよ。		Y-yeah... that's right.
-DATA_MAT1_MAT17_A.PAC_3.86.3	town	ラスカス	おかしい……絶対に変だ。		
-DATA_MAT1_MAT17_A.PAC_3.87.0	town	ラスカス	洞窟に入ってはだめだぞ。\n……セイルさん。		
-DATA_MAT1_MAT17_A.PAC_3.88.0	town	ラスカス	あなたがいると、頭がおかしく\nなりそうです。\n……他の場所に行って下さい。		
-DATA_MAT1_MAT17_A.PAC_3.89.0	town	ラスカス	あなたは……ドラゴンナイト様⁉		
-DATA_MAT1_MAT17_A.PAC_3.89.1	town	ラスカス	そ、そんな馬鹿な……\nわ、私は信じないぞおっ！		
-DATA_MAT1_MAT17_A.PAC_3.90.1	town	セイル	飛んで行っちゃった……。		He flew away...
-DATA_MAT1_MAT17_A.PAC_3.91.0	town	ナスカ	人間よ……洞窟の中に入るな。		
-DATA_MAT1_MAT17_A.PAC_3.91.1	town	セイル	わ、わかってるよ……。\n僕は洞窟には入らない。		
-DATA_MAT1_MAT17_A.PAC_3.92.1	town	ナスカ	お前……ただの人間ではないな。		
-DATA_MAT1_MAT17_A.PAC_3.92.2	town	セイル	そ、そんなことはないよ……\n僕はただの人間だよ。		
-DATA_MAT1_MAT17_A.PAC_3.93.0	town	ナスカ	お、俺のそばに来るな……頼む、\n来ないでくれ。		
-DATA_MAT1_MAT17_A.PAC_3.93.1	town	セイル	わかったよ。\n……僕は君に近づかない。		
-DATA_MAT1_MAT17_A.PAC_3.93.2	town	ナスカ	ありがとうございます。\n……あれれ⁉		
-DATA_MAT1_MAT17_A.PAC_3.93.4	town	ナスカ	と、とにかく私に近づくな……。		
-DATA_MAT1_MAT17_A.PAC_3.94.0	town	ナスカ	お願いです……\n他の場所に行って下さい。		
-DATA_MAT1_MAT17_A.PAC_3.95.0	town	サイレス	こら人間……私を見るな。		Hey, human... don't look at me.
-DATA_MAT1_MAT17_A.PAC_3.95.1	town	セイル	み、見てないよ……僕は。		
-DATA_MAT1_MAT17_A.PAC_3.95.2	town	サイレス	しっしっしっ、あっちに行け‼		
-DATA_MAT1_MAT17_A.PAC_3.96.1	town	サイレス	お前……まさか……。		You... could it be...
-DATA_MAT1_MAT17_A.PAC_3.96.3	town	サイレス	ふん……まさかな。		Hmph... no, surely not.
-DATA_MAT1_MAT17_A.PAC_3.97.0	town	サイレス	あっちに……行って下さい。		
-DATA_MAT1_MAT17_A.PAC_3.97.3	town	サイレス	あっちに……行け。		Go... over there.
-DATA_MAT1_MAT17_A.PAC_3.98.0	town	マハト	おい……洞窟の入口に近づくな。		
-DATA_MAT1_MAT17_A.PAC_3.98.1	town	セイル	わかってる……\n中には絶対に入らないよ。		
-DATA_MAT1_MAT17_A.PAC_3.99.0	town	マハト	ま、また来たのか？		
-DATA_MAT1_MAT17_A.PAC_3.99.1	town	セイル	違うよ……通りかかっただけ。		
-DATA_MAT1_MAT17_A.PAC_3.99.2	town	マハト	と、とにかく、\n……俺に近づかないで……下さい。		
-DATA_MAT1_MAT17_A.PAC_3.100.0	town	マハト	あ、あなたは……ま、まさか⁉		
-DATA_MAT1_MAT17_A.PAC_3.101.2	town	ラムダ	ついでに私を見るな……\n身体が汚れる。		
-DATA_MAT1_MAT17_A.PAC_3.102.2	town	ラムダ	と、とにかく……\n俺に近づかないで……下さい。		
-DATA_MAT1_MAT17_A.PAC_3.104.0	town	シータ	おい、ここは俺達の砦だ。\n……人間が大きな顔して歩くな。		
-DATA_MAT1_MAT17_A.PAC_3.104.2	town	シータ	ふん、わかればいいんだ。\n……まあ明日の朝までのがまん\nだからな。		
-DATA_MAT1_MAT17_A.PAC_3.105.0	town	シータ	なんだ、またお前か……\nいいかげんにしろよ。		
-DATA_MAT1_MAT17_A.PAC_3.105.2	town	シータ	お、お前……誰だ⁉		
-DATA_MAT1_MAT17_A.PAC_3.105.3	town	セイル	僕はセイルだけど……。		
-DATA_MAT1_MAT17_A.PAC_3.105.4	town	シータ	ち、違うぞ……。\nお前はただの人間じゃないはずだ。		
-DATA_MAT1_MAT17_A.PAC_3.106.0	town	シータ	あ、あなたは……\nドラゴンナイト様⁉		
-DATA_MAT1_MAT17_A.PAC_3.107.0	town	ラスィ	おい、入口に近づくな……\n火をふいちゃうぞ。		
-DATA_MAT1_MAT17_A.PAC_3.107.1	town	セイル	ご、ごめんなさい。\n……もう近づかないから。		
-DATA_MAT1_MAT17_A.PAC_3.107.2	town	ラスィ	ふん、だから人間はいやなんだ。		
-DATA_MAT1_MAT17_A.PAC_3.108.0	town	ラスィ	おい、俺が言った事を忘れたのか。\n入口に近づくなと言ってるだろ？		
-DATA_MAT1_MAT17_A.PAC_3.108.2	town	ラスィ	お、お前……何者だ？		
-DATA_MAT1_MAT17_A.PAC_3.109.0	town	ラスィ	あ、あなたはもしや……\nドラゴンナイト様⁉		
-DATA_MAT1_MAT17_A.PAC_3.110.0	town	セイル	ここはドラゴンの砦の入口だ。\n……僕達は、ここから入って\n来たんだ。		
-DATA_MAT1_MAT17_A.PAC_3.111.0	town	セイル	この砦の東にはデスバレーの村が\nあるんだ。\n……でも二度と戻りたくないな。		
-DATA_MAT1_MAT17_A.PAC_3.112.0	town	セイル	ここを出ようとすると、誰かが\n僕を引き止めにくるんだ。		
-DATA_MAT1_MAT17_A.PAC_3.112.1	town	セイル	……でも僕はセイルだから、\nそんなことはしない。		
-DATA_MAT1_MAT17_A.PAC_3.113.0	town	セイル	ここを出るのは、明日の朝だよ。		
+DATA_MAT1_MAT17_A.PAC_3.0.0	town	カケル	あれ……？誰か倒れてるよ！	Huh...? Someone's collapsed over there!	
+DATA_MAT1_MAT17_A.PAC_3.1.0	town	レア	う……うう……。	Ugh... uuh...	
+DATA_MAT1_MAT17_A.PAC_3.1.1	town	カケル	……レア⁉レアじゃないか！\nしっかり！	...Rhea?! It's Rhea! Hang in there!	
+DATA_MAT1_MAT17_A.PAC_3.1.2	town	レア	……うぅん……あ、カケルさん。	...Mmm... Ah, Kakeru-san.	
+DATA_MAT1_MAT17_A.PAC_3.1.3	town	カケル	よかった、気がついたね。	Thank goodness, you're awake.	
+DATA_MAT1_MAT17_A.PAC_3.1.4	town	レア	……ヘレネをさがしていたら、\nルシフォンの軍隊に見つかって、	...I was looking for Helene when Lushifon's troops found me,	
+DATA_MAT1_MAT17_A.PAC_3.1.5	town	レア	……やっとの思いで逃げて\n来たんです……。	...and I only barely managed to escape...	
+DATA_MAT1_MAT17_A.PAC_3.1.6	town	カケル	それはそうだよ、今この大陸を\n一人で歩き回るのは危ないよ。	Well, yeah. Wandering this continent alone right now is dangerous.	
+DATA_MAT1_MAT17_A.PAC_3.1.7	town	レア	ええ……ですから……いまさら\nこんなことを申し上げるのは\n恥ずかしいんですけど、	Yes... So... I'm embarrassed to ask this of you now, but,	
+DATA_MAT1_MAT17_A.PAC_3.1.8	town	レア	ヘレネをさがすのを手伝って\nいただけませんか？	would you help me look for Helene?	
+DATA_MAT1_MAT17_A.PAC_3.1.9	town	レア	お礼といってはなんですけど……\n私にあなた方の闘いをお手伝い\nさせて下さい。	It's not much of a reward, but... please let me help you in your battles.	
+DATA_MAT1_MAT17_A.PAC_3.1.10	town	レア	これでも弓には自信が\nありますから、お役に立てると\n思います。	I'm quite confident with a bow, so I think I can be of use.	
+DATA_MAT1_MAT17_A.PAC_3.1.11	town	カケル	ほんと⁉それなら喜んで\n手伝わせてもらうよ！	Really?! Then we'd be glad to help!	
+DATA_MAT1_MAT17_A.PAC_3.1.12	town	カケル	レアが仲間に加わった！	Rhea joined the party!	Rhea joined the party!
+DATA_MAT1_MAT17_A.PAC_3.3.9	town	エト	……それは無理だな。我々には\n一刻も早くルシフォンを倒すと\nいう目的がある。	...That's impossible. We have a goal: to defeat Lushifon as quickly as possible.	
+DATA_MAT1_MAT17_A.PAC_3.3.11	town	カケル	それは確かにそうだけど。\n……エト、手伝ってあげようよ。	Well, that's true, but... Eto, let's help her.	
+DATA_MAT1_MAT17_A.PAC_3.3.12	town	レア	ほ、本当ですか⁉	R-really?!	
+DATA_MAT1_MAT17_A.PAC_3.3.13	town	カケル	うん、もちろんさ。\nたぶんヘレネさんも東の方に\n向かったはずだよ。	Yeah, of course. Helene-san probably headed east too.	
+DATA_MAT1_MAT17_A.PAC_3.3.14	town	カケル	僕達と一緒に旅しながら\nさがしてれば、きっと見つかるよ。	If you look while traveling with us, I bet you'll find her.	
+DATA_MAT1_MAT17_A.PAC_3.4.0	town	レア	ありがとうございます！	Thank you so much!	Thank you so much!
+DATA_MAT1_MAT17_A.PAC_3.4.1	town	カケル	さあて、それじゃあ先に\n進もうか！	Alrighty then, let's move on!	Alrighty then, let's move on!
+DATA_MAT1_MAT17_A.PAC_3.4.2	town	カケル	いててててっ‼……だ、誰だっ⁉	Owowowow!! ...Wh-who's there?!	
+DATA_MAT1_MAT17_A.PAC_3.5.0	town	カケル	お、お前だな、僕に石を投げたのはっ‼	Y-you're the one who threw a rock at me!!	
+DATA_MAT1_MAT17_A.PAC_3.5.1	town	エト	ドラゴンの砦に、どうして人間の子供が\nいるんだ⁉	Why is a human child in the Dragon Fortress?!	
+DATA_MAT1_MAT17_A.PAC_3.5.2	town	トルル	ここは神聖なドラゴンの砦だいっ‼\n人間なんか帰れっ‼	This is the Dragon Fortress, a sacred place!! Humans go home!!	
+DATA_MAT1_MAT17_A.PAC_3.5.3	town	カケル	ちぇっ、お前だって人間じゃないか。	Tch, you're a human too.	
+DATA_MAT1_MAT17_A.PAC_3.5.4	town	トルル	僕は人間の姿をしてるけど、心はドラゴン\nなんだいっ‼	I may look human, but in my heart I'm a dragon!!	
+DATA_MAT1_MAT17_A.PAC_3.5.5	town	トルル	……ルシフォン軍なんか大嫌いだ、\n帰れ、帰れっ‼	...I hate Lushifon's army! Go home, go home!!	
+DATA_MAT1_MAT17_A.PAC_3.5.6	town	エト	私達はルシフォン軍ではないぞ。\n……そのルシフォン軍と闘っているのだ。\n[A0FF][A801][A903]［ラスカス］\nトルル、もうよせ……こいつらは\nルシフォン軍ではない。	We are not Lushifon's army. ...We are fighting against Lushifon's army. [A0FF][A801][A903]［Lascus］\nTorul, enough... These people are not Lushifon's army.	
+DATA_MAT1_MAT17_A.PAC_3.5.7	town	エト	人間よ、我々はお前達に危がいを\n加えるつもりはない……\n一刻も早くここを立ち去るのだ。	Humans, we have no intention of harming you... Leave this place at once.	
+DATA_MAT1_MAT17_A.PAC_3.5.8	town	エト	私達だって、お前達に危がいを\n加えるつもりはないぞ。	We have no intention of harming you either.	
+DATA_MAT1_MAT17_A.PAC_3.5.9	town	エト	……ただ少しだけ休ませてくれ、\nルシフォン軍との闘いでみんな\n疲れ果てている。	...Just let us rest a little. Everyone is exhausted from fighting Lushifon's army.	
+DATA_MAT1_MAT17_A.PAC_3.5.10	town	ラスカス	断る……我々は闘いに\n巻き込まれたくない。	I refuse... We do not wish to be dragged into your battle.	I refuse... We do not wish to be dragged into your battle.
+DATA_MAT1_MAT17_A.PAC_3.5.11	town	カケル	何を言ってるんだい……\nお前達ドラゴンは、ルシフォン軍\nの仲間じゃないか。	What are you talking about... You dragons are on Lushifon's army's side!	
+DATA_MAT1_MAT17_A.PAC_3.5.12	town	トルル	お前、馬鹿じゃないのか⁉	Are you stupid or something?!	
+DATA_MAT1_MAT17_A.PAC_3.5.13	town	トルル	……あの汚い色をしたドラゴン達\nと、ホワイトドラゴンを一緒に\nするなっ‼	...Don't lump the White Dragon in with those filthy-colored dragons!!	
+DATA_MAT1_MAT17_A.PAC_3.5.14	town	ラスカス	トルル、あっちに行ってろ……\n話は私がつける。	Torul, go over there... I will handle this.	
+DATA_MAT1_MAT17_A.PAC_3.5.15	town	トルル	ちぇっ……わかったよ、ラスカス。	Tch... Fine, Lascus.	
+DATA_MAT1_MAT17_A.PAC_3.6.0	town	ラスカス	我々ホワイトドラゴンは、\nルシフォン軍の味方など\nしていない。	We of the White Dragon do not side with Lushifon's army.	
+DATA_MAT1_MAT17_A.PAC_3.6.1	town	ラスカス	……やつらが利用してるのは、\n我々とは違う種族のドラゴン達だ。	...The ones they use are dragons of a different race from ours.	
+DATA_MAT1_MAT17_A.PAC_3.6.2	town	ラスカス	我々は誇り高きドラゴンだ。\n……人間などには仕えん。	We are proud dragons. ...We serve no human.	
+DATA_MAT1_MAT17_A.PAC_3.6.3	town	ラスカス	もし我々が人間に仕えるとすれば、\nそれはドラゴンナイト様だけだ。	If we were ever to serve a human, it would be the Dragon Knight-sama alone.	
+DATA_MAT1_MAT17_A.PAC_3.6.4	town	ラスカス	……それ以外の人間など、\n見られることすら汚らわしいと\n思っている。	...Any other human is filthy to us; even being seen by one defiles us.	
+DATA_MAT1_MAT17_A.PAC_3.6.5	town	カケル	ほーら、僕の言った通りさ。	See? Just like I said.	
+DATA_MAT1_MAT17_A.PAC_3.6.6	town	カケル	ルシフォンはドラゴンナイトだ、\nだからルシフォン軍に\n仕えてるんだろ？	Lushifon's a Dragon Knight, so you serve Lushifon's army, right?	Lushifon's a Dragon Knight, so you serve Lushifon's army, right?
+DATA_MAT1_MAT17_A.PAC_3.6.7	town	ラスカス	はっきり言っておこう、\nルシフォンはドラゴンナイトでは\nない。	Let me make this clear: Lushifon is not a Dragon Knight.	
+DATA_MAT1_MAT17_A.PAC_3.6.8	town	ラスカス	……我々ホワイトドラゴンの\n一族は、本物のドラゴンナイト様\nをかぎわける能力を持っている。	...We of the White Dragon clan have the power to sense a true Dragon Knight-sama.	
+DATA_MAT1_MAT17_A.PAC_3.6.9	town	カケル	じゃあどうして、あいつらは\nドラゴンの背中に乗ってるんだよ。	Then how come those guys are riding on dragons' backs?	
+DATA_MAT1_MAT17_A.PAC_3.6.10	town	ラスカス	だから違う種族だと言ったのだ。	That is why I said they are a different breed.	
+DATA_MAT1_MAT17_A.PAC_3.6.11	town	ラスカス	……やつらにとって、ルシフォン\nがドラゴンナイトであろうが\nなかろうが関係ない事なのだ。	...To them, it does not matter whether Lushifon is a Dragon Knight or not.	
+DATA_MAT1_MAT17_A.PAC_3.6.12	town	ラスカス	どうせあの下品なドラゴン達の\nことだ……ルシフォン軍の味方に\nついて、おこぼれでも貰おうと\nいう考えなのだろう。	Those vulgar dragons being what they are... no doubt they mean to side with Lushifon's army and pick up whatever scraps fall their way.	
+DATA_MAT1_MAT17_A.PAC_3.6.13	town	エト	もう一度言わせてもらう、我々は\nお前達に危がいは加えない。	I'll say it once more: we will do you no harm.	
+DATA_MAT1_MAT17_A.PAC_3.6.14	town	エト	……我々は大人しく休ませて\nもらうだけだ。	...All we ask is to rest here quietly.	
+DATA_MAT1_MAT17_A.PAC_3.6.16	town	エト	見てのとおり、我々の仲間には\nドラゴンを攻撃できる部隊もいる。	As you can see, our company includes troops who can attack dragons.	
+DATA_MAT1_MAT17_A.PAC_3.6.17	town	エト	……いくら誇り高きドラゴン\nとはいえ、ゆうずうを利かせた方\nがいい場合もあるぞ。	...Proud dragons you may be, but sometimes it pays to bend a little.	
+DATA_MAT1_MAT17_A.PAC_3.6.19	town	ラスカス	ふん、勝手にするがいい……\nただし、お前達がここにいられる\nのは一夜だけだ。	Hmph, do as you please... But you may stay here for one night only.	
+DATA_MAT1_MAT17_A.PAC_3.6.20	town	ラスカス	それ以上ここに留まろうとした\n場合は……我々の誇りをかけて、\nお前達全員を焼き尽くしてくれる。	Should you try to stay any longer... we will stake our pride on burning every last one of you to ashes.	
+DATA_MAT1_MAT17_A.PAC_3.6.21	town	エト	明日の朝にはここを出て行くさ。\n……私達だって、こんな場所に\n長くはいたくない。	We'll be gone by tomorrow morning. ...We don't want to stay in a place like this for long either.	
+DATA_MAT1_MAT17_A.PAC_3.6.22	town	ラスカス	ふん……お前は汚らわしいだけ\nでなく、生意気な人間だな。	Hmph... You are not only filthy, but an insolent human too.	
+DATA_MAT1_MAT17_A.PAC_3.7.0	town	エト	よーし……話はついたぞ‼	Right... it's settled!!	
+DATA_MAT1_MAT17_A.PAC_3.7.1	town	エト	みんな、ここで身体を休めてくれ。\n……明日の朝には出発するぞ‼	Everyone, get some rest here. ...We leave tomorrow morning!!	
+DATA_MAT1_MAT17_A.PAC_3.7.2	town	セイル	カケル……僕達は歓迎されてない\nみたいだね。	Kakeru... I don't think we're welcome here.	
+DATA_MAT1_MAT17_A.PAC_3.7.3	town	カケル	気にすることはないよ、とにかく\nここで休めることになったんだ。	Don't worry about it. Anyway, we get to rest here.	
+DATA_MAT1_MAT17_A.PAC_3.7.4	town	セイル	なんか恐いなあ……カケル、僕と\n一緒にいてよ。	This place is kinda scary... Kakeru, stay with me.	
+DATA_MAT1_MAT17_A.PAC_3.7.5	town	カケル	あははははっ……今まで\nルシフォン軍と闘ってきたのに、\nまだそんな事を言ってるの？	Ahahahaha... We've been fighting Lushifon's army all this time, and you're still saying stuff like that?	
+DATA_MAT1_MAT17_A.PAC_3.7.6	town	セイル	だ、だって……。	B-but...	
+DATA_MAT1_MAT17_A.PAC_3.7.7	town	カケル	平気だよセイル……僕達が何も\nしなければ、ドラゴン達だって\n何もしやしないさ。	It's fine, Seil... If we don't do anything, the dragons won't do anything either.	
+DATA_MAT1_MAT17_A.PAC_3.8.0	town	セイル	あ……ま、待ってよ‼	Ah... W-wait for me!!	
+DATA_MAT1_MAT17_A.PAC_3.9.0	town	カケル	やあ、セイル……あそこにいる\nドラゴンが邪魔で、洞窟の中に\n入れないんだ。	Hey, Seil... That dragon over there is in the way, so I can't get into the cave.	
+DATA_MAT1_MAT17_A.PAC_3.9.1	town	セイル	ど、洞窟の中に入るなんて\nやめたほうがいいよ。	Y-you'd better not go into the cave.	
+DATA_MAT1_MAT17_A.PAC_3.9.2	town	セイル	……ドラゴンが怒り出したら\nどうするつもり？	...What are you gonna do if the dragon gets angry?	
+DATA_MAT1_MAT17_A.PAC_3.9.3	town	カケル	あはははは。\n……その時はその時だよ。	Ahahaha. ...I'll worry about that when it happens.	
+DATA_MAT1_MAT17_A.PAC_3.10.1	town	カケル	セイル、いいことを教えて\nあげるね。	Seil, I'll let you in on something good.	
+DATA_MAT1_MAT17_A.PAC_3.10.2	town	カケル	……トルルとホワイトドラゴンの\n長老がいる洞窟は、ラスカスが\n邪魔をして入れないんだ。	...Lascus is blocking the cave where Torul and the White Dragon elder are, so I can't get in.	
+DATA_MAT1_MAT17_A.PAC_3.10.4	town	カケル	でもね、何度か行けば……きっと\n入れるような気がする。	But y'know, if I go there a few times... I've got a feeling I'll get in.	But y'know, if I go there a few times... I've got a feeling I'll get in.
+DATA_MAT1_MAT17_A.PAC_3.11.0	town	カケル	なんとかして、洞窟の中に\n入れないかなあ……。	I wonder if there's some way to get into that cave...	
+DATA_MAT1_MAT17_A.PAC_3.12.0	town	エト	よう、セイル……ちゃんと身体を\n休めてるかい？	Hey, Seil... Getting some proper rest?	
+DATA_MAT1_MAT17_A.PAC_3.12.1	town	セイル	エト、ドラゴンの砦で身体が\n休まるはずがないよ。	Eto, there's no way I can rest in the Dragon Fortress.	
+DATA_MAT1_MAT17_A.PAC_3.12.2	town	セイル	……いつ彼らが怒り出すか\nわからないじゃないか。	...Who knows when they'll get angry?	
+DATA_MAT1_MAT17_A.PAC_3.12.3	town	エト	わっはっはっ‼\n私達が明日の朝に出発すれば、\n何事も起こらないさ。	Wahahaha!! If we leave tomorrow morning, nothing will happen.	
+DATA_MAT1_MAT17_A.PAC_3.13.0	town	エト	明日の朝には砦を出るぞ。\n……ちゃんと身体を休めておけよ。	We leave the fortress tomorrow morning. ...Make sure you get some proper rest.	
+DATA_MAT1_MAT17_A.PAC_3.14.0	town	マルレーネ	あら……セイルさん。	Oh... Seil-san.	Oh... Seil.
+DATA_MAT1_MAT17_A.PAC_3.14.1	town	セイル	こ、こ、こんにちは。\n……マルレーネさん。	H-h-hello. ...Marlene-san.	
+DATA_MAT1_MAT17_A.PAC_3.14.2	town	マルレーネ	私はてっきり、この砦で闘いが\n始まるのかと思ってました。	I was sure a battle would break out at this fortress.	
+DATA_MAT1_MAT17_A.PAC_3.14.3	town	マルレーネ	……でもホワイトドラゴンは、\nルシフォン軍が操ってる\nドラゴン達と違うのですね。	...But the White Dragons are different from the dragons Lushifon's army controls, aren't they?	
+DATA_MAT1_MAT17_A.PAC_3.14.5	town	マルレーネ	セイルさん、明日の朝には砦を\n出るそうです……ゆっくり身体を\n休めましょうね。	Seil-san, they say we leave the fortress tomorrow morning... Let's get a good rest.	
+DATA_MAT1_MAT17_A.PAC_3.14.6	town	セイル	は、はい……休めます。	Y-yes... I'll rest.	Y-yes... I'll rest.
+DATA_MAT1_MAT17_A.PAC_3.15.0	town	マルレーネ	しばふの上で横になろう\nかしら……。	Maybe I'll lie down on the grass...	
+DATA_MAT1_MAT17_A.PAC_3.15.1	town	セイル	だ、だったら僕がアリンコや\nバッタやノミからマルレーネさん\nを守ります。	Th-then I'll protect you from the ants and grasshoppers and fleas, Marlene-san.	
+DATA_MAT1_MAT17_A.PAC_3.15.2	town	マルレーネ	ふふふ……セイルさんって\n面白い人なんですね。	Hee hee hee... You're a funny one, Seil-san.	
+DATA_MAT1_MAT17_A.PAC_3.16.0	town	マルレーネ	セイルさん、がんばって\nライムリン大陸に行きましょう。	Seil-san, let's do our best and make it to the Limerin continent.	Seil, let's do our best and make it to the Limerin continent.
+DATA_MAT1_MAT17_A.PAC_3.17.0	town	ネレイド	セイルさん……いい景色だと\n思いません？	Seil-san... Don't you think the view is lovely?	Seil... Don't you think the view is lovely?
+DATA_MAT1_MAT17_A.PAC_3.17.1	town	セイル	ぞぞぞぞーっ‼……ぼ、僕は\n高い所が苦手なんだ。	Eeeeek!! ...I-I'm scared of heights.	
+DATA_MAT1_MAT17_A.PAC_3.18.0	town	ネレイド	あ……私がこうして景色を\n眺めてても、エトさんは横に\n来てくれないのね。	Ah... Even when I stand here gazing at the view, Eto-san never comes to stand beside me.	
+DATA_MAT1_MAT17_A.PAC_3.18.1	town	セイル	つらいよねえ……片思いって。	It's hard, isn't it... a one-sided crush.	
+DATA_MAT1_MAT17_A.PAC_3.18.2	town	ネレイド	ふふふっ。\n……マルレーネさんでしょ？	Hee hee. ...It's Marlene-san, isn't it?	
+DATA_MAT1_MAT17_A.PAC_3.18.3	town	セイル	ど、どうしてわかるの⁉	H-how did you know?!	
+DATA_MAT1_MAT17_A.PAC_3.18.4	town	ネレイド	セイルさんの態度を見ていれば\nわかります。	Anyone can tell just by watching how you act, Seil-san.	Anyone can tell just by watching how you act, Seil.
+DATA_MAT1_MAT17_A.PAC_3.18.5	town	セイル	そんなものなのかなあ……。	Is that how it works...?	Is that how it works...?
+DATA_MAT1_MAT17_A.PAC_3.19.0	town	ネレイド	セイルさん……マルレーネさんと\nうまくいくといいですね。	Seil-san... I hope things work out between you and Marlene-san.	Seil... I hope things work out between you and Marlene.
+DATA_MAT1_MAT17_A.PAC_3.20.0	town	カルタス	よう、セイル……ここに立ってる\nと気持ちがいいぜ。	Hey, Seil... standing up here feels great.	Hey, Seil... standing up here feels great.
+DATA_MAT1_MAT17_A.PAC_3.20.1	town	セイル	ぞぞぞぞぞっ‼……ぼ、僕は\n高い所が苦手なんだ。	Eeeeek!! ...I-I'm scared of heights.	
+DATA_MAT1_MAT17_A.PAC_3.20.2	town	カルタス	なんだい……だらしがねーな。	What's that... You're hopeless.	
+DATA_MAT1_MAT17_A.PAC_3.21.0	town	カルタス	へっへっへっ、実はさ……俺が\nここにいるのは、景色を眺める\nためじゃなくてな。	Heh heh heh, actually... the reason I'm up here isn't the view.	
+DATA_MAT1_MAT17_A.PAC_3.21.1	town	カルタス	ほれ、そこを見てみろよ。\n……世界一美しい女性が\n立ってるだろ？	Look, over there. ...The most beautiful woman in the world is standing there, right?	
+DATA_MAT1_MAT17_A.PAC_3.21.2	town	セイル	カルタスも……マルレーネさんが\n好きなの？	Cartas... you like Marlene-san too?	Cartas... you like Marlene too?
+DATA_MAT1_MAT17_A.PAC_3.21.3	town	カルタス	まあ、なんて言うかな……。	Well, how do I put it...	
+DATA_MAT1_MAT17_A.PAC_3.21.4	town	カルタス	好きって言うか、触りたいって\n言うか、エッチしたいって言うか。\n……あわわわわっ‼	It's not so much like as wanting to touch her, or wanting to get naughty with her. ...Whoa whoa whoa!!	
+DATA_MAT1_MAT17_A.PAC_3.21.5	town	セイル	どうしたの……カルタス？	What's wrong... Cartas?	
+DATA_MAT1_MAT17_A.PAC_3.21.6	town	カルタス	お、お前……俺の背中を\n押さなかったか？	Y-you... didn't you just push me in the back?	Y-you... didn't you just push me in the back?
+DATA_MAT1_MAT17_A.PAC_3.21.7	town	セイル	ううん、押してないよ。	Nope, I didn't push you.	Nope, I didn't push you.
+DATA_MAT1_MAT17_A.PAC_3.21.8	town	カルタス	ああびっくりした……心臓が\n止まるかと思ったぜ。	Man, that scared me... I thought my heart was gonna stop.	
+DATA_MAT1_MAT17_A.PAC_3.22.0	town	カルタス	マルレーネさんって……\nきれいだよなあ。	Marlene-san... sure is beautiful.	
+DATA_MAT1_MAT17_A.PAC_3.22.2	town	カルタス	なんか興奮してくるなあ……。	I'm kinda getting excited...	
+DATA_MAT1_MAT17_A.PAC_3.22.4	town	カルタス	セイル……俺の背後に回るのは\nよせ。	Seil... quit getting behind me.	
+DATA_MAT1_MAT17_A.PAC_3.23.0	town	カルタス	もうマルレーネさんの話は\nしないぜ……俺の直感がよせって\nさけんでるんだ。	I'm not talking about Marlene-san anymore... My gut's screaming at me to drop it.	
+DATA_MAT1_MAT17_A.PAC_3.24.0	town	カロン	おお、セイルではないか。\n……一人で退屈してるのか？	Oh, if it isn't Seil. ...Are you bored all by yourself?	
+DATA_MAT1_MAT17_A.PAC_3.24.1	town	セイル	別に退屈はしてないよ。\n……ただ散歩してるだけ。	I'm not bored. ...I'm just taking a walk.	
+DATA_MAT1_MAT17_A.PAC_3.24.2	town	カロン	私と一緒に散歩をするか？	Shall you take a walk with me?	
+DATA_MAT1_MAT17_A.PAC_3.24.3	town	セイル	ううん、やめとくよ……カロンの\nうわさは、カケルから聞いてる\nから。	Nah, I'll pass... Kakeru's told me the rumors about you, Charon.	
+DATA_MAT1_MAT17_A.PAC_3.25.1	town	セイル	なあに、カロン？	What is it, Charon?	
+DATA_MAT1_MAT17_A.PAC_3.25.2	town	カロン	ドラゴンの肉は……食えるのか？	Dragon meat... is it edible?	
+DATA_MAT1_MAT17_A.PAC_3.25.4	town	セイル	カロン……少なくともこの砦では、\nそんな事を言わない方がいいよ。	Charon... at least in this fortress, you'd better not say stuff like that.	
+DATA_MAT1_MAT17_A.PAC_3.26.0	town	カロン	なにがホワイトドラゴンだ。\n……コーヒーだって、ブラックの\n方がうまいぞ。	'The White Dragon,' indeed. ...Even coffee tastes better black.	
+DATA_MAT1_MAT17_A.PAC_3.26.1	town	セイル	カロン……お腹が空いてるの？	Charon... are you hungry?	
+DATA_MAT1_MAT17_A.PAC_3.26.3	town	カロン	うむ……ちょっとだけな。	Hm... just a little.	
+DATA_MAT1_MAT17_A.PAC_3.27.0	town	カロン	早く明日になればいい……私は\nホワイトドラゴンなど嫌いだ。	I wish tomorrow would hurry up and come... I can't stand the White Dragons.	I wish tomorrow would hurry up and come... I can't stand White Dragons.
+DATA_MAT1_MAT17_A.PAC_3.28.0	town	ネプチューン	あらセイル……たきの水は\n冷たくて、気持ちいいわよ。	Oh, Seil... The waterfall's water is nice and cold.	
+DATA_MAT1_MAT17_A.PAC_3.28.1	town	セイル	ネプチューン。\n……下着が見えてるよ。	Neptune. ...I can see your underwear.	
+DATA_MAT1_MAT17_A.PAC_3.28.2	town	ネプチューン	いいじゃない、誰が見るわけじゃ\nないし。	So what? It's not like anyone's looking.	
+DATA_MAT1_MAT17_A.PAC_3.28.3	town	セイル	僕が見てるじゃないか。	I'M looking!	I'M looking!
+DATA_MAT1_MAT17_A.PAC_3.28.5	town	ネプチューン	そうだったわね。\n……ああ、恥ずかしい。	Oh, that's right. ...Oh, how embarrassing.	
+DATA_MAT1_MAT17_A.PAC_3.28.6	town	セイル	ネプチューン……僕の事を馬鹿に\nしてるでしょ？	Neptune... you're making fun of me, aren't you?	
+DATA_MAT1_MAT17_A.PAC_3.29.0	town	ネプチューン	ああ、気持ちいい……セイルも\n一緒にどう？	Ahh, this feels so good... Want to join me, Seil?	
+DATA_MAT1_MAT17_A.PAC_3.30.0	town	ゴロンゴン	うむむむ……不満だ。	Hmmmm... I am dissatisfied.	Hmmmm... I am dissatisfied.
+DATA_MAT1_MAT17_A.PAC_3.30.1	town	セイル	どうしたの、ゴロンゴン？	What's wrong, Gorongon?	What's wrong, Gorongon?
+DATA_MAT1_MAT17_A.PAC_3.30.2	town	ゴロンゴン	おお、セイルではないか……私は\nとっても機嫌が悪いぞ。	Oh, if it isn't Seil... I am in a very bad mood.	
+DATA_MAT1_MAT17_A.PAC_3.30.3	town	ゴロンゴン	この砦を見ろ……どこにも、\nバナナを置く台がないではないか。	Look at this fortress... there isn't a single stand to put bananas on anywhere.	Look at this fortress... there isn't a single stand to put bananas on anywhere.
+DATA_MAT1_MAT17_A.PAC_3.30.4	town	セイル	いっつも思ってたんだけど、\nバナナの台が置いてある事の方が\n不思議だと思うけど……。	I've always wondered, but... isn't it weirder when there IS a banana stand around...?	
+DATA_MAT1_MAT17_A.PAC_3.30.5	town	ゴロンゴン	なんて事を言うんだ……バナナは\n台の上に置いてこそ、\nバナナなんだぞ。	What a thing to say... A banana is only truly a banana when it sits upon a stand.	
+DATA_MAT1_MAT17_A.PAC_3.30.6	town	セイル	僕はバナナのせんもん家じゃ\nないからわからないよ。\n……じゃあね、ゴロンゴン。	I'm no banana expert, so I wouldn't know. ...See ya, Gorongon.	
+DATA_MAT1_MAT17_A.PAC_3.30.7	town	ゴロンゴン	あ、待てっ……最後まで話を\n聞くのだ。	Ah, wait... Hear me out to the end.	
+DATA_MAT1_MAT17_A.PAC_3.31.0	town	ゴロンゴン	バナナの台を作ろうにも、この砦\nに生えている木は使えそうにない。\n……まったく、なんという砦だ。	Even if I wanted to build a banana stand, none of the trees growing in this fortress look usable. ...Honestly, what a fortress.	
+DATA_MAT1_MAT17_A.PAC_3.32.0	town	ゴロンゴン	明日の朝などと言わず、俺は\nすぐにでも出発したいぞ。	Forget tomorrow morning, I want to set out right this minute.	Forget tomorrow morning, I want to set out right this minute.
+DATA_MAT1_MAT17_A.PAC_3.33.0	town	パンドラ	あら、セイル……しばふの上に\nいると気持ちいいわよ。	Oh, Seil... It feels nice out here on the grass.	
+DATA_MAT1_MAT17_A.PAC_3.33.1	town	セイル	よくそんなことが言えるなあ。\n……ドラゴンがいきなり襲って\nきたらどうするの？	How can you say that? ...What'll you do if a dragon suddenly attacks?	
+DATA_MAT1_MAT17_A.PAC_3.33.2	town	パンドラ	あははははっ、エトがちゃんと\n話をつけたじゃない。	Ahahahaha, Eto worked things out with them, didn't he?	
+DATA_MAT1_MAT17_A.PAC_3.33.3	town	パンドラ	……やつらにかまわなければ、\n何事も起こらないわよ。	...If we leave them alone, nothing's going to happen.	
+DATA_MAT1_MAT17_A.PAC_3.34.0	town	パンドラ	セイル、誇り高きドラゴンなら\nウソをつかないわよ。	Seil, a proud dragon doesn't tell lies.	
+DATA_MAT1_MAT17_A.PAC_3.34.1	town	パンドラ	……私達は、明日の朝にここを\n出発すればいいだけよ。	...All we have to do is leave here tomorrow morning.	
+DATA_MAT1_MAT17_A.PAC_3.35.0	town	セイル	メイフェア……この砦の東には、\nちゃんとした街があるのかな？	Mayfair... Do you think there's a proper town east of this fortress?	
+DATA_MAT1_MAT17_A.PAC_3.35.1	town	メイフェア	ふふふ、みんな同じ事を考えてる\nと思いますよ……。	Hee hee, I think everyone's wondering the same thing...	
+DATA_MAT1_MAT17_A.PAC_3.35.2	town	セイル	……今度こそちゃんとした街が\nあればいいなあ。	...I hope there's a proper town this time.	
+DATA_MAT1_MAT17_A.PAC_3.36.0	town	メイフェア	セイルさんは……マルレーネさん\nが好きなんですよね？	Seil-san... You like Marlene-san, don't you?	
+DATA_MAT1_MAT17_A.PAC_3.36.2	town	メイフェア	私も好きな人がいるんです。	There's someone I like too.	
+DATA_MAT1_MAT17_A.PAC_3.36.3	town	メイフェア	……片思いはつらいですけど、\n好きな人がいないよりはいいと\n思いませんか？	...A one-sided crush is hard, but don't you think it's better than having no one to love?	
+DATA_MAT1_MAT17_A.PAC_3.37.0	town	メイフェア	私達、しばふの上で寝るの\nかしら？	Are we going to sleep on the grass, I wonder?	
+DATA_MAT1_MAT17_A.PAC_3.38.0	town	クラリス	ようセイル……相変わらずシケた\n顔をしてやがんなあ。	Hey, Seil... Still wearing that gloomy mug, huh?	
+DATA_MAT1_MAT17_A.PAC_3.38.1	town	セイル	クラリスも、相変わらず口が\n悪いね。	And you've still got a foul mouth, Clarice.	
+DATA_MAT1_MAT17_A.PAC_3.38.2	town	クラリス	へっへっへっ、顔がきれいな女は\n口が悪いんだよ。	Heh heh heh, girls with pretty faces have foul mouths.	
+DATA_MAT1_MAT17_A.PAC_3.38.3	town	クラリス	……なんだよ、セイル……\n私の顔に文句があるのか？	...What, Seil... Got a problem with my face?	
+DATA_MAT1_MAT17_A.PAC_3.39.0	town	クラリス	セイルは、マルレーネが好き\nなんだよな……お前の態度を\n見てればわかるぜ。	Seil, you like Marlene, right... I can tell just by watching you.	
+DATA_MAT1_MAT17_A.PAC_3.39.1	town	セイル	クラリスは好きな人がいないの？	Clarice, isn't there anyone you like?	Clarice, isn't there anyone you like?
+DATA_MAT1_MAT17_A.PAC_3.39.2	town	クラリス	ばっか野郎、こう見えても思春期\nの乙女だぜ……好きなやつぐらい\nいるさ。	You idiot, I may not look it, but I'm a maiden in the bloom of youth... Course there's someone I like.	
+DATA_MAT1_MAT17_A.PAC_3.39.3	town	セイル	もしかして……カケル？	Could it be... Kakeru?	
+DATA_MAT1_MAT17_A.PAC_3.39.4	town	クラリス	はっはっはっ、あんなやつを\n好きになるなんて……そう、\nツリガネ虫ぐらいだろうな。	Hahaha, the only thing that'd fall for a guy like him is... let's see, a pond microbe, maybe.	
+DATA_MAT1_MAT17_A.PAC_3.39.6	town	セイル	ま、まさか……僕の事を\n好きとか？	N-no way... Is it me?	
+DATA_MAT1_MAT17_A.PAC_3.39.7	town	クラリス	お前……いい性格してるな。	You... sure think a lot of yourself.	
+DATA_MAT1_MAT17_A.PAC_3.40.0	town	クラリス	たとえ片思いでも……好きなやつ\nがいないよりはマシさ。	Even if it's one-sided... it beats having nobody to like.	
+DATA_MAT1_MAT17_A.PAC_3.41.0	town	サントス	セイル……この砦のドラゴンは、\nずいぶんとタカビーだな。	Seil... the dragons in this fortress sure are stuck-up.	
+DATA_MAT1_MAT17_A.PAC_3.41.1	town	サントス	この世界では人間が一番\n偉いんだぜ……やつら、火を\n吹けると思っていい気になってる\nんじゃないか？	In this world, humans are on top... Those guys can breathe fire, so they think they're hot stuff, don't they?	
+DATA_MAT1_MAT17_A.PAC_3.42.0	town	サントス	何がホワイトドラゴンだよ……。	"The White Dragon," my foot...	
+DATA_MAT1_MAT17_A.PAC_3.42.1	town	サントス	俺達にとっちゃあ、白かろうが\n黒かろうが、ドラゴンは\nドラゴンさ。	To guys like us, white or black, a dragon's a dragon.	
+DATA_MAT1_MAT17_A.PAC_3.43.0	town	ガリバン	セイル殿……この砦のドラゴン達\nは気品があるぞい……\nそうは思わないか、セイル殿？	Seil-dono... the dragons of this fortress have real dignity, I tell ye... Don't ye think so, Seil-dono?	
+DATA_MAT1_MAT17_A.PAC_3.43.1	town	セイル	僕はよくわからないよ。\n……恐いから、なるべく\n見ないようにしてるし。	I wouldn't really know. ...They scare me, so I try not to look at them.	
+DATA_MAT1_MAT17_A.PAC_3.43.2	town	ガリバン	ドラゴン達も、我々人間は全て\n同じに見えるのだろうぞい。	I reckon to the dragons, all of us humans look the same, I tell ye.	
+DATA_MAT1_MAT17_A.PAC_3.43.3	town	ガリバン	……私達が、ドラゴンを全て同じ\nだと思うようにだぞい。	...Just like we think all dragons are the same, I tell ye.	
+DATA_MAT1_MAT17_A.PAC_3.44.0	town	ガリバン	セイル殿、あまり歩き回らないで\n身体を休めた方がいいぞい……。	Seil-dono, you'd best not wander about too much and rest your body, I tell ye...	Master Seil, you'd best not wander about too much and rest your body, I tell ye...
+DATA_MAT1_MAT17_A.PAC_3.44.1	town	ガリバン	明日の朝には、またルシフォン軍\nと闘わなければならんぞい。	Tomorrow morning we must fight Lushifon's army again, I tell ye.	
+DATA_MAT1_MAT17_A.PAC_3.45.0	town	ビアンカ	セイルさん……ここはホワイト\nドラゴンの砦だったのですね。	Seil-san... So the Dragon Fortress belonged to the White Dragon.	
+DATA_MAT1_MAT17_A.PAC_3.45.2	town	ビアンカ	私、お父様に聞いた事があります。	I once heard about it from Father.	
+DATA_MAT1_MAT17_A.PAC_3.45.3	town	ビアンカ	……ホワイトドラゴンは、\nドラゴン一族の中でも、一番気品\nがあって誇り高いそうです。	...They say the White Dragon is the most dignified and proudest of all the dragon clans.	
+DATA_MAT1_MAT17_A.PAC_3.46.0	town	ビアンカ	そう言えば……セイルさんは\nドラゴンナイトなんですよね。	Come to think of it... you're a Dragon Knight, aren't you, Seil-san?	
+DATA_MAT1_MAT17_A.PAC_3.46.2	town	ビアンカ	あら……私、変な事を\n言いましたか？	Oh... did I say something strange?	
+DATA_MAT1_MAT17_A.PAC_3.46.3	town	セイル	できれば、僕がドラゴンナイトの\n血を引いてることを言わないで\n欲しいんだ……特にこの場所では。	If you can, I'd rather you didn't say I've got Dragon Knight blood... especially not here.	
+DATA_MAT1_MAT17_A.PAC_3.46.4	town	ビアンカ	まあ……どうしてですの？	My... why ever not?	My... why ever not?
+DATA_MAT1_MAT17_A.PAC_3.46.6	town	セイル	……どうしても。	...I just don't.	...I just don't.
+DATA_MAT1_MAT17_A.PAC_3.47.0	town	ビアンカ	日かげにいても暑いですわ……。	It's hot even in the shade...	
+DATA_MAT1_MAT17_A.PAC_3.47.1	town	ビアンカ	もっとすずしい街に行きたい\nですわ……私、暑い所が苦手\nですの。	I wish we could go to a cooler town... I simply can't bear hot places.	
+DATA_MAT1_MAT17_A.PAC_3.48.0	town	ネクラマンサー	ぶつぶつぶつ……ここを飛び\n下りれば……死ねるな。	Mutter mutter mutter... If I jumped off here... I could die.	
+DATA_MAT1_MAT17_A.PAC_3.48.1	town	セイル	ネクラマンサー……魔法の練習？	Necromancer... are you practicing magic?	
+DATA_MAT1_MAT17_A.PAC_3.48.2	town	ネクラマンサー	ぶつぶつぶつ……違う、死ぬ練習\nをしようとしてるのだ。	Mutter mutter mutter... No, I'm about to practice dying.	
+DATA_MAT1_MAT17_A.PAC_3.48.3	town	セイル	さすが魔導師だなあ……死んでも\n生き返ることができるんだね。	Wow, you really are a sorcerer... you can come back to life even after you die.	Wow, you really are a sorcerer... you can come back to life even after you die.
+DATA_MAT1_MAT17_A.PAC_3.48.4	town	セイル	でもさあ……自分が死んだら、\n誰が自分を生き返らせて\nくれるの？	But hey... if you're dead, who's gonna bring you back to life?	
+DATA_MAT1_MAT17_A.PAC_3.49.0	town	ネクラマンサー	ぶつぶつぶつ……やっぱり\n死にたくない。	Mutter mutter mutter... I don't want to die after all.	Mutter mutter mutter... I don't want to die after all.
+DATA_MAT1_MAT17_A.PAC_3.50.0	town	セイル	あれ？……セイラと……\nベイリットかな？なんかもめてる\nみたいだぞ？	Huh? ...Is that Sayla and... Bayrit? Looks like they're arguing about something.	
+DATA_MAT1_MAT17_A.PAC_3.50.1	town	ベイリット	何よ……ヤケにつっかかるじゃ\nない？あたしがあなたに何か\nしたっていうの？	What is it? You're awfully picky with me, aren't you? Did I do something to you?	
+DATA_MAT1_MAT17_A.PAC_3.50.2	town	セイラ	しらじらしい……人の恋人に手を\n出さないでちょうだい、この\nドロボウネコ！	Don't play innocent... Keep your hands off other people's boyfriends, you thieving cat!	
+DATA_MAT1_MAT17_A.PAC_3.50.3	town	ベイリット	は？……何の事言ってんのよ。	Huh? ...What are you talking about?	
+DATA_MAT1_MAT17_A.PAC_3.50.4	town	セイラ	……あくまでしらばっくれる気\nなの……ロイドンの事よ！	...So you're going to keep playing dumb... I mean Roydon!	
+DATA_MAT1_MAT17_A.PAC_3.50.5	town	ベイリット	ロイドン？あはははっ！\nよしてよ……あたしはひ弱な人間\nの男になんて興味ないわよ。	Roydon? Ahahaha! Give me a break... I've got no interest in some feeble human man.	
+DATA_MAT1_MAT17_A.PAC_3.50.6	town	セイラ	……人間の……男に？	...In a human... man?	
+DATA_MAT1_MAT17_A.PAC_3.50.7	town	ベイリット	（あ……しまった！）	(Ah... oops!)	
+DATA_MAT1_MAT17_A.PAC_3.50.8	town	セイラ	あなた……	You...	
+DATA_MAT1_MAT17_A.PAC_3.50.9	town	セイラ	……ひょっとして……ドラゴンの\nほうがイイとか？	...By any chance... do you prefer dragons?	
+DATA_MAT1_MAT17_A.PAC_3.50.10	town	ベイリット	だああああぁっ！	Gaaaaaahhh!	
+DATA_MAT1_MAT17_A.PAC_3.50.11	town	セイル	……人って……ホントにみかけに\nよらないなあ。	...You really can't judge people by how they look...	
+DATA_MAT1_MAT17_A.PAC_3.51.0	town	セイル	（あ……まだもめてる）	(Oh... they're still arguing.)	
+DATA_MAT1_MAT17_A.PAC_3.51.1	town	セイラ	いくらなんでもドラゴンはやめた\n方がいいと思うけど……。\nサイズが違いすぎるわよ。	Really, I think you should steer clear of dragons... The sizes are way too different.	
+DATA_MAT1_MAT17_A.PAC_3.51.2	town	ベイリット	だーかーらー、そーじゃないん\nだってばっ！	I'm te-lling you, that's NOT what I meant!	
+DATA_MAT1_MAT17_A.PAC_3.52.0	town	ロザリンド	セイルぅ……私を一人にして、\nどこに行ってたの？	Seil~... Where did you go, leaving me all alone?	
+DATA_MAT1_MAT17_A.PAC_3.52.1	town	セイル	別にいいじゃないか……僕がどこ\nに行こうと。	What does it matter... where I go?	
+DATA_MAT1_MAT17_A.PAC_3.52.4	town	ロザリンド	ぐっすん……ぐすぐす。	Sniff... sniffle sniffle.	Sniff... sniffle sniffle.
+DATA_MAT1_MAT17_A.PAC_3.52.5	town	セイル	な、泣かないでよ……ロザリンド。	D-don't cry... Rosalind.	D-don't cry... Rosalind.
+DATA_MAT1_MAT17_A.PAC_3.52.6	town	ロザリンド	だって、セイルったら冷たいん\nですもの……ぐっすん。	But you're being so cold, Seil... sniff.	
+DATA_MAT1_MAT17_A.PAC_3.52.7	town	ロザリンド	……もう私の\n事が嫌いになったんだわ。	...You don't like me anymore.	
+DATA_MAT1_MAT17_A.PAC_3.52.8	town	ロザリンド	そんなことはない\nその通り、嫌いだ	That's not true\nThat's right, I don't	
+DATA_MAT1_MAT17_A.PAC_3.53.0	town	セイル	そうなんだ……僕はロザリンドが\n嫌いなんだよ。	That's right... I don't like you, Rosalind.	
+DATA_MAT1_MAT17_A.PAC_3.53.2	town	ロザリンド	もう一度言って、セイル。	Say that again, Seil.	
+DATA_MAT1_MAT17_A.PAC_3.53.3	town	セイル	僕が好きなのは、ロザリンドじゃ\nなくて……マルレーネさんなんだ。	The one I like isn't you, Rosalind... it's Marlene-san.	
+DATA_MAT1_MAT17_A.PAC_3.53.6	town	ロザリンド	セイル……もう何も聞きたくない。\n……あっちに行って。	Seil... I don't want to hear any more. ...Go away.	
+DATA_MAT1_MAT17_A.PAC_3.54.0	town	セイル	嫌いじゃないよ。	I don't dislike you.	I don't hate you.
+DATA_MAT1_MAT17_A.PAC_3.54.1	town	ロザリンド	嫌いじゃないって事は……好き\nって事よね？	If you don't dislike me... that means you like me, right?	
+DATA_MAT1_MAT17_A.PAC_3.54.2	town	セイル	ど、どうしてそういう言い方を\nするの？	Wh-why do you have to put it that way?	
+DATA_MAT1_MAT17_A.PAC_3.54.3	town	ロザリンド	だって、嫌いじゃないなら好き\nって事でしょう？	Well, if you don't dislike me, then you like me, don't you?	
+DATA_MAT1_MAT17_A.PAC_3.54.5	town	ロザリンド	よかった……私達は今、永遠の愛\nをちかい合ったのよ。	I'm so glad... We've just sworn our eternal love to each other.	
+DATA_MAT1_MAT17_A.PAC_3.54.6	town	セイル	じゃ、じゃあねロザリンド。\n……僕はこれから、カケルと話が\nあるんだ。	S-see ya, Rosalind. ...I've gotta go talk with Kakeru now.	
+DATA_MAT1_MAT17_A.PAC_3.54.7	town	ロザリンド	あ……待ってよ、セイルうっ‼	Ah... Wait, Seil~!!	
+DATA_MAT1_MAT17_A.PAC_3.56.0	town	ロザリンド	セイル……この闘いが終ったら、\n結婚しましょうね。	Seil... When this fight is over, let's get married.	
+DATA_MAT1_MAT17_A.PAC_3.56.1	town	セイル	えーーーーっ⁉	Whaaaaat?!	
+DATA_MAT1_MAT17_A.PAC_3.56.2	town	ロザリンド	やだ……そんなにうれしいの？	Oh, stop... Are you that happy?	
+DATA_MAT1_MAT17_A.PAC_3.57.0	town	セイル	げっ‼……またここに来ちゃった。	Yikes!! ...I ended up here again.	
+DATA_MAT1_MAT17_A.PAC_3.57.1	town	ロザリンド	ちょ、ちょっと……せっかく来た\nんだから、話ぐらいして\n行きなさいよおっ‼	H-hey... Since you came all this way, at least stay and talk to me!!	
+DATA_MAT1_MAT17_A.PAC_3.58.0	town	ピエール	ようセイル……カケルに石を\nぶつけたガキは、トルルっていう\n名前だそうだ。	Hey Seil... the brat who threw a rock at Kakeru, his name's Torul, apparently.	Hey Seil... the brat who threw a rock at Kakeru, his name's Torul, apparently.
+DATA_MAT1_MAT17_A.PAC_3.58.1	town	ピエール	どうしてドラゴンの砦に、人間の\nガキがまざってるんだろうな。	Wonder why a human brat's mixed in with the dragons at the Dragon Fortress.	
+DATA_MAT1_MAT17_A.PAC_3.59.0	town	ピエール	さてと、明日の朝には\n出発するんだ……セイルも身体を\n休めておいた方がいいぜ。	Well then, we leave tomorrow morning... you'd better get some rest too, Seil.	Well then, we leave tomorrow morning... you'd better get some rest too, Seil.
+DATA_MAT1_MAT17_A.PAC_3.60.0	town	ジーナ	セイル……カケルの頭に、石を\n投げた男の子のことを覚えてる？\nあの子、トルルって言うんだって。	Seil... Remember the boy who threw a rock at Kakeru's head? I heard his name's Torul.	
+DATA_MAT1_MAT17_A.PAC_3.60.2	town	ジーナ	もしかしたら……ぽっ。	Maybe he's... *blush*.	Maybe he's... *blush*.
+DATA_MAT1_MAT17_A.PAC_3.60.3	town	セイル	ど、どうしたの？\n……ほおを赤くして。	Wh-what's wrong? ...Your cheeks are all red.	
+DATA_MAT1_MAT17_A.PAC_3.60.4	town	ジーナ	う、ううん……何でもない。	N-no... it's nothing.	
+DATA_MAT1_MAT17_A.PAC_3.61.0	town	ジーナ	きっとそうよ……あのトルルって\n男の子が、白いドラゴンに乗った\n少年なんだわ。	I just know it... that boy Torul is the boy who rode the white dragon.	I just know it... that boy Torul is the boy who rode the white dragon.
+DATA_MAT1_MAT17_A.PAC_3.62.0	town	ラビット	にょにょにょ……なんか落ち\n着かないにょ。	Nyo nyo nyo... I can't settle down, nyo.	Nyo nyo nyo... I can't settle down, nyo.
+DATA_MAT1_MAT17_A.PAC_3.62.1	town	ラビット	なんか、ドラゴンに見張られてる\n気がするにょ。\n……いやな気分だにょ。	It feels like the dragons are watching me, nyo. ...I don't like it, nyo.	
+DATA_MAT1_MAT17_A.PAC_3.62.2	town	セイル	ラビットもそう思うのかい？\n……実は僕もそうなんだ。	You feel that too, Rabbit? ...Actually, so do I.	
+DATA_MAT1_MAT17_A.PAC_3.63.0	town	ラビット	ドラゴニア大陸には、ロクな街が\nないにょ。	There aren't any decent towns on the Dragonia continent, nyo.	There aren't any decent towns on the Dragonia continent, nyo.
+DATA_MAT1_MAT17_A.PAC_3.64.0	town	パウエル	セイル殿、ドラゴン達に\n見張られてるようで……\nとっても気分が悪いでござる。	Seil-dono, it seems the dragons are watching us... and it sits most ill with me, good sir.	
+DATA_MAT1_MAT17_A.PAC_3.64.1	town	セイル	パウエルもそうなんだ……実は\n僕も、同じ事を考えてた。	You too, Powell... Actually, I was thinking the same thing.	
+DATA_MAT1_MAT17_A.PAC_3.65.0	town	パウエル	ドラゴニア大陸には、ロクな街が\nないでござる。	There is not one decent town upon the Dragonia continent, good sir.	
+DATA_MAT1_MAT17_A.PAC_3.66.0	town	ターニャン	にゃんにゃん、セイルだにゃん。	Nyan nyan, it's Seil, nya.	Nyan nyan, it's Seil, nyan.
+DATA_MAT1_MAT17_A.PAC_3.66.1	town	セイル	カケルから聞いたよ。\n……ターニャンって手くせが\n悪いんだって？	I heard from Kakeru. ...They say you're sticky-fingered, Tanyan?	
+DATA_MAT1_MAT17_A.PAC_3.66.2	town	ターニャン	ずいぶんとはっきり言うにゃん。\n……私はにゃん、手くせが\n悪いんじゃないにゃん。	You sure say it straight out, nya. ...I'm not sticky-fingered, nya.	
+DATA_MAT1_MAT17_A.PAC_3.66.3	town	セイル	じゃあ……なんなの？	Then... what are you?	
+DATA_MAT1_MAT17_A.PAC_3.66.4	town	ターニャン	脚くせが悪いにゃん……ちょっと\n前まで、私は四足で歩いてた\nにゃん。	I'm sticky-footed, nya... Until a little while ago, I walked on all fours, nya.	
+DATA_MAT1_MAT17_A.PAC_3.67.0	town	ターニャン	にゃんにゃん……さすがに\nドラゴンからは、何も盗めない\nにゃん。	Nyan nyan... Even I can't steal anything from dragons, nya.	
+DATA_MAT1_MAT17_A.PAC_3.68.0	town	バルカン	おお、ちょうどよかった……実は\n相談したいことがあったのだ。	Oh, perfect timing... There's actually something I wanted to ask your advice on.	
+DATA_MAT1_MAT17_A.PAC_3.68.1	town	セイル	僕に相談したいこと？	Advice from me?	
+DATA_MAT1_MAT17_A.PAC_3.68.2	town	バルカン	そうだとも、実はマルレーネの\nことなんだが……彼女には彼氏が\nいないのだな？	Indeed. It's about Marlene, actually... She doesn't have a boyfriend, does she?	
+DATA_MAT1_MAT17_A.PAC_3.68.3	town	セイル	いるよ。	She does.	She does.
+DATA_MAT1_MAT17_A.PAC_3.68.4	town	バルカン	な、何⁉ナターシャにはエト\nという彼氏がいることは\n知っているが……	Wh-what?! I know Natasha has a boyfriend named Eto, but...	
+DATA_MAT1_MAT17_A.PAC_3.68.5	town	バルカン	マルレーネにもいるのか⁉	Marlene has one too?!	
+DATA_MAT1_MAT17_A.PAC_3.68.7	town	バルカン	……本当か？	...Is that true?	
+DATA_MAT1_MAT17_A.PAC_3.68.8	town	セイル	ほ、本当だよ。	I-it's true.	
+DATA_MAT1_MAT17_A.PAC_3.68.9	town	バルカン	では、そいつの名前を教えてくれ。	Then tell me the fellow's name.	
+DATA_MAT1_MAT17_A.PAC_3.68.10	town	セイル	えーと……カケルだよ。	Uhh... it's Kakeru.	
+DATA_MAT1_MAT17_A.PAC_3.68.11	town	バルカン	カ、カケルがそうなのか⁉	K-Kakeru is the one?!	
+DATA_MAT1_MAT17_A.PAC_3.68.13	town	セイル	……だからマルレーネさんに\n変なことをしちゃだめだよ、\n絶対にだめだからね。	...So don't you do anything funny to Marlene-san, okay? Absolutely not.	
+DATA_MAT1_MAT17_A.PAC_3.68.14	town	バルカン	むむむっ。\n……一目ぼれだったのにぃ。	Grrr. ...It was love at first sight, toooo.	
+DATA_MAT1_MAT17_A.PAC_3.69.0	town	バルカン	今夜は……一人まくらをぬらす\nことになるだろう。	Tonight... I shall soak my pillow with tears, alone.	
+DATA_MAT1_MAT17_A.PAC_3.69.1	town	セイル	バルカン……そんなごつい顔\nしてるのに、似合わないよ。	Vulcan... that doesn't suit a rugged face like yours.	
+DATA_MAT1_MAT17_A.PAC_3.69.2	town	バルカン	失礼なやつだな……私の顔は\n確かにごつい、しかし私の心は\n少年のように純すいなのだ。	How rude... My face is rugged, yes, but my heart is as pure as a young boy's.	
+DATA_MAT1_MAT17_A.PAC_3.70.1	town	バルカン	私はあきらめないぞ。\n……マルレーネを我が物に\nするまでは。	I won't give up. ...Not until Marlene is mine.	
+DATA_MAT1_MAT17_A.PAC_3.71.0	town	セイル	レア……一人で何をしてるの？	Rhea... what are you doing all by yourself?	
+DATA_MAT1_MAT17_A.PAC_3.71.1	town	レア	ドラゴンの様子をうかがってたん\nです。	I was keeping an eye on the dragons.	
+DATA_MAT1_MAT17_A.PAC_3.71.2	town	レア	……彼らは、我々と接触しない\nように、洞窟に閉じこもってる\nみたいですね。	...They seem to have shut themselves away in the cave so as not to come in contact with us.	
+DATA_MAT1_MAT17_A.PAC_3.71.3	town	セイル	どうしてそんなに人間が\n嫌いなんだろ。	Why do they hate humans so much?	Why do they hate humans so much?
+DATA_MAT1_MAT17_A.PAC_3.71.5	town	レア	人間が嫌いな訳ではなく、\n人間のする事が嫌いなんじゃ\nないですか？	It's not that they hate humans... don't you think it's the things humans do that they hate?	
+DATA_MAT1_MAT17_A.PAC_3.71.6	town	レア	……その証拠に、トルルという\n男の子はこの砦で暮らしてる\nみたいですし。	...After all, that boy Torul seems to be living here in this fortress.	
+DATA_MAT1_MAT17_A.PAC_3.72.0	town	レア	私達さえ大人しくしてれば、彼ら\nは危がいを加えないと思います。	As long as we behave ourselves, I don't think they'll do us any harm.	
+DATA_MAT1_MAT17_A.PAC_3.72.1	town	レア	……もっとも、誰かがホワイト\nドラゴンの誇りを傷つけなければ、\nですが。	...Provided, of course, nobody wounds the White Dragon's pride.	
+DATA_MAT1_MAT17_A.PAC_3.72.2	town	セイル	そうなると、一番危ないのは……。	In that case, the most dangerous one is...	In that case, the most dangerous one is...
+DATA_MAT1_MAT17_A.PAC_3.72.3	town	レア	ふふ……カケルさんですね。	Hee hee... Kakeru-san, isn't it.	Hee hee... Kakeru, isn't it.
+DATA_MAT1_MAT17_A.PAC_3.73.0	town	レア	私……カケルさんを見張ってよう\nかしら。	Maybe I should... keep watch over Kakeru-san.	Maybe I should... keep watch over Kakeru.
+DATA_MAT1_MAT17_A.PAC_3.74.0	town	セイル	（あれ……何ぶつぶつ言ってるの\nかな？）	(Huh... what's she muttering about?)	
+DATA_MAT1_MAT17_A.PAC_3.74.1	town	ベイリット	……あー、ホワイトドラゴン\nくさい……こういう場所は気に\nくわないわ。	...Ugh, it reeks of the White Dragon... I can't stand places like this.	
+DATA_MAT1_MAT17_A.PAC_3.74.2	town	ベイリット	アイツら、あたしにつっかかって\nきたりしないでしょうね……？	Those guys had better not come picking a fight with me...	
+DATA_MAT1_MAT17_A.PAC_3.75.0	town	ロイドン	やあ、セイル君。\n……ここがドラゴンの砦なんだね。	Hi there, Seil-kun. ...So this is the Dragon Fortress.	
+DATA_MAT1_MAT17_A.PAC_3.75.2	town	ロイドン	せっかくドラゴン達と話が出来る\nと思ったんだけど……、	I was hoping I'd finally get to talk with the dragons...	
+DATA_MAT1_MAT17_A.PAC_3.75.3	town	ロイドン	ラスカスとかいうドラゴンの\n雰囲気じゃ、とても無理みたい\nだね。	But judging from the mood of that dragon called Lascus, it seems pretty hopeless.	
+DATA_MAT1_MAT17_A.PAC_3.75.4	town	セイル	うん……ホワイトドラゴン達は、\n僕達を歓迎してないから。	Yeah... the White Dragons don't want us here.	
+DATA_MAT1_MAT17_A.PAC_3.75.5	town	ロイドン	ドラゴン達から話を聞ければ、\nカケル君の物語がすごく面白い\nものになりそうなんだけどな……。	If I could hear stories from the dragons, Kakeru-kun's story would get really interesting...	
+DATA_MAT1_MAT17_A.PAC_3.75.6	town	セイル	ロイドンさんは、カケルの物語を\n書いてるの？	Roydon-san, are you writing Kakeru's story?	Roydon, are you writing Kakeru's story?
+DATA_MAT1_MAT17_A.PAC_3.75.7	town	ロイドン	ああ、彼の話は面白いし。\n……なんとなく魅力があるじゃ\nないか、カケル君って。	Yeah, his tale is a fun one. ...There's something charming about him, don't you think? About Kakeru-kun.	
+DATA_MAT1_MAT17_A.PAC_3.75.9	town	ロイドン	も、もちろんセイル君だって\n魅力的だよ。	O-of course you're charming too, Seil-kun.	
+DATA_MAT1_MAT17_A.PAC_3.75.10	town	セイル	いいんだ、ロイドンさん……僕も\nカケルにはかなわないって\n思ってるから。	It's okay, Roydon-san... I know I'm no match for Kakeru either.	
+DATA_MAT1_MAT17_A.PAC_3.75.11	town	ロイドン	ふーん……どこがかなわないん\nだい？	Hmm... In what way are you no match for him?	
+DATA_MAT1_MAT17_A.PAC_3.75.14	town	セイル	あれれ……自分でもわからないや。	Huh... I don't even know myself.	
+DATA_MAT1_MAT17_A.PAC_3.75.15	town	ロイドン	だろう？……そのわからない所が\nカケル君の魅力的な所なんだよ。	See? ...That part you can't pin down is what makes Kakeru-kun so charming.	
+DATA_MAT1_MAT17_A.PAC_3.75.16	town	ロイドン	どこがいいとか、悪いとかじゃ\nなくて……なんて言えばいいの\nかな。	It's not about what's good or bad about him... how should I put it?	
+DATA_MAT1_MAT17_A.PAC_3.75.17	town	セイル	わかるよ……カケルとはよく\nケンカをするけど、一緒にいると\n安心するんだ。	I get it... Kakeru and I fight a lot, but when I'm with him I feel safe.	
+DATA_MAT1_MAT17_A.PAC_3.75.18	town	ロイドン	そうそう、彼と一緒にいたい。\n……僕も同じ気持ちさ。	Right, right, you want to be with him. ...I feel the same way.	
+DATA_MAT1_MAT17_A.PAC_3.76.0	town	ロイドン	そう言えば、カケル君の姿が\n見えないね……今日は話をして\nくれないのかな？	Come to think of it, I don't see Kakeru-kun around... I wonder if he won't tell me his story today.	
+DATA_MAT1_MAT17_A.PAC_3.77.0	town	トルル	あーっ‼お前、洞窟に入って\n来たな‼	Ahh!! You came into the cave!!	
+DATA_MAT1_MAT17_A.PAC_3.77.1	town	セイル	だ、だって……入口に誰も\nいないから。	W-well... there was nobody at the entrance.	
+DATA_MAT1_MAT17_A.PAC_3.77.2	town	トルル	ウソつけっ‼入口にはラスカスが\nいるはずだいっ‼	Liar!! Lascus is supposed to be at the entrance!!	
+DATA_MAT1_MAT17_A.PAC_3.78.0	town	トルル	出てけっ‼おじいちゃんは\n寝てるんだ……起こしたら\n許さないぞっ‼	Get out!! Grandpa's sleeping... If you wake him up, I won't forgive you!!	
+DATA_MAT1_MAT17_A.PAC_3.78.1	town	セイル	だったら君も、そんな大きい声を\n出さないほうがいいよ。	Then maybe you shouldn't be shouting so loud either.	Then maybe you shouldn't be shouting so loud either.
+DATA_MAT1_MAT17_A.PAC_3.78.3	town	トルル	君の言ったことは正しい。\n……大きな声を出すのはよすよ。	You're right. ...I'll stop shouting.	
+DATA_MAT1_MAT17_A.PAC_3.79.0	town	セイル	ねえ……君は人間なんでしょ？	Hey... you're a human, aren't you?	
+DATA_MAT1_MAT17_A.PAC_3.79.1	town	トルル	僕はドラゴンだい。	I'm a dragon!	
+DATA_MAT1_MAT17_A.PAC_3.79.2	town	セイル	だって……僕達と同じ姿を\nしてるじゃないか。	But... you look just like us.	
+DATA_MAT1_MAT17_A.PAC_3.79.3	town	トルル	うるさいなあ。\n……僕はドラゴンなのっ‼	Shut up. ...I'm a dragon, okay?!	
+DATA_MAT1_MAT17_A.PAC_3.80.0	town	トルル	しーーーーっ‼……おじいちゃん\nが起きちゃうだろ。	Shhhhh!! ...You'll wake Grandpa up.	
+DATA_MAT1_MAT17_A.PAC_3.81.1	town	長老ヤコブ	むう……この匂いは⁉	Hmm... this scent?!	
+DATA_MAT1_MAT17_A.PAC_3.82.0	town	セイル	あ……起きちゃった。	Ah... he woke up.	Ah... he woke up.
+DATA_MAT1_MAT17_A.PAC_3.82.5	town	長老ヤコブ	あ、あなた様は……ま、まさか⁉	Y-you are... c-could it be?!	
+DATA_MAT1_MAT17_A.PAC_3.82.6	town	セイル	ご、ごめんなさい……勝手に洞窟に入って。	I-I'm sorry... for coming into the cave without asking.	
+DATA_MAT1_MAT17_A.PAC_3.82.7	town	長老ヤコブ	な、何をおっしゃいます……私には\nわかりますぞ。	Wh-what are you saying... I can tell.	
+DATA_MAT1_MAT17_A.PAC_3.82.8	town	長老ヤコブ	おお、確かにあなた様は\nドラゴンナイト様じゃ。	Oh, you are indeed Dragon Knight-sama.	
+DATA_MAT1_MAT17_A.PAC_3.82.9	town	長老ヤコブ	……ルシフォンのような偽者ではない、\n正真正銘のドラゴンナイト様‼	...Not a fake like Lushifon, but the one true Dragon Knight-sama!!	
+DATA_MAT1_MAT17_A.PAC_3.82.10	town	セイル	ひ、人違いだよ……僕はただの人間なんだ。	Y-you've got the wrong person... I'm just a regular human.	
+DATA_MAT1_MAT17_A.PAC_3.82.11	town	長老ヤコブ	このヤコブをごまかすおつもりですか⁉	Do you think you can fool old Jacob?!	
+DATA_MAT1_MAT17_A.PAC_3.82.13	town	長老ヤコブ	どうか正直にお答え下さい……もしや、\nあなた様のお父上のお名前は？	Please, answer me honestly... Might your honored father's name be...?	
+DATA_MAT1_MAT17_A.PAC_3.82.14	town	セイル	……バーン。	...Bahn.	...Bahn.
+DATA_MAT1_MAT17_A.PAC_3.82.15	town	長老ヤコブ	おお‼……やはりそうでしたか‼	Oh!! ...I knew it!!	
+DATA_MAT1_MAT17_A.PAC_3.82.16	town	長老ヤコブ	これでやっと、トルルを人間達にお返しする\nことができますじゃ。	At long last, I can return Torul to the humans.	
+DATA_MAT1_MAT17_A.PAC_3.82.17	town	長老ヤコブ	……じいもようやく、安心してこの世と\nお別れができるというものですじゃ。	...And this old one can finally bid farewell to this world in peace.	
+DATA_MAT1_MAT17_A.PAC_3.82.18	town	トルル	ぼ、僕を返すって……どういうこと⁉	R-return me... what do you mean?!	
+DATA_MAT1_MAT17_A.PAC_3.82.19	town	長老ヤコブ	トルルや、お前は自分が人間であることは\n知っておるじゃろう？	Torul, my boy, you know that you are human, don't you?	
+DATA_MAT1_MAT17_A.PAC_3.82.20	town	トルル	違うやいっ‼僕はおじいちゃんと同じ\nドラゴンなんだ‼	No I'm not!! I'm a dragon, just like you, Grandpa!!	
+DATA_MAT1_MAT17_A.PAC_3.82.21	town	長老ヤコブ	……じいを困らせないでおくれ……トルル。	...Don't trouble your old grandpa so... Torul.	
+DATA_MAT1_MAT17_A.PAC_3.82.22	town	長老ヤコブ	セイル様……このトルルは、いたずら者の\nラスカスが15年前にミシエルの街から\nさらってきてしまった子なのじゃ。	Seil-sama... this Torul is a child that mischievous Lascus snatched from the town of Michiel fifteen years ago.	
+DATA_MAT1_MAT17_A.PAC_3.82.23	town	トルル	違うっ‼僕はここで生まれたんだい‼	That's not true!! I was born here!!	
+DATA_MAT1_MAT17_A.PAC_3.82.24	town	長老ヤコブ	たとえ人間でも、一緒に暮らすと情が移って\nしまってな。	Human or not, when you live together, you grow attached.	
+DATA_MAT1_MAT17_A.PAC_3.82.25	town	長老ヤコブ	……できるだけよい人間に返そうと機会を\n待っていたが、とうとう15年の月日が\n経ってしまったわい。	...I waited for a chance to return him to the best human I could, but fifteen long years have passed.	
+DATA_MAT1_MAT17_A.PAC_3.82.26	town	長老ヤコブ	ドラゴンナイト様であれば、安心して\nトルルをお返しできますじゃ。	To Dragon Knight-sama, I can return Torul with an easy heart.	
+DATA_MAT1_MAT17_A.PAC_3.82.27	town	長老ヤコブ	……セイル様、どうかこのヤコブの願いを\n聞きとどけて下され。	...Seil-sama, I beg you, grant old Jacob's wish.	
+DATA_MAT1_MAT17_A.PAC_3.82.28	town	セイル	で、でも……。	B-but...	B-but...
+DATA_MAT1_MAT17_A.PAC_3.82.29	town	長老ヤコブ	もちろんお礼はいたしますじゃ。	Of course, I shall reward you.	
+DATA_MAT1_MAT17_A.PAC_3.82.30	town	長老ヤコブ	我がホワイトドラゴン一族の力を使って\n下され……もちろん、トルルもドラゴンに\n乗り、お役に立つことができるじゃろう。	Make use of the power of the White Dragon clan... Torul, of course, can ride a dragon and be of service as well.	
+DATA_MAT1_MAT17_A.PAC_3.82.31	town	長老ヤコブ	ただしドラゴンに乗れるのは、トルルと\nあなた様だけですじゃ……これだけは\nお約束していただきたいのじゃが……。	But only Torul and you may ride the dragons... This one thing I must ask you to promise...	
+DATA_MAT1_MAT17_A.PAC_3.82.32	town	セイル	ぼ、僕がドラゴンに乗るの⁉	I-I'M gonna ride a dragon?!	
+DATA_MAT1_MAT17_A.PAC_3.82.33	town	長老ヤコブ	当たり前ですじゃ……あなた様は本物の\nドラゴンナイト様ですからな。	But of course... You are the true Dragon Knight-sama, after all.	
+DATA_MAT1_MAT17_A.PAC_3.82.34	town	セイル	そ、そんなあ……。	N-no way...	
+DATA_MAT1_MAT17_A.PAC_3.82.35	town	長老ヤコブ	連れて行かれるドラゴンは……\nそう、ラスカスとサイレスがよかろう。	As for the dragons to take with you... yes, Lascus and Cyres should do.	
+DATA_MAT1_MAT17_A.PAC_3.82.37	town	長老ヤコブ	そうじゃった……我が一族にごあいさつを\nさせねば。	Ah, that's right... My clan must pay their respects.	
+DATA_MAT1_MAT17_A.PAC_3.82.38	town	長老ヤコブ	ドラゴンナイト様がおいで下さったのに、\nごあいさつをしないとあっては……我が一族\nの永遠の恥となりますじゃ。	If Dragon Knight-sama has graced us with a visit and we fail to greet him... it would be an eternal disgrace for my clan.	
+DATA_MAT1_MAT17_A.PAC_3.82.39	town	セイル	き、気を使わなくていいよ……ね？	Y-you don't have to go to any trouble... okay?	
+DATA_MAT1_MAT17_A.PAC_3.82.40	town	長老ヤコブ	そうはいきませぬ……これトルル、皆の者を\n広場に集めるのじゃっ‼	That will not do... Torul, gather everyone in the square!!	
+DATA_MAT1_MAT17_A.PAC_3.83.0	town	長老ヤコブ	皆の者、よく聞くのじゃ‼\n我々は今まで、中立の立場を\nとってきた‼	Everyone, listen well!! Until now, we have stayed neutral!!	
+DATA_MAT1_MAT17_A.PAC_3.83.1	town	ホワイトドラゴン一同	そうだ、我々は中立の立場をとってきた‼\nルシフォン軍の味方をする気などないぞ‼	Yes, we have stayed neutral!! We have no intention of siding with Lushifon's army!!	
+DATA_MAT1_MAT17_A.PAC_3.83.2	town	長老ヤコブ	しかし、ドラゴンナイト様が\n我々の目の前に現れた以上。	However, now that Dragon Knight-sama has appeared before us...	
+DATA_MAT1_MAT17_A.PAC_3.83.3	town	長老ヤコブ	……もはや中立の立場などと\n言ってはおられん‼	...We can no longer speak of staying neutral!!	
+DATA_MAT1_MAT17_A.PAC_3.83.4	town	ホワイトドラゴン一同	そうだ、もはや中立の立場などとは\n言ってられない‼	Yes, we can no longer speak of staying neutral!!	
+DATA_MAT1_MAT17_A.PAC_3.83.5	town	長老ヤコブ	ドラゴンナイト様のお力に\nなれなくて、一体誰の力になると\n言うのじゃ⁉	If we do not lend our strength to Dragon Knight-sama, then to whom on earth would we lend it?!	
+DATA_MAT1_MAT17_A.PAC_3.83.6	town	ホワイトドラゴン一同	そうだ、我々はドラゴンナイト様\nのお力になるのだ‼	Yes, we shall lend our strength to Dragon Knight-sama!!	
+DATA_MAT1_MAT17_A.PAC_3.83.7	town	長老ヤコブ	我々の仲間だったトルルも、\nドラゴンナイト様と一緒に闘う\nのじゃ‼	Torul, who has been one of us, will also fight alongside Dragon Knight-sama!!	
+DATA_MAT1_MAT17_A.PAC_3.83.8	town	ホワイトドラゴン一同	トルルは、ドラゴンナイト様と\n一緒に闘うんだ‼	Torul will fight alongside Dragon Knight-sama!!	
+DATA_MAT1_MAT17_A.PAC_3.83.9	town	長老ヤコブ	そしてラスカスとサイレスも、\nドラゴンナイト様にお供するの\nじゃ‼	And Lascus and Cyres shall also accompany Dragon Knight-sama!!	
+DATA_MAT1_MAT17_A.PAC_3.83.10	town	ホワイトドラゴン一同	ラスカスとサイレスも、ドラゴン\nナイト様にお供するんだ‼\nルシフォン軍なんかやっつけろ‼	Lascus and Cyres will accompany Dragon Knight-sama too!! Down with Lushifon's army!!	
+DATA_MAT1_MAT17_A.PAC_3.83.11	town	長老ヤコブ	ラスカスとサイレスよ、お前達は\nそれぞれ手下を連れて行くが\nよいぞ‼	Lascus and Cyres, each of you shall take your underlings with you!!	
+DATA_MAT1_MAT17_A.PAC_3.83.12	town	ホワイトドラゴン一同	ラスカスとサイレスは、手下を\n連れて行くんだ‼	Lascus and Cyres will take their underlings!!	
+DATA_MAT1_MAT17_A.PAC_3.83.13	town	長老ヤコブ	さあ皆の者‼我らが主、ドラゴン\nナイト様にごあいさつだ‼	Now, everyone!! Greet our master, Dragon Knight-sama!!	
+DATA_MAT1_MAT17_A.PAC_3.83.14	town	ホワイトドラゴン一同	ドラゴンナイト様、御機嫌うるわしゅう\nございます‼	Dragon Knight-sama, we hope you are in good health!!	
+DATA_MAT1_MAT17_A.PAC_3.83.15	town	セイル	ははは……こ、こんにちは。	Ha ha ha... h-hello.	Ha ha ha... h-hello.
+DATA_MAT1_MAT17_A.PAC_3.83.16	town	長老ヤコブ	よいか皆の者、ドラゴンナイト様のお仲間も\n歓迎しようではないか。	Listen, everyone, let us welcome Dragon Knight-sama's companions as well.	
+DATA_MAT1_MAT17_A.PAC_3.83.17	town	長老ヤコブ	……彼らは人間だが、ドラゴンナイト様と\n一緒に闘っておるのじゃ‼	...They are human, but they fight alongside Dragon Knight-sama!!	
+DATA_MAT1_MAT17_A.PAC_3.83.18	town	ホワイトドラゴン一同	そうだ、彼らも歓迎しよう‼	Yes, let us welcome them too!!	
+DATA_MAT1_MAT17_A.PAC_3.83.19	town	長老ヤコブ	ぜいぜいぜい……ドラゴンナイト様、\nこんなものでいかがかな？	Huff, huff, huff... Dragon Knight-sama, how was that?	Huff, huff, huff... Lord Dragon Knight, how was that?
+DATA_MAT1_MAT17_A.PAC_3.83.20	town	セイル	じゅ、十分です……。	Th-that's plenty...	Th-that's plenty...
+DATA_MAT1_MAT17_A.PAC_3.83.21	town	セイル	トルルが仲間に加わった‼\n[AC96][A8FD][A820]セイルがドラゴンナイトになった‼	Torul joined the party!!\n[AC96][A8FD][A820]Seil became a Dragon Knight!!	
+DATA_MAT1_MAT17_A.PAC_3.84.0	town	ラスカス	人間は洞窟に入ってはいけない。	Humans must not enter the caves.	Humans must not enter the caves.
+DATA_MAT1_MAT17_A.PAC_3.84.1	town	セイル	ご、ごめんなさい……\n入ろうとしたわけじゃないんだ。	S-sorry... I wasn't trying to go in.	S-sorry... I wasn't trying to go in.
+DATA_MAT1_MAT17_A.PAC_3.84.2	town	ラスカス	わかったのなら、\nここから立ち去ることだ。	If you understand, then leave this place.	If you understand, then leave this place.
+DATA_MAT1_MAT17_A.PAC_3.85.0	town	ラスカス	なんだ……またお前か。	What... you again?	
+DATA_MAT1_MAT17_A.PAC_3.85.2	town	ラスカス	お前……何者だ？	You... what are you?	
+DATA_MAT1_MAT17_A.PAC_3.85.4	town	ラスカス	ふん、何かの間違いだろう。\n……あっちに行ってくれ。	Hmph, it must be some mistake. ...Go away.	
+DATA_MAT1_MAT17_A.PAC_3.86.1	town	ラスカス	お前は……ただの人間なのか？	You... are you merely a human?	You... are you merely a human?
+DATA_MAT1_MAT17_A.PAC_3.86.2	town	セイル	う、うん……そうだよ。	Y-yeah... that's right.	Y-yeah... that's right.
+DATA_MAT1_MAT17_A.PAC_3.86.3	town	ラスカス	おかしい……絶対に変だ。	Strange... this is definitely odd.	
+DATA_MAT1_MAT17_A.PAC_3.87.0	town	ラスカス	洞窟に入ってはだめだぞ。\n……セイルさん。	You must not enter the cave. ...Seil-san.	
+DATA_MAT1_MAT17_A.PAC_3.88.0	town	ラスカス	あなたがいると、頭がおかしく\nなりそうです。\n……他の場所に行って下さい。	When you are near, I feel like I am losing my mind. ...Please go somewhere else.	
+DATA_MAT1_MAT17_A.PAC_3.89.0	town	ラスカス	あなたは……ドラゴンナイト様⁉	You are... Dragon Knight-sama?!	
+DATA_MAT1_MAT17_A.PAC_3.89.1	town	ラスカス	そ、そんな馬鹿な……\nわ、私は信じないぞおっ！	Th-that's absurd... I-I refuse to believe it!	
+DATA_MAT1_MAT17_A.PAC_3.90.1	town	セイル	飛んで行っちゃった……。	He flew away...	He flew away...
+DATA_MAT1_MAT17_A.PAC_3.91.0	town	ナスカ	人間よ……洞窟の中に入るな。	Human... do not enter the cave.	
+DATA_MAT1_MAT17_A.PAC_3.91.1	town	セイル	わ、わかってるよ……。\n僕は洞窟には入らない。	I-I know... I won't go into the cave.	
+DATA_MAT1_MAT17_A.PAC_3.92.1	town	ナスカ	お前……ただの人間ではないな。	You... are no mere human.	
+DATA_MAT1_MAT17_A.PAC_3.92.2	town	セイル	そ、そんなことはないよ……\n僕はただの人間だよ。	Th-that's not true... I'm just a regular human.	
+DATA_MAT1_MAT17_A.PAC_3.93.0	town	ナスカ	お、俺のそばに来るな……頼む、\n来ないでくれ。	D-don't come near me... Please, don't come near.	
+DATA_MAT1_MAT17_A.PAC_3.93.1	town	セイル	わかったよ。\n……僕は君に近づかない。	Okay. ...I won't go near you.	
+DATA_MAT1_MAT17_A.PAC_3.93.2	town	ナスカ	ありがとうございます。\n……あれれ⁉	Thank you very much. ...Huh?!	
+DATA_MAT1_MAT17_A.PAC_3.93.4	town	ナスカ	と、とにかく私に近づくな……。	A-anyway, don't come near me...	
+DATA_MAT1_MAT17_A.PAC_3.94.0	town	ナスカ	お願いです……\n他の場所に行って下さい。	I beg you... please go somewhere else.	
+DATA_MAT1_MAT17_A.PAC_3.95.0	town	サイレス	こら人間……私を見るな。	Hey, human... don't look at me.	Hey, human... don't look at me.
+DATA_MAT1_MAT17_A.PAC_3.95.1	town	セイル	み、見てないよ……僕は。	I-I'm not looking... at you.	
+DATA_MAT1_MAT17_A.PAC_3.95.2	town	サイレス	しっしっしっ、あっちに行け‼	Shoo, shoo, go away!!	
+DATA_MAT1_MAT17_A.PAC_3.96.1	town	サイレス	お前……まさか……。	You... could it be...	You... could it be...
+DATA_MAT1_MAT17_A.PAC_3.96.3	town	サイレス	ふん……まさかな。	Hmph... no, surely not.	Hmph... no, surely not.
+DATA_MAT1_MAT17_A.PAC_3.97.0	town	サイレス	あっちに……行って下さい。	Please... go away.	
+DATA_MAT1_MAT17_A.PAC_3.97.3	town	サイレス	あっちに……行け。	Go... over there.	Go... over there.
+DATA_MAT1_MAT17_A.PAC_3.98.0	town	マハト	おい……洞窟の入口に近づくな。	Hey... stay away from the cave entrance.	
+DATA_MAT1_MAT17_A.PAC_3.98.1	town	セイル	わかってる……\n中には絶対に入らないよ。	I know... I'd never go inside.	
+DATA_MAT1_MAT17_A.PAC_3.99.0	town	マハト	ま、また来たのか？	Y-you came back?	
+DATA_MAT1_MAT17_A.PAC_3.99.1	town	セイル	違うよ……通りかかっただけ。	No... I was just passing by.	
+DATA_MAT1_MAT17_A.PAC_3.99.2	town	マハト	と、とにかく、\n……俺に近づかないで……下さい。	A-anyway... stay away from me... please.	
+DATA_MAT1_MAT17_A.PAC_3.100.0	town	マハト	あ、あなたは……ま、まさか⁉	Y-you are... c-could it be?!	
+DATA_MAT1_MAT17_A.PAC_3.101.2	town	ラムダ	ついでに私を見るな……\n身体が汚れる。	And don't look at me while you're at it... You'll soil my body.	
+DATA_MAT1_MAT17_A.PAC_3.102.2	town	ラムダ	と、とにかく……\n俺に近づかないで……下さい。	A-anyway... stay away from me... please.	
+DATA_MAT1_MAT17_A.PAC_3.104.0	town	シータ	おい、ここは俺達の砦だ。\n……人間が大きな顔して歩くな。	Hey, this is our fortress. ...Don't go strutting around like you own it, human.	
+DATA_MAT1_MAT17_A.PAC_3.104.2	town	シータ	ふん、わかればいいんだ。\n……まあ明日の朝までのがまん\nだからな。	Hmph, as long as you get it. ...Well, I just have to put up with it till tomorrow morning.	
+DATA_MAT1_MAT17_A.PAC_3.105.0	town	シータ	なんだ、またお前か……\nいいかげんにしろよ。	What, you again... Give it a rest.	
+DATA_MAT1_MAT17_A.PAC_3.105.2	town	シータ	お、お前……誰だ⁉	Y-you... who are you?!	
+DATA_MAT1_MAT17_A.PAC_3.105.3	town	セイル	僕はセイルだけど……。	I'm Seil, but...	
+DATA_MAT1_MAT17_A.PAC_3.105.4	town	シータ	ち、違うぞ……。\nお前はただの人間じゃないはずだ。	N-no... You can't be just a human.	
+DATA_MAT1_MAT17_A.PAC_3.106.0	town	シータ	あ、あなたは……\nドラゴンナイト様⁉	Y-you are... Dragon Knight-sama?!	
+DATA_MAT1_MAT17_A.PAC_3.107.0	town	ラスィ	おい、入口に近づくな……\n火をふいちゃうぞ。	Hey, stay away from the entrance... or I'll breathe fire on you.	
+DATA_MAT1_MAT17_A.PAC_3.107.1	town	セイル	ご、ごめんなさい。\n……もう近づかないから。	I-I'm sorry. ...I won't come near anymore.	
+DATA_MAT1_MAT17_A.PAC_3.107.2	town	ラスィ	ふん、だから人間はいやなんだ。	Hmph, this is why I hate humans.	
+DATA_MAT1_MAT17_A.PAC_3.108.0	town	ラスィ	おい、俺が言った事を忘れたのか。\n入口に近づくなと言ってるだろ？	Hey, did you forget what I said? I told you to stay away from the entrance, didn't I?	
+DATA_MAT1_MAT17_A.PAC_3.108.2	town	ラスィ	お、お前……何者だ？	Y-you... what are you?	
+DATA_MAT1_MAT17_A.PAC_3.109.0	town	ラスィ	あ、あなたはもしや……\nドラゴンナイト様⁉	Y-you aren't, by any chance... Dragon Knight-sama?!	
+DATA_MAT1_MAT17_A.PAC_3.110.0	town	セイル	ここはドラゴンの砦の入口だ。\n……僕達は、ここから入って\n来たんだ。	This is the entrance to the Dragon Fortress. ...We came in this way.	
+DATA_MAT1_MAT17_A.PAC_3.111.0	town	セイル	この砦の東にはデスバレーの村が\nあるんだ。\n……でも二度と戻りたくないな。	East of this fortress is the village of Death Valley. ...But I never want to go back there.	
+DATA_MAT1_MAT17_A.PAC_3.112.0	town	セイル	ここを出ようとすると、誰かが\n僕を引き止めにくるんだ。	Whenever I try to leave here, someone comes to stop me.	
+DATA_MAT1_MAT17_A.PAC_3.112.1	town	セイル	……でも僕はセイルだから、\nそんなことはしない。	...But I'm Seil, so I won't do that.	
+DATA_MAT1_MAT17_A.PAC_3.113.0	town	セイル	ここを出るのは、明日の朝だよ。	We're leaving here tomorrow morning.	

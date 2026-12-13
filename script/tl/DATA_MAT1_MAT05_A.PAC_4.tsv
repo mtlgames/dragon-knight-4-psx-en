@@ -40,7 +40,7 @@ DATA_MAT1_MAT05_A.PAC_4.8.0	town	ナターシャ	きゃっ‼……カ、カケ�
 DATA_MAT1_MAT05_A.PAC_4.8.1	town	カケル	あららら……。	Whoopsie-daisy...	
 DATA_MAT1_MAT05_A.PAC_4.8.2	town	ナターシャ	あららら、じゃないわ……\nあっちに行ってちょうだい‼	Don't you "whoopsie-daisy" me... Go away!!	
 DATA_MAT1_MAT05_A.PAC_4.8.4	town	ナターシャ	いやいやっ！見ちゃいや‼\n恥ずかしいでしょ‼	No, no! Don't look!! It's embarrassing!!	
-DATA_MAT1_MAT05_A.PAC_4.8.5	town	ナターシャ	……カケルのエッチ、エッチ、\nエッチぃ‼	...Kakeru, you perv, perv, PERVERT!!	
+DATA_MAT1_MAT05_A.PAC_4.8.5	town	ナターシャ	……カケルのエッチ、エッチ、\nエッチぃ‼	...Kakeru, you pervert, pervert, PERVERT!!	
 DATA_MAT1_MAT05_A.PAC_4.9.0	town	ナターシャ	何よ……あっちに行ってよ‼	What?! ...Go away!!	
 DATA_MAT1_MAT05_A.PAC_4.9.1	town	カケル	わかってるよ……。	I know...	I know...
 DATA_MAT1_MAT05_A.PAC_4.10.0	town	ナターシャ	何よ……まだ私に用なの？	What is it... You still want something from me?	
@@ -173,7 +173,7 @@ DATA_MAT1_MAT05_A.PAC_4.36.1	town	カケル	エトに聞いてよ……。	Ask E
 DATA_MAT1_MAT05_A.PAC_4.37.0	town	クラリス	あれれ……隣にいた\nメイフェアがいない？	Huh... Mayfair was right beside me. Where'd she go?	Huh... Mayfair was right beside me. Where'd she go?
 DATA_MAT1_MAT05_A.PAC_4.37.1	town	クラリス	メイフェアのやつ、どこに\n行ったんだろ……？	Where'd that Mayfair run off to...?	Where'd that Mayfair run off to...?
 DATA_MAT1_MAT05_A.PAC_4.38.0	town	クラリス	何だよ、じろじろ見やがって……\n私に文句があるのか？	What, what're you staring at... You got a problem with me?	
-DATA_MAT1_MAT05_A.PAC_4.38.1	town	クラリス	お、お前達の軍隊が……この港街\nを占領してたルシフォンの軍隊を\nやっつけたって⁉	Y-your army... beat the Lushifon army that took over this port town?!	
+DATA_MAT1_MAT05_A.PAC_4.38.1	town	クラリス	お、お前達の軍隊が……この港街\nを占領してたルシフォンの軍隊を\nやっつけたって⁉	Y-your army... beat Lushifon's army that took over this port town?!	
 DATA_MAT1_MAT05_A.PAC_4.38.2	town	クラリス	それなら話は別だ……。\n私がトリアノン村一番の弓使い、\nクラリスさ。	Well, that changes things... I'm Clarice, the best archer in Trianon.	
 DATA_MAT1_MAT05_A.PAC_4.38.3	town	クラリス	隣にいるのが姉貴のメイフェア\nだよ……まあ双子だから、\nどっちが歳上ってことはない\nけどな。	The one beside me is my big sis, Mayfair... Well, we're twins, so neither of us is really older.	
 DATA_MAT1_MAT05_A.PAC_4.38.4	town	クラリス	二人とも訓練所に登録してる\nからさ……。	We're both signed up at the training ground...	
@@ -190,7 +190,7 @@ DATA_MAT1_MAT05_A.PAC_4.41.5	town	クラリス	そうか……そうだよな。
 DATA_MAT1_MAT05_A.PAC_4.41.6	town	クラリス	……なんたって、弓使いは貴重な\n存在だからな。	...After all, archers are a rare find.	
 DATA_MAT1_MAT05_A.PAC_4.41.7	town	クラリス	よーし、ルシフォンを倒すために\n命がけで闘ってやる。\n……がんばろうぜ、カケル。	All right, I'll fight with my life on the line to beat Lushifon. ...Let's do our best, Kakeru.	
 DATA_MAT1_MAT05_A.PAC_4.42.0	town	クラリス	おい、いつまで待たせるんだよ。	Hey, how long are you gonna keep me waiting?	Hey, how long are you gonna keep me waiting?
-DATA_MAT1_MAT05_A.PAC_4.43.0	town	カケル	サラって、セイルの教育係\nなんだよね。	Sara, you're the one in charge of raising Seil, right?	
+DATA_MAT1_MAT05_A.PAC_4.43.0	town	カケル	サラって、セイルの教育係\nなんだよね。	Sara, you're Seil's tutor, right?	
 DATA_MAT1_MAT05_A.PAC_4.43.1	town	サラ	そうだけど？	Yes, and?	
 DATA_MAT1_MAT05_A.PAC_4.43.2	town	カケル	ふーん、じゃあセイルの昔のこと\nとか教えてよ。	Hmm, then tell me about Seil when he was little and stuff.	
 DATA_MAT1_MAT05_A.PAC_4.43.3	town	カケル	これからずっと旅をしていく\n仲間だからね。	We're gonna be traveling together for a long time, after all.	
@@ -198,7 +198,7 @@ DATA_MAT1_MAT05_A.PAC_4.43.4	town	サラ	つまりセイルさんの秘密を\n�
 DATA_MAT1_MAT05_A.PAC_4.43.5	town	カケル	ひ、秘密って……そんな大げさな\nものじゃ……。	S-secrets... it's nothing that big a deal...	
 DATA_MAT1_MAT05_A.PAC_4.43.6	town	サラ	フッ、ダメよ。	Hmph, no way.	
 DATA_MAT1_MAT05_A.PAC_4.43.7	town	サラ	アタシはこれでもバーン様から\n信頼されてセイルさんを\nまかされているの。	Believe it or not, Bahn-sama trusted me and placed Seil-san in my care.	
-DATA_MAT1_MAT05_A.PAC_4.43.8	town	サラ	そうやすやすと秘密を\nバラしたりは……神の名にかけて\n出来ないわね。	I can't just go blabbing his secrets so easily... not in the name of God.	
+DATA_MAT1_MAT05_A.PAC_4.43.8	town	サラ	そうやすやすと秘密を\nバラしたりは……神の名にかけて\n出来ないわね。	I can't just go blabbing his secrets so easily... I swear in the name of God I won't.	
 DATA_MAT1_MAT05_A.PAC_4.43.9	town	カケル	秘密っていうと……？	Secrets like what...?	
 DATA_MAT1_MAT05_A.PAC_4.43.10	town	サラ	そうね、たとえばセイルさんは\n十歳までおねしょをしていた\nとか。	Well, for example, that Seil-san wet the bed until he was ten.	
 DATA_MAT1_MAT05_A.PAC_4.43.11	town	サラ	夜中に一人でおしっこにも\nいけないとか。	Or that he can't go pee alone in the middle of the night.	
@@ -317,7 +317,7 @@ DATA_MAT1_MAT05_A.PAC_4.79.1	town	リリナール	私、その人にあこがれ
 DATA_MAT1_MAT05_A.PAC_4.80.0	town	リリナール	私、レイモンド大陸から逃げる\nことにしたの。	I've decided to flee the Raymond continent.	
 DATA_MAT1_MAT05_A.PAC_4.80.1	town	リリナール	いつ出航するかわからないから、\n船に乗っていたほうがよさそう\nだわ。	I don't know when it'll set sail, so I'd better wait on board the ship.	
 DATA_MAT1_MAT05_A.PAC_4.81.0	town	商人トリトル	まいったなあ、俺はロンボニ大陸\nにあるカラープの港街から逃げて\nきたんだが……。	What a mess. I ran away from the port town of Karap on the Romboni continent...	
-DATA_MAT1_MAT05_A.PAC_4.81.1	town	商人トリトル	確かにこの街にはルシフォンの\n軍隊はいないけど、西から\n黒い霧が迫ってくると言うじゃ\nないか。	Sure, there's no Lushifon army in this town, but they say the Black Mist is closing in from the west.	
+DATA_MAT1_MAT05_A.PAC_4.81.1	town	商人トリトル	確かにこの街にはルシフォンの\n軍隊はいないけど、西から\n黒い霧が迫ってくると言うじゃ\nないか。	Sure, Lushifon's army isn't in this town, but they say the Black Mist is closing in from the west.	
 DATA_MAT1_MAT05_A.PAC_4.81.2	town	商人トリトル	またあの船に乗って、カラープ\nまで戻らないと……。	I'll have to get back on that ship and go all the way back to Karap...	
 DATA_MAT1_MAT05_A.PAC_4.81.3	town	商人トリトル	でもカラープの港街は\nルシフォンの軍隊でいっぱい\nなんだぜ。	But the port town of Karap is crawling with Lushifon's army.	
 DATA_MAT1_MAT05_A.PAC_4.81.4	town	商人トリトル	ドラゴンも街にたむろしてるし\n……ああ、俺はどうすれば\nいいんだ⁉	There are dragons hanging around town, too... Ahh, what am I supposed to do?!	
@@ -422,8 +422,8 @@ DATA_MAT1_MAT05_A.PAC_4.112.2	town	カケル	お姉さんのメイフェアの�
 DATA_MAT1_MAT05_A.PAC_4.112.3	town	クラリス	ああ……離ればなれになっちまうのは\nさみしいものだしな……。	Yeah... Getting split up is a lonely thing...	
 DATA_MAT1_MAT05_A.PAC_4.112.4	town	クラリス	A：大丈夫、クラリスのお姉さんじゃないか。\nB：メイフェアってどんな子なの？\nC：そうだよね……ごめんね。	A: She'll be fine, she's your big sister!\nB: What's Mayfair like?\nC: Right... Sorry.	
 DATA_MAT1_MAT05_A.PAC_4.113.0	town	カケル	大丈夫、クラリスのお姉さんじゃないか。\n心配ないって。ね？	She'll be fine, she's your big sister, Clarice! No need to worry. Right?	
-DATA_MAT1_MAT05_A.PAC_4.113.1	town	クラリス	あ、ああ……\nできたら一緒に行きたいんだけどな。	Y-yeah... I just wish she could've come along.	
-DATA_MAT1_MAT05_A.PAC_4.113.2	town	カケル	うん……そうできたらいいけど……。	Yeah... It'd be nice if she could, but...	
+DATA_MAT1_MAT05_A.PAC_4.113.1	town	クラリス	あ、ああ……\nできたら一緒に行きたいんだけどな。	Y-yeah... I wish we could go together, though.	
+DATA_MAT1_MAT05_A.PAC_4.113.2	town	カケル	うん……そうできたらいいけど……。	Yeah... It'd be nice if you could, but...	
 DATA_MAT1_MAT05_A.PAC_4.113.3	town	クラリス	私よりもメイフェアの方がしっかりしてると\n思うんだ……	I think Mayfair's more dependable than me...	
 DATA_MAT1_MAT05_A.PAC_4.113.4	town	クラリス	私なんかよりメイフェアの方が、カケル達の\n役にたてるんじゃないかな……。	Mayfair would probably be more use to you guys than someone like me, Kakeru...	
 DATA_MAT1_MAT05_A.PAC_4.113.5	town	カケル	そんな……クラリス、大丈夫だよ。\n僕がクラリスを選んだんだから。	Don't say that... Clarice, it's fine. I'm the one who picked you.	

@@ -24,7 +24,7 @@ DATA_MAT1_MAT09_A.PAC_5.5.1	town	ビアンカ	いや……。	No...	No...
 DATA_MAT1_MAT09_A.PAC_5.5.2	town	エト	私の言う事をなんでも聞くと言ったな……\nならば君を好きにさせてもらう。	You said you'd do anything I told you... So I'll do with you as I please.	
 DATA_MAT1_MAT09_A.PAC_5.5.4	town	エト	それとも君は約束を破るのか？\n……ロンボニ王国の姫君ともあろうお方が。	Or will you break your promise? ...You, the Princess of the Kingdom of Romboni?	
 DATA_MAT1_MAT09_A.PAC_5.5.5	town	ビアンカ	ど、どうしてそれを知ってるのですか？	H-how do you know about that?	H-how do you know about that?
-DATA_MAT1_MAT09_A.PAC_5.5.6	town	エト	わっはっはっ、みんな知ってるさ……\nロンボニ王国を出発する時にはね。	Wahaha, everyone knows... ever since we left the Kingdom of Romboni.	
+DATA_MAT1_MAT09_A.PAC_5.5.6	town	エト	わっはっはっ、みんな知ってるさ……\nロンボニ王国を出発する時にはね。	Wahaha, everyone knew... by the time we left the Kingdom of Romboni.	
 DATA_MAT1_MAT09_A.PAC_5.5.7	town	ビアンカ	私は……約束を破ったことは、今まで\n一度もありませんわ。	I... have never once broken a promise in my life.	I... have never once broken a promise in my life.
 DATA_MAT1_MAT09_A.PAC_5.5.8	town	エト	そう……じゃあ遠慮なく。	I see... then I won't hold back.	I see... then I won't hold back.
 DATA_MAT1_MAT09_A.PAC_5.5.9	town	ビアンカ	いやですわ。	No, I won't.	
@@ -227,7 +227,7 @@ DATA_MAT1_MAT09_A.PAC_5.41.1	town	ゴロンゴン	出ないな……カケル、
 DATA_MAT1_MAT09_A.PAC_5.41.2	town	カケル	むちゃくちゃ言わないでよ……\nもう。	Don't be ridiculous... jeez.	
 DATA_MAT1_MAT09_A.PAC_5.42.0	town	メイフェア	カケルさん……	Kakeru-san...	Kakeru...
 DATA_MAT1_MAT09_A.PAC_5.42.1	town	メイフェア	この村にいた商人から聞いたん\nですけど、ルシフォンの軍勢は\nこの大陸に押し寄せる気だって\n言ってました。	I heard from a merchant who was in this village that Lushifon's forces mean to swarm this continent.	
-DATA_MAT1_MAT09_A.PAC_5.42.2	town	メイフェア	黒い霧の動きを止めて、誰かを\n生け捕りにするためにそうするん\nだそうです。	They say they stopped the Black Mist so they can capture someone alive.	
+DATA_MAT1_MAT09_A.PAC_5.42.2	town	メイフェア	黒い霧の動きを止めて、誰かを\n生け捕りにするためにそうするん\nだそうです。	Apparently they've stopped the Black Mist, and they're invading so they can capture someone alive.	
 DATA_MAT1_MAT09_A.PAC_5.42.3	town	メイフェア	……生け捕りにするって、一体\n誰の事なのでしょうか？	...Who in the world could they want to capture alive?	
 DATA_MAT1_MAT09_A.PAC_5.42.5	town	メイフェア	まさか……私達の中の誰かじゃ\nないですよね？	Surely... it isn't one of us, is it?	
 DATA_MAT1_MAT09_A.PAC_5.43.0	town	メイフェア	この村にいると、火薬の匂いで\n頭が痛くなってきます。	Staying in this village, the smell of gunpowder is giving me a headache.	Staying in this village, the smell of gunpowder is giving me a headache.
@@ -235,7 +235,7 @@ DATA_MAT1_MAT09_A.PAC_5.43.1	town	メイフェア	……カケルさん、エト
 DATA_MAT1_MAT09_A.PAC_5.44.1	town	メイフェア	黒い霧が止まっても、私達は\nルシフォンのいるライムリンに\n向かうのですよね？	Even if the Black Mist has stopped, we're still heading for Limerin, where Lushifon is, aren't we?	
 DATA_MAT1_MAT09_A.PAC_5.45.0	town	クラリス	カケルよう……。	Hey, Kakeru...	
 DATA_MAT1_MAT09_A.PAC_5.45.1	town	クラリス	この村にいた商人から聞いたん\nだけど、ルシフォンの軍勢は\nこの大陸に総攻撃をかけるって\n話だぜ。	I heard from a merchant who was in this village that Lushifon's forces are launching an all-out attack on this continent.	
-DATA_MAT1_MAT09_A.PAC_5.45.2	town	クラリス	黒い霧の動きを止めて、誰かを\n生け捕りにするためにそうするん\nだってさ。	Word is they stopped the Black Mist so they can capture someone alive.	
+DATA_MAT1_MAT09_A.PAC_5.45.2	town	クラリス	黒い霧の動きを止めて、誰かを\n生け捕りにするためにそうするん\nだってさ。	Word is they've stopped the Black Mist, and they're attacking so they can capture someone alive.	
 DATA_MAT1_MAT09_A.PAC_5.45.3	town	クラリス	……生け捕りにするって、一体\n誰の事なんだろうな？	...Who the heck do they wanna capture alive?	
 DATA_MAT1_MAT09_A.PAC_5.45.5	town	クラリス	まさか……私達の中の誰かじゃ\nないだろうな？	Don't tell me... it's one of us?	
 DATA_MAT1_MAT09_A.PAC_5.46.0	town	クラリス	この村にいると、火薬の匂いで\n頭が痛くなってくるぜ。	Staying in this village, the smell of gunpowder's giving me a headache.	
@@ -415,7 +415,7 @@ DATA_MAT1_MAT09_A.PAC_5.113.1	town	カケル	セイル、いつになったら�
 DATA_MAT1_MAT09_A.PAC_5.113.2	town	セイル	わからないけど、もう少しこの村\nで休んでいこうよ。	I don't know, but let's rest in this village a little longer.	
 DATA_MAT1_MAT09_A.PAC_5.113.3	town	カケル	わかったよ、セイル。	Okay, Seil.	
 DATA_MAT1_MAT09_A.PAC_5.114.0	town	カケル	退屈だなあ……早く闘いたいなあ。	I'm so bored... I wanna fight already.	
-DATA_MAT1_MAT09_A.PAC_5.115.0	town	カケル	『おいしい爆弾の作り方』\n『石から火薬を作る方法』\n『かやくご飯入門』……。	'Delicious Bomb Recipes'\n'How to Make Gunpowder from Stones'\n'Gunpowder Rice for Beginners'...	
+DATA_MAT1_MAT09_A.PAC_5.115.0	town	カケル	『おいしい爆弾の作り方』\n『石から火薬を作る方法』\n『かやくご飯入門』……。	'Delicious Bomb Recipes'\n'How to Make Gunpowder from Stones'\n'Firecracker Fried Rice for Beginners'...	
 DATA_MAT1_MAT09_A.PAC_5.115.1	town	カケル	みんな爆弾に関する本ばっかり\n……あれ？	They're all books about bombs... Huh?	
 DATA_MAT1_MAT09_A.PAC_5.116.0	town	カケル	『最後のドラゴンナイト、\nバーンの肖像』だって……。	'Portrait of Bahn, the Last Dragon Knight'...	
 DATA_MAT1_MAT09_A.PAC_5.116.2	town	カケル	バーンおじさんにも、若い時が\nあったんだなあ。	So Uncle Bahn was young once too, huh.	
@@ -521,7 +521,7 @@ DATA_MAT1_MAT09_A.PAC_5.136.3	town	カケル	……きっと忙しいんだね�
 DATA_MAT1_MAT09_A.PAC_5.137.0	town	カケル	セイラってさ……\nいつも脚の自まんしてるね。	Sayla... you're always bragging about your legs.	
 DATA_MAT1_MAT09_A.PAC_5.137.1	town	セイラ	だって……きれいすぎるんだもの。	Well... they're just too beautiful.	
 DATA_MAT1_MAT09_A.PAC_5.137.2	town	カケル	ま、まあ……確かにセイラの脚って\nきれいだね。	W-well... your legs sure are pretty, Sayla.	
-DATA_MAT1_MAT09_A.PAC_5.137.3	town	カケル	でもさ、マルレーネもきれいだよね。	But Marlene's pretty too, huh.	
+DATA_MAT1_MAT09_A.PAC_5.137.3	town	カケル	でもさ、マルレーネもきれいだよね。	But Marlene's legs are pretty too, huh.	
 DATA_MAT1_MAT09_A.PAC_5.137.5	town	カケル	あ、脚はやっぱりセイラが一番だって‼	B-but when it comes to legs, you're number one, Sayla!!	
 DATA_MAT1_MAT09_A.PAC_5.137.6	town	セイラ	カケル……私とマルレーネと\nどっちがきれいな脚してる？	Kakeru... who has prettier legs, me or Marlene?	
 DATA_MAT1_MAT09_A.PAC_5.137.7	town	セイラ	A：もちろんセイラ\nB：断然マルレーネ\nC：ナターシャもなかなか……	A: Sayla, of course\nB: Marlene, by far\nC: Natasha's are pretty nice too...	
@@ -531,7 +531,7 @@ DATA_MAT1_MAT09_A.PAC_5.138.2	town	セイラ	ほーっほっほっほっ‼当�
 DATA_MAT1_MAT09_A.PAC_5.138.3	town	カケル	だってセイラの脚ってとってもきれい……\nううん、他だって……。	I mean, your legs are so pretty... no, the rest of you too...	
 DATA_MAT1_MAT09_A.PAC_5.138.4	town	セイラ	やっぱりそうでしょ。	I knew it.	
 DATA_MAT1_MAT09_A.PAC_5.138.5	town	カケル	ああ……僕、セイラに\nとってもあこがれちゃうよ……。	Ahh... I really look up to you, Sayla...	
-DATA_MAT1_MAT09_A.PAC_5.138.6	town	セイラ	カケルったら……もう……でもそんなに？\nうふ、うふうふうふっ‼	Oh, Kakeru... honestly... but that much? Ufu, ufufufu!!	
+DATA_MAT1_MAT09_A.PAC_5.138.6	town	セイラ	カケルったら……もう……でもそんなに？\nうふ、うふうふうふっ‼	Oh, Kakeru... honestly... but that much? Hee hee, hee hee hee!!	
 DATA_MAT1_MAT09_A.PAC_5.138.7	town	カケル	（セイラってのりやすいなあ……。）	(Sayla sure is easy to flatter...)	
 DATA_MAT1_MAT09_A.PAC_5.139.0	town	カケル	やっぱマルレーネでしょ。	Marlene, obviously.	
 DATA_MAT1_MAT09_A.PAC_5.139.1	town	セイラ	何ですって⁉	What did you say?!	
@@ -606,7 +606,7 @@ DATA_MAT1_MAT09_A.PAC_5.148.6	town	ネレイド	……私なんてどうせ才�
 DATA_MAT1_MAT09_A.PAC_5.149.0	town	カケル	ねえねえ、何を話していたの？	Hey, hey, what were you talking about?	
 DATA_MAT1_MAT09_A.PAC_5.149.1	town	ネプチューン	それを言ったらナターシャが怒るもの。	If I told you, Natasha would get mad.	
 DATA_MAT1_MAT09_A.PAC_5.149.2	town	カケル	ちぇっ……ケチだなあ。	Tch... Stingy.	
-DATA_MAT1_MAT09_A.PAC_5.149.3	town	ネプチューン	うふふふ……\n気になって仕方がないのね、カケルは。	Ufufufu... You just can't stand not knowing, can you, Kakeru?	
+DATA_MAT1_MAT09_A.PAC_5.149.3	town	ネプチューン	うふふふ……\n気になって仕方がないのね、カケルは。	Hee hee hee... You just can't stand not knowing, can you, Kakeru?	
 DATA_MAT1_MAT09_A.PAC_5.149.4	town	カケル	ち、違うやいっ‼	Th-that's not it!!	
 DATA_MAT1_MAT09_A.PAC_5.149.5	town	ネプチューン	あら……だったらどうして気になるの？	Oh my... Then why do you care so much?	
 DATA_MAT1_MAT09_A.PAC_5.149.6	town	カケル	どうしてって……べ、別にもういいけどね。	Why? Well... N-never mind, it doesn't matter anymore.	
@@ -618,11 +618,11 @@ DATA_MAT1_MAT09_A.PAC_5.149.11	town	ネプチューン	あははは‼ありが�
 DATA_MAT1_MAT09_A.PAC_5.149.12	town	ネプチューン	でもねカケル、本当に好きな人って……\nすごく身近にいて……\nでもなかなか気が付かないんだわ……。	But you know, Kakeru, the person you really love... is someone very close to you... and yet you just don't notice...	
 DATA_MAT1_MAT09_A.PAC_5.149.14	town	ネプチューン	……そのうち気が付くわ。	...You'll notice someday.	
 DATA_MAT1_MAT09_A.PAC_5.150.0	town	カケル	ロザリンドの大砲って、敵の大砲より\n遠くまで届くみたいだけど……？	Rosalind, your cannon seems to reach farther than the enemy's cannons...?	
-DATA_MAT1_MAT09_A.PAC_5.150.1	town	ロザリンド	うふふ……気がついた？	Ufufu... You noticed?	
+DATA_MAT1_MAT09_A.PAC_5.150.1	town	ロザリンド	うふふ……気がついた？	Hee hee... You noticed?	
 DATA_MAT1_MAT09_A.PAC_5.150.2	town	カケル	あ……やっぱり。どうして？	Ah... I knew it. How come?	
-DATA_MAT1_MAT09_A.PAC_5.150.3	town	ロザリンド	うふふふふふふふ……	Ufufufufufufu...	
+DATA_MAT1_MAT09_A.PAC_5.150.3	town	ロザリンド	うふふふふふふふ……	Hee hee hee hee hee...	
 DATA_MAT1_MAT09_A.PAC_5.150.4	town	ロザリンド	実はおじいちゃんのゆうれいが弾を遠くへ\n遠くへと運んでくれるの。	Actually, Grandpa's ghost carries the cannonballs farther and farther for me.	
-DATA_MAT1_MAT09_A.PAC_5.150.5	town	カケル	え……ええ？うそっ‼	Wh... Whaaat? No way!!	
+DATA_MAT1_MAT09_A.PAC_5.150.5	town	カケル	え……ええ？うそっ‼	Wh... Whaaat? You're kidding!!	
 DATA_MAT1_MAT09_A.PAC_5.150.7	town	カケル	へっ？	Huh?	
 DATA_MAT1_MAT09_A.PAC_5.150.8	town	ロザリンド	だから、うそ。	I said, I'm kidding.	
 DATA_MAT1_MAT09_A.PAC_5.150.9	town	ロザリンド	私の大砲の砲身のつくりは、特別なのよ。	My cannon's barrel is specially built.	

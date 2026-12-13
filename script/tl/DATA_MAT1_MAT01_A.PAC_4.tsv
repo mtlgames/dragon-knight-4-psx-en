@@ -59,7 +59,7 @@ DATA_MAT1_MAT01_A.PAC_4.6.8	town	黒い鎧を着た男	よ、よし……ここ�
 DATA_MAT1_MAT01_A.PAC_4.6.9	town	カケル	はあはあ……ねえ、おじさんはだれ？	Huff huff... Hey, old man, who are you?	Huff huff... Hey, old man, who are you?
 DATA_MAT1_MAT01_A.PAC_4.6.10	town	黒い鎧を着た男	私はおじさんではない、おにーさんだ。	I am not an old man. I am a young man.	I am not an old man. I am a young man.
 DATA_MAT1_MAT01_A.PAC_4.6.11	town	カケル	どっちでもいいけど、\n僕は名前を聞いたんだよ。	Whatever, I was asking your name.	
-DATA_MAT1_MAT01_A.PAC_4.6.12	town	黒い鎧を着た男	な、名前⁉……えーと。	M-my name?! ...Umm.	
+DATA_MAT1_MAT01_A.PAC_4.6.12	town	黒い鎧を着た男	な、名前⁉……えーと。	M-my name?! ...Eh... to...	
 DATA_MAT1_MAT01_A.PAC_4.6.13	town	カケル	ふーん、エトっていうんだ。	Huh, so your name's Eto.	Huh, so your name's Eto.
 DATA_MAT1_MAT01_A.PAC_4.6.14	town	黒い鎧を着た男	エト？\n……そ、そう、私の名前はエトだ。	Eto? ...Y-yes, that's right, my name is Eto.	
 DATA_MAT1_MAT01_A.PAC_4.6.15	town	レイモンド王国兵士A	ぜいぜいはあはあ、み、みんな見てみろ。\n黒い霧が俺達の街をつつみ込んでくぞ。	Wheeze, huff, e-everyone, look. The Black Mist is swallowing up our town.	
@@ -140,7 +140,7 @@ DATA_MAT1_MAT01_A.PAC_4.10.1	town	ロイドン	……よかったら、また僕
 DATA_MAT1_MAT01_A.PAC_4.10.2	town	ロイドン	さてと、今度は何色のノートに\n書くかなあ……カケル君、何色がいい？	Now then, what color notebook should I write in this time... Kakeru-kun, which color do you want?	
 DATA_MAT1_MAT01_A.PAC_4.11.0	town	ロイドン	やあ、カケル君。\nまた話を聞かせてくれるんだね？	Hey, Kakeru-kun. You're going to tell me more of your story?	
 DATA_MAT1_MAT01_A.PAC_4.11.1	town	ロイドン	さてと、今度は何色のノートに書くかなあ\n……カケル君、何色がいい？	Now then, what color notebook should I write in this time... Kakeru-kun, which color do you want?	
-DATA_MAT1_MAT01_A.PAC_4.12.0	town	ロイドン	カ、カケル君‼急がないと黒い霧がもう\nそこまで来ているんだって⁉	K-Kakeru-kun!! They say if we don't hurry, the Black Mist will be right on top of us?!	
+DATA_MAT1_MAT01_A.PAC_4.12.0	town	ロイドン	カ、カケル君‼急がないと黒い霧がもう\nそこまで来ているんだって⁉	K-Kakeru-kun!! We have to hurry! They say the Black Mist is already almost here?!	
 DATA_MAT1_MAT01_A.PAC_4.12.1	town	ロイドン	小説どころではないけど……\nでも……でも……‼\nどの本がいいんだい？	This is no time for novels... but... but...!! Which book do you want?	
 DATA_MAT1_MAT01_A.PAC_4.13.0	town	ロイドン	やあ、カケル君。\n今度こそ話を聞かせてくれるかい？	Hey, Kakeru-kun. Will you tell me your story this time?	
 DATA_MAT1_MAT01_A.PAC_4.14.0	town	衛兵ランク	小僧、お城に何の用だ？	What business do you have at the castle, kid?	
@@ -198,7 +198,7 @@ DATA_MAT1_MAT01_A.PAC_4.28.1	town	トルヘス	ヘルトスっ‼\nあ、しま�
 DATA_MAT1_MAT01_A.PAC_4.29.0	town	ミカドウ	やあ、いい事を教えて\nあげよう。	Hey, let me tell you something useful.	
 DATA_MAT1_MAT01_A.PAC_4.29.1	town	ミカドウ	この街の住人に限らず、\nいろいろと情報を教えて\nくれるやつらがいるはずだ。	Not just the people of this town, but all sorts of folks out there should have information to share with you.	
 DATA_MAT1_MAT01_A.PAC_4.29.2	town	ミカドウ	そいつらが同じことしか\n言わなくなったら、彼らと\n話す必要はもうないって事だよ。	Once they start saying the same thing over and over, that means you don't need to talk to them anymore.	
-DATA_MAT1_MAT01_A.PAC_4.29.3	town	ミカドウ	何をかくそう、この俺も\nそのうちの一人なのさ……\n今言った情報以外に、\n俺の存在価値はないって事だ。	Truth be told, I'm one of those folks myself... Apart from the info I just gave you, there's no reason for me to exist.	
+DATA_MAT1_MAT01_A.PAC_4.29.3	town	ミカドウ	何をかくそう、この俺も\nそのうちの一人なのさ……\n今言った情報以外に、\n俺の存在価値はないって事だ。	Truth be told, I'm one of those folks myself... Apart from the information I just gave you, there's no reason for me to exist.	
 DATA_MAT1_MAT01_A.PAC_4.29.4	town	ミカドウ	じゃあな、小僧……\nすてきな冒険になる事を\n祈ってるぜ。	See ya, kid... Here's hoping it turns out to be a great adventure.	
 DATA_MAT1_MAT01_A.PAC_4.30.0	town	ミカドウ	ど、どうすればいいんだ……\n少し前まで、平和な世の中\nだと思ってたのに。	Wh-what am I supposed to do... Just a little while ago I thought the world was at peace.	
 DATA_MAT1_MAT01_A.PAC_4.30.1	town	ミカドウ	俺は逃げるっ‼\n……どっちに行っていいか\nわからんが、とにかく\n逃げるぞっ‼	I'm running!! ...I don't know which way to go, but I'm running!!	
@@ -231,7 +231,7 @@ DATA_MAT1_MAT01_A.PAC_4.42.1	town	ライザ	……早く逃げないと、\n石�
 DATA_MAT1_MAT01_A.PAC_4.43.0	town	ゲロンパ	ふっふっふっ……	Heh heh heh...	
 DATA_MAT1_MAT01_A.PAC_4.43.1	town	ゲロンパ	昨日まではただの人……でも\n今日からは\nレイモンド王国の剣士さ。	Until yesterday, I was just a regular guy... but from today on, I'm a swordsman of the Kingdom of Raymond.	
 DATA_MAT1_MAT01_A.PAC_4.44.0	town	ゲロンパ	俺はここで、軍隊に登録\nされるのを待ってるんだ……	I'm waiting here to get signed up for the army...	
-DATA_MAT1_MAT01_A.PAC_4.44.1	town	ゲロンパ	あのスキンヘッドおやじ、\nずいぶんと待たせるなあ。	That skinhead geezer sure is keeping me waiting.	
+DATA_MAT1_MAT01_A.PAC_4.44.1	town	ゲロンパ	あのスキンヘッドおやじ、\nずいぶんと待たせるなあ。	That baldheaded old geezer sure is keeping me waiting.	
 DATA_MAT1_MAT01_A.PAC_4.45.0	town	ゲロンパ	軍隊に登録したんだけど、\nもうやーめたっと‼	I signed up for the army, but I quit!!	
 DATA_MAT1_MAT01_A.PAC_4.45.1	town	ゲロンパ	本当は鎧と剣にあこがれてた\nだけなんだい‼\nルシフォン軍と闘うなんて\nごめんだよ。	Truth is, I just thought the armor and sword were cool!! Fighting Lushifon's army? No thanks.	
 DATA_MAT1_MAT01_A.PAC_4.45.2	town	ゲロンパ	俺はとっとと逃げるぜ‼	I'm getting outta here!!	
@@ -247,7 +247,7 @@ DATA_MAT1_MAT01_A.PAC_4.48.1	town	カケル	おじさん、サイフって……
 DATA_MAT1_MAT01_A.PAC_4.48.2	town	ニミッツ	そ、それは私のサイフ⁉\n……ど、どこで見つけたんだい？	Th-that's my wallet?! ...Wh-where did you find it?	
 DATA_MAT1_MAT01_A.PAC_4.48.3	town	カケル	街の北東に落ちてたんだ。	It was lying in the northeast part of town.	
 DATA_MAT1_MAT01_A.PAC_4.48.4	town	ニミッツ	いやあ、どうもありがとう。\n……お礼にこれをあげよう。\n[A8FF][A3FD][A602][A820]カケルは守りの種を1個手に入れた‼	Well, thank you so much. ...Here, take this as thanks. [A8FF][A3FD][A602][A820]Kakeru got 1 Seed of Defense!!	
-DATA_MAT1_MAT01_A.PAC_4.49.0	town	ニミッツ	ああ、サイフが見つかって\n本当によかった。	Ah, I'm so glad I found my wallet.	
+DATA_MAT1_MAT01_A.PAC_4.49.0	town	ニミッツ	ああ、サイフが見つかって\n本当によかった。	Ah, I'm so glad my wallet turned up.	
 DATA_MAT1_MAT01_A.PAC_4.50.1	town	ニミッツ	ん？……ぼうや、\n私に何か用かい？	Hm? ...Sonny, can I help you with something?	
 DATA_MAT1_MAT01_A.PAC_4.50.5	town	ニミッツ	いやあ、どうもありがとう。\n……お礼にこれをあげよう。	Well, thank you so much. ...Here, take this as thanks.	
 DATA_MAT1_MAT01_A.PAC_4.50.6	town	ニミッツ	カケルは守りの種を1個手に入れた‼\n[AE01][AC96][A8FD][A3FF][A801][A910]［ニミッツ］\nぼうや、この街から早く出た\n方がいいかもしれんよ……	Kakeru got 1 Seed of Defense!!\n[AE01][AC96][A8FD][A3FF][A801][A910]［Nimitz］\nSonny, you might want to get out of this town soon...	

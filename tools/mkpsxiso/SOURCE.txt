@@ -1,0 +1,2 @@
+mkpsxiso v2.30
+https://github.com/Lameguy64/mkpsxiso/releases/download/v2.30/mkpsxiso-2.30-win64.zip

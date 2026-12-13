@@ -21,6 +21,7 @@ SNES translation's glossary (`../dragon-knight-4`), whose names and terms carry 
 - Keep every [XXXX] engine command; [000A] (a 14 px gap) may move. Line breaks: write one paragraph, the
   insert wraps it (39 characters x 3 lines per box page) and opens more pages; \n forces a break (lists, verse).
 - Stutters keep the hyphen form: "W-wait!". Laughs and sound effects in English: "Ahahaha!", "Munch munch".
+  うふふ / ふふふ -> "Hee hee" / "Heh heh" (never "Ufufu", "Fufufu"); おほほ -> "Oh ho ho".
   ククク (villain chuckle) -> "Heh heh heh" (not "Ku ku ku").
 - Speech tics: render in English voice; baby talk -> English baby talk. **Exceptions, kept on purpose (SNES
   precedent, binding):** Rabbit's にょ -> ", nyo"; Tanyan's にゃん -> ", nya"; Chinese-style ある (Fu, Chifon,
@@ -111,7 +112,14 @@ SNES translation's glossary (`../dragon-knight-4`), whose names and terms carry 
 | 移動力 | Move Range | |
 | 攻撃範囲 | Range | |
 | 訓練所 | the training ground | |
-| ホワイトドラゴン | the White Dragon | |
+| ホワイトドラゴン | White Dragon | a clan and its dragons: "a White Dragon", "the White Dragons" |
+| ホワイトドラゴン一族 | the White Dragon clan | |
+| 聖光爆烈 | Holy Light | Sara's spell: "Holy Light Burst" |
+| 次元の結界 | dimensional barrier | |
+| ライムリン | Limerin | 大陸 continent, 王国 the Kingdom of Limerin |
+| 気弾 | ki blast | |
+| 格闘士 | martial artist | |
+| ドラゴン酔い | dragon | "dragonsick" / "dragon-sick" |
 | エルフ(一族) | elf / the elves | |
 
 ## Decisions from earlier batches
@@ -130,3 +138,9 @@ SNES translation's glossary (`../dragon-knight-4`), whose names and terms carry 
 | バーンおじさん | Uncle Bahn | Kakeru/Seil to Bahn |
 | 次元の狭間 | the rift between dimensions | |
 | 天界 | the Heavens | |
+| ゲアドレイク | Geadrake | shadow dragon |
+| 魔族 | demon | race/blood, e.g. "half demon" |
+| 神の子 | child of the gods | |
+| ロンボニカレー | Romboni curry | |
+| ドラゴニアシチュー | Dragonia stew | |
+| 闇ナベ | dark hotpot | |

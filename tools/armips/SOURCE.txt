@@ -1,0 +1,2 @@
+armips v0.11.0
+https://github.com/Kingcom/armips/releases/download/v0.11.0/armips-v0.11.0-windows-x86.7z

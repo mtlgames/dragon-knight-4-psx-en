@@ -68,12 +68,12 @@ DATA_MAT1_MAT12_A.PAC_3.18.4	town	マルレーネ	エトさんは、ずっと見
 DATA_MAT1_MAT12_A.PAC_3.18.5	town	カケル	うん……そう言えば、寝る時以外は\n交替しないね。	Yeah... come to think of it, he never swaps out except to sleep.	
 DATA_MAT1_MAT12_A.PAC_3.18.6	town	マルレーネ	ええ、ずっとエトさんが見張ってます。	Yes, Eto-san is always the one keeping watch.	
 DATA_MAT1_MAT12_A.PAC_3.18.7	town	カケル	マルレーネも、木の上で船を見つけようと\nしてるの？	Marlene, are you trying to spot a ship from up in the tree too?	Marlene, are you trying to spot a ship from up in the tree too?
-DATA_MAT1_MAT12_A.PAC_3.18.8	town	マルレーネ	いいえ、私は木の実を採ってただけです。	No, I was just picking nuts.	No, I was just picking nuts.
+DATA_MAT1_MAT12_A.PAC_3.18.8	town	マルレーネ	いいえ、私は木の実を採ってただけです。	No, I was just picking fruit.	No, I was just picking nuts.
 DATA_MAT1_MAT12_A.PAC_3.18.10	town	マルレーネ	どうかしました？	Is something wrong?	
 DATA_MAT1_MAT12_A.PAC_3.18.11	town	カケル	マルレーネ……下からだとまる見えだよ。	Marlene... from down here I can see everything.	
 DATA_MAT1_MAT12_A.PAC_3.18.12	town	マルレーネ	なんなら脱ぎましょうか？	Shall I take them off, then?	Shall I take them off, then?
 DATA_MAT1_MAT12_A.PAC_3.18.14	town	カケル	ちぇっ……みんなで僕のことをからかうん\nだから。	Tch... everybody just loves teasing me.	
-DATA_MAT1_MAT12_A.PAC_3.18.15	town	マルレーネ	ふふふっ……私はカケルさんのことを\nからかってなんかいませんよ。	Fufufu... I'm not teasing you at all, Kakeru-san.	
+DATA_MAT1_MAT12_A.PAC_3.18.15	town	マルレーネ	ふふふっ……私はカケルさんのことを\nからかってなんかいませんよ。	Hee hee hee... I'm not teasing you at all, Kakeru-san.	
 DATA_MAT1_MAT12_A.PAC_3.18.16	town	カケル	だってさあ、ナターシャだって\n僕のことを……。	But, I mean, even Natasha is always...	
 DATA_MAT1_MAT12_A.PAC_3.18.17	town	マルレーネ	カケルさんって……ナターシャさんの名前を\nよく口に出しますね。	Kakeru-san... you mention Natasha-san's name a lot, don't you?	
 DATA_MAT1_MAT12_A.PAC_3.18.18	town	カケル	そ、そう？	R-really?	R-really?
@@ -137,7 +137,7 @@ DATA_MAT1_MAT12_A.PAC_3.31.0	town	ネプチューン	シーボーズの港街で
 DATA_MAT1_MAT12_A.PAC_3.31.1	town	カケル	ネプチューンは魚のことになると\nムキになるなあ。	Neptune, you sure get worked up when it comes to fish.	
 DATA_MAT1_MAT12_A.PAC_3.31.2	town	ネプチューン	当たり前じゃない、私はこう\n見えても漁師の娘なんだから。	Of course! I may not look it, but I'm a fisherman's daughter.	
 DATA_MAT1_MAT12_A.PAC_3.32.1	town	カケル	ど、どうしたの？	Wh-what's wrong?	
-DATA_MAT1_MAT12_A.PAC_3.32.2	town	ネプチューン	見て……石の魚。	Look... a stone fish.	
+DATA_MAT1_MAT12_A.PAC_3.32.2	town	ネプチューン	見て……石の魚。	Look... a fish turned to stone.	
 DATA_MAT1_MAT12_A.PAC_3.32.3	town	カケル	本当だ……。	You're right...	
 DATA_MAT1_MAT12_A.PAC_3.32.4	town	ネプチューン	黒い霧が動き出したのかしら……。\nここにこられたら、逃げ場なんて\nどこにもないわよ。	Maybe the Black Mist has started moving... If it comes here, there's nowhere at all to run.	
 DATA_MAT1_MAT12_A.PAC_3.33.0	town	ネプチューン	まったく、漁船でも商船でも、\nルシフォン軍の船でもいいから、\n……通ってくれないのかしら？	Honestly, a fishing boat, a merchant ship, even one of Lushifon's army's ships would do... ...Won't anything come by?	
@@ -169,11 +169,11 @@ DATA_MAT1_MAT12_A.PAC_3.40.1	town	カケル	大変そうだね、メイフェア
 DATA_MAT1_MAT12_A.PAC_3.40.2	town	メイフェア	私、嫌いじゃないですこういうの。	I don't dislike this kind of thing.	
 DATA_MAT1_MAT12_A.PAC_3.40.3	town	カケル	メイフェアって、家事が\n上手そうだもんな。	Mayfair, you look like you'd be good at housework.	Mayfair, you look like you'd be good at housework.
 DATA_MAT1_MAT12_A.PAC_3.40.4	town	メイフェア	そう見えます？	Do I look that way?	
-DATA_MAT1_MAT12_A.PAC_3.40.6	town	メイフェア	ふふふ……うれしいわ。	Fufufu... I'm so glad.	
+DATA_MAT1_MAT12_A.PAC_3.40.6	town	メイフェア	ふふふ……うれしいわ。	Hee hee hee... I'm so glad.	
 DATA_MAT1_MAT12_A.PAC_3.41.0	town	メイフェア	結婚して、子供を産んで……\n幸せになることが私の夢なんです。	Getting married, having children... being happy. That's my dream.	
 DATA_MAT1_MAT12_A.PAC_3.41.1	town	カケル	うん、でも……。	Yeah, but...	
 DATA_MAT1_MAT12_A.PAC_3.41.2	town	メイフェア	もちろん、仲間を殺されたことを\n忘れてはいません。	Of course, I haven't forgotten that my comrades were killed.	
-DATA_MAT1_MAT12_A.PAC_3.41.3	town	メイフェア	……自分だけ幸せになろうなんて\n思ってませんから。	...I'm not thinking of being happy all by myself.	
+DATA_MAT1_MAT12_A.PAC_3.41.3	town	メイフェア	……自分だけ幸せになろうなんて\n思ってませんから。	...I wouldn't dream of thinking only of my own happiness.	
 DATA_MAT1_MAT12_A.PAC_3.42.0	town	メイフェア	じゃぶじゃぶじゃぶ……ふう。	Scrub scrub scrub... phew.	Scrub scrub scrub... phew.
 DATA_MAT1_MAT12_A.PAC_3.43.1	town	カケル	あれれ……クラリスが洗濯を\nしてら。	Huh... Clarice is doing the laundry.	Huh... Clarice is doing the laundry.
 DATA_MAT1_MAT12_A.PAC_3.43.2	town	クラリス	お前ね、私だって女の子なんだ。\n……洗濯ぐらいするさ。	Look, you, I'm a girl too, y'know. ...I can do some laundry.	
@@ -227,7 +227,7 @@ DATA_MAT1_MAT12_A.PAC_3.54.6	town	ネクラマンサー	ううむむむむむむ
 DATA_MAT1_MAT12_A.PAC_3.54.8	town	ネクラマンサー	魚まで私を馬鹿にしてるな……。	Even the fish are mocking me...	
 DATA_MAT1_MAT12_A.PAC_3.55.0	town	ネクラマンサー	うむむむむむむむっ‼	Nnnnnnnngh!!	
 DATA_MAT1_MAT12_A.PAC_3.56.0	town	ネクラマンサー	はあはあはあ。\n……ど、どうせ私なんか、いても\nいなくても同じなんだ。	Pant, pant, pant. ...I-it makes no difference whether someone like me is here or not anyway.	
-DATA_MAT1_MAT12_A.PAC_3.57.0	town	セイラ	ふふふっ、このすらりと伸びた脚\nにヤシのあぶらをすり込むと……\nすらりすべすべの脚になるわ。	Fufufu, if I rub palm oil into these long, slender legs... they'll be slender and silky smooth.	
+DATA_MAT1_MAT12_A.PAC_3.57.0	town	セイラ	ふふふっ、このすらりと伸びた脚\nにヤシのあぶらをすり込むと……\nすらりすべすべの脚になるわ。	Hee hee hee, if I rub palm oil into these long, slender legs... they'll be slender and silky smooth.	
 DATA_MAT1_MAT12_A.PAC_3.57.1	town	カケル	くんくんくん……\nでもヤシくさいよ。	Sniff sniff sniff... But they stink of palm.	
 DATA_MAT1_MAT12_A.PAC_3.57.2	town	セイラ	失礼ね、どこがくさいのよ。\n……くんくんくん。	How rude, where do they stink? ...Sniff sniff sniff.	
 DATA_MAT1_MAT12_A.PAC_3.57.4	town	セイラ	本当、とってもくさいわ……\n海水で洗った方がよさそうね。	You're right, they really stink... I'd better wash them off in seawater.	
@@ -335,7 +335,7 @@ DATA_MAT1_MAT12_A.PAC_3.86.0	town	カケル	ねえマルレーネ……僕達は
 DATA_MAT1_MAT12_A.PAC_3.86.1	town	マルレーネ	そこにルシフォンがいるのであれば、\n私達は行かねばなりません。	If Lushifon is there, then we must go.	
 DATA_MAT1_MAT12_A.PAC_3.86.2	town	カケル	そうだよね……。	Yeah, I guess...	
 DATA_MAT1_MAT12_A.PAC_3.86.4	town	マルレーネ	今日もいい天気ですね。	It's nice weather again today.	
-DATA_MAT1_MAT12_A.PAC_3.86.5	town	カケル	あ、うん……天気がよくても\nちっともおもしろくないや。	Oh, yeah... Nice weather's no fun at all, though.	
+DATA_MAT1_MAT12_A.PAC_3.86.5	town	カケル	あ、うん……天気がよくても\nちっともおもしろくないや。	Oh, yeah... Even with weather this nice, it's no fun at all.	
 DATA_MAT1_MAT12_A.PAC_3.86.7	town	マルレーネ	……カケルさんはやっぱり\nこの島を早く出たいのですか？	...Kakeru-san, you really do want to leave this island soon, don't you?	
 DATA_MAT1_MAT12_A.PAC_3.86.8	town	マルレーネ	A：どうして……そんな事聞くの？\nB：マルレーネは出たくないの……？\nC：もちろんだよ‼	A: Why... are you asking that?\nB: Don't you want to leave, Marlene...?\nC: Of course!!	
 DATA_MAT1_MAT12_A.PAC_3.87.0	town	カケル	どうして……そんな事聞くの？	Why... are you asking that?	
@@ -376,7 +376,7 @@ DATA_MAT1_MAT12_A.PAC_3.89.9	town	マルレーネ	カケルさんにもしもの
 DATA_MAT1_MAT12_A.PAC_3.89.11	town	マルレーネ	ルシフォンを倒すという大きな目標の前に、\nまずはゆっくり体をやすめてください。	Before the great goal of defeating Lushifon, please give your body a good rest first.	
 DATA_MAT1_MAT12_A.PAC_3.89.12	town	カケル	うん……そうだね‼	Okay... you're right!!	
 DATA_MAT1_MAT12_A.PAC_3.89.13	town	カケル	ねえマルレーネ、一緒に歩こうよ‼	Hey, Marlene, let's go for a walk together!!	
-DATA_MAT1_MAT12_A.PAC_3.89.14	town	マルレーネ	ふふ……いいですよ。	Fufu... all right.	
+DATA_MAT1_MAT12_A.PAC_3.89.14	town	マルレーネ	ふふ……いいですよ。	Hee hee... all right.	
 DATA_MAT1_MAT12_A.PAC_3.90.0	town	カケル	……あれれ？まだ来てないなあ……。	...Huh? She's not here yet...	
 DATA_MAT1_MAT12_A.PAC_3.90.2	town	カケル	ビアンカは寝てるんだ……。\nそっとしておいてあげよう……っと。	Bianca's asleep... I'll just let her be.	
 DATA_MAT1_MAT12_A.PAC_3.91.0	town	カケル	ねえクラリス……\nクラリスって何が得意なの？	Hey, Clarice... what are you good at?	
@@ -410,7 +410,7 @@ DATA_MAT1_MAT12_A.PAC_3.94.5	town	クラリス	今度何か作ってやるよ。
 DATA_MAT1_MAT12_A.PAC_3.94.6	town	カケル	そうだなあ……ロンボニカレー‼\n僕、大好きなんだ‼	Let's see... Romboni curry!! I love it!!	
 DATA_MAT1_MAT12_A.PAC_3.94.7	town	クラリス	そんな簡単なものでいいのか？\nわかったよ。作ってあげるよ。	Something that simple is fine? Okay. I'll make it for you.	
 DATA_MAT1_MAT12_A.PAC_3.94.8	town	カケル	本当……？やったあ‼	Really...? Yay!!	
-DATA_MAT1_MAT12_A.PAC_3.94.9	town	クラリス	カケルは素直でかわいいな。	Kakeru, you're so honest and cute.	
+DATA_MAT1_MAT12_A.PAC_3.94.9	town	クラリス	カケルは素直でかわいいな。	Kakeru's so honest and cute...	
 DATA_MAT1_MAT12_A.PAC_3.94.10	town	カケル	かわいい？	Cute?	
 DATA_MAT1_MAT12_A.PAC_3.94.11	town	クラリス	い、いや……独り言‼	N-no... I was talking to myself!!	
 DATA_MAT1_MAT12_A.PAC_3.95.0	town	カケル	ねえメイフェア……\nメイフェアって何が得意なの？	Hey, Mayfair... what are you good at?	
@@ -426,7 +426,7 @@ DATA_MAT1_MAT12_A.PAC_3.96.10	town	メイフェア	はい、出来ました。	T
 DATA_MAT1_MAT12_A.PAC_3.96.11	town	カケル	わーい、ありがとう‼	Yay, thanks!!	
 DATA_MAT1_MAT12_A.PAC_3.96.12	town	カケル	（メイフェアって……いいなあ……。）	(Mayfair's... really nice...)	
 DATA_MAT1_MAT12_A.PAC_3.97.1	town	メイフェア	えええ⁉そんな風に見えますか⁉	Whaaat?! Do I look like that?!	
-DATA_MAT1_MAT12_A.PAC_3.97.2	town	カケル	……だよね。僕どうしてそんな事\n言っちゃったんだろう？	...Yeah, right. Why did I even say that?	
+DATA_MAT1_MAT12_A.PAC_3.97.2	town	カケル	……だよね。僕どうしてそんな事\n言っちゃったんだろう？	...Guess you're right. Why did I even say that?	
 DATA_MAT1_MAT12_A.PAC_3.97.3	town	メイフェア	ケンカが得意な女なんて……そんな人を\n好きになる人なんかいませんっ‼	A girl who's good at fighting... Nobody would ever fall for someone like that!!	
 DATA_MAT1_MAT12_A.PAC_3.97.4	town	メイフェア	だいたいケンカだなんて、\nあんなやばんな……不潔ですっ‼	Besides, fighting is so barbaric... It's filthy!!	
 DATA_MAT1_MAT12_A.PAC_3.97.5	town	カケル	そ、そうだよね……ごめん。	R-right, of course... sorry.	
@@ -447,7 +447,7 @@ DATA_MAT1_MAT12_A.PAC_3.98.5	town	メイフェア	とんとんとん……\nぐ�
 DATA_MAT1_MAT12_A.PAC_3.98.6	town	メイフェア	はい、出来ました。食べてみてください‼	There, all done. Please, try some!!	
 DATA_MAT1_MAT12_A.PAC_3.98.7	town	カケル	ありがとう、じゃあ早速……\nいっただきまーすっ‼	Thanks, then I'll dig right in... Let's eeeat!!	
 DATA_MAT1_MAT12_A.PAC_3.98.8	town	カケル	むしゃむしゃむしゃ……むしゃ？	Munch munch munch... munch?	
-DATA_MAT1_MAT12_A.PAC_3.98.9	town	メイフェア	ど、どうかしましたか？\nカケルさん、顔が青いですよ⁉	Wh-what's wrong? Kakeru-san, your face has gone blue?!	
+DATA_MAT1_MAT12_A.PAC_3.98.9	town	メイフェア	ど、どうかしましたか？\nカケルさん、顔が青いですよ⁉	Wh-what's wrong? Kakeru-san, you've gone pale?!	
 DATA_MAT1_MAT12_A.PAC_3.98.10	town	カケル	ううううううぅぅぅ……。\n（どう作ったらこんな味になる……の……）	Uuuuuuughhh... (How do you even make something taste like this...)	
 DATA_MAT1_MAT12_A.PAC_3.98.11	town	メイフェア	カケルさん、しっかりして‼\nああ……やってしまった……。	Kakeru-san, hold on!! Oh... I did it again...	
 DATA_MAT1_MAT12_A.PAC_3.98.12	town	メイフェア	本当は昔から味おんちだから……作れるけど\n食べさせると必ずみんな苦しんで……\nそしてカケルさんまでもが……。	The truth is, I've never had any sense of taste... I can cook, but whenever I feed anyone, they always suffer... and now even Kakeru-san...	
@@ -516,14 +516,14 @@ DATA_MAT1_MAT12_A.PAC_3.103.8	town	ナターシャ	宝なんてないじゃな�
 DATA_MAT1_MAT12_A.PAC_3.103.9	town	カケル	……はい、これ。ヤシの実だよ。\n飲むと美味しいんだ。	...Here, take this. It's a coconut. It's really good to drink.	
 DATA_MAT1_MAT12_A.PAC_3.103.10	town	ナターシャ	あ、ありがとう……ごくごくごく……\nとっても美味しいのね、これ。	Th-thanks... Gulp gulp gulp... This is really delicious.	
 DATA_MAT1_MAT12_A.PAC_3.103.11	town	ナターシャ	よく見るといい所よね……闘いの事なんか\n忘れてしまいそうだわ。\n海がきれいね、カケル。	It's a nice place when you really look at it... I could almost forget about the fighting. The sea is beautiful, Kakeru.	
-DATA_MAT1_MAT12_A.PAC_3.103.13	town	カケル	A：……やっと笑ったね。\nB：うん……きれいだね。\nC：ねえ、もう帰ろうよ。	A: ...You finally smiled.\nB: Yeah... it's beautiful.\nC: Hey, let's head back now.	
+DATA_MAT1_MAT12_A.PAC_3.103.13	town	カケル	A：……やっと笑ったね。\nB：うん……きれいだね。\nC：ねえ、もう帰ろうよ。	A: ...You finally smiled.\nB: Yeah... beautiful, huh.\nC: Hey, let's head back now.	
 DATA_MAT1_MAT12_A.PAC_3.104.0	town	カケル	……やっと笑ったね。	...You finally smiled.	
 DATA_MAT1_MAT12_A.PAC_3.104.1	town	ナターシャ	な、何よ……急に。	Wh-what's that all of a sudden?	
 DATA_MAT1_MAT12_A.PAC_3.104.2	town	カケル	ううん、別にっ‼\nもう……戻ろうか？	Nope, nothing!! Should we... head back now?	
 DATA_MAT1_MAT12_A.PAC_3.104.3	town	ナターシャ	えーっ⁉もう戻っちゃうの⁉	Whaaat?! We're going back already?!	
 DATA_MAT1_MAT12_A.PAC_3.104.4	town	カケル	わかったあ、ナターシャって\n僕と一緒にいたいんでしょ？	I get it, Natasha, you wanna be with me, don't you?	
 DATA_MAT1_MAT12_A.PAC_3.104.5	town	ナターシャ	カケルのバカっ。	Kakeru, you idiot.	
-DATA_MAT1_MAT12_A.PAC_3.105.0	town	カケル	うん……きれいだね。	Yeah... it's beautiful.	
+DATA_MAT1_MAT12_A.PAC_3.105.0	town	カケル	うん……きれいだね。	Yeah... beautiful, huh.	
 DATA_MAT1_MAT12_A.PAC_3.105.1	town	ナターシャ	えっ……？	Huh...?	
 DATA_MAT1_MAT12_A.PAC_3.105.2	town	カケル	海がだよ。	The sea, I mean.	
 DATA_MAT1_MAT12_A.PAC_3.105.3	town	ナターシャ	わ、分かってるわよ、そんな事っ‼	I-I know that already!!	

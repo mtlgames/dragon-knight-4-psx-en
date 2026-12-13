@@ -28,9 +28,9 @@ RANGES = [
     (0x20, 0x9f, '832', 'text', 'small'),
     (0xa0, 0x17f, '832', 'text', 'kana16'),
     (0x180, 0x1ff, '832', 'text', 'half'),
-    (0x200, 0x2ff, '896', 'kanji', 'kanji'),
+    (0x200, 0x2ff, '896', 'text', 'kanji'),
     (0x300, 0x3ff, '832', 'kanji', 'kanji'),
-    (0x400, 0x4ff, '896', 'text', 'kanji'),
+    (0x400, 0x4ff, '896', 'kanji', 'kanji'),
     (0x500, 0x5ff, '960', 'text', 'kanji'),
 ]
 
@@ -72,8 +72,13 @@ def _tim_px(body):
     return np.stack([data & 15, data >> 4], -1).reshape(h, w * 4)
 
 
+# Ink texel values per font, read off the page-832 CLUT: row 0 (text font) draws 6/8/9/10 white,
+# row 1 (kanji font) draws 4/7/9/14 white; the other values are the two fonts' drop shadows.
+INK = {'text': (6, 8, 9, 10), 'kanji': (4, 7, 9, 14)}
+
+
 def mask(px, shade):
-    return (px >= 8) if shade == 'text' else ((px > 0) & (px < 8))
+    return np.isin(px, INK[shade])
 
 
 def cell_of(code):

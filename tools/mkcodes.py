@@ -1,61 +1,71 @@
-"""Merge machine matches into tbl/codes.tsv, keeping only the confident ones.
+"""Build tbl/codes.tsv from the font layout (kana/symbols by rule) + kanji read by eye.
 
-    python -X utf8 tools/mkcodes.py [--floor 0.80]
+    python -X utf8 tools/mkcodes.py [--out tbl/codes.tsv]
 
-tbl/auto.tsv is what tools/mktbl.py guesses for every cell; tbl/codes.tsv is what the codec uses.
-Only cells above the floor are promoted, because a wrong character is worse than an escape the
-translator can see.  docs/re/text.md lists what is still escaping.
+Kanji: tbl/kanji_read.txt holds the characters read off tools/glyphsheet.py --min 200 --per 128 sheets,
+in the code order of tbl/kanji_order.tsv (frequency order). 658 of them were confirmed against the SNES
+script by skeleton-matched lines (5 misreads fixed); the rest are single reads.
 """
 import argparse
 import os
-import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+TBL = os.path.join(ROOT, 'tbl')
 
-# Characters confirmed against the running game (docs/re/text.md) - never dropped by the floor.
-VERIFIED = {
-    0x74: '…',
-    0x66: '、',
-    0x67: '。',
-    0x79: '［',
-    0x7a: '］',
+SMALL = {  # 0x28.. 12 px cells, page 832 text font
+    0x28: '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz',
 }
+SYMS = {0x66: '、', 0x67: '。', 0x69: '．', 0x6a: '・', 0x6b: '：', 0x6c: '？', 0x6d: '！', 0x6e: '‼',
+        0x6f: '⁉', 0x70: '々', 0x71: '―', 0x72: '／', 0x73: '～', 0x74: '…', 0x75: '“', 0x76: '”', 0x77: '（',
+        0x78: '）', 0x79: '［', 0x7a: '］', 0x7b: '「', 0x7c: '」', 0x7d: '『', 0x7e: '』', 0x83: 'ー',
+        0x84: 'ヶ', 0x88: '▼'}
+SMALLKANA = (0x89, 'ぁぃぅぇぉっゃゅょァィゥェォッャュョ')
+HIRA = 'あいうえおかがきぎくぐけげこごさざしじすずせぜそぞただちぢつづてでとどなにぬねのはばぱひびぴふぶぷへべぺほぼぽまみむめもやゆよらりるれろわをん'
+KATA = 'アイウエオカガキギクグケゲコゴサザシジスズセゼソゾタダチヂツヅテデトドナニヌネノハバパヒビピフブプヘベペホボポマミムメモヤユヨラリルレロワヲンヴ'
+
+
+def table():
+    m = {}
+    for base, s in SMALL.items():
+        for i, ch in enumerate(s):
+            m[base + i] = ch
+    m.update(SYMS)
+    for i, ch in enumerate(SMALLKANA[1]):
+        m[SMALLKANA[0] + i] = ch
+    for i, ch in enumerate(HIRA + KATA):
+        m[0xa0 + i] = ch
+    order = [int(l.split('\t')[0], 16) for l in open(os.path.join(TBL, 'kanji_order.tsv'))]
+    chars = []
+    for ln in open(os.path.join(TBL, 'kanji_read.txt'), encoding='utf-8'):
+        ln = ln.rstrip('\n')
+        if ln.startswith('#') or not ln:
+            continue
+        chars.extend(ln)
+    for code, ch in zip(order, chars):
+        if ch != '?':
+            m[code] = ch
+    return m
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--floor', type=float, default=0.80)
+    ap.add_argument('--out', default=os.path.join(ROOT, 'tbl', 'codes.tsv'))
     a = ap.parse_args()
-    auto = os.path.join(ROOT, 'tbl', 'auto.tsv')
-    if not os.path.exists(auto):
-        sys.exit('run python -X utf8 tools/mktbl.py first')
-    best = {}
-    for ln in open(auto, encoding='utf-8'):
-        code, ch, score = ln.rstrip('\n').split('\t')
-        c = int(code, 16)
-        s = float(score)
-        if c in best and best[c][1] >= s:
-            continue
-        best[c] = (ch, s)
-    rows, seen = [], {}
-    for code in sorted(best):
-        ch, s = best[code]
-        if code not in VERIFIED and s < a.floor:
-            continue
+    m = table()
+    seen = {}
+    for c, ch in sorted(m.items()):
         if ch in seen:
-            continue            # first code wins so the table stays one-to-one
-        seen[ch] = code
-        note = 'verified' if code in VERIFIED else '%.2f' % s
-        rows.append('%03x\t%s\t%s\n' % (code, ch, note))
-    out = os.path.join(ROOT, 'tbl', 'codes.tsv')
-    head = ['# Dragon Knight 4 (PS1) glyph code -> character.\n',
-            '# Built by tools/mktbl.py (match against MS Gothic) then tools/mkcodes.py;\n',
-            '# the third column is the match score, or "verified" for a code confirmed in game.\n',
-            '# Codes missing here are escaped as [XXXX] by tools/dk4tbl.py.  See docs/re/text.md.\n']
-    with open(out, 'w', encoding='utf-8', newline='\n') as f:
-        f.writelines(head + rows)
-    print('wrote %s (%d codes)' % (out, len(rows)))
+            raise SystemExit('duplicate %r: %03x %03x' % (ch, seen[ch], c))
+        seen[ch] = c
+    with open(a.out, 'w', encoding='utf-8', newline='\n') as f:
+        f.write('# Dragon Knight 4 (PS1) glyph code -> character.\n'
+                '# Built by tools/mkcodes.py: kana and symbols from the font layout, kanji read by eye\n'
+                '# from glyph sheets (tbl/kanji_read.txt). See docs/re/text.md.\n')
+        for c, ch in sorted(m.items()):
+            if ch not in seen or seen[ch] == c:
+                f.write('%03x\t%s\tread\n' % (c, ch))
+    print(len(m), 'codes')
 
 
 if __name__ == '__main__':

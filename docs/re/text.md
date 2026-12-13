@@ -19,26 +19,27 @@ Dispatcher 0x800138d4(code) - cell origin of each code (**verified** for code->u
 | 0x20-0x9f | 0x80013cd8 | 832 | 12 px: `u=(n%21)*12, v=(n//21)*16`, n=code-0x20 | 8-15 | digits, Latin, punctuation, kana |
 | 0xa0-0x13f | 0x80013c1c | 832 | 16x16: `u=(n&15)*16, v=(n&0xf0)+0x60` | 8-15 | kana |
 | 0x180-0x1ff | 0x80013b64 | 832 | 8 px wide, v=0xf0 | 8-15 | half width (**cell u not mapped**) |
-| 0x200-0x2ff | 0x80013968 | 896 | 16x16, `u=(n&15)*16, v=(n>>4&15)*16` | 1-7 | kanji |
-| 0x300-0x3ff | 0x80013968 | 832 | same | 1-7 | kanji |
-| 0x400-0x4ff | 0x80013968 | 896 | same | 8-15 | kanji |
-| 0x500-0x5ff | 0x80013968 | 960 | same | 8-15 | kanji/big Latin (**role unconfirmed**) |
+| 0x200-0x2ff | 0x80013968 | 896 | 16x16, `u=(n&15)*16, v=(n>>4&15)*16` | text CLUT | kanji |
+| 0x300-0x3ff | 0x80013968 | 832 | same | kanji CLUT | kanji |
+| 0x400-0x4ff | 0x80013968 | 896 | same | kanji CLUT | kanji |
+| 0x500-0x5ff | 0x80013968 | 960 | same | text CLUT | kanji (rare) |
 | >= 0x600 | 0x800138d4 high-nibble tree | - | - | - | script command, not a glyph |
 
-**Two fonts per page (verified 2026-12-13).** Each page is a 4bpp TIM, so a texel is a 4-bit value: shades
-1-7 hold one font and shades 8-15 the other. Rendering `value != 0` shows the two overlaid, which is what
-made page 832 look like nothing but kanji. Split it and page 832 reads as: **shades 1-7** = the kanji grid
-(codes 0x300-0x3ff), **shades 8-15** = the text font (digits, Latin upper and lower case, punctuation,
-hiragana あいうえお…, katakana アイウエオ…, then a few specials). Page 896: shades 1-7 = codes 0x200-0x2ff,
-shades 8-15 = codes 0x400-0x4ff. Page 960: shades 8-15 are the big digits and Latin of the title/menus.
+**Two fonts per page, split by CLUT (settled 2026-12-14).** Each page is a 4bpp TIM holding two fonts
+with drop shadows. The page-832 TIM's CLUT comes in row pairs: row 0 (text font) draws texels 6/8/9/10 as
+ink, row 1 (kanji font) draws 4/7/9/14; the other values are shadows (`fontps1.INK`). The earlier
+"shades 1-7 / 8-15" split mixed ink with shadow, which is why kanji came out as blobs.
+Page 832 text CLUT: 12 px cells `0..9 A..Z a..z 、。．・：？！‼⁉々―／～…“”（）［］「」『』 ー ヶ ▼` from code
+0x28, small kana ぁぃぅぇぉっゃゅょァィゥェォッャュョ from 0x89; then the 16x16 kana block from 0xa0 in plain
+JIS order (あいうえお…ん, アイウエオ…ンヴ, to 0x12e), then battle labels (AT DF RE MV SL UN, not text).
 Page 768 (`MWSET.PAC.01.00.00`) is the menu/UI page: ON/OFF/AUTO, NEW GAME, portraits, cursor.
 
-The code -> character table is `tbl/codes.tsv`, built by `tools/mktbl.py` (Dice overlap against MS Gothic
-at the same pixel size) and filtered by `tools/mkcodes.py`. **It is not finished**: about 90% of glyph
-tokens still escape as `[XXXX]`. Codes confirmed in game are marked `verified` in the table:
-0x74 `…`, 0x66 `、`, 0x67 `。`, 0x79 `［`, 0x7a `］`. The next work is to settle the 16x16 kana block, the
-0x10-0x1f set and the 0x180-0x1ff cells, then re-run the matcher; `work/analyze/glyphs.tsv` holds the
-measured code/u/v pairs (30 codes from the title/menu transition).
+The code -> character table `tbl/codes.tsv` is **complete** for every glyph code the script uses (1,129 codes,
+928 kanji): `tools/mkcodes.py` writes it from the layout rule above plus `tbl/kanji_read.txt`, kanji read by
+eye off `tools/glyphsheet.py` sheets. 658 kanji were confirmed against the SNES project's Japanese script on
+7,028 pages whose kana skeleton matches a SNES line (5 misreads fixed: 狭 貸 条 …); the rest are single reads,
+so a translator who meets a kanji that makes no sense should say so (`NOTE: kanji`). Script commands stay
+`[XXXX]` escapes; `[000A]` is the 14 px advance control.
 
 ## Text format (`script/`, `tools/dk4tbl.py`)
 Tokens below 0x600 are glyph codes; 0x0001 is a line break (written `\n`), 0x0002 waits for a button

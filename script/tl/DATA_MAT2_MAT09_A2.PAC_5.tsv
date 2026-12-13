@@ -113,7 +113,7 @@ DATA_MAT2_MAT09_A2.PAC_5.25.1	town	エト	ふーん……私のことを心配�
 DATA_MAT2_MAT09_A2.PAC_5.25.5	town	マルレーネ	もちろん、みんなです。	Everyone, of course.	
 DATA_MAT2_MAT09_A2.PAC_5.26.0	town	マルレーネ	あの……エトさん。	Um... Eto-san.	Um... Eto.
 DATA_MAT2_MAT09_A2.PAC_5.26.3	town	マルレーネ	なんでもありません……。	It's nothing...	
-DATA_MAT2_MAT09_A2.PAC_5.27.0	town	マルレーネ	私……エトさんのことが……\nわからなくなってきました。	I... I'm starting not to understand... you, Eto-san.	I... I'm starting not to understand... you, Eto.
+DATA_MAT2_MAT09_A2.PAC_5.27.0	town	マルレーネ	私……エトさんのことが……\nわからなくなってきました。	I... I don't know what to make of you anymore, Eto-san.	I... I'm starting not to understand... you, Eto.
 DATA_MAT2_MAT09_A2.PAC_5.28.0	town	ネレイド	あ、エトさん……。	Ah, Eto-san...	Ah, Eto...
 DATA_MAT2_MAT09_A2.PAC_5.28.1	town	エト	やあ、ネレイド……ちゃんと\n身体を休めてるか？	Hey, Nereid... are you resting properly?	
 DATA_MAT2_MAT09_A2.PAC_5.28.2	town	ネレイド	はい、エトさんのために身体を\n休めます。	Yes, I'll rest up for your sake, Eto-san.	Yes, I'll rest up for your sake, Eto.
@@ -383,7 +383,7 @@ DATA_MAT2_MAT09_A2.PAC_5.117.0	town	エト	みんな‼そろそろ出発する�
 DATA_MAT2_MAT09_A2.PAC_5.117.1	town	カケル	エトーっ‼	Etooo!!	
 DATA_MAT2_MAT09_A2.PAC_5.118.1	town	エト	この村の東にはブレイズの港街が\nあるぞ。そこをルシフォン軍から\n解放すれば……。	East of this village is the port town of Blaze. If we free it from Lushifon's army...	East of this village is the port town of Blaze. If we free it from Lushifon's army...
 DATA_MAT2_MAT09_A2.PAC_5.118.2	town	カケル	解放すれば？	If we free it?	
-DATA_MAT2_MAT09_A2.PAC_5.118.3	town	エト	（そうか……私達の乗った船が、\nドラゴンナイトに沈められて\nしまうんだ）	(I see... The ship we board gets sunk by the Dragon Knight.)	
+DATA_MAT2_MAT09_A2.PAC_5.118.3	town	エト	（そうか……私達の乗った船が、\nドラゴンナイトに沈められて\nしまうんだ）	(That's right... The ship we board gets sunk by the Dragon Knight.)	
 DATA_MAT2_MAT09_A2.PAC_5.118.4	town	カケル	どうしたの……エト？	What's wrong... Eto?	What's wrong... Eto?
 DATA_MAT2_MAT09_A2.PAC_5.118.5	town	エト	い、いや……とにかくブレイズの\n港街を、ルシフォン軍から\n奪い返すんだ‼	N-no... Anyway, we're taking the port town of Blaze back from Lushifon's army!!	
 DATA_MAT2_MAT09_A2.PAC_5.119.0	town	エト	いや……もう少し休んだほうが\nいいだろう。	No... we'd better rest a little longer.	No... we'd better rest a little longer.

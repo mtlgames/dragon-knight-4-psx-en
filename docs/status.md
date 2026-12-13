@@ -2,7 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate - in progress (phase 5 passed 2026-12-14: `python -X utf8 tools/check_boxes.py`).
+- **Phase:** 7. Insert, fit, check - next (phase 6 passed 2026-12-14: `python -X utf8 tools/check_phase6.py`).
+- **Next:** phase 7 = fresh build + `tools/check_phase7.py`; script changed since the last build (story r5/r6 fixes).
+  `docs/polish.md` has ~1000 unticked Minor items from the story pass (release gate, phase 9).
 - **Done:** phases 0-5 (RE notes `docs/re/`, debug tool `tools/debug/`, identity build, extraction, VWF + marker
   build + width gate). Phase 6 prep, 2026-12-14:
   - **Code table complete** (`tbl/codes.tsv`, `tools/mkcodes.py`, kanji read by eye in `tbl/kanji_read.txt`;
@@ -25,7 +27,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Story pass:** `batches.py chapters` -> `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters
   --glob "*.txt"` (01/02 excluded in MANIFEST.exclude); codex per chapter (prompt = brief + synopsis + glossary +
   chapter) -> `work/qa/story/reports/`, `qa_gate.py verdict`; translator agents apply Critical/Important
-  (`work/review/fix_story*.tsv`). Rounds: 1 (39 issue), 2 (32 issue, ~94 findings), 3 running.
+  (`work/review/fix_story*.tsv`). Rounds: 1 (39 issue), 2 (32), 3-5, 6 (17 issue of 25). Capped at round 6
+  (decisions D10): r6 findings applied (`fix_story_r6.tsv`, 19 fixed / 3 rejected, `work/review/r6/notes.md`),
+  chapters closed "fixed" (`verdicts/r6_fixed.tsv`). All 47 chapters ok/fixed.
 - **Phase 7 check:** `tools/check_phase7.py` (lint, gfx check, fresh build, per-file write ranges incl. EXE via
   armips on 00/FF images). Needs a build after the last edit.
 - **Phase 6 check:** `python -X utf8 tools/check_phase6.py` (lint + story manifest + reviews.tsv + graphics rows).

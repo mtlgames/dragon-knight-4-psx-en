@@ -391,7 +391,7 @@ DATA_MAT1_MAT10_A.PAC_3.109.7	town	カケル	……おや？	...Oh?	...Huh?
 DATA_MAT1_MAT10_A.PAC_3.109.8	town	エト	おやじゃないぜ……まったく。	Don't "oh" me... honestly.	Don't "huh" me... honestly.
 DATA_MAT1_MAT10_A.PAC_3.109.10	town	エト	お前、あの商人から変な薬を\n買っただろ。	You bought some weird medicine from that merchant, didn't you?	
 DATA_MAT1_MAT10_A.PAC_3.109.11	town	カケル	ヘレネ……何やってるの？	Helene... what are you doing?	
-DATA_MAT1_MAT10_A.PAC_3.109.12	town	ヘレネ	知らないっ‼	Hmph! I don't care!!	
+DATA_MAT1_MAT10_A.PAC_3.109.12	town	ヘレネ	知らないっ‼	Leave me alone!!	
 DATA_MAT1_MAT10_A.PAC_3.109.13	town	エト	ヘレネ、もう安心していいぞ。\n……いつものカケルに戻った\nみたいだ。	Helene, you can relax now. ...Looks like Kakeru's back to his usual self.	
 DATA_MAT1_MAT10_A.PAC_3.109.14	town	カケル	あははは……僕、なんかした\nみたいだねえ。	Ahahaha... looks like I did something, huh.	Ahahaha... looks like I did something, huh.
 DATA_MAT1_MAT10_A.PAC_3.110.0	town	ヘレネ	あっちに行って下さい、\nカケルさん。	Please go away, Kakeru-san.	
@@ -439,9 +439,9 @@ DATA_MAT1_MAT10_A.PAC_3.121.13	town	アンガス	どうだ……女の子を一�
 DATA_MAT1_MAT10_A.PAC_3.122.0	town	アンガス	ど、どうしたのだ……剣を握りしめて。	Wh-what's wrong... gripping your sword like that?	Wh-what's wrong... gripping your sword like that?
 DATA_MAT1_MAT10_A.PAC_3.122.2	town	アンガス	ま、待て……わかった。	W-wait... All right.	
 DATA_MAT1_MAT10_A.PAC_3.122.3	town	アンガス	マルレーネでもナターシャでもなくても\nいいぞ……他の女でもいい。	It doesn't have to be Marlene or Natasha... Any other woman is fine.	
-DATA_MAT1_MAT10_A.PAC_3.122.5	town	アンガス	い、いや、ちょっと待て……一応女の形を\nしてれば、誰でもいいぞ。	N-no, wait a moment... Anyone at all is fine, as long as she's at least shaped like a woman.	
-DATA_MAT1_MAT10_A.PAC_3.122.7	town	アンガス	わ、わかった……女の形をしてなくても\nいいぞ。	A-all right... She doesn't have to be shaped like a woman.	
-DATA_MAT1_MAT10_A.PAC_3.122.9	town	アンガス	わ、わ、わかった……女に見えればいいって。	A-a-all right... As long as she LOOKS like a woman, I said.	
+DATA_MAT1_MAT10_A.PAC_3.122.5	town	アンガス	い、いや、ちょっと待て……一応女の形を\nしてれば、誰でもいいぞ。	N-no, wait a moment... Anyone at all, as long as they're at least shaped like a woman.	
+DATA_MAT1_MAT10_A.PAC_3.122.7	town	アンガス	わ、わかった……女の形をしてなくても\nいいぞ。	A-all right... They don't even have to be shaped like a woman.	
+DATA_MAT1_MAT10_A.PAC_3.122.9	town	アンガス	わ、わ、わかった……女に見えればいいって。	A-a-all right... So long as they LOOK like a woman, then.	
 DATA_MAT1_MAT10_A.PAC_3.122.11	town	アンガス	わ、わかった……女はいらん……船も貸す。\n……これでどうだ？	A-all right... I don't need a woman... and I'll lend you the ship. ...How's that?	
 DATA_MAT1_MAT10_A.PAC_3.122.14	town	アンガス	お前……剣士をやめて、商人になった方が\nいいぞ。	You... you'd do better to quit being a swordsman and become a merchant.	
 DATA_MAT1_MAT10_A.PAC_3.123.0	town	アンガス	船は貸すが……私も一緒に乗るぞ。	I'll lend you the ship... but I'm coming aboard too.	
@@ -474,7 +474,7 @@ DATA_MAT1_MAT10_A.PAC_3.131.0	town	ラビット	僕を連れてってくれる�
 DATA_MAT1_MAT10_A.PAC_3.131.1	town	ラビット	うれしいにょ……君たちみたいな\n強い軍隊に入れるなんて、\n僕はラッキーだにょ。	I'm so happy, nyo... I'm lucky to get to join a strong army like yours, nyo.	
 DATA_MAT1_MAT10_A.PAC_3.132.0	town	ラビット	いつ出航するんだにょ？	When are we setting sail, nyo?	When are we setting sail-nyo?
 DATA_MAT1_MAT10_A.PAC_3.133.0	town	パウエル	拙者、ミシエルの街の\n出身でござる。	I hail from the town of Michiel, good sir.	I hail from the town of Michiel, I do.
-DATA_MAT1_MAT10_A.PAC_3.133.1	town	パウエル	他の軍隊に所ぞくしておりました\nが、その軍隊は拙者を残して\n全滅したでござる。	I was attached to another army, but that army was wiped out, leaving me alone.	
+DATA_MAT1_MAT10_A.PAC_3.133.1	town	パウエル	他の軍隊に所ぞくしておりました\nが、その軍隊は拙者を残して\n全滅したでござる。	I was once attached to another army, but alas, that army perished to the last man, leaving none but myself.	
 DATA_MAT1_MAT10_A.PAC_3.133.2	town	パウエル	拙者は仲間のかたきを討ちたいで\nござる……よろしく頼むでござる。	I wish to avenge my comrades... I humbly beg your favor, good sir.	
 DATA_MAT1_MAT10_A.PAC_3.134.0	town	パウエル	いつ出航するでござるか？	When shall we set sail, pray tell?	When shall we set sail, pray tell?
 DATA_MAT1_MAT10_A.PAC_3.135.1	town	カケル	違うってば……僕達は船に\n乗ってドラゴニア大陸に\n行くんだ。	No, I told you... We're taking a ship to the Dragonia continent.	
@@ -665,7 +665,7 @@ DATA_MAT1_MAT10_A.PAC_3.165.7	town	カケル	……子供じゃないもん。	.
 DATA_MAT1_MAT10_A.PAC_3.166.0	town	カケル	サラって神官だったんだよね。	Sara, you were a priestess, right?	
 DATA_MAT1_MAT10_A.PAC_3.166.2	town	カケル	魔法使いってすごいなあ。\n……サラのその数珠ってきれいだね。	Magic users are amazing... Hey, those prayer beads of yours are really pretty.	
 DATA_MAT1_MAT10_A.PAC_3.166.3	town	カケル	どうしたの？誰かにもらったとか……。	Where'd you get 'em? Did somebody give them to you...?	
-DATA_MAT1_MAT10_A.PAC_3.166.4	town	サラ	……父の形見なの……これ。	...They're my father's... a keepsake.	
+DATA_MAT1_MAT10_A.PAC_3.166.4	town	サラ	……父の形見なの……これ。	...They belonged to my father. They're all I have left of him.	
 DATA_MAT1_MAT10_A.PAC_3.166.5	town	カケル	ごめん……悪い事聞いちゃったね。	Sorry... I shouldn't have asked.	
 DATA_MAT1_MAT10_A.PAC_3.166.6	town	サラ	いいわよ別に。もうずいぶん前の話だしね。	It's fine, really. It was a long time ago.	
 DATA_MAT1_MAT10_A.PAC_3.166.7	town	サラ	父様が世界にあると言われる七つの宝玉を\n手に入れるため、旅に出たのよ。	Father went off on a journey to get the seven Orbs that are said to exist in this world.	

@@ -81,7 +81,7 @@ DATA_MAT1_MAT22_A.PAC_5.24.3	town	カロン	……そうすればきっと、\n�
 DATA_MAT1_MAT22_A.PAC_5.25.0	town	カロン	カケル殿……ルシフォンと私と、\n……どっちが好きだ？	Kakeru-dono... Lushifon or me... which do you like better?	
 DATA_MAT1_MAT22_A.PAC_5.25.2	town	カロン	だから聞いておるのだ。\n……ルシフォンと私とどっちが\n好きかと。	That is why I am asking. ...Which do you like better, Lushifon or me?	
 DATA_MAT1_MAT22_A.PAC_5.25.3	town	カケル	変な事を聞かないでよ。\n……もちろん、ルシフォンの方が\n好きだよ。	Don't ask weird stuff. ...Lushifon, of course.	
-DATA_MAT1_MAT22_A.PAC_5.25.5	town	カロン	死んでやるぅ。	Then I'll just die.	Then I'll just die.
+DATA_MAT1_MAT22_A.PAC_5.25.5	town	カロン	死んでやるぅ。	Then I'll just diiiie...!	Then I'll just die.
 DATA_MAT1_MAT22_A.PAC_5.26.0	town	カケル	カロンの方が好きだよ、\nルシフォンよりも。	I like you better, Charon, more than Lushifon.	I like you better, Charon, more than Lushifon.
 DATA_MAT1_MAT22_A.PAC_5.26.2	town	カロン	カケル殿……私は傷ついて\nしまったぞ。	Kakeru-dono... I have been deeply wounded.	Master Kakeru... I have been deeply wounded.
 DATA_MAT1_MAT22_A.PAC_5.27.0	town	カロン	ああ、心がさむい……。	Ah, my heart is so cold...	
@@ -233,11 +233,11 @@ DATA_MAT1_MAT22_A.PAC_5.78.3	town	カケル	……な、泣いてるの？	...A-
 DATA_MAT1_MAT22_A.PAC_5.78.4	town	ベイリット	……泣いてる？あたし……が。	...Crying? Me...?	
 DATA_MAT1_MAT22_A.PAC_5.78.5	town	ベイリット	あたしは……あたしは、\n……あああっ！	I... I... ...Aaahh!	
 DATA_MAT1_MAT22_A.PAC_5.79.0	town	カケル	ベイリット……	Bayrit...	
-DATA_MAT1_MAT22_A.PAC_5.80.0	town	ベイリット	あたしは……ロイドンを愛して\nなんかいない！そう、あたしは\nあの方に愛の全てを捧げたはず。	I... I don't love Roydon! That's right, I thought I'd given all my love to my master.	
+DATA_MAT1_MAT22_A.PAC_5.80.0	town	ベイリット	あたしは……ロイドンを愛して\nなんかいない！そう、あたしは\nあの方に愛の全てを捧げたはず。	I... I don't love Roydon! That's right, I gave all my love to my master... I know I did.	
 DATA_MAT1_MAT22_A.PAC_5.80.1	town	ベイリット	あたしは……あたしは\nベイリットなのよ！	I... I am Bayrit!	
 DATA_MAT1_MAT22_A.PAC_5.81.0	town	カケル	あれ？ベイリット、\nそんな所で何やってんの？	Huh? Bayrit, what are you doing over there?	
 DATA_MAT1_MAT22_A.PAC_5.83.0	town	ベイリット	あたしは……ロイドンを愛して\nなんかいなかった！	I... I never loved Roydon!	
-DATA_MAT1_MAT22_A.PAC_5.83.1	town	ベイリット	そうよ、あたしはあの方に愛の\n全てを捧げたはず……。	That's right, I thought I'd given all my love to my master...	
+DATA_MAT1_MAT22_A.PAC_5.83.1	town	ベイリット	そうよ、あたしはあの方に愛の\n全てを捧げたはず……。	That's right, I gave all my love to my master... I know I did...	
 DATA_MAT1_MAT22_A.PAC_5.83.2	town	ベイリット	もう……あたしを惑わすものは\nない……だってロイドンはもう\nいないのだから……。	Now... nothing can lead me astray... because Roydon is gone...	
 DATA_MAT1_MAT22_A.PAC_5.83.3	town	ベイリット	ロイドン……どうして……\nうっうっ……。	Roydon... why... *sob, sob*...	
 DATA_MAT1_MAT22_A.PAC_5.85.1	town	ベイリット	……うるさいわね。\nあっちに行ってちょうだい。	...Be quiet. Go away.	
@@ -381,14 +381,14 @@ DATA_MAT1_MAT22_A.PAC_5.122.6	town	カケル	じゃあそれでいいじゃな�
 DATA_MAT1_MAT22_A.PAC_5.122.7	town	ビアンカ	……でも、王家に生まれたというだけで、\n周囲が私を見る目は、常にせんぼうと嫉妬、	...But simply because I was born royal, the eyes of those around me are always full of envy and jealousy,	
 DATA_MAT1_MAT22_A.PAC_5.122.8	town	ビアンカ	そして欲望にまみれています。	and steeped in desire.	
 DATA_MAT1_MAT22_A.PAC_5.122.9	town	ビアンカ	王女として、気品と公平をもって全てに\n接する義務をまっとうしなければ\nいけないのです。	As a princess, I must fulfill my duty to treat everyone with dignity and fairness.	
-DATA_MAT1_MAT22_A.PAC_5.122.10	town	ビアンカ	私に甘える権利は……ありません。	I have no right... to lean on anyone.	
+DATA_MAT1_MAT22_A.PAC_5.122.10	town	ビアンカ	私に甘える権利は……ありません。	I have no right... to be pampered.	
 DATA_MAT1_MAT22_A.PAC_5.122.12	town	ビアンカ	お忍びで街に出掛けた時……そこで見かける\n子供達と親のあたたかいきずな……	When I slipped out into town in secret... the warm bond I saw between the children and their parents there...	
 DATA_MAT1_MAT22_A.PAC_5.122.13	town	ビアンカ	それがどんなにうらやましかったか……	How I envied it...	
-DATA_MAT1_MAT22_A.PAC_5.122.15	town	カケル	A：……ごめん。\nB：それはきっと甘えだよ。\nC：元気を出してよ。	A: ...I'm sorry.\nB: You're just being spoiled.\nC: Cheer up.	
+DATA_MAT1_MAT22_A.PAC_5.122.15	town	カケル	A：……ごめん。\nB：それはきっと甘えだよ。\nC：元気を出してよ。	A: ...I'm sorry.\nB: You just want to be pampered.\nC: Cheer up.	
 DATA_MAT1_MAT22_A.PAC_5.123.0	town	カケル	……ご、ごめん。\nビアンカの気持ちも知らずに僕は……。	...I-I'm sorry. I didn't know how you felt, Bianca, and I...	
 DATA_MAT1_MAT22_A.PAC_5.123.2	town	ビアンカ	聞いていただいただけでも……何だか\n心に詰まっていた物がなくなった様な……\nそんな気がしますわ。	Just having you listen... somehow I feel as if what was weighing on my heart is gone...	
 DATA_MAT1_MAT22_A.PAC_5.123.3	town	カケル	ほんと？ならいいんだけど……ね。	Really? Then I guess that's okay... right.	
-DATA_MAT1_MAT22_A.PAC_5.124.0	town	カケル	それはきっと甘えだよ。	You're just being spoiled.	
+DATA_MAT1_MAT22_A.PAC_5.124.0	town	カケル	それはきっと甘えだよ。	You just want to be pampered.	
 DATA_MAT1_MAT22_A.PAC_5.124.1	town	カケル	ビアンカの両親だって\nビアンカを愛しているはずだよ。	I bet your parents love you too, Bianca.	
 DATA_MAT1_MAT22_A.PAC_5.124.2	town	ビアンカ	知ったような事は言わないでください‼	Don't talk as if you understand!!	
 DATA_MAT1_MAT22_A.PAC_5.124.3	town	ビアンカ	そ、そんな事はわかっているんです！\nだから……っ‼	I-I know that already! That's why...!!	

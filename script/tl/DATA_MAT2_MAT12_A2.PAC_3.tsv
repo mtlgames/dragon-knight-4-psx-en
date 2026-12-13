@@ -159,11 +159,11 @@ DATA_MAT2_MAT12_A2.PAC_3.27.1	town	エト	カルタス……だいぶ保存食�
 DATA_MAT2_MAT12_A2.PAC_3.27.2	town	カルタス	ふうふうふう……\nエト、かんそうさせた果物でも\nまとまると重くなるもんだな。	Huff, huff, huff... Eto, even dried fruit gets heavy when there's a lot of it.	
 DATA_MAT2_MAT12_A2.PAC_3.27.3	town	エト	がんばってくれ……誰かが私達を\n見つけてくれるまで、\nなんとしても生きのびないとな。	Keep at it... Until someone finds us, we have to survive no matter what.	
 DATA_MAT2_MAT12_A2.PAC_3.27.4	town	カルタス	そのとおりだぜ。	That's right.	
-DATA_MAT2_MAT12_A2.PAC_3.27.5	town	カルタス	……せっかくここまでがんばって\nきたのに、ここでつちに返る\nなんてシャレにならないよ。	...We've worked so hard to get this far. Returning to dust here would be no joke.	
+DATA_MAT2_MAT12_A2.PAC_3.27.5	town	カルタス	……せっかくここまでがんばって\nきたのに、ここでつちに返る\nなんてシャレにならないよ。	...We've worked so hard to get this far. Ending up six feet under on this island would be no joke.	
 DATA_MAT2_MAT12_A2.PAC_3.28.0	town	カルタス	なあ……エトってさ、\nよくマルレーネと話を\nしてるだろ？	Hey... Eto, you talk with Marlene a lot, don't you?	
 DATA_MAT2_MAT12_A2.PAC_3.28.2	town	カルタス	変なことを聞くけどさ……\nあれって、何を話してるんだ？	This is a weird thing to ask, but... what do you two talk about?	
 DATA_MAT2_MAT12_A2.PAC_3.28.3	town	エト	大した話しじゃない……\nカルタスが話した時と、\n同じようなもんだろう。	Nothing much... Probably about the same as when you talked with her, Cartas.	
-DATA_MAT2_MAT12_A2.PAC_3.28.4	town	カルタス	……俺と話した時と同じか。\n……じゃあ、\n何も話してないってことだぜ。	...Same as when she talked with me, huh. ...So that means you don't talk about anything.	
+DATA_MAT2_MAT12_A2.PAC_3.28.4	town	カルタス	……俺と話した時と同じか。\n……じゃあ、\n何も話してないってことだぜ。	...Same as when she talked with me, huh. ...Then you two don't talk at all.	
 DATA_MAT2_MAT12_A2.PAC_3.29.0	town	カルタス	ふうふうふう……この仕事が\n終わったら、ひと泳ぎするか。	Phew, phew, phew... Once this job's done, maybe I'll go for a swim.	
 DATA_MAT2_MAT12_A2.PAC_3.30.0	town	カロン	エト殿……騎士である私が雑草を\nかるなんて思いもよらなかったぞ。	Eto-dono... I never imagined that I, a knight, would be cutting weeds.	
 DATA_MAT2_MAT12_A2.PAC_3.30.1	town	エト	すまないな、カロン……これも\nみんなが生活しやすくするためだ。	Sorry, Charon... This is all to make life easier for everyone.	Sorry, Charon... This is all to make life easier for everyone.
@@ -199,7 +199,7 @@ DATA_MAT2_MAT12_A2.PAC_3.37.4	town	ゴロンゴン	そう聞かれると不思�
 DATA_MAT2_MAT12_A2.PAC_3.38.0	town	ゴロンゴン	う～ん、ゴロンゴンバナナか……\nよすぎるぜ、まったく。	Ooh, the Gorongon Banana... Man, that's just too good.	
 DATA_MAT2_MAT12_A2.PAC_3.39.1	town	エト	パンドラ……なんだよ、ため息\nなんかついて。	Pandora... what's with the sighing?	Pandora... what's with the sighing?
 DATA_MAT2_MAT12_A2.PAC_3.39.2	town	パンドラ	カケルにも話したんだけど……\nこの島にいると、ルシフォンに\n対する怒りを忘れちゃいそう。	I told Kakeru this too, but... being on this island, I feel like I might forget my anger at Lushifon.	
-DATA_MAT2_MAT12_A2.PAC_3.39.4	town	パンドラ	だからこうやって、お父さんが\n殺された時のことを\n思い出してるの。	So I'm remembering the time my father was killed, like this.	
+DATA_MAT2_MAT12_A2.PAC_3.39.4	town	パンドラ	だからこうやって、お父さんが\n殺された時のことを\n思い出してるの。	So I sit here like this and make myself remember the day my father was killed.	
 DATA_MAT2_MAT12_A2.PAC_3.39.7	town	パンドラ	あはははは……カケルと同じこと\nを言うのね。	Ahahahaha... You say the same thing as Kakeru.	Ahahaha... You say the same thing as Kakeru.
 DATA_MAT2_MAT12_A2.PAC_3.39.8	town	エト	カケルと？	As Kakeru?	And Kakeru?
 DATA_MAT2_MAT12_A2.PAC_3.39.9	town	パンドラ	ええ、同じように海を見て、\nお父さんのことを思い出してたら	Yes. I was looking at the sea just like this, remembering my father,	
@@ -221,9 +221,9 @@ DATA_MAT2_MAT12_A2.PAC_3.45.1	town	エト	クラリスが洗濯をしてると�
 DATA_MAT2_MAT12_A2.PAC_3.45.2	town	クラリス	ちぇっ、何を言ってるんだよ……\n洗濯しろって言ったのはエトじゃ\nないか。	Tch, what're you talking about... You're the one who told me to do the laundry, Eto.	
 DATA_MAT2_MAT12_A2.PAC_3.45.3	town	エト	そうだったか？	Did I?	Did I?
 DATA_MAT2_MAT12_A2.PAC_3.45.4	town	クラリス	だいたいさ、みんなだって\nひどいんだぜ。	And anyway, everyone else is just as mean.	
-DATA_MAT2_MAT12_A2.PAC_3.45.5	town	クラリス	……私が洗濯をしてるのは、\nエトが飲み水を確保するため\nだって言いやがる。	...They keep saying I'm only doing laundry because Eto wants to secure drinking water.	
-DATA_MAT2_MAT12_A2.PAC_3.45.6	town	エト	飲み水を確保するため？	To secure drinking water?	
-DATA_MAT2_MAT12_A2.PAC_3.45.7	town	クラリス	だからあ、雨を降らせるため\nだろ？	I mean, to make it rain, right?	
+DATA_MAT2_MAT12_A2.PAC_3.45.5	town	クラリス	……私が洗濯をしてるのは、\nエトが飲み水を確保するため\nだって言いやがる。	...They keep saying I'm only doing laundry because Eto wants us to have drinking water.	
+DATA_MAT2_MAT12_A2.PAC_3.45.6	town	エト	飲み水を確保するため？	Drinking water?	
+DATA_MAT2_MAT12_A2.PAC_3.45.7	town	クラリス	だからあ、雨を降らせるため\nだろ？	Duh! 'Cause me doing laundry is bound to make it rain, right?	
 DATA_MAT2_MAT12_A2.PAC_3.46.0	town	クラリス	じゃぶじゃぶじゃぶ……ちっ、\nいくら洗っても終りやしない。	Scrub scrub scrub... Tch, no matter how much I wash, it never ends.	
 DATA_MAT2_MAT12_A2.PAC_3.46.1	town	エト	クラリス、きっと結婚した時に\n役立つぞ。	Clarice, this'll surely come in handy when you get married.	
 DATA_MAT2_MAT12_A2.PAC_3.46.2	town	クラリス	……ばーか……私は、だんなさん\nに洗濯をしてもらうんだよ。	...Dummy... I'm gonna have my husband do the laundry.	
@@ -384,8 +384,8 @@ DATA_MAT2_MAT12_A2.PAC_3.91.4	town	エト	もてる事と、女性にたいし�
 DATA_MAT2_MAT12_A2.PAC_3.91.5	town	マルレーネ	それは……そうかもしれません……。	That... may be so...	
 DATA_MAT2_MAT12_A2.PAC_3.91.6	town	エト	私は、女性にたいしては常に真面目に\n接してきたつもりだが……	I believe I've always treated women sincerely...	
 DATA_MAT2_MAT12_A2.PAC_3.91.7	town	エト	マルレーネはそう思ってはくれないのか？	Don't you see it that way, Marlene?	
-DATA_MAT2_MAT12_A2.PAC_3.91.8	town	マルレーネ	エトさんの言うとおりかもしれません……\nでも……感情が納得しないんです。	You may be right, Eto-san... But my feelings won't accept it.	
-DATA_MAT2_MAT12_A2.PAC_3.91.9	town	エト	感情が？	Your feelings?	
+DATA_MAT2_MAT12_A2.PAC_3.91.8	town	マルレーネ	エトさんの言うとおりかもしれません……\nでも……感情が納得しないんです。	You may be right, Eto-san... But my heart won't accept it.	
+DATA_MAT2_MAT12_A2.PAC_3.91.9	town	エト	感情が？	Your heart?	
 DATA_MAT2_MAT12_A2.PAC_3.92.0	town	エト	何か誤解してるんじゃないのか？	Aren't you misunderstanding something?	
 DATA_MAT2_MAT12_A2.PAC_3.92.1	town	マルレーネ	誤解……？一体私が何を\n誤解していると言うのですか？	Misunderstanding...? Just what is it you think I'm misunderstanding?	
 DATA_MAT2_MAT12_A2.PAC_3.92.2	town	エト	いや……何とは言わないが……。	Well... I won't say what, but...	

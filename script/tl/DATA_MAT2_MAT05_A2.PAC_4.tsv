@@ -241,7 +241,7 @@ DATA_MAT2_MAT05_A2.PAC_4.44.0	town	パンドラ	エト……よろしく頼む�
 DATA_MAT2_MAT05_A2.PAC_4.45.2	town	メイフェア	クラリスはどこに行ったの\nかしら？	Where could Clarice have gone?	Where could Clarice have gone?
 DATA_MAT2_MAT05_A2.PAC_4.46.0	town	メイフェア	私を一人にするなんて……\nひどいわ。	Leaving me all alone... How cruel.	
 DATA_MAT2_MAT05_A2.PAC_4.47.0	town	メイフェア	私達姉妹はルシフォンの軍隊に\n捕らわれていたのです……	My sister and I were held captive by Lushifon's army...	
-DATA_MAT2_MAT05_A2.PAC_4.47.1	town	メイフェア	誰かに助けられたまではよかった\nのですが、トリアノンの村に\n帰ったら……仲間は皆殺しに\nされてました。	Someone rescued us, which was well and good, but when we returned to the village of Trianon... our people had all been slaughtered.	
+DATA_MAT2_MAT05_A2.PAC_4.47.1	town	メイフェア	誰かに助けられたまではよかった\nのですが、トリアノンの村に\n帰ったら……仲間は皆殺しに\nされてました。	We were lucky enough to be rescued, but when we returned to the village of Trianon... our people had all been slaughtered.	
 DATA_MAT2_MAT05_A2.PAC_4.47.2	town	メイフェア	森に逃げた仲間達を集め、弓術隊\nを作りました。どこかの軍隊に\n入れてもらえるといいのですが。	I gathered the comrades who had fled into the forest and formed an Archery Squad. I hope some army will take us in.	
 DATA_MAT2_MAT05_A2.PAC_4.49.1	town	エト	一つ聞きたいことがあるんだが\n……君はトリアノンの村の出身\nだろう？	There's one thing I'd like to ask... You're from the village of Trianon, aren't you?	
 DATA_MAT2_MAT05_A2.PAC_4.49.2	town	メイフェア	ええ……そうですけど。	Yes... that's right, but...	
@@ -440,7 +440,7 @@ DATA_MAT2_MAT05_A2.PAC_4.129.10	town	エト	は、ははははっ‼つ、つま
 DATA_MAT2_MAT05_A2.PAC_4.129.11	town	ナターシャ	なーんだ……あーあ、カケルも早く\nそのくらいの歳になってくれないかしら？	Oh, is that all... Sigh, I wish Kakeru would hurry up and get to be about that age.	
 DATA_MAT2_MAT05_A2.PAC_4.129.13	town	ナターシャ	カケルが大人だときっと\nケンカしないですむと思うの……。	If Kakeru were a grown-up, I'm sure we wouldn't have to fight...	
 DATA_MAT2_MAT05_A2.PAC_4.129.14	town	エト	でもナターシャも大人になるって事だぞ？	But that means you'd be a grown-up too, Natasha.	
-DATA_MAT2_MAT05_A2.PAC_4.129.15	town	ナターシャ	……それもそうね。じゃあカケルだけが\n大人になってくれればいいんだわ‼	...That's true. Then it's fine if only Kakeru grows up!!	
+DATA_MAT2_MAT05_A2.PAC_4.129.15	town	ナターシャ	……それもそうね。じゃあカケルだけが\n大人になってくれればいいんだわ‼	...That's true. Then Kakeru's the only one who has to grow up!!	
 DATA_MAT2_MAT05_A2.PAC_4.129.16	town	エト	……。\n（女のカンはするどい……‼）	...... (A woman's intuition is sharp...!!)	
 DATA_MAT2_MAT05_A2.PAC_4.130.0	town	エト	大丈夫だったか、ネレイド？	Are you all right, Nereid?	
 DATA_MAT2_MAT05_A2.PAC_4.130.1	town	ネレイド	エ、エトさんっ‼\nさっきはありがとうございました。	E-Eto-san!! Thank you for earlier.	
@@ -454,7 +454,7 @@ DATA_MAT2_MAT05_A2.PAC_4.130.8	town	エト	ネレイド、あいつには気を�
 DATA_MAT2_MAT05_A2.PAC_4.130.9	town	エト	あいつはある意味で\nルシフォン軍より恐ろしいからな。	In a way, he's scarier than Lushifon's army.	
 DATA_MAT2_MAT05_A2.PAC_4.130.10	town	ネレイド	……は、はあ。	...O-okay.	
 DATA_MAT2_MAT05_A2.PAC_4.131.0	town	エト	ん？どうしたんだネプチューン。\nさっきの事、まだ気にしているのか？	Hm? What's wrong, Neptune? Still bothered about earlier?	
-DATA_MAT2_MAT05_A2.PAC_4.131.1	town	ネプチューン	うん、やっぱり……ね。\n心がいたむって言うか……やりきれないの。	Yeah, I guess so... It kind of hurts my heart... I just can't stand it.	
+DATA_MAT2_MAT05_A2.PAC_4.131.1	town	ネプチューン	うん、やっぱり……ね。\n心がいたむって言うか……やりきれないの。	Yeah... I guess I still am. My heart aches... I just can't bear it.	
 DATA_MAT2_MAT05_A2.PAC_4.131.2	town	エト	はっはっはっ、もう気にするな。	Hahaha, don't worry about it anymore.	
 DATA_MAT2_MAT05_A2.PAC_4.131.3	town	エト	そんなに気落ちしている\nネプチューンを見たら、みんな心配するぞ。	If everyone sees you this down, Neptune, they'll worry.	
 DATA_MAT2_MAT05_A2.PAC_4.131.4	town	ネプチューン	……でも。	...But...	

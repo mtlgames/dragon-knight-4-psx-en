@@ -45,7 +45,7 @@ DATA_MAT1_MAT17_A.PAC_3.6.4	town	ラスカス	……それ以外の人間など�
 DATA_MAT1_MAT17_A.PAC_3.6.5	town	カケル	ほーら、僕の言った通りさ。	See? Just like I said.	
 DATA_MAT1_MAT17_A.PAC_3.6.6	town	カケル	ルシフォンはドラゴンナイトだ、\nだからルシフォン軍に\n仕えてるんだろ？	Lushifon's a Dragon Knight, so you serve Lushifon's army, right?	Lushifon's a Dragon Knight, so you serve Lushifon's army, right?
 DATA_MAT1_MAT17_A.PAC_3.6.7	town	ラスカス	はっきり言っておこう、\nルシフォンはドラゴンナイトでは\nない。	Let me make this clear: Lushifon is not a Dragon Knight.	
-DATA_MAT1_MAT17_A.PAC_3.6.8	town	ラスカス	……我々ホワイトドラゴンの\n一族は、本物のドラゴンナイト様\nをかぎわける能力を持っている。	...We of the White Dragon clan have the power to sense a true Dragon Knight-sama.	
+DATA_MAT1_MAT17_A.PAC_3.6.8	town	ラスカス	……我々ホワイトドラゴンの\n一族は、本物のドラゴンナイト様\nをかぎわける能力を持っている。	...We of the White Dragon clan can sniff out a true Dragon Knight-sama.	
 DATA_MAT1_MAT17_A.PAC_3.6.9	town	カケル	じゃあどうして、あいつらは\nドラゴンの背中に乗ってるんだよ。	Then how come those guys are riding on dragons' backs?	
 DATA_MAT1_MAT17_A.PAC_3.6.10	town	ラスカス	だから違う種族だと言ったのだ。	That is why I said they are a different breed.	
 DATA_MAT1_MAT17_A.PAC_3.6.11	town	ラスカス	……やつらにとって、ルシフォン\nがドラゴンナイトであろうが\nなかろうが関係ない事なのだ。	...To them, it does not matter whether Lushifon is a Dragon Knight or not.	
@@ -398,7 +398,7 @@ DATA_MAT1_MAT17_A.PAC_3.95.2	town	サイレス	しっしっしっ、あっちに
 DATA_MAT1_MAT17_A.PAC_3.96.1	town	サイレス	お前……まさか……。	You... could it be...	You... could it be...
 DATA_MAT1_MAT17_A.PAC_3.96.3	town	サイレス	ふん……まさかな。	Hmph... no, surely not.	Hmph... no, surely not.
 DATA_MAT1_MAT17_A.PAC_3.97.0	town	サイレス	あっちに……行って下さい。	Please... go away.	
-DATA_MAT1_MAT17_A.PAC_3.97.3	town	サイレス	あっちに……行け。	Go... over there.	Go... over there.
+DATA_MAT1_MAT17_A.PAC_3.97.3	town	サイレス	あっちに……行け。	Go... away.	Go... over there.
 DATA_MAT1_MAT17_A.PAC_3.98.0	town	マハト	おい……洞窟の入口に近づくな。	Hey... stay away from the cave entrance.	
 DATA_MAT1_MAT17_A.PAC_3.98.1	town	セイル	わかってる……\n中には絶対に入らないよ。	I know... I'd never go inside.	
 DATA_MAT1_MAT17_A.PAC_3.99.0	town	マハト	ま、また来たのか？	Y-you came back?	

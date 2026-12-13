@@ -36,12 +36,12 @@ DATA_MAT1_MAT21_A.PAC_3.9.6	town	ナターシャ	だって、このままカケ�
 DATA_MAT1_MAT21_A.PAC_3.10.0	town	エト	な、なんだカケル……そこに\nいたのか。	W-what, Kakeru... you were there?	W-what, Kakeru... you were there?
 DATA_MAT1_MAT21_A.PAC_3.10.1	town	カケル	ねえねえ、何を話してたの？\n……僕がかわいそうとか言って\nなかった？	Hey, hey, what were you talking about? ...Weren't you saying something about feeling sorry for me?	
 DATA_MAT1_MAT21_A.PAC_3.10.2	town	ナターシャ	カケル、私が説明してあげるわ。	Kakeru, I'll explain it to you.	Kakeru, I'll explain it to you.
-DATA_MAT1_MAT21_A.PAC_3.10.3	town	エト	ナターシャ、本気で怒るぞ。	Natasha, I will get truly angry.	Natasha, I will get truly angry.
+DATA_MAT1_MAT21_A.PAC_3.10.3	town	エト	ナターシャ、本気で怒るぞ。	Natasha, I'm warning you. I really will lose my temper.	Natasha, I will get truly angry.
 DATA_MAT1_MAT21_A.PAC_3.11.0	town	エト	ははは……いい天気だな、カケル。	Hahaha... lovely weather, eh, Kakeru?	Hahaha... lovely weather, eh, Kakeru?
 DATA_MAT1_MAT21_A.PAC_3.11.1	town	カケル	なんか……わざとらしいなあ。	That's kinda... fake.	That's kinda... fake.
 DATA_MAT1_MAT21_A.PAC_3.12.0	town	ナターシャ	カケル、いいことを教えて\nあげるわ……とっても大事な事。	Kakeru, I'll tell you something good... something really important.	
 DATA_MAT1_MAT21_A.PAC_3.12.1	town	エト	おいおい、まだ私の言うことが\nわからないのか？	Now, now, do you still not understand what I'm telling you?	
-DATA_MAT1_MAT21_A.PAC_3.12.3	town	エト	そうか……ナターシャは、私を\n本気で怒らせたいのだな。	I see... Natasha, you truly wish to make me angry.	I see... Natasha, you truly wish to make me angry.
+DATA_MAT1_MAT21_A.PAC_3.12.3	town	エト	そうか……ナターシャは、私を\n本気で怒らせたいのだな。	I see... So you really do want to make me angry, Natasha.	I see... Natasha, you truly wish to make me angry.
 DATA_MAT1_MAT21_A.PAC_3.14.0	town	ナターシャ	カケル……誤解しないでね。	Kakeru... please don't get the wrong idea.	Kakeru... please don't get the wrong idea.
 DATA_MAT1_MAT21_A.PAC_3.15.0	town	カケル	マルレーネ……海を見てるの？	Marlene... are you looking at the sea?	Marlene... are you looking at the sea?
 DATA_MAT1_MAT21_A.PAC_3.15.2	town	カケル	マルレーネったら。	Marlene, c'mon.	Marlene, c'mon.
@@ -250,7 +250,7 @@ DATA_MAT1_MAT21_A.PAC_3.81.0	town	カケル	（あ……ベイリットだ）	(O
 DATA_MAT1_MAT21_A.PAC_3.81.1	town	ベイリット	そんな……あたしが……\nひかれている？\nあんな……軟弱者に？	No way... me... attracted? To a... wimp like that?	
 DATA_MAT1_MAT21_A.PAC_3.81.2	town	ベイリット	ありえない！あたしはあの方に\n全ての愛を捧げた身、あの方の\nどれい……それが他の男に\nひかれるなど‼	Impossible! I've given all my love to my master, I'm my master's slave... and I'm drawn to another man?!	
 DATA_MAT1_MAT21_A.PAC_3.81.3	town	ベイリット	ベイリット！お前はあの方の愛を\n得るためなら、どんなことでも\nするのではなかったの⁉	Bayrit! Weren't you going to do anything at all to win your master's love?!	
-DATA_MAT1_MAT21_A.PAC_3.81.4	town	ベイリット	それが……それが……\nこのザマは何⁉	And yet... and yet... what is this sorry state?!	
+DATA_MAT1_MAT21_A.PAC_3.81.4	town	ベイリット	それが……それが……\nこのザマは何⁉	And yet... and yet... what's become of you?!	
 DATA_MAT1_MAT21_A.PAC_3.81.5	town	ベイリット	あたしは……あたしは……。	I... I...	
 DATA_MAT1_MAT21_A.PAC_3.81.6	town	カケル	（なんか……声をかけづらいな\n……そっとしておこう）	(Somehow... it's hard to talk to her... I'll leave her alone.)	
 DATA_MAT1_MAT21_A.PAC_3.82.0	town	ベイリット	……恋？そんなバカな！\nあたしは……あたしは……。	...Love? That's ridiculous! I... I...	

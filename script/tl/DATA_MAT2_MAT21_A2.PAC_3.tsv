@@ -80,7 +80,7 @@ DATA_MAT2_MAT21_A2.PAC_3.12.44	town	エト	みんな殺され、カケルだけ�
 DATA_MAT2_MAT21_A2.PAC_3.12.45	town	ナターシャ	カケルだけ……生き残るの？	Only Kakeru... survives?	
 DATA_MAT2_MAT21_A2.PAC_3.12.46	town	エト	そう……そして再びエトとなったカケルが、\nレイモンド王国に降り立つんだ。	Yes... and then Kakeru, having become Eto, sets foot in the Kingdom of Raymond once again.	
 DATA_MAT2_MAT21_A2.PAC_3.12.48	town	エト	どこかで過去を変えなければ、永遠に\n同じことの繰り返しだ。	Unless the past is changed somewhere, the same thing will repeat forever.	
-DATA_MAT2_MAT21_A2.PAC_3.12.49	town	エト	……あんな悲しい光景を見るのは、\n私だけでたくさんだ。\n[A0FF][A801][A900]［ナターシャ］\nごめんなさい……エト。	...It's enough that I had to see something that sad. No one else should ever have to.\n[A0FF][A801][A900]［Natasha］\nI'm sorry... Eto.	
+DATA_MAT2_MAT21_A2.PAC_3.12.49	town	エト	……あんな悲しい光景を見るのは、\n私だけでたくさんだ。\n[A0FF][A801][A900]［ナターシャ］\nごめんなさい……エト。	...It's enough that I had to see something that sad. No one else should have to.\n[A0FF][A801][A900]［Natasha］\nI'm sorry... Eto.	
 DATA_MAT2_MAT21_A2.PAC_3.12.50	town	エト	ナターシャ、わかって\nくれたんだね。	Natasha, you understand, then.	
 DATA_MAT2_MAT21_A2.PAC_3.12.51	town	ナターシャ	私、自分のことばかり考えてて、\n……あなたがそんな悲しい思いを\nしてるなんて知らなかった。	I was only thinking about myself... I never knew you were carrying such sad memories.	
 DATA_MAT2_MAT21_A2.PAC_3.12.52	town	エト	本当は言うべきことではなかった\nのだが……。	The truth is, I should never have told you...	The truth is, I should never have told you...
@@ -288,7 +288,7 @@ DATA_MAT2_MAT21_A2.PAC_3.88.3	town	ベイリット	……あ⁉	...Ah?!
 DATA_MAT2_MAT21_A2.PAC_3.88.4	town	ロイドン	誰が魔族なんだい？	Who's a demon?	
 DATA_MAT2_MAT21_A2.PAC_3.88.5	town	サラ	あ……それは……。	Ah... well, that's...	
 DATA_MAT2_MAT21_A2.PAC_3.88.6	town	ベイリット	や……やめ……！	D... don't...!	
-DATA_MAT2_MAT21_A2.PAC_3.88.7	town	サラ	フンっ、このベイリットよ！	Hmph, it's her, Bayrit!	
+DATA_MAT2_MAT21_A2.PAC_3.88.7	town	サラ	フンっ、このベイリットよ！	Hmph! Bayrit here, that's who!	
 DATA_MAT2_MAT21_A2.PAC_3.89.0	town	エト	よせ！やめないかサラ！	Enough! Stop it, Sara!	
 DATA_MAT2_MAT21_A2.PAC_3.89.1	town	サラ	くっ……。	Ngh...	
 DATA_MAT2_MAT21_A2.PAC_3.90.2	town	エト	ロ、ロイドン……実はな……。	R-Roydon... the truth is...	
@@ -317,7 +317,7 @@ DATA_MAT2_MAT21_A2.PAC_3.90.27	town	エト	ああ、わかった。	Yes, I will.
 DATA_MAT2_MAT21_A2.PAC_3.91.0	town	ベイリット	ロイドン……あなたって人は……。	Roydon... you really are...	
 DATA_MAT2_MAT21_A2.PAC_3.92.0	town	ベイリット	ああ……あたしは……\nロイドンが好き……	Ah... I... I love Roydon...	
 DATA_MAT2_MAT21_A2.PAC_3.92.1	town	ベイリット	では……ルシフォン様に対する\n気持ちは⁉この気持ちは……\nうそだというの？わからない……。	Then... what about my feelings for Lushifon-sama?! Are those feelings... a lie? I don't know...	
-DATA_MAT2_MAT21_A2.PAC_3.92.2	town	エト	（魔族といっても……人を愛する\n気持ちは我々と変わりはしない。\n……そうだとも）	(Demon or not... the feeling of loving someone is no different from ours. ...That's right.)	
+DATA_MAT2_MAT21_A2.PAC_3.92.2	town	エト	（魔族といっても……人を愛する\n気持ちは我々と変わりはしない。\n……そうだとも）	(Demon or not... they love just as we do. ...Yes, of course they do.)	
 DATA_MAT2_MAT21_A2.PAC_3.93.0	town	ロイドン	エト……僕は決心したよ。	Eto... I've made up my mind.	Eto... I've made up my mind.
 DATA_MAT2_MAT21_A2.PAC_3.93.1	town	エト	決心したって……何をだ？	Made up your mind... about what?	
 DATA_MAT2_MAT21_A2.PAC_3.93.2	town	ロイドン	決まってるじゃないか。\n僕も君達と一緒に闘うんだ。	Isn't it obvious? I'm going to fight alongside you all.	
@@ -538,7 +538,7 @@ DATA_MAT2_MAT21_A2.PAC_3.144.0	town	エト	ナターシャ、どうしたんだ�
 DATA_MAT2_MAT21_A2.PAC_3.144.2	town	エト	……にしては元気がないぞ？	...You don't seem very lively, though.	
 DATA_MAT2_MAT21_A2.PAC_3.144.3	town	ナターシャ	エト……あなたの心のつらさを少しでも\n分かってあげられたら……って思うけど……。	Eto... I wish I could understand even a little of the pain in your heart... but...	
 DATA_MAT2_MAT21_A2.PAC_3.144.4	town	エト	……思うけど？	...But?	
-DATA_MAT2_MAT21_A2.PAC_3.144.5	town	ナターシャ	でもきっとその役目は、\n私よりマルレーネさんの方がいいのね。	But that role is surely better suited to Marlene-san than to me.	
+DATA_MAT2_MAT21_A2.PAC_3.144.5	town	ナターシャ	でもきっとその役目は、\n私よりマルレーネさんの方がいいのね。	But I suppose Marlene-san can fill that role better than I can.	
 DATA_MAT2_MAT21_A2.PAC_3.144.7	town	ナターシャ	本当は……誰が好きなの？	Who... do you really love?	
 DATA_MAT2_MAT21_A2.PAC_3.144.8	town	ナターシャ	A：マルレーネ\nB：ナターシャ\nC：……。	A: Marlene\nB: Natasha\nC: ......	
 DATA_MAT2_MAT21_A2.PAC_3.145.0	town	エト	マルレーネ……なのかな。	Marlene... I suppose.	

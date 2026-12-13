@@ -212,7 +212,7 @@ DATA_MAT1_MAT02_A.PAC_3.56.1	town	商人バイナナ	黒い霧が街を包みだ
 DATA_MAT1_MAT02_A.PAC_3.56.2	town	商人バイナナ	今はレイモンド王国で\n止まっているかもしれないが、\nじきにまた動き出すぜ。	It may have stopped at the Kingdom of Raymond for now, but it'll start moving again soon.	
 DATA_MAT1_MAT02_A.PAC_3.56.3	town	商人バイナナ	ぼうやもここから逃げた方がいい\n……もっとも逃げる場所など\nないかもしれないけどな。	You'd better get away from here too, kid... Not that there's anywhere left to run, maybe.	
 DATA_MAT1_MAT02_A.PAC_3.57.0	town	商人バイナナ	レイモンド王はタケルと\nバーンを呼んで、何とかして\nもらおうと考えていたらしい。	Seems the King of Raymond was planning to call on Takeru and Bahn to do something about it.	
-DATA_MAT1_MAT02_A.PAC_3.57.1	town	商人バイナナ	しかし、そのタケルとバーンの\n住んでいる大陸は、\nとっくに黒い霧に包まれている\nって話だ。	But word is, the continent where Takeru and Bahn live was swallowed by the Black Mist long ago.	
+DATA_MAT1_MAT02_A.PAC_3.57.1	town	商人バイナナ	しかし、そのタケルとバーンの\n住んでいる大陸は、\nとっくに黒い霧に包まれている\nって話だ。	But word is, the continent where Takeru and Bahn live has already been swallowed by the Black Mist.	
 DATA_MAT1_MAT02_A.PAC_3.57.2	town	商人バイナナ	もう俺達を助けてくれる勇者は\nいない……要するに、\nどうすることもできないって\n事だな。	There are no heroes left to save us... In short, there's nothing anyone can do.	
 DATA_MAT1_MAT02_A.PAC_3.58.0	town	商人バイナナ	ラビニアの街に行ってみよう\nかなあ。	Maybe I'll try going to Lavinia.	
 DATA_MAT1_MAT02_A.PAC_3.58.1	town	商人バイナナ	この街にとどまるより、\n生きのびられる可能性が高い様な\n気がするんだ……。	I've got a feeling my chances of surviving are better there than if I stay in this town...	
@@ -266,8 +266,8 @@ DATA_MAT1_MAT02_A.PAC_3.72.5	town	カケル	この人はエト……僕達の仲
 DATA_MAT1_MAT02_A.PAC_3.72.6	town	ナターシャ	あなたが……私を助けてくれたの？	Was it you... who saved me?	Was it you... who saved me?
 DATA_MAT1_MAT02_A.PAC_3.72.7	town	エト	いいや、カロンという騎士が君を\n助けてくれたんだ……。	No, a knight named Charon saved you...	No, a knight named Charon saved you....
 DATA_MAT1_MAT02_A.PAC_3.72.8	town	カケル	ナターシャ……どうしてこの大陸にいるの？	Natasha... what are you doing on this continent?	Natasha... what are you doing on this continent?
-DATA_MAT1_MAT02_A.PAC_3.72.9	town	ナターシャ	私……カケルを……。	I... for Kakeru...	I... came for Kakeru....
-DATA_MAT1_MAT02_A.PAC_3.72.10	town	カケル	僕を？……どうしたの？	For me? ...What about me?	
+DATA_MAT1_MAT02_A.PAC_3.72.9	town	ナターシャ	私……カケルを……。	I... about you, Kakeru...	I... came for Kakeru....
+DATA_MAT1_MAT02_A.PAC_3.72.10	town	カケル	僕を？……どうしたの？	About me? ...What is it?	
 DATA_MAT1_MAT02_A.PAC_3.72.11	town	エト	まあいいじゃないか……\nこうして無事だったわけだしな。	Well, let's leave it at that... She's safe and sound, after all.	
 DATA_MAT1_MAT02_A.PAC_3.72.12	town	ナターシャ	カケル、そんなことより……	Kakeru, never mind that...	Kakeru, never mind that...
 DATA_MAT1_MAT02_A.PAC_3.72.13	town	ナターシャ	私達が住んでいた大陸は、\n黒い霧に包まれてしまったわ。	The continent where we lived has been swallowed by the Black Mist.	

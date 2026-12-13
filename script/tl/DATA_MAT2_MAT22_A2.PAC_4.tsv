@@ -56,7 +56,7 @@ DATA_MAT2_MAT22_A2.PAC_4.15.13	town	エト	ただ一つの違いは肉親でな�
 DATA_MAT2_MAT22_A2.PAC_4.15.14	town	エト	……愛するということは、それほど激しい\n感情でなければならない。	...To love someone, the feeling must be that intense.	
 DATA_MAT2_MAT22_A2.PAC_4.15.15	town	マルレーネ	私には……わかりません……。	I... don't understand...	
 DATA_MAT2_MAT22_A2.PAC_4.15.16	town	エト	君は……ルシフォンのために死ぬことが\nできるのか？	Could you... die for Lushifon?	Could you... die for Lushifon?
-DATA_MAT2_MAT22_A2.PAC_4.15.17	town	マルレーネ	私が……ルシフォンのために……死ぬ？	Me... for Lushifon... die?	Me... for Lushifon... die?
+DATA_MAT2_MAT22_A2.PAC_4.15.17	town	マルレーネ	私が……ルシフォンのために……死ぬ？	Me... die... for Lushifon?	Me... for Lushifon... die?
 DATA_MAT2_MAT22_A2.PAC_4.15.18	town	エト	そうだ……愛しているのなら、自分の全てを\nぎせいにすることができるはずだ。	Yes... If you love him, you should be able to sacrifice everything you are.	
 DATA_MAT2_MAT22_A2.PAC_4.16.0	town	マルレーネ	エトさん……私にかまわないでください。	Eto-san... please leave me alone.	Eto... please leave me alone.
 DATA_MAT2_MAT22_A2.PAC_4.16.1	town	エト	マルレーネ、君はルシフォンを愛していない。\n……君はそのことに気づいているはずだ。	Marlene, you don't love Lushifon. ...You must have realized that yourself.	
@@ -112,7 +112,7 @@ DATA_MAT2_MAT22_A2.PAC_4.17.0	town	エト	好きだ……マルレーネ。	I lo
 DATA_MAT2_MAT22_A2.PAC_4.17.1	town	マルレーネ	ああ……たとえウソでも……\n身体が震えるほどうれしい。	Ah... even if it's a lie... I'm so happy I'm trembling.	Ah... even if it's a lie... I'm so happy I'm trembling.
 DATA_MAT2_MAT22_A2.PAC_4.17.2	town	エト	しかし本当は……私にはこの言葉\nを言う資格がないのだ。	But in truth... I have no right to say those words.	But in truth... I have no right to say those words.
 DATA_MAT2_MAT22_A2.PAC_4.18.0	town	エト	だめだ……私にはその言葉を言う\n資格がない。	No... I have no right to say those words.	No... I have no right to say those words.
-DATA_MAT2_MAT22_A2.PAC_4.19.0	town	エト	同じ時間を、同じ人間が\n共有してはいけない……時を\n超えてきた人間は、	The same person must not share the same time... One who has crossed time	
+DATA_MAT2_MAT22_A2.PAC_4.19.0	town	エト	同じ時間を、同じ人間が\n共有してはいけない……時を\n超えてきた人間は、	Two of the same person must never share the same time... One who has crossed time	
 DATA_MAT2_MAT22_A2.PAC_4.19.1	town	エト	やがて消え行く運命にある。\nこの言葉の意味をマルレーネなら\nわかるはずだ。	is fated to fade away before long. You, Marlene, should understand what that means.	
 DATA_MAT2_MAT22_A2.PAC_4.19.2	town	エト	消え行く人間には、人を好きに\nなる資格などない……たとえ私が、\n君に特別な感情を抱いていたと\nしても……だ。	One who is fading away has no right to love anyone... even if I do hold special feelings for you.	
 DATA_MAT2_MAT22_A2.PAC_4.19.3	town	マルレーネ	そ、そんなの……ひどすぎます。	Th-that's... too cruel.	Th-that's... too cruel.
@@ -323,7 +323,7 @@ DATA_MAT2_MAT22_A2.PAC_4.82.9	town	ベイリット	あ……め、メガネが�
 DATA_MAT2_MAT22_A2.PAC_4.82.10	town	ロイドン	ああ、僕は平気だ……\n君は、けがをしてないかい？	Yes, I'm fine... Are you hurt at all?	
 DATA_MAT2_MAT22_A2.PAC_4.82.11	town	ベイリット	あたしはそんなにやわじゃないわ。	I'm not that delicate.	
 DATA_MAT2_MAT22_A2.PAC_4.82.12	town	ベイリット	でも……メガネを壊しちゃって\n……ごめんなさい……。	But... I broke your glasses... I'm sorry...	
-DATA_MAT2_MAT22_A2.PAC_4.82.13	town	ロイドン	いいんだ、形あるものは\nいつかは壊れるんだからね。	It's fine. Everything with a shape breaks someday, after all.	
+DATA_MAT2_MAT22_A2.PAC_4.82.13	town	ロイドン	いいんだ、形あるものは\nいつかは壊れるんだからね。	It's all right. All things break someday, after all.	
 DATA_MAT2_MAT22_A2.PAC_4.82.14	town	ベイリット	……ロイドン。	...Roydon.	
 DATA_MAT2_MAT22_A2.PAC_4.82.15	town	ロイドン	僕達人間も同じだよ。	It's the same for us humans.	
 DATA_MAT2_MAT22_A2.PAC_4.82.16	town	ロイドン	身体はいつかくちはてる。\n命はいずれ終わる。	Our bodies will wither away someday. Every life comes to an end eventually.	
@@ -414,7 +414,7 @@ DATA_MAT2_MAT22_A2.PAC_4.112.13	town	マルレーネ	迷い……？	Doubt...?
 DATA_MAT2_MAT22_A2.PAC_4.112.14	town	エト	ルシフォンの所に行けと言っても\n行こうとはしない……	I tell you to go to Lushifon, yet you will not go...	
 DATA_MAT2_MAT22_A2.PAC_4.112.15	town	エト	じゃあ一体マルレーネはなぜここにいる？	Then why on earth are you here, Marlene?	
 DATA_MAT2_MAT22_A2.PAC_4.112.16	town	マルレーネ	あなたが……あなたがいるから‼	Because you... because you're here!!	
-DATA_MAT2_MAT22_A2.PAC_4.112.17	town	エト	頼む……それ以上は何も言わないでくれ……\n私は誰にも愛される事を許されない男だ。	Please... say no more... I am a man who is not permitted to be loved by anyone.	
+DATA_MAT2_MAT22_A2.PAC_4.112.17	town	エト	頼む……それ以上は何も言わないでくれ……\n私は誰にも愛される事を許されない男だ。	Please... say no more... I am a man who has no right to be loved by anyone.	
 DATA_MAT2_MAT22_A2.PAC_4.112.18	town	マルレーネ	エトさん……私はあなたが……。	Eto-san... you're the one I...	
 DATA_MAT2_MAT22_A2.PAC_4.112.19	town	エト	マルレーネ、君を不幸にしたくない。\n私も君が……いや、言うまい。	Marlene, I don't want to make you unhappy. I too... No, I will not say it.	
 DATA_MAT2_MAT22_A2.PAC_4.112.20	town	マルレーネ	エトさんは……ひどい人です。	Eto-san... you're a cruel man.	

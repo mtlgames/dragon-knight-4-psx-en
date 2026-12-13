@@ -59,7 +59,7 @@ DATA_MAT1_MAT01_A.PAC_4.6.8	town	黒い鎧を着た男	よ、よし……ここ�
 DATA_MAT1_MAT01_A.PAC_4.6.9	town	カケル	はあはあ……ねえ、おじさんはだれ？	Huff huff... Hey, old man, who are you?	Huff huff... Hey, old man, who are you?
 DATA_MAT1_MAT01_A.PAC_4.6.10	town	黒い鎧を着た男	私はおじさんではない、おにーさんだ。	I am not an old man. I am a young man.	I am not an old man. I am a young man.
 DATA_MAT1_MAT01_A.PAC_4.6.11	town	カケル	どっちでもいいけど、\n僕は名前を聞いたんだよ。	Whatever, I was asking your name.	
-DATA_MAT1_MAT01_A.PAC_4.6.12	town	黒い鎧を着た男	な、名前⁉……えーと。	M-my name?! ...Eh... to... tell you the truth...	
+DATA_MAT1_MAT01_A.PAC_4.6.12	town	黒い鎧を着た男	な、名前⁉……えーと。	M-my name?! ...Eh... to tell the truth...	
 DATA_MAT1_MAT01_A.PAC_4.6.13	town	カケル	ふーん、エトっていうんだ。	Huh, so your name's Eto.	Huh, so your name's Eto.
 DATA_MAT1_MAT01_A.PAC_4.6.14	town	黒い鎧を着た男	エト？\n……そ、そう、私の名前はエトだ。	Eto? ...Y-yes, that's right, my name is Eto.	
 DATA_MAT1_MAT01_A.PAC_4.6.15	town	レイモンド王国兵士A	ぜいぜいはあはあ、み、みんな見てみろ。\n黒い霧が俺達の街をつつみ込んでくぞ。	Wheeze, huff, e-everyone, look. The Black Mist is swallowing up our town.	
@@ -206,7 +206,7 @@ DATA_MAT1_MAT01_A.PAC_4.31.0	town	ディード	ほっほっほっ……\n今夜�
 DATA_MAT1_MAT01_A.PAC_4.31.1	town	ディード	みんなワシの名前を聞くと、\n大人達はいやな顔を\nするんぢゃ……	Whenever folks hear my name, the grown-ups all make a sour face...	
 DATA_MAT1_MAT01_A.PAC_4.31.2	town	ディード	もう闇の王・ディードは\nおらんというのにのう。	Even though Deed, the King of Darkness, is long gone, eh.	
 DATA_MAT1_MAT01_A.PAC_4.32.0	town	ディード	ほっほっほっ……\n自分ではこの名前を\n気に入っとるわい。	Ho ho ho... Myself, I'm rather fond of this name.	
-DATA_MAT1_MAT01_A.PAC_4.33.0	town	ディード	あの黒い霧は、闇の世界が復活\nしたのかの？	The Black Mist... has the world of darkness come back, I wonder?	
+DATA_MAT1_MAT01_A.PAC_4.33.0	town	ディード	あの黒い霧は、闇の世界が復活\nしたのかの？	The Black Mist... has the Dark Realm come back, I wonder?	
 DATA_MAT1_MAT01_A.PAC_4.33.1	town	ディード	この歳になるとなにが起きても\n恐くはないわい。	At my age, nothing that happens scares me anymore.	
 DATA_MAT1_MAT01_A.PAC_4.34.0	town	ディード	さてと、ワシはこの街と\n心中するかの……ほっほっ。	Well then, I suppose I'll go down with this town... ho ho.	
 DATA_MAT1_MAT01_A.PAC_4.35.0	town	ララ・ホー	あら、かわいい子だね。\n見かけない顔だけど……	My, what a cute kid. Haven't seen your face around here, though...	
@@ -328,7 +328,7 @@ DATA_MAT1_MAT01_A.PAC_4.90.0	town	レイモンド王	むう……誰じゃ？	Hm
 DATA_MAT1_MAT01_A.PAC_4.90.1	town	カケル	僕はカケル。「ヤマト・タケル」の\n息子だよ。	I'm Kakeru. The son of "Yamato Takeru."	I'm Kakeru. The son of "Yamato Takeru."
 DATA_MAT1_MAT01_A.PAC_4.90.2	town	レイモンド王	な、なんと⁉……バーン殿に手紙を出したら\nタケル殿の息子が我が国に来おった⁉	Wh-what?! ...I send a letter to Bahn-dono, and Takeru-dono's son comes to my kingdom?!	
 DATA_MAT1_MAT01_A.PAC_4.90.3	town	カケル	バーンおじさんの息子、セイルもこの国に\n来てるんだ。	Uncle Bahn's son, Seil, came to this country too.	
-DATA_MAT1_MAT01_A.PAC_4.90.4	town	レイモンド王	再びな、なんと⁉……バーン殿の息子も\n我が国に来ていると申すか⁉	Wh-what, again?! ...You say Bahn-dono's son has come to my kingdom as well?!	
+DATA_MAT1_MAT01_A.PAC_4.90.4	town	レイモンド王	再びな、なんと⁉……バーン殿の息子も\n我が国に来ていると申すか⁉	Once again, wh-what?! ...You say Bahn-dono's son has come to my kingdom as well?!	
 DATA_MAT1_MAT01_A.PAC_4.90.5	town	カケル	うん。	Sure.	Sure.
 DATA_MAT1_MAT01_A.PAC_4.90.6	town	レイモンド王	こんな小さい子供が……勇ましい事じゃ。	Such small children... How very brave.	
 DATA_MAT1_MAT01_A.PAC_4.90.7	town	レイモンド王	……して、タケル殿とバーン殿は\nどこにおるのじゃ？	...And so, where are Takeru-dono and Bahn-dono?	...And so, where are Lord Takeru and Lord Bahn?
@@ -359,8 +359,8 @@ DATA_MAT1_MAT01_A.PAC_4.91.11	town	レイモンド王	ルシフォンは、国�
 DATA_MAT1_MAT01_A.PAC_4.91.12	town	レイモンド王	そして次々と国を奪い取り、\n勢力を増大させてるんじゃよ。	And he's been seizing one country after another, growing his power.	
 DATA_MAT1_MAT01_A.PAC_4.91.13	town	レイモンド王	ドラゴンナイト一族を復活させ、\n我々が住む世界を、再び闘いに\n明け暮れる世界にしようとしておる。	He means to revive the Dragon Knight clan and turn the world we live in into a world of endless battle once more.	
 DATA_MAT1_MAT01_A.PAC_4.91.14	town	カケル	ドラゴンナイトって……\nいい一族なんでしょ？	Dragon Knights... they're a good clan, right?	Dragon Knights... they're a good clan, right?
-DATA_MAT1_MAT01_A.PAC_4.91.15	town	レイモンド王	バーン殿は\n良いドラゴンナイト一族じゃが……	Bahn-dono is a good one of the Dragon Knight clan, but...	
-DATA_MAT1_MAT01_A.PAC_4.91.16	town	レイモンド王	ルシフォンは\n悪いドラゴンナイト一族なんじゃ。	Lushifon is a bad one of the Dragon Knight clan.	
+DATA_MAT1_MAT01_A.PAC_4.91.15	town	レイモンド王	バーン殿は\n良いドラゴンナイト一族じゃが……	Bahn-dono is one of the Dragon Knight clan's good guys, but...	
+DATA_MAT1_MAT01_A.PAC_4.91.16	town	レイモンド王	ルシフォンは\n悪いドラゴンナイト一族なんじゃ。	Lushifon is one of the Dragon Knight clan's bad guys.	
 DATA_MAT1_MAT01_A.PAC_4.91.17	town	レイモンド王	それだけではない。\nもっともやっかいなのは……ルシフォンが\n悪しきドラゴンどもと手を組んでいる事じゃ。	And that's not all. The most troublesome part... is that Lushifon has joined hands with wicked dragons.	
 DATA_MAT1_MAT01_A.PAC_4.91.18	town	レイモンド王	人間相手なら、まだ勝ち目はあるが……\n相手がドラゴンではのう。	Against humans, we'd still have a chance of winning... but against dragons...	Against humans, we'd still have a chance of winning... but against dragons...
 DATA_MAT1_MAT01_A.PAC_4.91.19	town	カケル	うーん、そうか‼\nドラゴンって強いんだね‼楽しみだなあ‼	Hmm, I see!! Dragons are strong, huh!! I can't wait!!	
@@ -396,7 +396,7 @@ DATA_MAT1_MAT01_A.PAC_4.91.48	town	カケル	わくわく、どきどき。	So e
 DATA_MAT1_MAT01_A.PAC_4.91.49	town	レイモンド王	まだわくわくするか‼ならば言ってやろう‼	Still excited, are you?! Then I'll tell you this!!	
 DATA_MAT1_MAT01_A.PAC_4.91.50	town	レイモンド王	西の大陸に住んでおるお前の父タケルも\nすでに黒い霧につつまれ、	Your father Takeru, who lives on the western continent, may already be covered by the Black Mist...	
 DATA_MAT1_MAT01_A.PAC_4.91.51	town	レイモンド王	石になっとるかも知れんのだぞ‼\n……どうだ、まいったか、わっはっはっ‼	...and turned to stone!! ...How's that, give up yet? Wahahaha!!	
-DATA_MAT1_MAT01_A.PAC_4.91.52	town	カケル	お父さんは平気だよ……\n石になっても、きっと元気だよ。	Dad'll be fine... Even if he turns to stone, I bet he'll be full of energy.	Dad'll be fine... Even if he turns to stone, I bet he'll be full of energy.
+DATA_MAT1_MAT01_A.PAC_4.91.52	town	カケル	お父さんは平気だよ……\n石になっても、きっと元気だよ。	Dad'll be fine... Even if he turns to stone, I bet he'll be fine.	Dad'll be fine... Even if he turns to stone, I bet he'll be full of energy.
 DATA_MAT1_MAT01_A.PAC_4.91.53	town	レイモンド王	はあはあはあ……まったくお前は、\nどーゆう性格をしとるんじゃっ⁉	Huff huff huff... Just what kind of personality do you HAVE?!	
 DATA_MAT1_MAT01_A.PAC_4.91.54	town	カケル	お父さんがね、いつも言うんだ。\n「男はつねに前向きに明るく生きろ」って。	See, my dad always says, "A man should always live looking forward and keep his chin up."	
 DATA_MAT1_MAT01_A.PAC_4.91.55	town	レイモンド王	ぜいぜいぜい……もうヤケクソじゃわい。	Wheeze wheeze wheeze... I give up. To blazes with it all.	

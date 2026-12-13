@@ -14,7 +14,7 @@ DATA_MAT2_MAT14_A2.PAC_3.4.3	town	セイル	そうしたらさ、いきなり腕
 DATA_MAT2_MAT14_A2.PAC_3.4.5	town	セイル	僕は逃げようとしたんだけど、\n彼女がしっかり腕を組んでて\n離さないんだ。	I tried to get away, but she had my arm locked tight and wouldn't let go.	I tried to get away, but she had my arm locked tight and wouldn't let go.
 DATA_MAT2_MAT14_A2.PAC_3.4.7	town	セイル	それで……結局、\nロザリンドとキスをしちゃった。	So... in the end, I kissed Rosalind.	
 DATA_MAT2_MAT14_A2.PAC_3.4.8	town	エト	そうか、おめでとう。	I see. Congratulations.	I see. Congratulations.
-DATA_MAT2_MAT14_A2.PAC_3.4.9	town	セイル	ちっともおめでたくないよ……	It's not something to congratulate at all...	It's not something to congratulate at all...
+DATA_MAT2_MAT14_A2.PAC_3.4.9	town	セイル	ちっともおめでたくないよ……	There's nothing to congratulate me for...	It's not something to congratulate at all...
 DATA_MAT2_MAT14_A2.PAC_3.4.10	town	セイル	僕はマルレーネさんとは\nキスしたいけど、ロザリンドとは\nキスなんかしたくないんだ。	I want to kiss Marlene-san, but I don't want to kiss Rosalind or anything.	I want to kiss Marlene, but I don't want to kiss Rosalind or anything.
 DATA_MAT2_MAT14_A2.PAC_3.4.11	town	エト	マルレーネともキスすれば\nいいじゃないか。	Then why not kiss Marlene too?	Then why not kiss Marlene too?
 DATA_MAT2_MAT14_A2.PAC_3.4.12	town	セイル	……エト……一度キスしたら、\nその人としかキスできないんじゃ\nないの？	...Eto... once you kiss someone, can't you only ever kiss that person?	
@@ -356,7 +356,7 @@ DATA_MAT2_MAT14_A2.PAC_3.94.7	town	サラ	今度こそ……？	This time...?
 DATA_MAT2_MAT14_A2.PAC_3.94.8	town	エト	い、いや……とにかく倒すんだ、\n協力してくれるな？	N-no... Anyway, we'll defeat him. You'll help us, won't you?	
 DATA_MAT2_MAT14_A2.PAC_3.94.9	town	サラ	なーんかあやしいわね？	Something about you seems kinda fishy, huh?	
 DATA_MAT2_MAT14_A2.PAC_3.94.10	town	エト	……。\nまたゆっくり話そう。	...... Let's talk again some other time.	
-DATA_MAT2_MAT14_A2.PAC_3.94.11	town	サラ	ええ……スレスレのこういう会話っていいわ。	Sure... I like these close-call conversations.	
+DATA_MAT2_MAT14_A2.PAC_3.94.11	town	サラ	ええ……スレスレのこういう会話っていいわ。	Sure... I like these conversations where we both skate so close to the edge.	
 DATA_MAT2_MAT14_A2.PAC_3.94.12	town	エト	何がなのだ？	What do you mean?	
 DATA_MAT2_MAT14_A2.PAC_3.94.13	town	サラ	お互い人には言えない何かを持っていて……\nそれをかわしながら会話してるって事。	We both have something we can't tell anyone... and we talk while dodging around it.	
 DATA_MAT2_MAT14_A2.PAC_3.94.14	town	エト	君にもあるのか？	You have something too?	

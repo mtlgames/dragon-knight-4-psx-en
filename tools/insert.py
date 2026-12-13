@@ -325,7 +325,7 @@ def relocate(layout, sizes):
     want = {rel: lba for rel, (lba, _) in disc.items()}  # a reused layout holds the last build's moves: reset all
     moved = {}
     for rel, (old, new) in sorted(sizes.items()):
-        if -(-new // SECTOR) > -(-old // SECTOR) or rel in os.environ.get('DK4_MOVE', '').split(','):
+        if -(-new // SECTOR) > -(-old // SECTOR):
             moved[rel] = want[rel] = end
             end += -(-new // SECTOR)
 
@@ -391,8 +391,6 @@ def apply(tree, marker=True):
     exe_path = os.path.join(tree, EXE)
     shutil.copyfile(os.path.join(PRISTINE, EXE), exe_path)
     armips(exe_path)
-    for rel in filter(None, os.environ.get('DK4_MOVE', '').split(',')):  # debug: relocate a file anyway
-        sizes.setdefault(rel, (len(orig(rel)),) * 2)
     moved = relocate(os.path.join(os.path.dirname(tree.rstrip('/\\')), 'layout.xml'), sizes)
     fix_table(exe_path, sizes, moved)
     if moved:

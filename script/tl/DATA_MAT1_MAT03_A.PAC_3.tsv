@@ -238,7 +238,7 @@ DATA_MAT1_MAT03_A.PAC_3.70.2	town	カケル	エトのやつ……\n昨日ナタ�
 DATA_MAT1_MAT03_A.PAC_3.71.0	town	エト	カケルうっ‼\n今日も闘い日和だなっ‼	Kakeruuu!! Another fine day for a fight!!	
 DATA_MAT1_MAT03_A.PAC_3.71.1	town	エト	よーし、みんな集合っ‼\n……トリアノンの村に向けて\n出発だ‼	All right, everyone, assemble!! ...We set out for the village of Trianon!!	
 DATA_MAT1_MAT03_A.PAC_3.71.2	town	エト	トリアノンの村には、\n弓の名手がいるといううわさだ。	Rumor has it there are master archers in the village of Trianon.	
-DATA_MAT1_MAT03_A.PAC_3.71.3	town	エト	ルシフォンの軍勢をけちらし、\n彼らを仲間にするんだ‼	We'll scatter Lushifon's forces and win them over to our side!!	
+DATA_MAT1_MAT03_A.PAC_3.71.3	town	エト	ルシフォンの軍勢をけちらし、\n彼らを仲間にするんだ‼	We'll scatter Lushifon's forces and get those archers to join us!!	
 DATA_MAT1_MAT03_A.PAC_3.72.0	town	カケル	『ディードの歴史書』\n『ドラゴンナイト』\n『タケルはなぜ強いのか？』	'A History of Deed'\n'Dragon Knight'\n'Why Is Takeru So Strong?'	
 DATA_MAT1_MAT03_A.PAC_3.72.2	town	カケル	読みたい本もあるけど、読んでる\n時間がないな……。	There are books I'd like to read, but I don't have time to read 'em...	
 DATA_MAT1_MAT03_A.PAC_3.73.0	town	カケル	『最後のドラゴンナイト一族、\nバーン』	'Bahn, Last of the Dragon Knight Clan'	
@@ -293,7 +293,7 @@ DATA_MAT1_MAT03_A.PAC_3.84.1	town	マノ	あなたって……いつも私の側
 DATA_MAT1_MAT03_A.PAC_3.84.2	town	ハーディス	はい。	Yes.	Yes.
 DATA_MAT1_MAT03_A.PAC_3.84.3	town	マノ	それは……どうして？	Why is that...?	Why is that...?
 DATA_MAT1_MAT03_A.PAC_3.84.5	town	ハーディス	そ、それは……。	W-well, that's...	W-well, that's...
-DATA_MAT1_MAT03_A.PAC_3.84.6	town	ハーディス	おれ……いや、私は……マノ様を……。	I... I mean, I... for you, Mano-sama, I...	I... I mean, I... for you, Lady Mano...
+DATA_MAT1_MAT03_A.PAC_3.84.6	town	ハーディス	おれ……いや、私は……マノ様を……。	I'm... no, forgive me. I... my feelings for you, Mano-sama, are...	I... I mean, I... for you, Lady Mano...
 DATA_MAT1_MAT03_A.PAC_3.84.8	town	マノ	……私は魔界の王の娘なのですよ。	...I am the daughter of the King of the Demon World, you know.	...I am the daughter of the King of the Demon World, you know.
 DATA_MAT1_MAT03_A.PAC_3.84.9	town	ハーディス	み、身分がちがいすぎるのは理解している\nつもりです！	I-I am well aware that our stations are worlds apart!	
 DATA_MAT1_MAT03_A.PAC_3.84.10	town	ハーディス	た、ただ私は純すいに貴女に……そう、\nあこがれている……だけです！そんな\nやましい事は決して……その……っ‼	I-I simply, purely... yes, admire you... that is all! Nothing improper, never... I, er...!!	
@@ -329,7 +329,7 @@ DATA_MAT1_MAT03_A.PAC_3.88.3	town	ナターシャ	カケル……ひどいわ‼
 DATA_MAT1_MAT03_A.PAC_3.88.4	town	カケル	そんなつもりじゃ……。	I didn't mean it like that...	
 DATA_MAT1_MAT03_A.PAC_3.88.5	town	ナターシャ	じゃあどういうつもりなのよ⁉	Then how DID you mean it?!	
 DATA_MAT1_MAT03_A.PAC_3.88.6	town	カケル	だ……だからナターシャには闘うのって\nなんだか似合わないし……	W-well... fighting just kinda doesn't suit you, Natasha...	
-DATA_MAT1_MAT03_A.PAC_3.88.7	town	カケル	ほら、ナターシャって守ってあげたくなる\n感じだから……。\n（僕、何言ってるんだろ？）	Like, Natasha, you're the kind of girl who makes people wanna protect you... (What am I even saying?)	
+DATA_MAT1_MAT03_A.PAC_3.88.7	town	カケル	ほら、ナターシャって守ってあげたくなる\n感じだから……。\n（僕、何言ってるんだろ？）	Like, Natasha, you're the kind of girl who makes me wanna protect you... (What am I even saying?)	
 DATA_MAT1_MAT03_A.PAC_3.88.8	town	ナターシャ	……本当？	...Really?	...Really?
 DATA_MAT1_MAT03_A.PAC_3.88.9	town	カケル	う……ん。	Y-yeah...	Mm... mm.
 DATA_MAT1_MAT03_A.PAC_3.88.10	town	ナターシャ	でも信じられないわ、カケルがそんな\n気のきいた事言うなんて……。	But I can't believe it, Kakeru saying something so sweet...	

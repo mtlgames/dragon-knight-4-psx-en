@@ -56,8 +56,8 @@ DATA_MAT1_MAT20_A.PAC_3.14.1	town	ナターシャ	カケルにだってわかっ
 DATA_MAT1_MAT20_A.PAC_3.14.2	town	ナターシャ	私がさらわれなければ……私の命なんかと\n引きかえに仲間を死なせずにすんだわ‼	If I hadn't been kidnapped... our friends wouldn't have died in exchange for a life like mine!!	
 DATA_MAT1_MAT20_A.PAC_3.14.3	town	カケル	そ、それは違うよ。\nナターシャのせいじゃない。	Th-that's not true. It's not your fault, Natasha.	
 DATA_MAT1_MAT20_A.PAC_3.14.4	town	ナターシャ	でもっ！	But...!	
-DATA_MAT1_MAT20_A.PAC_3.14.5	town	カケル	それなら、あの時ナターシャを\n助けられなかった僕やエトだって、	If that's how it is, then me and Eto, who couldn't save you back then, Natasha,	
-DATA_MAT1_MAT20_A.PAC_3.14.6	town	カケル	他のみんなだって同じだけ責任があるんだ。\n……ナターシャだけのせいじゃないよ。	and everyone else too, we're all just as responsible. ...It's not only your fault, Natasha.	
+DATA_MAT1_MAT20_A.PAC_3.14.5	town	カケル	それなら、あの時ナターシャを\n助けられなかった僕やエトだって、	If that's how it is, then what about me and Eto? We couldn't save you back then either, Natasha...	
+DATA_MAT1_MAT20_A.PAC_3.14.6	town	カケル	他のみんなだって同じだけ責任があるんだ。\n……ナターシャだけのせいじゃないよ。	And everyone else, too. We're all just as responsible. ...It's not all on you, Natasha.	
 DATA_MAT1_MAT20_A.PAC_3.14.8	town	カケル	……それに……エトが止めたのにむりやり\n迎えを出させたのは僕なんだ……。	...Besides... I'm the one who made them send people to get Helene, even though Eto tried to stop me...	
 DATA_MAT1_MAT20_A.PAC_3.14.10	town	カケル	だから……ナターシャは気にしなくて\nいいんだ。	So... you don't need to worry about it, Natasha.	
 DATA_MAT1_MAT20_A.PAC_3.14.11	town	カケル	一人で全部しょいこもうなんて、考えちゃ\nだめだよ。	Don't go thinking you have to carry it all by yourself.	
@@ -386,7 +386,7 @@ DATA_MAT1_MAT20_A.PAC_3.103.55	town	エト	あ……あれは……デスバレ�
 DATA_MAT1_MAT20_A.PAC_3.103.56	town	カケル	……⁉あ、頭のなかに……\nうぁ、うわああああああぁぁぁぁあっ⁉	...?! S-something in my head... Ugh, uwaaaaaaaaaaah?!	
 DATA_MAT1_MAT20_A.PAC_3.103.57	town	ナターシャ	カケルっ⁉	Kakeru?!	
 DATA_MAT1_MAT20_A.PAC_3.103.58	town	カケルの頭の中に響く声	『き……ゃああああああぁぁぁぁぁぁっ‼』	'Aah... aaaaaaaaaaaaaah!!'	
-DATA_MAT1_MAT20_A.PAC_3.103.59	town	ナターシャ	カケル、しっかりしてカケルゥ！	Kakeru, get a grip! Kakeruuu!	
+DATA_MAT1_MAT20_A.PAC_3.103.59	town	ナターシャ	カケル、しっかりしてカケルゥ！	Kakeru, hang in there! Kakeruuu!	
 DATA_MAT1_MAT20_A.PAC_3.103.60	town	カケル	い……今の声は……レアっ⁉\nまさか……あの爆発は……っ⁉	Th-that voice just now... Rhea?! Don't tell me... that explosion...?!	
 DATA_MAT1_MAT20_A.PAC_3.103.61	town	ルシフォン	『フフフ……君の思い上がりのばつとして、\n虫を何びきかつぶしておいたよ。	'Heh heh heh... As punishment for your arrogance, I have crushed a few insects.	
 DATA_MAT1_MAT20_A.PAC_3.103.62	town	ルシフォン	君の大事な大事な虫たちをね。私と君の間\nには、これほどの差があるのだよ。	Your precious, precious insects. That is how great the gap between you and me is.	
@@ -395,7 +395,7 @@ DATA_MAT1_MAT20_A.PAC_3.103.64	town	カケル	ル……ルシフォン‼貴様�
 DATA_MAT1_MAT20_A.PAC_3.103.65	town	エト	やめろ、カケル！今は……今はまだだめだ！	Stop, Kakeru! Not now... It's not time yet!	Stop, Kakeru! Not now... It's not time yet!
 DATA_MAT1_MAT20_A.PAC_3.103.66	town	ルシフォン	『私がにくいか？そうだ、もっとにくめ‼\nそれこそ私の望むことだからな。	'Do you hate me? Yes, hate me more!! That is exactly what I desire.	
 DATA_MAT1_MAT20_A.PAC_3.103.67	town	ルシフォン	ライムリンで待っているぞ！\nははははははっ‼』	I shall be waiting in Limerin! Hahahahaha!!'	
-DATA_MAT1_MAT20_A.PAC_3.103.68	town	セイル	き……消え、ちゃった……？	H-he... vanished...?	H-he... vanished...?
+DATA_MAT1_MAT20_A.PAC_3.103.68	town	セイル	き……消え、ちゃった……？	G-gone... just like that...?	H-he... vanished...?
 DATA_MAT1_MAT20_A.PAC_3.103.71	town	カケル	……必ず、必ず倒してやるからなあぁぁっ！	...I'll beat you, I swear I'll beat youuuu!	...I'll beat you, I swear I'll beat youuuu!
 DATA_MAT1_MAT20_A.PAC_3.104.0	town	カケル	ロイドンの事……まだ考えてるの？	Are you... still thinking about Roydon?	
 DATA_MAT1_MAT20_A.PAC_3.104.1	town	ベイリット	……あいつの事を考えるとイラつくのよ‼	...Just thinking about that guy gets on my nerves!!	
@@ -403,11 +403,11 @@ DATA_MAT1_MAT20_A.PAC_3.104.2	town	カケル	どうして？ロイドンに何�
 DATA_MAT1_MAT20_A.PAC_3.104.3	town	ベイリット	べ、別に何もされてないわよ‼\nただ……。	H-he didn't do anything to me!! It's just...	
 DATA_MAT1_MAT20_A.PAC_3.104.5	town	ベイリット	自分でもよく分からないのよ。\nあたしにはあたしのやる事があるのに……。	I don't really understand it myself. I've got my own things to do, and yet...	
 DATA_MAT1_MAT20_A.PAC_3.104.7	town	ベイリット	……あ、あはははははは‼\nカ、カケル、そうだ‼	...A-ahahahahaha!! K-Kakeru, I know!!	
-DATA_MAT1_MAT20_A.PAC_3.104.9	town	ベイリット	格闘の闘い方、教えてあげるわ。	I'll teach you how to fight hand to hand.	
-DATA_MAT1_MAT20_A.PAC_3.104.10	town	カケル	ほ、本当？やったあ‼\nじゃあ僕って格闘も出来る剣士になれるね⁉	R-really? Yay!! Then I'll be a swordsman who can brawl too?!	
+DATA_MAT1_MAT20_A.PAC_3.104.9	town	ベイリット	格闘の闘い方、教えてあげるわ。	I'll teach you how to fight with martial arts.	
+DATA_MAT1_MAT20_A.PAC_3.104.10	town	カケル	ほ、本当？やったあ‼\nじゃあ僕って格闘も出来る剣士になれるね⁉	R-really? Yay!! Then I'll be a swordsman who knows martial arts too?!	
 DATA_MAT1_MAT20_A.PAC_3.104.11	town	ベイリット	ま、まあ……そういう事ね。\n（甘いわ……甘すぎる‼これが……敵⁉）	W-well... something like that. (He's naive... way too naive!! This is... the enemy?!)	
-DATA_MAT1_MAT20_A.PAC_3.104.12	town	カケル	だったら僕、剣士と格闘を合わせた様な、\nとっても強い剣士になるんだいっ‼	Then I'm gonna mix swordplay and brawling and become a super-strong swordsman!!	
-DATA_MAT1_MAT20_A.PAC_3.104.13	town	ベイリット	剣士と……格闘……？	Swordplay and... brawling...?	
+DATA_MAT1_MAT20_A.PAC_3.104.12	town	カケル	だったら僕、剣士と格闘を合わせた様な、\nとっても強い剣士になるんだいっ‼	Then I'm gonna combine swordplay and martial arts and become a super-strong swordsman!!	
+DATA_MAT1_MAT20_A.PAC_3.104.13	town	ベイリット	剣士と……格闘……？	Swordplay and... martial arts...?	
 DATA_MAT1_MAT20_A.PAC_3.104.14	town	カケル	ぼ、僕何かヘンな事言った……？	D-did I say something weird...?	
 DATA_MAT1_MAT20_A.PAC_3.104.15	town	ベイリット	ううん……いけるかもしれない……。\nうん、よし、やってみよう‼	No... it might actually work... Yes, all right, let's try it!!	
 DATA_MAT1_MAT20_A.PAC_3.104.16	town	カケル	へっ⁉	Huh?!	
@@ -570,7 +570,7 @@ DATA_MAT1_MAT20_A.PAC_3.117.3	town	セイラ	それは……私が二番だっ�
 DATA_MAT1_MAT20_A.PAC_3.117.4	town	カケル	そ、そうなんだ……。	O-oh, I see...	
 DATA_MAT1_MAT20_A.PAC_3.117.5	town	セイラ	ほめられるなら一番がいいじゃない？	If you're going to be praised, it's better to be number one, isn't it?	
 DATA_MAT1_MAT20_A.PAC_3.117.6	town	セイラ	それともカケルは二番がいいの？	Or would you rather be number two, Kakeru?	
-DATA_MAT1_MAT20_A.PAC_3.117.7	town	カケル	そう言われればそうだね。	Now that you put it that way, I guess so.	
+DATA_MAT1_MAT20_A.PAC_3.117.7	town	カケル	そう言われればそうだね。	Well, when you put it that way, you've got a point.	
 DATA_MAT1_MAT20_A.PAC_3.117.8	town	セイラ	でしょ？私の脚だってじまんしたいから\nすっごく気を使っているんだから。	Right? I want to show off my legs too, so I take super good care of them.	
 DATA_MAT1_MAT20_A.PAC_3.117.9	town	カケル	なるほどね。	Makes sense.	
 DATA_MAT1_MAT20_A.PAC_3.117.10	town	セイラ	どう？少しは私の事分かった？	Well? Do you understand me a little better now?	

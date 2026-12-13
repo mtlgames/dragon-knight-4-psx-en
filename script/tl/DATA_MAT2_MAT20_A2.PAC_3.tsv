@@ -115,14 +115,14 @@ DATA_MAT2_MAT20_A2.PAC_3.11.28	town	マルレーネ	そ、それは……私が�
 DATA_MAT2_MAT20_A2.PAC_3.11.29	town	マルレーネ	それに私の姉はこの世界に\nいません……魔族の女は\n私だけです。	Besides, my sister isn't in this world... I'm the only demon woman here.	
 DATA_MAT2_MAT20_A2.PAC_3.11.30	town	エト	……ベイリットはどうなんだ？	...What about Bayrit?	
 DATA_MAT2_MAT20_A2.PAC_3.11.31	town	マルレーネ	し、知っていたのですか⁉	Y-you knew?!	
-DATA_MAT2_MAT20_A2.PAC_3.11.32	town	エト	ああ……過去の世界で会った。	Yes... I met her in the past world.	
+DATA_MAT2_MAT20_A2.PAC_3.11.32	town	エト	ああ……過去の世界で会った。	Yes... I met her the first time around.	
 DATA_MAT2_MAT20_A2.PAC_3.11.33	town	マルレーネ	……あの者がどの程度うぬぼれて\nいるか知りませんが……	...I don't know how full of herself that one is, but...	
 DATA_MAT2_MAT20_A2.PAC_3.11.34	town	マルレーネ	ルシフォンが自分よりはるかに\n格下の者を本気で相手に\nするはずはありません。	Lushifon would never seriously bother with someone so far beneath him.	
 DATA_MAT2_MAT20_A2.PAC_3.11.35	town	エト	なるほど……では、ルシフォンが、\n……魔界のとびらを開けたら\nどうなる？	I see... Then what happens if Lushifon... opens the door to the Demon World?	
 DATA_MAT2_MAT20_A2.PAC_3.11.36	town	マルレーネ	魔界のとびらを開けるには時間が\nかかるはずです。	Opening the door to the Demon World should take time.	
 DATA_MAT2_MAT20_A2.PAC_3.11.37	town	マルレーネ	……その間に、私がルシフォンの\n気持ちを変えてみせます。	...In the meantime, I will change Lushifon's heart.	
 DATA_MAT2_MAT20_A2.PAC_3.11.38	town	エト	愛するという気持ちを……\nそんなに簡単に変えられるのか？	Can the feeling of love... be changed so easily?	
-DATA_MAT2_MAT20_A2.PAC_3.11.40	town	エト	以前のマルレーネならともかく、\n……今の君には、そのことが\nよくわかっているはずだ。	The Marlene of before, perhaps not, but... you, as you are now, ought to understand that very well.	
+DATA_MAT2_MAT20_A2.PAC_3.11.40	town	エト	以前のマルレーネならともかく、\n……今の君には、そのことが\nよくわかっているはずだ。	The old Marlene might not have, but... you, as you are now, ought to understand that very well.	
 DATA_MAT2_MAT20_A2.PAC_3.11.41	town	マルレーネ	……もう……後戻りはできません。	...There's... no turning back now.	
 DATA_MAT2_MAT20_A2.PAC_3.12.0	town	マルレーネ	あなたがナターシャさんと何を\nしようと、私には関係ありません。	Whatever you do with Natasha-san is no concern of mine.	
 DATA_MAT2_MAT20_A2.PAC_3.12.1	town	マルレーネ	……そして私が何をしようと、\nあなたには関係のないことです。	...And whatever I do is no concern of yours.	
@@ -328,15 +328,15 @@ DATA_MAT2_MAT20_A2.PAC_3.103.2	town	エト	今まで過去に何があったか�
 DATA_MAT2_MAT20_A2.PAC_3.103.3	town	エト	ただ、この前の闘いの時も、\n君の拳はなんだか悲しそうに見えた。	But in our last fight, too, your fists looked somehow sad.	
 DATA_MAT2_MAT20_A2.PAC_3.103.5	town	ベイリット	あたしは自分の父を殺した。	I killed my own father.	
 DATA_MAT2_MAT20_A2.PAC_3.103.7	town	ベイリット	殺さなきゃあたしが殺られていた……。	If I hadn't killed him, he would have killed me...	
-DATA_MAT2_MAT20_A2.PAC_3.103.8	town	ベイリット	あれはあたしがまだ子供だった時、\n修行の最後の試練を\n父から受ける時だった……。	It happened when I was still a child, when I was to receive the final trial of my training from my father...	
-DATA_MAT2_MAT20_A2.PAC_3.103.9	town	ベイリット	その最後の試練を聞かされた時、\nあたしは子供ながらに恐怖したわ。\nでもあたしは強くなりたかった‼	When I was told what that final trial was, I was terrified, child that I was. But I wanted to become strong!!	
+DATA_MAT2_MAT20_A2.PAC_3.103.8	town	ベイリット	あれはあたしがまだ子供だった時、\n修行の最後の試練を\n父から受ける時だった……。	It happened when I was still just a kid... my father was about to give me the final trial of my training...	
+DATA_MAT2_MAT20_A2.PAC_3.103.9	town	ベイリット	その最後の試練を聞かされた時、\nあたしは子供ながらに恐怖したわ。\nでもあたしは強くなりたかった‼	When he told me what that final trial was, I was terrified. I was just a kid. But I wanted to be strong!!	
 DATA_MAT2_MAT20_A2.PAC_3.103.10	town	ベイリット	結局あたしが勝ったわ……\nあたしは自分の父さえも\nふみ台にしてここまできたっ‼	In the end, I won... I used even my own father as a stepping stone to get where I am!!	
 DATA_MAT2_MAT20_A2.PAC_3.103.11	town	ベイリット	闘うだけが全てのあたしを\nルシフォン様がひろってくださったの‼	Fighting was all I had, and Lushifon-sama took me in!!	
 DATA_MAT2_MAT20_A2.PAC_3.103.13	town	ベイリット	そう……あたしは最近思うわ……	Yes... lately I've been wondering...	
-DATA_MAT2_MAT20_A2.PAC_3.103.14	town	ベイリット	あたしは何のために存在する？\n何のために闘ってる？……ってね。	What do I exist for? What am I fighting for? ...That's what.	
+DATA_MAT2_MAT20_A2.PAC_3.103.14	town	ベイリット	あたしは何のために存在する？\n何のために闘ってる？……ってね。	What do I exist for? What am I fighting for? ...That's what I keep asking.	
 DATA_MAT2_MAT20_A2.PAC_3.103.15	town	エト	ルシフォンという箱から飛び出すためさ。	To break out of the box called Lushifon.	
 DATA_MAT2_MAT20_A2.PAC_3.103.17	town	エト	君のお父さんは、きっと自分の死を\n受け入れたさ。そして思ったはずだ……	I'm sure your father accepted his own death. And he must have thought...	
-DATA_MAT2_MAT20_A2.PAC_3.103.18	town	エト	自分の死を乗りこえなければ\n本当に強くはなれない……そのためであれば\n死すらおしまない……とね。	That you'd never truly grow strong unless you overcame his death... and that for that, he was willing to give his life.	
+DATA_MAT2_MAT20_A2.PAC_3.103.18	town	エト	自分の死を乗りこえなければ\n本当に強くはなれない……そのためであれば\n死すらおしまない……とね。	That you'd never truly grow strong unless you overcame his death... and that for that, he'd gladly give even his life.	
 DATA_MAT2_MAT20_A2.PAC_3.103.20	town	エト	ベイリット……君は強くならなければ\nならない。全てを乗りこえて……‼	Bayrit... you must become strong. Overcome everything...!!	
 DATA_MAT2_MAT20_A2.PAC_3.103.21	town	ベイリット	エト……あたし……	Eto... I...	
 DATA_MAT2_MAT20_A2.PAC_3.103.22	town	ベイリット	今まで分からなかった何かが\n分かった様な気がするわ……。	I feel like I finally understand something I never understood before...	
@@ -356,7 +356,7 @@ DATA_MAT2_MAT20_A2.PAC_3.104.15	town	マルレーネ	……どういう事でし
 DATA_MAT2_MAT20_A2.PAC_3.104.16	town	エト	いや……今過去が変わってきているから\n私の会ったマルレーネと	Well... the past is changing now, so the Marlene I met	
 DATA_MAT2_MAT20_A2.PAC_3.104.17	town	エト	今目の前にいる君とは別人なのかもな、\nと思ったんだ。	and you, standing right in front of me, may be different people. That's what I was thinking.	
 DATA_MAT2_MAT20_A2.PAC_3.104.18	town	マルレーネ	じゃあエトさんは二人の私に\n出会っているのですね。	Then you have met two of me, Eto-san.	
-DATA_MAT2_MAT20_A2.PAC_3.104.20	town	マルレーネ	エトさんはどちらの私が好きですか？	Which of me do you like, Eto-san?	
+DATA_MAT2_MAT20_A2.PAC_3.104.20	town	マルレーネ	エトさんはどちらの私が好きですか？	Which me do you like better, Eto-san?	
 DATA_MAT2_MAT20_A2.PAC_3.104.23	town	マルレーネ	……‼\n一体何を……‼	...!! What are you...?!	
 DATA_MAT2_MAT20_A2.PAC_3.104.24	town	エト	すまない……しばらく君を抱かせてくれ……。\n本当は……マルレーネを……。	I'm sorry... let me hold you for a while... The truth is... it's Marlene I want to...	
 DATA_MAT2_MAT20_A2.PAC_3.104.25	town	マルレーネ	エ……エトさん……。	E... Eto-san...	
@@ -742,7 +742,7 @@ DATA_MAT2_MAT20_A2.PAC_3.139.1	town	レア	……どうせ私は離れて攻撃�
 DATA_MAT2_MAT20_A2.PAC_3.139.2	town	レア	エトさんみたいに、敵をばたばた切り倒す、\nなんてできません‼	I can't go cutting down enemy after enemy like you, Eto-san!!	
 DATA_MAT2_MAT20_A2.PAC_3.139.3	town	エト	い、いや、そういう意味で言ったんじゃ\nなくてだな。	N-no, that's not what I meant.	
 DATA_MAT2_MAT20_A2.PAC_3.139.4	town	エト	私には直接攻撃の方が\n似合っているっていう……	I just meant that direct attacks suit me better...	
-DATA_MAT2_MAT20_A2.PAC_3.139.5	town	レア	そうですか……あんまり好きじゃ\nないんですか……	I see... you don't much like them...	
+DATA_MAT2_MAT20_A2.PAC_3.139.5	town	レア	そうですか……あんまり好きじゃ\nないんですか……	I see... So you don't really care for...	
 DATA_MAT2_MAT20_A2.PAC_3.139.6	town	エト	あのなレア……	Listen, Rhea...	
 DATA_MAT2_MAT20_A2.PAC_3.139.8	town	エト	あっ‼レア‼\n（あーあ、行っちゃった……。）	Ah!! Rhea!! (Oh, man, she left...)	
 DATA_MAT2_MAT20_A2.PAC_3.140.0	town	エト	やあ、ヘレネ。\nここで一緒に話をしないか？	Hello, Helene. Won't you sit and talk with me here?	

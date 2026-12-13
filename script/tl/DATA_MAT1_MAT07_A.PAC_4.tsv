@@ -29,7 +29,7 @@ DATA_MAT1_MAT07_A.PAC_4.3.3	town	カケル	セイルが元気づけてあげれ�
 DATA_MAT1_MAT07_A.PAC_4.3.4	town	セイル	や、やめてよ……僕、そんなこと\nできないよ。	C-cut it out... I can't do something like that.	
 DATA_MAT1_MAT07_A.PAC_4.4.0	town	セイル	マルレーネさんと……ずっと\n仲間でいたいな。	I wish Marlene-san and I... could be friends forever.	
 DATA_MAT1_MAT07_A.PAC_4.5.0	town	カケル	（あ……また二人でいる）	(Ah... those two are together again.)	
-DATA_MAT1_MAT07_A.PAC_4.5.2	town	カケル	（なんだよ、エトったら……ナターシャの\n身体に触っちゃってさ）	(Jeez, Eto... putting his hands all over Natasha.)	
+DATA_MAT1_MAT07_A.PAC_4.5.2	town	カケル	（なんだよ、エトったら……ナターシャの\n身体に触っちゃってさ）	(Jeez, Eto... Why's he gotta touch Natasha like that?)	
 DATA_MAT1_MAT07_A.PAC_4.5.3	town	カケル	（だいたいナターシャもナターシャだよ……\nあんなにくっつくことはないじゃないか）	(And Natasha's just as bad... She doesn't have to cling to him like that.)	
 DATA_MAT1_MAT07_A.PAC_4.5.5	town	カケル	（一体……何を話してるのかなあ）	(What on earth are they talking about?)	
 DATA_MAT1_MAT07_A.PAC_4.6.0	town	カケル	エト……何してんの？	Eto... what're you doing?	
@@ -384,8 +384,8 @@ DATA_MAT1_MAT07_A.PAC_4.101.18	town	ロンボニ王	……ルシフォンめ、�
 DATA_MAT1_MAT07_A.PAC_4.101.19	town	カケル	あの黒い霧は、ルシフォンと関係が\nあるの？	Does the Black Mist have something to do with Lushifon?	Does that Black Mist have something to do with Lushifon?
 DATA_MAT1_MAT07_A.PAC_4.101.20	town	ロンボニ王	あれはな、お前の父が倒したディード\nにも関係があるんじゃよ……。	It's tied to Deed, whom your father defeated, as well...	It's tied to Deed, whom your father defeated, as well...
 DATA_MAT1_MAT07_A.PAC_4.101.22	town	ロンボニ王	これもうわさじゃが、	This too is only a rumor, but	
-DATA_MAT1_MAT07_A.PAC_4.101.23	town	ロンボニ王	……あの黒い霧は、闇の世界から吹き\n出してきた物らしいわい。	...it seems the Black Mist came pouring out of the world of darkness.	
-DATA_MAT1_MAT07_A.PAC_4.101.24	town	カケル	闇の世界……。	The world of darkness...	
+DATA_MAT1_MAT07_A.PAC_4.101.23	town	ロンボニ王	……あの黒い霧は、闇の世界から吹き\n出してきた物らしいわい。	...it seems the Black Mist came pouring out of the Dark Realm.	
+DATA_MAT1_MAT07_A.PAC_4.101.24	town	カケル	闇の世界……。	The Dark Realm...	
 DATA_MAT1_MAT07_A.PAC_4.101.25	town	ロンボニ王	そうじゃよ……。	That's right...	
 DATA_MAT1_MAT07_A.PAC_4.101.26	town	ロンボニ王	そして閉ざされていた闇のとびらを、開いた\nのもルシフォンの仕業というわけじゃ。	And it was Lushifon's doing that opened the sealed door of darkness, they say.	
 DATA_MAT1_MAT07_A.PAC_4.101.28	town	ロンボニ王	まったく、あのルシフォンとかいう男。\n……いったい何者なのかのう。	Honestly, that man called Lushifon... Just who on earth is he?	

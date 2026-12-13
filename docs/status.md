@@ -19,10 +19,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   batch codex-reviewed (`tools/review.py`, `work/review/bNNN-bMMM.md`) and fixes merged (`work/review/fix_*.tsv`,
   `docs/reviews.tsv`). Graphics: `tools/gfx.py` + `tools/gfx_make.py` (`gfx/index.tsv`), redrawn: hex-select
   prompt (33 HEX*A copies), title copyright (16 bpp), credits "Banpre Kikaku".
-- **Now:** story pass: `batches.py chapters` -> `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters
-  --glob "*.txt" --exclude 01_structure.txt 02_characters.txt`; codex per chapter (scratch runner, prompt = brief +
-  synopsis + glossary + chapter) -> `work/qa/story/reports/`, `qa_gate.py verdict`. Then battle mini-font (graphics
-  rows 1-51/552: unit banners + HEX.BIN kana cells, `docs/re/graphics.md`).
+- **Battle mini-font (2026-12-14):** HEX.BIN's unit-box name drawer now maps English codes through a byte table to
+  redrawn Latin cells (`insert.MINIFONT_PATCH`, `gfx_make.py` `hex_minifont`, unit-type strips `hex_units_*`).
+  Verified in h05: "Kakeru / Sword", "Huey / Dragon:A", stats and turn counter intact.
+- **Story pass:** `batches.py chapters` -> `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters
+  --glob "*.txt"` (01/02 excluded in MANIFEST.exclude); codex per chapter (prompt = brief + synopsis + glossary +
+  chapter) -> `work/qa/story/reports/`, `qa_gate.py verdict`; translator agents apply Critical/Important
+  (`work/review/fix_story*.tsv`). Rounds: 1 (39 issue), 2 (32 issue, ~94 findings), 3 running.
+- **Phase 7 check:** `tools/check_phase7.py` (lint, gfx check, fresh build, per-file write ranges incl. EXE via
+  armips on 00/FF images). Needs a build after the last edit.
 - **Phase 6 check:** `python -X utf8 tools/check_phase6.py` (lint + story manifest + reviews.tsv + graphics rows).
 - **Limits:** EXE-path boxes max 39 tokens per line (incl. spaces); battle box 90 glyphs/page (cause not found,
   wrap.py pages around it). RAM load limits of grown PACs not measured (m00 works with SNES text).

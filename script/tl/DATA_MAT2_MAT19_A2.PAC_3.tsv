@@ -251,7 +251,7 @@ DATA_MAT2_MAT19_A2.PAC_3.89.0	town		（ナターシャのことは大好きだ�
 DATA_MAT2_MAT19_A2.PAC_3.89.1	town		（そうなると私は……？）	(Then what does that make me...?)	(Then what does that make me...?)
 DATA_MAT2_MAT19_A2.PAC_3.90.1	town		（そうか……私はナターシャと\n同じように、マルレーネにも\n特別な感情を抱いているのだ）	(I see... Just as with Natasha, I hold special feelings for Marlene as well.)	
 DATA_MAT2_MAT19_A2.PAC_3.91.0	town	エト	（だからカケルと彼女が、木の上\nで結ばれているのを見た時……\n私はあれほど取り乱してしまった）	(That's why, when I saw her and Kakeru become one up in that tree... I lost my composure so badly.)	
-DATA_MAT2_MAT19_A2.PAC_3.91.1	town	エト	（私は何を考えているのだ……\n同じ人間が同じ時間を共有する\nことはできない）	(What am I thinking... Two of the same person can't exist in the same time.)	
+DATA_MAT2_MAT19_A2.PAC_3.91.1	town	エト	（私は何を考えているのだ……\n同じ人間が同じ時間を共有する\nことはできない）	(What am I thinking... The same person cannot exist twice in the same time.)	
 DATA_MAT2_MAT19_A2.PAC_3.91.2	town	エト	（私はいずれ消え行く身だ……\nその私が、人を好きになることに\nどんな意味があると言うのだ？）	(I am bound to vanish someday... What meaning could there be in someone like me falling in love?)	
 DATA_MAT2_MAT19_A2.PAC_3.92.0	town		私は……負けない。	I... will not lose.	I... will not lose.
 DATA_MAT2_MAT19_A2.PAC_3.92.1	town	ヘレネ	ど、どうしたんですか、\nエトさん……。	W-what's wrong, Eto-san...?	W-what's wrong, Eto...?
@@ -361,8 +361,8 @@ DATA_MAT2_MAT19_A2.PAC_3.128.2	town	エト	うむ、実はいい物を見つけ�
 DATA_MAT2_MAT19_A2.PAC_3.128.4	town	エト	もちろん食べてくれるな？	You'll eat it, of course?	
 DATA_MAT2_MAT19_A2.PAC_3.128.5	town	ビアンカ	ええ、何か変な言い回しをしますね。\n何なのです？私に食べてもらいたい物って。	My, what an odd way of putting it. What is it? This thing you want me to eat?	
 DATA_MAT2_MAT19_A2.PAC_3.128.6	town	エト	それはな……これだっ‼	It's... THIS!!	
-DATA_MAT2_MAT19_A2.PAC_3.128.7	town	エト	世界のちんみ、クサーヤノヒーモノ‼	A delicacy of the world: Kusaaya-no-Himono, the stinky dried fish!!	
-DATA_MAT2_MAT19_A2.PAC_3.128.8	town	エト	さあ、食べてくれビアンカ。この私の\n愛のこもったクサーヤノヒーモノを‼	Now eat up, Bianca. This Kusaaya-no-Himono, made with all my love!!	
+DATA_MAT2_MAT19_A2.PAC_3.128.7	town	エト	世界のちんみ、クサーヤノヒーモノ‼	A world-famous delicacy: Kusaaya dried fish!!	
+DATA_MAT2_MAT19_A2.PAC_3.128.8	town	エト	さあ、食べてくれビアンカ。この私の\n愛のこもったクサーヤノヒーモノを‼	Now eat up, Bianca. This Kusaaya dried fish, made with all my love!!	
 DATA_MAT2_MAT19_A2.PAC_3.128.10	town	ビアンカ	うあ……なんです？\nこのにほひわ？	Ugh... what is this? This shmell?	
 DATA_MAT2_MAT19_A2.PAC_3.128.11	town	エト	はっはっはっ。気にするなもともと\nこういうにほひなんだ。	Hahaha. Don't mind it, it's supposed to shmell like that.	
 DATA_MAT2_MAT19_A2.PAC_3.128.12	town	ビアンカ	な、なんだか私、\n気分が悪くなってきましたわ。	I-I'm starting to feel rather ill.	

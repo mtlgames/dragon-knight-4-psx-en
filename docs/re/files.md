@@ -22,7 +22,7 @@ their LBAs**); `LOGO.STR`/`ROBO.STR` have their LBA listed with another size (se
 Relocation (**verified** 2026-12-14, `insert.relocate`): a file that outgrows its sectors gets a new `offs` past
 the last file + 150 sectors, and its table pair is repointed; every other file's `offs` is reset to the dump's LBA
 on each build (a reused `work/build/layout.xml` keeps the previous build's moves, which overlapped). A build with
-all 50 script PACs moved warps to m00 and shows its English box. `DK4_MOVE=rel,..` forces a move (debug).
+all 50 script PACs moved warps to m00 and shows its English box.
 Our LZSS encoder packs a little worse than the original, so every edited PAC grows a few KB.
 
 ## PAC (**verified**: `tools/pac.py`, all 1345 LZ entries of the top level consume exactly their size)

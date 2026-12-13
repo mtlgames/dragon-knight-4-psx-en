@@ -28,8 +28,8 @@ DATA_MAT2_MAT15_A2.PAC_3.9.4	town	ナターシャ	ねえ、エト……本当に
 DATA_MAT2_MAT15_A2.PAC_3.9.5	town	エト	本人が言ってるんだから間違い\nないだろう。	You're hearing it from Kakeru himself, so there's no doubt about it.	
 DATA_MAT2_MAT15_A2.PAC_3.9.6	town	ナターシャ	私のことを好きだったカケルは、\nあなたの過去のカケルで……	The Kakeru who liked me was your past Kakeru...	
 DATA_MAT2_MAT15_A2.PAC_3.9.7	town	ナターシャ	今のカケルは私のことが好きじゃ\nないのかしら？	so maybe the Kakeru of now doesn't like me?	
-DATA_MAT2_MAT15_A2.PAC_3.9.8	town	エト	おいおいナターシャ、今の私は\nカケルとは言えないが、	Now, now, Natasha. The me of now can't be called Kakeru, but	
-DATA_MAT2_MAT15_A2.PAC_3.9.9	town	エト	私にとって過去のカケルは、\n私と同じカケルではないのか？	isn't the past Kakeru, to me, the same Kakeru as I am?	
+DATA_MAT2_MAT15_A2.PAC_3.9.8	town	エト	おいおいナターシャ、今の私は\nカケルとは言えないが、	Now, now, Natasha. I may not be Kakeru anymore, but	
+DATA_MAT2_MAT15_A2.PAC_3.9.9	town	エト	私にとって過去のカケルは、\n私と同じカケルではないのか？	to me, isn't the Kakeru of the past still the same Kakeru I am?	
 DATA_MAT2_MAT15_A2.PAC_3.9.10	town	ナターシャ	……なんだか……頭が痛くなって\nきたわ。	...I think... I'm getting a headache.	
 DATA_MAT2_MAT15_A2.PAC_3.10.0	town	ナターシャ	ねえエト……。	Hey, Eto...	
 DATA_MAT2_MAT15_A2.PAC_3.10.2	town	ナターシャ	エトがカケルとして闘っている時。\n……私達はルシフォンに\n負けたのよね。	Eto, when you were fighting as Kakeru... we lost to Lushifon, didn't we?	
@@ -70,7 +70,7 @@ DATA_MAT2_MAT15_A2.PAC_3.14.25	town	マルレーネ	では……あなたが好�
 DATA_MAT2_MAT15_A2.PAC_3.14.27	town	マルレーネ	言わないということは、ウソって\nことですよね。	If you won't say, then it's a lie, isn't it?	
 DATA_MAT2_MAT15_A2.PAC_3.14.28	town	マルレーネ	……あなたがナターシャさん以外\nの女性を好きになるはずが\nありません。	...There's no way you could love any woman other than Natasha-san.	
 DATA_MAT2_MAT15_A2.PAC_3.15.0	town	マルレーネ	……やっぱり……あなたと\nカケルさんは一緒なんですよね。	...I knew it... You and Kakeru-san are the same, aren't you.	
-DATA_MAT2_MAT15_A2.PAC_3.15.1	town	マルレーネ	あなたがカケルさんなら、\nあなたもナターシャさんだけを\n好きなはず……。	If you're Kakeru-san, then you should love only Natasha-san too...	If you're Kakeru, then you should love only Natasha too...
+DATA_MAT2_MAT15_A2.PAC_3.15.1	town	マルレーネ	あなたがカケルさんなら、\nあなたもナターシャさんだけを\n好きなはず……。	If you're Kakeru-san, then you must love only Natasha-san too...	If you're Kakeru, then you should love only Natasha too...
 DATA_MAT2_MAT15_A2.PAC_3.15.2	town	エト	違うと言ってるだろ……\nもしルシフォンを倒していれば、\n私はここにいない人間なんだ。	I told you, you're wrong... If we had defeated Lushifon, I wouldn't be here at all.	
 DATA_MAT2_MAT15_A2.PAC_3.15.4	town	エト	私達はルシフォンには\nおよばなかった。	We were no match for Lushifon.	
 DATA_MAT2_MAT15_A2.PAC_3.15.5	town	エト	……だから君の力を借りて、過去\nを変えるために私は時を超えて\nきたことは前に話したはずだ。	...That's why I crossed time with your help, to change the past. I'm sure I told you that before.	
@@ -696,7 +696,7 @@ DATA_MAT2_MAT15_A2.PAC_3.158.3	town	エト	まだ怒っているのか？	Are yo
 DATA_MAT2_MAT15_A2.PAC_3.158.4	town	サラ	とーぜんじゃないっ‼\n魔族をかばうなんて……‼	Of course I am!! Covering for a demon...!!	
 DATA_MAT2_MAT15_A2.PAC_3.158.5	town	エト	どうして必要以上に魔族を嫌う？	Why do you hate demons more than you need to?	
 DATA_MAT2_MAT15_A2.PAC_3.158.7	town	エト	まあいい……私が全て責任を負うさ。	Well, fine... I'll take full responsibility.	
-DATA_MAT2_MAT15_A2.PAC_3.158.8	town	エト	サラ……その後でいい、\n魔族も人間も一緒なんだという事に\n気づいてくれ。	Sara... afterward is fine, but please realize that demons and humans are the same.	
+DATA_MAT2_MAT15_A2.PAC_3.158.8	town	エト	サラ……その後でいい、\n魔族も人間も一緒なんだという事に\n気づいてくれ。	Sara... even if it takes a while, I want you to see that demons and humans are the same.	
 DATA_MAT2_MAT15_A2.PAC_3.159.0	town	エト	セイラ……他の男に手を出したりしてない\nだろうな？	Sayla... you haven't been making moves on other men, have you?	
 DATA_MAT2_MAT15_A2.PAC_3.159.1	town	セイラ	だから私が悪かったわ……\n私にはロイドンだけよ。	I told you I was wrong... Roydon's the only one for me.	
 DATA_MAT2_MAT15_A2.PAC_3.159.2	town	セイラ	もっとも……エトも捨てがたいのだけど……。	Though... you're hard to give up too, Eto...	
@@ -739,7 +739,7 @@ DATA_MAT2_MAT15_A2.PAC_3.162.2	town	エト	それでもまだ信じられない�
 DATA_MAT2_MAT15_A2.PAC_3.162.3	town	ナターシャ	……何か違う様な気が……。	...Something feels different, somehow...	
 DATA_MAT2_MAT15_A2.PAC_3.162.4	town	エト	私とカケルがか？	Between Kakeru and me?	
 DATA_MAT2_MAT15_A2.PAC_3.162.5	town	ナターシャ	……分からないわ。\n私はカケルが好きなのかしら？	...I don't know. Is it Kakeru I like?	
-DATA_MAT2_MAT15_A2.PAC_3.162.6	town	ナターシャ	それとも……？	Or else...?	
+DATA_MAT2_MAT15_A2.PAC_3.162.6	town	ナターシャ	それとも……？	Or is it...?	
 DATA_MAT2_MAT15_A2.PAC_3.162.8	town	ナターシャ	ごめんなさい……一人になりたいの。	I'm sorry... I want to be alone.	
 DATA_MAT2_MAT15_A2.PAC_3.162.9	town	エト	ナターシャを余計に\n悩ませてしまった様だ……。	Seems I've only troubled Natasha even more...	
 DATA_MAT2_MAT15_A2.PAC_3.163.0	town	エト	ナターシャ……信じてくれ。	Natasha... trust me.	

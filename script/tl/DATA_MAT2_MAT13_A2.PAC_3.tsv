@@ -89,7 +89,7 @@ DATA_MAT2_MAT13_A2.PAC_3.16.18	town	エト	いいや、思わないさ。	No, I 
 DATA_MAT2_MAT13_A2.PAC_3.16.19	town	ナターシャ	……私、もう疲れちゃった……。	...I'm just so tired of it all...	
 DATA_MAT2_MAT13_A2.PAC_3.16.20	town	エト	ナターシャ……泣いてるのか？	Natasha... are you crying?	Natasha... are you crying?
 DATA_MAT2_MAT13_A2.PAC_3.16.21	town	ナターシャ	な、泣いてなんか……いないわ。	I-I'm not... crying.	I-I'm not... crying.
-DATA_MAT2_MAT13_A2.PAC_3.16.22	town	エト	泣くくらい好きなのに……\nカケル以外の男でもいいのか？	You like him enough to cry... and yet you'd settle for a man other than Kakeru?	You like him enough to cry... and yet any man other than Kakeru will do?
+DATA_MAT2_MAT13_A2.PAC_3.16.22	town	エト	泣くくらい好きなのに……\nカケル以外の男でもいいのか？	You love him so much it makes you cry... and yet any man other than Kakeru would do?	You like him enough to cry... and yet any man other than Kakeru will do?
 DATA_MAT2_MAT13_A2.PAC_3.16.23	town	ナターシャ	いいわよ……別に。	Sure I would... I don't care.	Sure it will... whatever.
 DATA_MAT2_MAT13_A2.PAC_3.16.24	town	エト	そうか……がっかりだな。	I see... how disappointing.	I see... how disappointing.
 DATA_MAT2_MAT13_A2.PAC_3.16.25	town	ナターシャ	な、何よ……\nエトががっかりすることはないでしょ？	Wh-what? There's no reason for YOU to be disappointed, Eto, is there?	
@@ -169,7 +169,7 @@ DATA_MAT2_MAT13_A2.PAC_3.23.54	town	エト	……ああ、大好きだった…�
 DATA_MAT2_MAT13_A2.PAC_3.23.55	town	ナターシャ	うれしいっ‼カケルっ‼	I'm so happy!! Kakeru!!	
 DATA_MAT2_MAT13_A2.PAC_3.23.56	town	エト	エ、エトだ。	I-it's Eto.	I-it's Eto.
 DATA_MAT2_MAT13_A2.PAC_3.23.57	town	ナターシャ	エトは言ったわよね、カケルが好きと言った\n時は……本当に好きだってことでしょ？	Eto, you said it yourself... When Kakeru says he likes someone... he really means it, right?	Eto, you said it yourself... When Kakeru says he likes someone... he really means it, right?
-DATA_MAT2_MAT13_A2.PAC_3.23.59	town	ナターシャ	あなたはカケルだもの……そして今、\n私のことを好きだと言ってくれたわ。	You're Kakeru, after all... And just now you told me you like me.	You're Kakeru, after all... And just now you told me you like me.
+DATA_MAT2_MAT13_A2.PAC_3.23.59	town	ナターシャ	あなたはカケルだもの……そして今、\n私のことを好きだと言ってくれたわ。	You're Kakeru, after all... And just now you told me you loved me.	You're Kakeru, after all... And just now you told me you like me.
 DATA_MAT2_MAT13_A2.PAC_3.23.61	town	ナターシャ	私もあなたのことが大好き……	I love you too...	I love you too...
 DATA_MAT2_MAT13_A2.PAC_3.23.62	town	ナターシャ	私がミネルバ大陸を出たのは、\nあなたがそばにいない生活に\nたえられなかったから。	The reason I left the Minerva continent was that I couldn't stand living without you by my side.	
 DATA_MAT2_MAT13_A2.PAC_3.23.63	town	ナターシャ	寝る前にカケルのことを考えて、\n寝ている間だってカケルの夢を見て……	I'd think about Kakeru before going to sleep, dream about Kakeru while I slept...	
@@ -177,7 +177,7 @@ DATA_MAT2_MAT13_A2.PAC_3.23.64	town	ナターシャ	起きて最初に考える�
 DATA_MAT2_MAT13_A2.PAC_3.23.65	town	エト	ナターシャ……そんなにカケルのことを。	Natasha... you cared for Kakeru that much.	Natasha... you cared for Kakeru that much.
 DATA_MAT2_MAT13_A2.PAC_3.23.66	town	ナターシャ	そう、つまりあなたのことよ。	Yes. Which means I care about you.	Yes. Which means I care about you.
 DATA_MAT2_MAT13_A2.PAC_3.23.67	town	エト	今の私はカケルではないのだ……	I am not Kakeru now...	I am not Kakeru now...
-DATA_MAT2_MAT13_A2.PAC_3.23.68	town	エト	一つの時間を二人の同じ人間が\n共有してはいけない。	Two of the same person must not share one time.	
+DATA_MAT2_MAT13_A2.PAC_3.23.68	town	エト	一つの時間を二人の同じ人間が\n共有してはいけない。	Two versions of the same person must never share the same time.	
 DATA_MAT2_MAT13_A2.PAC_3.23.69	town	ナターシャ	ああ……カケル。	Oh... Kakeru.	Oh... Kakeru.
 DATA_MAT2_MAT13_A2.PAC_3.23.70	town	エト	エトだ……\nナターシャ、頼むから冷静になってくれ。	It's Eto... Natasha, please, calm down.	
 DATA_MAT2_MAT13_A2.PAC_3.23.71	town	ナターシャ	カケル……好きよ……大好きなの。	Kakeru... I love you... I love you so much.	Kakeru... I love you... I love you so much.
@@ -193,7 +193,7 @@ DATA_MAT2_MAT13_A2.PAC_3.24.7	town	エト	私が君のファースト・キス�
 DATA_MAT2_MAT13_A2.PAC_3.24.8	town	ナターシャ	カケルは……\nやいてくれるかしら？	Would Kakeru... get jealous over me?	Would Kakeru... get jealous over me?
 DATA_MAT2_MAT13_A2.PAC_3.24.9	town	エト	ああ、絶対……ね。	Yes, absolutely... he would.	Yes, absolutely... he would.
 DATA_MAT2_MAT13_A2.PAC_3.24.10	town	ナターシャ	信じるわ、カケルの気持ちを……。	I'll believe in Kakeru's feelings...	
-DATA_MAT2_MAT13_A2.PAC_3.24.11	town	ナターシャ	好きな人を信じられるって……\nなんてうれしいことなのかしら。	Being able to trust the one you love... what a happy thing that is.	Being able to trust the one you love... what a happy thing that is.
+DATA_MAT2_MAT13_A2.PAC_3.24.11	town	ナターシャ	好きな人を信じられるって……\nなんてうれしいことなのかしら。	Being able to trust the one I love... I never knew it could make me so happy.	Being able to trust the one you love... what a happy thing that is.
 DATA_MAT2_MAT13_A2.PAC_3.24.12	town	エト	……ナターシャ、このことは……。	...Natasha, about this...	...Natasha, about this...
 DATA_MAT2_MAT13_A2.PAC_3.24.13	town	ナターシャ	わかってる……あなたのことは\n……誰にも喋らないわ。	I know... I won't tell anyone... about you.	
 DATA_MAT2_MAT13_A2.PAC_3.24.15	town	ナターシャ	たとえ言ったとしても、\n誰も信じないでしょうけど。	Not that anyone would believe me even if I did.	
@@ -310,7 +310,7 @@ DATA_MAT2_MAT13_A2.PAC_3.81.9	town	サラ	高位の……魔族ですって⁉	H
 DATA_MAT2_MAT13_A2.PAC_3.81.10	town	ベイリット	フフン。最後だから教えて\nあげましょう。あたしは……	Hmph. Since this is the end, I'll tell you. I am...	
 DATA_MAT2_MAT13_A2.PAC_3.81.11	town	ベイリット	魔界の四天王・ルシフォン様\n最強の部下たる三魔将の一人……\nベイリット！	One of the Three Demon Generals, the mightiest servants of Lushifon-sama, one of the Four Heavenly Kings of the Demon World... Bayrit!	
 DATA_MAT2_MAT13_A2.PAC_3.81.12	town	サラ	アンタ……ルシフォンの\n手下だったの！\n……三魔将ですって⁉	You... you're one of Lushifon's lackeys! ...One of the Three Demon Generals?!	
-DATA_MAT2_MAT13_A2.PAC_3.81.13	town	ベイリット	フフ……さあ！そろそろお話の\n時間は終わりよ！\n次元の彼方に……いきな！	Heh heh... Now! Story time is over! Off to the far side of the dimensions... go!	
+DATA_MAT2_MAT13_A2.PAC_3.81.13	town	ベイリット	フフ……さあ！そろそろお話の\n時間は終わりよ！\n次元の彼方に……いきな！	Heh heh... Now! Story time is over! Off you go... beyond the dimensions!	
 DATA_MAT2_MAT13_A2.PAC_3.81.14	town	サラ	く……！	Ngh...!	
 DATA_MAT2_MAT13_A2.PAC_3.81.15	town	エト	ええぃ……！やむをえん！\n……サラあっ‼	Hrrah...! No choice! ...Saraaa!!	
 DATA_MAT2_MAT13_A2.PAC_3.81.16	town	ベイリット	なにっ⁉	What?!	
@@ -357,8 +357,8 @@ DATA_MAT2_MAT13_A2.PAC_3.83.41	town	エト	さっきも言ったが、君がこ�
 DATA_MAT2_MAT13_A2.PAC_3.83.42	town	エト	この島を出る時は君も一緒で\nなくては困る。	When we leave this island, you have to come too.	
 DATA_MAT2_MAT13_A2.PAC_3.83.43	town	エト	ただ……これだけは信じてほしい。\n私はこの世界をルシフォンの手\nから救いたい‼	But... believe this much, at least. I want to save this world from Lushifon's clutches!!	
 DATA_MAT2_MAT13_A2.PAC_3.83.44	town	エト	その願いだけは、君と同じだと\nいうことを……。	In that wish alone, I am the same as you...	
-DATA_MAT2_MAT13_A2.PAC_3.83.45	town	サラ	……わかったわ。\nでも知っておいてね。アタシは\n……絶対に信用しないわよ。	...Fine. But know this. I'll... never trust you.	
-DATA_MAT2_MAT13_A2.PAC_3.83.46	town	サラ	この魔族も……。\nそして……これからはエト、\nあなたもね。	This demon, I mean... And from now on, Eto... you too.	
+DATA_MAT2_MAT13_A2.PAC_3.83.45	town	サラ	……わかったわ。\nでも知っておいてね。アタシは\n……絶対に信用しないわよ。	...Fine. But know this. I will... never trust...	
+DATA_MAT2_MAT13_A2.PAC_3.83.46	town	サラ	この魔族も……。\nそして……これからはエト、\nあなたもね。	...this demon. And from now on, Eto... that goes for you too.	
 DATA_MAT2_MAT13_A2.PAC_3.83.47	town	エト	わかった……おぼえておこう。	Understood... I'll remember that.	
 DATA_MAT2_MAT13_A2.PAC_3.83.48	town	ベイリット	……フン。	...Hmph.	
 DATA_MAT2_MAT13_A2.PAC_3.84.0	town	ベイリット	フン！次の闘いの時は……\n後ろにも注意するのだな！	Hmph! In the next battle... you'd better watch your back too!	

@@ -2,13 +2,13 @@ id	box	speaker	jp	en	snes
 DATA_MAT2_MAT06_A2.PAC_4.0.0	town	エト	着いたぞお‼ここがロンボニ大陸\nの最西端の街、カラープだあ‼	We've arrived!! This is Karap, the westernmost town on the Romboni continent!!	
 DATA_MAT2_MAT06_A2.PAC_4.0.3	town	エト	わっはっはっ、きっと俺達が\nくることを知って逃げ出したん\nだろ？	Wahahaha, they must've heard we were coming and run off, right?	
 DATA_MAT2_MAT06_A2.PAC_4.0.5	town	エト	みんな、三週間ぶりの陸地だ。\n……と言っても、あまりゆっくり\nしてられないぞ‼	Everyone, it's our first dry land in three weeks. ...That said, we can't take it too easy!!	
-DATA_MAT2_MAT06_A2.PAC_4.1.0	town	セイル	エト、ロイドンさんって\n知ってる？……小説家の卵\nなんだって。	Eto, do you know Roydon-san? They say he's a novelist who hasn't hatched yet.	
+DATA_MAT2_MAT06_A2.PAC_4.1.0	town	セイル	エト、ロイドンさんって\n知ってる？……小説家の卵\nなんだって。	Eto, do you know Roydon-san? ...They say he's a novelist egg, still waiting to hatch.	
 DATA_MAT2_MAT06_A2.PAC_4.1.1	town	エト	ああ、知ってるとも……何度か\n話をしたことがあるからな。	Yes, of course I know him... I've talked with him a few times.	
-DATA_MAT2_MAT06_A2.PAC_4.1.3	town	セイル	エト、ここだけの話だけど……\n小説家の卵って、どんな卵なの？	Eto, just between us... what kind of egg does a novelist hatch from?	
+DATA_MAT2_MAT06_A2.PAC_4.1.3	town	セイル	エト、ここだけの話だけど……\n小説家の卵って、どんな卵なの？	Eto, just between us... what kind of egg is a novelist egg?	
 DATA_MAT2_MAT06_A2.PAC_4.1.5	town	セイル	カケルに聞こうかと思ったん\nだけど、後で何を言われるか\nわからないしさ……	I thought about asking Kakeru, but who knows what he'd say about me later...	
 DATA_MAT2_MAT06_A2.PAC_4.1.6	town	セイル	やっぱりおいしいのかな？	I bet it tastes good, huh?	
 DATA_MAT2_MAT06_A2.PAC_4.1.8	town	エト	うまいぞ……世界一うまい卵だ。	It's delicious... the tastiest egg in the world.	
-DATA_MAT2_MAT06_A2.PAC_4.2.0	town	セイル	エト……いつになったら、卵に\nなるんだろ？	Eto... when do you think he'll hatch?	Eto... I wonder when he'll finally hatch?
+DATA_MAT2_MAT06_A2.PAC_4.2.0	town	セイル	エト……いつになったら、卵に\nなるんだろ？	Eto... when do you think he'll turn into an egg?	Eto... I wonder when he'll finally hatch?
 DATA_MAT2_MAT06_A2.PAC_4.3.0	town	カケル	エト……今日は、ナターシャと\n一緒じゃないんだね。	Eto... you're not with Natasha today, huh.	
 DATA_MAT2_MAT06_A2.PAC_4.3.1	town	エト	おいおいカケル、私はいつも\nナターシャと一緒にいるのか？	Come on, Kakeru, am I always with Natasha?	
 DATA_MAT2_MAT06_A2.PAC_4.3.3	town	カケル	いつも一緒だよ……二人は仲が\nよさそうだもの。	You're always together... You two seem to get along great.	
@@ -244,7 +244,7 @@ DATA_MAT2_MAT06_A2.PAC_4.91.0	town	エト	マルレーネはいつもカケル�
 DATA_MAT2_MAT06_A2.PAC_4.91.2	town	エト	……？\nなぜ笑うのだ？	......? Why are you laughing?	
 DATA_MAT2_MAT06_A2.PAC_4.91.3	town	マルレーネ	さっきカケルさんにも似たような事を\n言われました。	Kakeru-san said something similar to me just a moment ago.	
 DATA_MAT2_MAT06_A2.PAC_4.91.4	town	マルレーネ	いつもエトと一緒だね、って。	"You're always with Eto," he said.	
-DATA_MAT2_MAT06_A2.PAC_4.91.5	town	エト	……あ、そうか……確かにカケルの時には\nそう見えていたな。	...Ah, I see... True, from where Kakeru stood, that's how it looked.	
+DATA_MAT2_MAT06_A2.PAC_4.91.5	town	エト	……あ、そうか……確かにカケルの時には\nそう見えていたな。	...Ah, I see... True, back when I was Kakeru, that's how it looked.	
 DATA_MAT2_MAT06_A2.PAC_4.91.6	town	マルレーネ	……？変なエトさん。	...? You're funny, Eto-san.	
 DATA_MAT2_MAT06_A2.PAC_4.92.1	town	エト	お、来たか。\nなあクラリス、さっきの事なんだが……。	Oh, there you are. Say, Clarice, about what happened earlier...	
 DATA_MAT2_MAT06_A2.PAC_4.92.3	town	エト	クラリス？	Clarice?	

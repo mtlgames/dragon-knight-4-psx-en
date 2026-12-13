@@ -30,7 +30,7 @@ DATA_MAT2_MAT04_A2.PAC_3.3.1	town	エト	セイルはバーンの息子なんだ
 DATA_MAT2_MAT04_A2.PAC_3.3.2	town	セイル	ドラゴンナイトはパパだよ……\n僕はただの人間だい。	The Dragon Knight is my papa... I'm just a regular human.	The Dragon Knight is my papa... I'm just a regular human.
 DATA_MAT2_MAT04_A2.PAC_3.3.3	town	エト	いいや違うな……自分ではそう\n思ってても、ドラゴンがそうは\n思わないぜ。	No, you're wrong... You may think so yourself, but the dragons won't see it that way.	
 DATA_MAT2_MAT04_A2.PAC_3.3.4	town	サラ	……どういう意味ですか？	...What do you mean by that?	
-DATA_MAT2_MAT04_A2.PAC_3.3.5	town	エト	いや、そのうちわかるさ……\nセイルもバーンの血を引いている\nということが、な。	Oh, you'll understand soon enough, Seil... that you've got Bahn's blood in you too.	
+DATA_MAT2_MAT04_A2.PAC_3.3.5	town	エト	いや、そのうちわかるさ……\nセイルもバーンの血を引いている\nということが、な。	Oh, you'll see soon enough... that Seil has Bahn's blood in him too.	
 DATA_MAT2_MAT04_A2.PAC_3.3.7	town	セイル	……変な言い方をするなあ……\nエトって。	...You say weird things... Eto.	
 DATA_MAT2_MAT04_A2.PAC_3.4.0	town	セイル	僕のせんぞって、あのドラゴンに\n乗って大空をかけめぐって\nいたんだね……すごいなあ。	So my ancestors rode those dragons and soared all across the sky... Amazing.	
 DATA_MAT2_MAT04_A2.PAC_3.4.1	town	エト	セイルだって……そのうちに大空\nをかけめぐるさ。	You too, Seil... someday you'll soar across the sky.	
@@ -75,7 +75,7 @@ DATA_MAT2_MAT04_A2.PAC_3.14.1	town	エト	カケル、ずいぶんとあせを\n
 DATA_MAT2_MAT04_A2.PAC_3.14.2	town	カケル	い、いいじゃないか……\n何をしてたって。	Wh-who cares... what I was up to?	
 DATA_MAT2_MAT04_A2.PAC_3.15.0	town	エト	くんくんくん……カケル、いい\n匂いがするぞ。	Sniff sniff sniff... Kakeru, you smell nice.	Sniff sniff sniff... Kakeru, you smell nice.
 DATA_MAT2_MAT04_A2.PAC_3.15.1	town	カケル	エト、僕はマルレーネさんと話を\nしてるんだ……あっちに行ってよ。	Eto, I'm talking with Marlene-san here... Go away.	
-DATA_MAT2_MAT04_A2.PAC_3.17.3	town	エト	今度こそ……絶対に失敗しない\nからね。	This time... I won't fail, no matter what.	
+DATA_MAT2_MAT04_A2.PAC_3.17.3	town	エト	今度こそ……絶対に失敗しない\nからね。	This time... I won't fail you, no matter what. I promise.	
 DATA_MAT2_MAT04_A2.PAC_3.18.0	town	ナターシャ	うーん、カケルぅ。	Mmm, Kakeruuu.	
 DATA_MAT2_MAT04_A2.PAC_3.19.1	town	ナターシャ	すうすうすう……\nすうすうすう。	Zzz... zzz... Zzz... zzz.	Zzz... zzz... Zzz... zzz.
 DATA_MAT2_MAT04_A2.PAC_3.20.0	town	マルレーネ	どうもありがとう。\n……もう平気です。	Thank you so much. ...I'm all right now.	
@@ -172,7 +172,7 @@ DATA_MAT2_MAT04_A2.PAC_3.46.0	town	ロイドン	さあさあ、エト君。僕�
 DATA_MAT2_MAT04_A2.PAC_3.47.0	town	商人バイナナ	ひえぇぇぇっ‼た、大変だあっ‼\n西の空から、黒い霧が迫って\nくるぞお‼	Eeeeek!! Th-this is terrible!! The Black Mist is closing in from the western sky!!	
 DATA_MAT2_MAT04_A2.PAC_3.47.1	town	商人バイナナ	私はこの目で見たんだ、\nユリシーズの街が黒い霧に\n包まれるのを……そりゃあ、\n恐ろしい光景だった。	I saw it with my own eyes, the town of Ulysses being swallowed by the Black Mist... It was a horrifying sight.	
 DATA_MAT2_MAT04_A2.PAC_3.48.0	town	商人バイナナ	ルシフォンが、あの黒い霧を\n操ってるに違いないんだ……	Lushifon must be controlling the Black Mist...	
-DATA_MAT2_MAT04_A2.PAC_3.48.1	town	商人バイナナ	あの黒い霧は闇の世界から\n流れ出してきたってうわさだぜ‼	Rumor has it the Black Mist came pouring out of the world of darkness!!	
+DATA_MAT2_MAT04_A2.PAC_3.48.1	town	商人バイナナ	あの黒い霧は闇の世界から\n流れ出してきたってうわさだぜ‼	Rumor has it the Black Mist came pouring out of the Dark Realm!!	
 DATA_MAT2_MAT04_A2.PAC_3.48.2	town	商人バイナナ	わ、私はどうすりゃいい……誰か、\n俺の進む道を教えてくれえ‼	Wh-what am I supposed to do... Somebody, tell me which way to go!!	
 DATA_MAT2_MAT04_A2.PAC_3.49.0	town	商人バイナナ	私には逃げる場所すら\nないんだあ‼	I don't even have anywhere to run!!	
 DATA_MAT2_MAT04_A2.PAC_3.51.0	town	エルフ一族ニイナ	ルシフォンがくる……恐い……\n恐い……。	Lushifon is coming... I'm scared... so scared...	Lushifon is coming... I'm scared... so scared...
@@ -215,7 +215,7 @@ DATA_MAT2_MAT04_A2.PAC_3.74.1	town	ネレイド	あの……私……。	Um... I
 DATA_MAT2_MAT04_A2.PAC_3.74.2	town	エト	ん？どうしたんだ？	Hm? What's the matter?	
 DATA_MAT2_MAT04_A2.PAC_3.74.4	town	ネレイド	A：ああ。もちろんだとも。\nB：うん、まあまあかな。\nC：うん……。	A: Yes. Of course you are.\nB: Yeah, you're doing okay.\nC: Yeah...	
 DATA_MAT2_MAT04_A2.PAC_3.75.2	town	エト	ああ、たよりにしてるよ。\n……そんな事心配してたのか？	Yes, I'm counting on you. ...Is that what you were worried about?	
-DATA_MAT2_MAT04_A2.PAC_3.75.3	town	ネレイド	え⁉……そんな事って……。	Huh?! ..."Is that what"...?	
+DATA_MAT2_MAT04_A2.PAC_3.75.3	town	ネレイド	え⁉……そんな事って……。	Huh?! ...You say that like it's nothing...	
 DATA_MAT2_MAT04_A2.PAC_3.75.4	town	エト	だって当たり前の事じゃないか。\nネレイドは十分がんばってくれているさ。	Well, it goes without saying. You've been working plenty hard for us, Nereid.	
 DATA_MAT2_MAT04_A2.PAC_3.75.5	town	ネレイド	ほ、本当ですか？	R-really?	
 DATA_MAT2_MAT04_A2.PAC_3.75.6	town	エト	ああ、本当だ。	Yes, really.	

@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+b9ccc80840bb804b3659371017a7427089a83959  rom/Dragon Knight 4 (Japan).bin

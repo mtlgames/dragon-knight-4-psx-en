@@ -105,7 +105,7 @@ DATA_MAT2_MAT20_A2.PAC_3.11.14	town	エト	ルシフォンを……愛してい�
 DATA_MAT2_MAT20_A2.PAC_3.11.15	town	マルレーネ	驚きましたか？	Are you surprised?	Are you surprised?
 DATA_MAT2_MAT20_A2.PAC_3.11.16	town	マルレーネ	……私はルシフォンを、私だけの\nものにするために、父と姉を\n裏切ったのです。	...I betrayed my father and my sister to make Lushifon mine and mine alone.	
 DATA_MAT2_MAT20_A2.PAC_3.11.18	town	マルレーネ	私の姉はルシフォンの恋人です。\n……名前は、マノ……。	My sister is Lushifon's lover. ...Her name is Mano...	
-DATA_MAT2_MAT20_A2.PAC_3.11.20	town	マルレーネ	そう、あのハーディスが愛した\n女性は、私の姉で、同時に\nルシフォンの愛人なのです。	Yes, the woman Hardis loved is my sister, and at the same time Lushifon's mistress.	
+DATA_MAT2_MAT20_A2.PAC_3.11.20	town	マルレーネ	そう、あのハーディスが愛した\n女性は、私の姉で、同時に\nルシフォンの愛人なのです。	Yes, the woman Hardis loved is my sister... and Lushifon's lover.	
 DATA_MAT2_MAT20_A2.PAC_3.11.21	town	マルレーネ	ハーディスが殺されかけたのも、\nおそらくそのせいでしょう。	That is most likely why Hardis was nearly killed.	
 DATA_MAT2_MAT20_A2.PAC_3.11.23	town	マルレーネ	でもルシフォンから黒い石を\n盗み出せば、彼はもう未来に\n戻ることはできません。	But if I steal the black stone from Lushifon, he can never return to the future.	But if I steal the black stone from Lushifon, he can never return to the future.
 DATA_MAT2_MAT20_A2.PAC_3.11.25	town	マルレーネ	私があなた達の前から姿を\n消すのは、ルシフォンに愛される\nためでしょう。	If I vanish from before you all, it will surely be so that Lushifon will love me.	
@@ -336,7 +336,7 @@ DATA_MAT2_MAT20_A2.PAC_3.103.13	town	ベイリット	そう……あたしは最
 DATA_MAT2_MAT20_A2.PAC_3.103.14	town	ベイリット	あたしは何のために存在する？\n何のために闘ってる？……ってね。	What do I exist for? What am I fighting for? ...That's what I keep asking.	
 DATA_MAT2_MAT20_A2.PAC_3.103.15	town	エト	ルシフォンという箱から飛び出すためさ。	To break out of the box called Lushifon.	
 DATA_MAT2_MAT20_A2.PAC_3.103.17	town	エト	君のお父さんは、きっと自分の死を\n受け入れたさ。そして思ったはずだ……	I'm sure your father accepted his own death. And he must have thought...	
-DATA_MAT2_MAT20_A2.PAC_3.103.18	town	エト	自分の死を乗りこえなければ\n本当に強くはなれない……そのためであれば\n死すらおしまない……とね。	That you'd never truly grow strong unless you overcame his death... and that for that, he'd gladly give even his life.	
+DATA_MAT2_MAT20_A2.PAC_3.103.18	town	エト	自分の死を乗りこえなければ\n本当に強くはなれない……そのためであれば\n死すらおしまない……とね。	That you'd never know true strength until you overcame the pain of his death... and for that, he'd gladly give his life.	
 DATA_MAT2_MAT20_A2.PAC_3.103.20	town	エト	ベイリット……君は強くならなければ\nならない。全てを乗りこえて……‼	Bayrit... you must become strong. Overcome everything...!!	
 DATA_MAT2_MAT20_A2.PAC_3.103.21	town	ベイリット	エト……あたし……	Eto... I...	
 DATA_MAT2_MAT20_A2.PAC_3.103.22	town	ベイリット	今まで分からなかった何かが\n分かった様な気がするわ……。	I feel like I finally understand something I never understood before...	
@@ -358,7 +358,7 @@ DATA_MAT2_MAT20_A2.PAC_3.104.17	town	エト	今目の前にいる君とは別人
 DATA_MAT2_MAT20_A2.PAC_3.104.18	town	マルレーネ	じゃあエトさんは二人の私に\n出会っているのですね。	Then you have met two of me, Eto-san.	
 DATA_MAT2_MAT20_A2.PAC_3.104.20	town	マルレーネ	エトさんはどちらの私が好きですか？	Which me do you like better, Eto-san?	
 DATA_MAT2_MAT20_A2.PAC_3.104.23	town	マルレーネ	……‼\n一体何を……‼	...!! What are you...?!	
-DATA_MAT2_MAT20_A2.PAC_3.104.24	town	エト	すまない……しばらく君を抱かせてくれ……。\n本当は……マルレーネを……。	I'm sorry... let me hold you for a while... The truth is... it's Marlene I want to...	
+DATA_MAT2_MAT20_A2.PAC_3.104.24	town	エト	すまない……しばらく君を抱かせてくれ……。\n本当は……マルレーネを……。	I'm sorry... let me hold you a little longer... The truth is, Marlene... I...	
 DATA_MAT2_MAT20_A2.PAC_3.104.25	town	マルレーネ	エ……エトさん……。	E... Eto-san...	
 DATA_MAT2_MAT20_A2.PAC_3.104.26	town	エト	……。\n（このまま時が止まってしまえば……。）	... (If only time would stop like this...)	
 DATA_MAT2_MAT20_A2.PAC_3.105.0	town	エト	やあビアンカ。\nいい物があるんだ。	Hey, Bianca. I've got something good for you.	

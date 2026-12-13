@@ -64,7 +64,7 @@ DATA_MAT1_MAT23_A.PAC_3.11.1	town	サラ	避けた⁉……あれを……っ⁉
 DATA_MAT1_MAT23_A.PAC_3.12.1	town	マルレーネ	……くっ！	...Ngh!	
 DATA_MAT1_MAT23_A.PAC_3.13.0	town	カケル	……サラ！ベイリットぉぉ！	...Sara! Bayrit!	
 DATA_MAT1_MAT23_A.PAC_3.14.0	town	マルレーネ	ベイリット……！\n……なさい……っ！	Bayrit...! ...stop it...!	
-DATA_MAT1_MAT23_A.PAC_3.14.1	town	ベイリット	うるさ……っ！……に……を\n取られて……るかっ！	Shut... up...! ...I won't... let you... take... from me...!	
+DATA_MAT1_MAT23_A.PAC_3.14.1	town	ベイリット	うるさ……っ！……に……を\n取られて……るかっ！	Shut... up...! ...I won't... let you... steal him... from me...!	
 DATA_MAT1_MAT23_A.PAC_3.15.0	town	カケル	やめるんだ、マルレーネ。\nベイリットぉっ！	Stop it, Marlene. Bayrit!	
 DATA_MAT1_MAT23_A.PAC_3.16.0	town	ベイリット	ふふ……いい所に来たわね、\nカケル。最後だから教えて\nあげるわ。この女もあたしと……	Heh heh... you came at a good time, Kakeru. Since this is the end, I'll tell you. This woman, like me, is...	
 DATA_MAT1_MAT23_A.PAC_3.16.1	town	マルレーネ	……‼黙れぇっ！	...!! Silence!	
@@ -637,8 +637,8 @@ DATA_MAT1_MAT23_A.PAC_3.154.6	town	カケル	鈍感？何が？……ねえ、�
 DATA_MAT1_MAT23_A.PAC_3.154.7	town	ネプチューン	もう……知らないっ‼	Ugh... Forget it!!	
 DATA_MAT1_MAT23_A.PAC_3.154.8	town	カケル	待ってよネプチューン‼\nひどいよ‼僕はわけがわかんないのに。	Wait, Neptune!! That's not fair!! I don't get what's going on.	
 DATA_MAT1_MAT23_A.PAC_3.154.9	town	カケル	ちゃんと説明してくれなきゃ……ね？\n一体どうしちゃったの？	You've gotta explain it to me properly... okay? What's wrong with you?	
-DATA_MAT1_MAT23_A.PAC_3.154.10	town	ネプチューン	……私はカケルが……カケルの事が……	...I, Kakeru... you... I...	
-DATA_MAT1_MAT23_A.PAC_3.154.12	town	ネプチューン	す、す……すっごくエッチだと思うっ‼	I l-l... l-lecher!! I think you're a total lecher!!	
+DATA_MAT1_MAT23_A.PAC_3.154.10	town	ネプチューン	……私はカケルが……カケルの事が……	...Kakeru, I... I think I...	
+DATA_MAT1_MAT23_A.PAC_3.154.12	town	ネプチューン	す、す……すっごくエッチだと思うっ‼	I l-lo... I think you're a l-lowdown lecher!!	
 DATA_MAT1_MAT23_A.PAC_3.154.13	town	カケル	な、なんだって？？？	Wh-what did you say???	
 DATA_MAT1_MAT23_A.PAC_3.155.0	town	カケル	レア……大丈夫？	Rhea... are you okay?	
 DATA_MAT1_MAT23_A.PAC_3.155.1	town	レア	何がですか？	About what?	

@@ -124,7 +124,7 @@ DATA_MAT1_MAT10_A.PAC_3.25.2	town	ネレイド	この港街にいるアンガス
 DATA_MAT1_MAT10_A.PAC_3.26.0	town	ネレイド	私、見ちゃいました……\nエトさんがマルレーネさんと\n一緒にいるのを。	I saw it... Eto-san was together with Marlene-san.	I saw it... Eto was together with Marlene.
 DATA_MAT1_MAT10_A.PAC_3.26.1	town	ネレイド	ナターシャさんとは別れて……\n今度はマルレーネさんとつき合い\n始めたのかしら？	Did he break up with Natasha-san... and start going out with Marlene-san now?	
 DATA_MAT1_MAT10_A.PAC_3.26.2	town	カケル	僕は知らないよ……エトが誰を\n好きかなんて。	Don't ask me... I don't know who Eto likes.	
-DATA_MAT1_MAT10_A.PAC_3.26.3	town	ネレイド	私、信じてます。\n……ナターシャさんの後は、\nきっと私の番だって。	I believe it. ...After Natasha-san, it's sure to be my turn.	
+DATA_MAT1_MAT10_A.PAC_3.26.3	town	ネレイド	私、信じてます。\n……ナターシャさんの後は、\nきっと私の番だって。	I just know it. ...After Natasha-san, it's sure to be my turn.	
 DATA_MAT1_MAT10_A.PAC_3.26.4	town	カケル	なんか……すごい考え方だなあ。	That's... quite a way of looking at it.	
 DATA_MAT1_MAT10_A.PAC_3.27.0	town	ネレイド	エトさん……まだマルレーネさん\nと話してました？	Was Eto-san... still talking with Marlene-san?	
 DATA_MAT1_MAT10_A.PAC_3.28.0	town	カルタス	ようカケル……黒い霧の動きが\n止まったんだってな。	Hey, Kakeru... I hear the Black Mist has stopped moving.	
@@ -440,8 +440,8 @@ DATA_MAT1_MAT10_A.PAC_3.122.0	town	アンガス	ど、どうしたのだ……�
 DATA_MAT1_MAT10_A.PAC_3.122.2	town	アンガス	ま、待て……わかった。	W-wait... All right.	
 DATA_MAT1_MAT10_A.PAC_3.122.3	town	アンガス	マルレーネでもナターシャでもなくても\nいいぞ……他の女でもいい。	It doesn't have to be Marlene or Natasha... Any other woman is fine.	
 DATA_MAT1_MAT10_A.PAC_3.122.5	town	アンガス	い、いや、ちょっと待て……一応女の形を\nしてれば、誰でもいいぞ。	N-no, wait a moment... Anyone at all, as long as they're at least shaped like a woman.	
-DATA_MAT1_MAT10_A.PAC_3.122.7	town	アンガス	わ、わかった……女の形をしてなくても\nいいぞ。	A-all right... They don't even have to be shaped like a woman.	
-DATA_MAT1_MAT10_A.PAC_3.122.9	town	アンガス	わ、わ、わかった……女に見えればいいって。	A-a-all right... So long as they LOOK like a woman, then.	
+DATA_MAT1_MAT10_A.PAC_3.122.7	town	アンガス	わ、わかった……女の形をしてなくても\nいいぞ。	A-all right... Forget the figure, then!	
+DATA_MAT1_MAT10_A.PAC_3.122.9	town	アンガス	わ、わ、わかった……女に見えればいいって。	A-a-all right... Just someone who LOOKS like a woman!!	
 DATA_MAT1_MAT10_A.PAC_3.122.11	town	アンガス	わ、わかった……女はいらん……船も貸す。\n……これでどうだ？	A-all right... I don't need a woman... and I'll lend you the ship. ...How's that?	
 DATA_MAT1_MAT10_A.PAC_3.122.14	town	アンガス	お前……剣士をやめて、商人になった方が\nいいぞ。	You... you'd do better to quit being a swordsman and become a merchant.	
 DATA_MAT1_MAT10_A.PAC_3.123.0	town	アンガス	船は貸すが……私も一緒に乗るぞ。	I'll lend you the ship... but I'm coming aboard too.	

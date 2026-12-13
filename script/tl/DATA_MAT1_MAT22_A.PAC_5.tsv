@@ -233,11 +233,11 @@ DATA_MAT1_MAT22_A.PAC_5.78.3	town	カケル	……な、泣いてるの？	...A-
 DATA_MAT1_MAT22_A.PAC_5.78.4	town	ベイリット	……泣いてる？あたし……が。	...Crying? Me...?	
 DATA_MAT1_MAT22_A.PAC_5.78.5	town	ベイリット	あたしは……あたしは、\n……あああっ！	I... I... ...Aaahh!	
 DATA_MAT1_MAT22_A.PAC_5.79.0	town	カケル	ベイリット……	Bayrit...	
-DATA_MAT1_MAT22_A.PAC_5.80.0	town	ベイリット	あたしは……ロイドンを愛して\nなんかいない！そう、あたしは\nあの方に愛の全てを捧げたはず。	I... I don't love Roydon! That's right, I gave all my love to my master... I know I did.	
+DATA_MAT1_MAT22_A.PAC_5.80.0	town	ベイリット	あたしは……ロイドンを愛して\nなんかいない！そう、あたしは\nあの方に愛の全てを捧げたはず。	I... I don't love Roydon! That's right, I gave all my love to him... I know I did.	
 DATA_MAT1_MAT22_A.PAC_5.80.1	town	ベイリット	あたしは……あたしは\nベイリットなのよ！	I... I am Bayrit!	
 DATA_MAT1_MAT22_A.PAC_5.81.0	town	カケル	あれ？ベイリット、\nそんな所で何やってんの？	Huh? Bayrit, what are you doing over there?	
 DATA_MAT1_MAT22_A.PAC_5.83.0	town	ベイリット	あたしは……ロイドンを愛して\nなんかいなかった！	I... I never loved Roydon!	
-DATA_MAT1_MAT22_A.PAC_5.83.1	town	ベイリット	そうよ、あたしはあの方に愛の\n全てを捧げたはず……。	That's right, I gave all my love to my master... I know I did...	
+DATA_MAT1_MAT22_A.PAC_5.83.1	town	ベイリット	そうよ、あたしはあの方に愛の\n全てを捧げたはず……。	That's right, I gave all my love to him... I know I did...	
 DATA_MAT1_MAT22_A.PAC_5.83.2	town	ベイリット	もう……あたしを惑わすものは\nない……だってロイドンはもう\nいないのだから……。	Now... nothing can lead me astray... because Roydon is gone...	
 DATA_MAT1_MAT22_A.PAC_5.83.3	town	ベイリット	ロイドン……どうして……\nうっうっ……。	Roydon... why... *sob, sob*...	
 DATA_MAT1_MAT22_A.PAC_5.85.1	town	ベイリット	……うるさいわね。\nあっちに行ってちょうだい。	...Be quiet. Go away.	
@@ -322,7 +322,7 @@ DATA_MAT1_MAT22_A.PAC_5.117.5	town	ベイリット	……どうして？どう�
 DATA_MAT1_MAT22_A.PAC_5.117.6	town	カケル	何か悲しい事があったんだね。	Something sad happened, didn't it?	
 DATA_MAT1_MAT22_A.PAC_5.117.7	town	ベイリット	悲しい事……？\nあれがあたしにとって悲しい事……？	Something sad...? That was something sad for me...?	
 DATA_MAT1_MAT22_A.PAC_5.117.8	town	カケル	あれってもしかして……？	By "that," do you mean...?	
-DATA_MAT1_MAT22_A.PAC_5.117.9	town	ベイリット	ち、違うっ‼あたしはあの方が……‼	N-no!! It's my master I...!!	
+DATA_MAT1_MAT22_A.PAC_5.117.9	town	ベイリット	ち、違うっ‼あたしはあの方が……‼	N-no!! It's him I...!!	
 DATA_MAT1_MAT22_A.PAC_5.117.10	town	カケル	ねえねえ、どうしちゃったの？	Hey, hey, what's wrong?	
 DATA_MAT1_MAT22_A.PAC_5.117.11	town	ベイリット	……カケル、\nあたしはどうしたらいいんだ……？	...Kakeru, what am I supposed to do...?	
 DATA_MAT1_MAT22_A.PAC_5.117.12	town	カケル	ベイリット……？	Bayrit...?	
@@ -426,7 +426,7 @@ DATA_MAT1_MAT22_A.PAC_5.127.9	town	カケル	ほんと……？	Really...?
 DATA_MAT1_MAT22_A.PAC_5.127.10	town	クラリス	うん……。\n一緒にいよう……な。	Yeah... Let's stick together... okay?	
 DATA_MAT1_MAT22_A.PAC_5.127.11	town	カケル	（僕もがんばるぞ‼\nクラリスをもう泣かすもんかっ‼）	(I'm gonna do my best!! I won't let Clarice cry ever again!!)	
 DATA_MAT1_MAT22_A.PAC_5.128.0	town	カケル	うーん……よくわかんないけど……	Hmm... I'm not really sure...	
-DATA_MAT1_MAT22_A.PAC_5.128.1	town	カケル	最初はとってもわくわくして冒険の旅に\n出たんだ。そしたら黒い霧が僕達のいた街を\nぜーんぶ石に変えちゃったんだ。	At first I set out on an adventure all excited. Then the Black Mist turned the whole town we lived in to stone.	
+DATA_MAT1_MAT22_A.PAC_5.128.1	town	カケル	最初はとってもわくわくして冒険の旅に\n出たんだ。そしたら黒い霧が僕達のいた街を\nぜーんぶ石に変えちゃったんだ。	At first I set out on my adventure all excited. Then the Black Mist turned the whole town we were in to stone.	
 DATA_MAT1_MAT22_A.PAC_5.128.2	town	クラリス	……そうだったのか。	...So that's what happened.	
 DATA_MAT1_MAT22_A.PAC_5.128.3	town	カケル	僕のお父さんやお母さんを石に変えた\n悪いヤツを絶対倒すんだって……	I'm gonna beat the bad guy who turned my dad and mom to stone, no matter what...	
 DATA_MAT1_MAT22_A.PAC_5.128.4	town	カケル	いつの間にか、そう思っていたんだ……。	That's what I started thinking, before I knew it...	
@@ -457,7 +457,7 @@ DATA_MAT1_MAT22_A.PAC_5.131.7	town	カケル	メイフェア、もう泣かな�
 DATA_MAT1_MAT22_A.PAC_5.131.8	town	メイフェア	ありがとう……カケルさん。\nカケルさんがいてくれると心強いです。	Thank you... Kakeru-san. Having you here makes me feel stronger.	
 DATA_MAT1_MAT22_A.PAC_5.131.10	town	メイフェア	うん……。\n一緒にいてください……ね。	Yes... Please stay with me... all right?	
 DATA_MAT1_MAT22_A.PAC_5.131.11	town	カケル	（僕もがんばるぞ‼\nメイフェアをもう泣かすもんかっ‼）	(I'm gonna do my best!! I won't let Mayfair cry ever again!!)	
-DATA_MAT1_MAT22_A.PAC_5.132.1	town	カケル	最初はとってもわくわくして冒険の旅に\n出たんだ。そしたら黒い霧に僕達のいた街を\nぜーんぶ石に変えられちゃったんだ。	At first I set out on an adventure all excited. Then the Black Mist turned the whole town we lived in to stone.	
+DATA_MAT1_MAT22_A.PAC_5.132.1	town	カケル	最初はとってもわくわくして冒険の旅に\n出たんだ。そしたら黒い霧に僕達のいた街を\nぜーんぶ石に変えられちゃったんだ。	At first I set out on my adventure all excited. Then the Black Mist turned the whole town we were in to stone.	
 DATA_MAT1_MAT22_A.PAC_5.132.2	town	メイフェア	……そうだったんですか。	...So that is what happened.	
 DATA_MAT1_MAT22_A.PAC_5.132.4	town	カケル	いつの間にかそう思っていたんだ……。	That's what I started thinking, before I knew it...	
 DATA_MAT1_MAT22_A.PAC_5.132.5	town	メイフェア	みんなそれぞれルシフォンを倒さなければ\nならない理由があるのですね。	Everyone has their own reason they must defeat Lushifon, don't they?	

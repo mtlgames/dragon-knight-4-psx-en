@@ -23,6 +23,9 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 - Consistency of terms and names inside the chapter.
 - Accuracy only where a line breaks one of the above; single-line accuracy was reviewed already.
 - Engine codes `[A8FF]`, `［Name］` mid-page speaker tags and `\n` are layout: not issues.
+- The speaker column is carried from the last ［name］ tag, so a page without its own tag (a new scene, a voice
+  off-screen) shows the previous speaker. The game shows no name there and the English names nobody: not an issue
+  unless the English text itself names the wrong person.
 
 ## Report
 ### Issues

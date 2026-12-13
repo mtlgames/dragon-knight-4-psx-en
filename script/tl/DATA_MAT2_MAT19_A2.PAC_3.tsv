@@ -30,7 +30,7 @@ DATA_MAT2_MAT19_A2.PAC_3.8.5	town	エト	私のことを、カケルに言って
 DATA_MAT2_MAT19_A2.PAC_3.8.6	town	ナターシャ	カケルだけじゃなくて、誰にも\n言うつもりはないから。\n……安心して、エト。	I'm not going to tell anyone, not just Kakeru. ...Don't worry, Eto.	
 DATA_MAT2_MAT19_A2.PAC_3.9.0	town	ナターシャ	もう一度、カケルと話がしたく\nなっちゃった……ねえエト、\nカケルはどこにいるのかしら？	Now I feel like talking with Kakeru again... Hey, Eto, where do you think Kakeru is?	
 DATA_MAT2_MAT19_A2.PAC_3.10.0	town	ナターシャ	エト……カケルを知らない？	Eto... have you seen Kakeru?	Eto... have you seen Kakeru?
-DATA_MAT2_MAT19_A2.PAC_3.10.2	town	エト	知らないよ……あんなやつ。	How should I know... that jerk.	Nope... not that guy.
+DATA_MAT2_MAT19_A2.PAC_3.10.2	town	エト	知らないよ……あんなやつ。	I dunno... Who cares about that jerk, anyway?	Nope... not that guy.
 DATA_MAT2_MAT19_A2.PAC_3.10.3	town	ナターシャ	……エト……しゃべり方がカケル\nになってるわよ。	...Eto... you're talking like Kakeru.	
 DATA_MAT2_MAT19_A2.PAC_3.10.4	town	エト	あ……いかん。	Ah... oops.	Ah... oops.
 DATA_MAT2_MAT19_A2.PAC_3.10.5	town	ナターシャ	なんか変だわ……どうかしたの、\nエト？	Something's off... What's wrong, Eto?	Something's off... What's wrong, Eto?
@@ -251,7 +251,7 @@ DATA_MAT2_MAT19_A2.PAC_3.89.0	town		（ナターシャのことは大好きだ�
 DATA_MAT2_MAT19_A2.PAC_3.89.1	town		（そうなると私は……？）	(Then what does that make me...?)	(Then what does that make me...?)
 DATA_MAT2_MAT19_A2.PAC_3.90.1	town		（そうか……私はナターシャと\n同じように、マルレーネにも\n特別な感情を抱いているのだ）	(I see... Just as with Natasha, I hold special feelings for Marlene as well.)	
 DATA_MAT2_MAT19_A2.PAC_3.91.0	town	エト	（だからカケルと彼女が、木の上\nで結ばれているのを見た時……\n私はあれほど取り乱してしまった）	(That's why, when I saw her and Kakeru become one up in that tree... I lost my composure so badly.)	
-DATA_MAT2_MAT19_A2.PAC_3.91.1	town	エト	（私は何を考えているのだ……\n同じ人間が同じ時間を共有する\nことはできない）	(What am I thinking... The same person cannot exist twice in the same time.)	
+DATA_MAT2_MAT19_A2.PAC_3.91.1	town	エト	（私は何を考えているのだ……\n同じ人間が同じ時間を共有する\nことはできない）	(What am I thinking... Two of the same person can't go on sharing the same time.)	
 DATA_MAT2_MAT19_A2.PAC_3.91.2	town	エト	（私はいずれ消え行く身だ……\nその私が、人を好きになることに\nどんな意味があると言うのだ？）	(I am bound to vanish someday... What meaning could there be in someone like me falling in love?)	
 DATA_MAT2_MAT19_A2.PAC_3.92.0	town		私は……負けない。	I... will not lose.	I... will not lose.
 DATA_MAT2_MAT19_A2.PAC_3.92.1	town	ヘレネ	ど、どうしたんですか、\nエトさん……。	W-what's wrong, Eto-san...?	W-what's wrong, Eto...?
@@ -338,9 +338,9 @@ DATA_MAT2_MAT19_A2.PAC_3.126.6	town	エト	ベイリットのその腕であれ�
 DATA_MAT2_MAT19_A2.PAC_3.126.7	town	ベイリット	まあね……素手では誰にも負けない\n自信があるわね。	Well... I'm confident nobody can beat me bare-handed.	
 DATA_MAT2_MAT19_A2.PAC_3.126.8	town	ベイリット	それに弱いヤツなんか\n側にも置いてくれないから……。	Besides, he won't even keep weaklings by his side...	
 DATA_MAT2_MAT19_A2.PAC_3.126.9	town	エト	ルシフォン……か？	Lushifon... you mean?	
-DATA_MAT2_MAT19_A2.PAC_3.126.10	town	ベイリット	あたしは闘う事だけに自分の全てを\nかけてきた……	I've staked my all on fighting and nothing else...	
-DATA_MAT2_MAT19_A2.PAC_3.126.11	town	ベイリット	闘う事が私の全てさ。闘ってあたしという\n存在を知らしめてきた……。	Fighting is everything to me. I've made the world know I exist by fighting...	
-DATA_MAT2_MAT19_A2.PAC_3.126.12	town	ベイリット	そのためだったら\nあたしは何でもしてみせる‼	For that, I'd do anything!!	
+DATA_MAT2_MAT19_A2.PAC_3.126.10	town	ベイリット	あたしは闘う事だけに自分の全てを\nかけてきた……	I've given everything I've got to fighting...	
+DATA_MAT2_MAT19_A2.PAC_3.126.11	town	ベイリット	闘う事が私の全てさ。闘ってあたしという\n存在を知らしめてきた……。	Fighting's all I've got. It's how I've shown the world I'm somebody...	
+DATA_MAT2_MAT19_A2.PAC_3.126.12	town	ベイリット	そのためだったら\nあたしは何でもしてみせる‼	And for that, I'll do anything!!	
 DATA_MAT2_MAT19_A2.PAC_3.126.13	town	エト	……ベイリット……\n君はなんて悲しい目をしているんだ……。	...Bayrit... what sad eyes you have...	
 DATA_MAT2_MAT19_A2.PAC_3.127.0	town	エト	用がなくては\n話しかけてはいけないのか？	Must I have a reason to speak to you?	
 DATA_MAT2_MAT19_A2.PAC_3.127.1	town	マルレーネ	そんな事はありませんけど……。	It's not that, but...	

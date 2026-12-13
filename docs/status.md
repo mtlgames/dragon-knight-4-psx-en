@@ -2,8 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check - next (phase 6 passed 2026-12-14: `python -X utf8 tools/check_phase6.py`).
-- **Next:** phase 7 = fresh build + `tools/check_phase7.py`; script changed since the last build (story r5/r6 fixes).
+- **Phase:** 8. QA in the emulator - next (phase 7 passed 2026-12-14: `python -X utf8 tools/check_phase7.py`,
+  which needs a current build: run `tools/build.py` first; that build also passed `emu.py --smoke`).
+- **Next:** first translate what was never extracted (EXE/overlay strings: menus, name entry, save/load, battle UI
+  labels; see "Not extracted yet") and survey them in-game, then tours + visual QA; set phase 8's `check`
+  (the template `$SKILL` in status.json is not a real variable).
   `docs/polish.md` has ~1000 unticked Minor items from the story pass (release gate, phase 9).
 - **Done:** phases 0-5 (RE notes `docs/re/`, debug tool `tools/debug/`, identity build, extraction, VWF + marker
   build + width gate). Phase 6 prep, 2026-12-14:

@@ -3,57 +3,70 @@
 EXE: `SLPS_006.64`, PS-X, loaded at 0x80010000 (file offset = addr - 0x8000F800).
 
 ## Character codes (u16 LE)
-Not Shift-JIS. Each code is a cell of a font atlas in VRAM. **verified**: the codes of the Mano line in OPEN.DAT
-(file 0x1ee: `ba da 74 74 250 205 ..` = だめ……今話) equal the codes passed to the glyph dispatcher at run time
-(exec hook on 0x800138d4) and the u/v of the sprites on screen.
+Not Shift-JIS. Each code is a cell of a font atlas in VRAM. **Verified**: the codes of the Mano line in
+OPEN.DAT (file 0x1ee: `ba da 74 74 fa cd` = だめ……今話) equal the codes passed to the glyph dispatcher
+at run time (exec hook on 0x800138d4) and the u/v of the sprites on screen.
 
-Dispatcher 0x800138d4(code) - cell of each code (**verified** by disassembly; u/v checked on screen for 0x20-0x2ff):
+Dispatcher 0x800138d4(code) - cell origin of each code (**verified** for code->u/v by an exec hook on
+0x80013f2c, which reads the cell origin the dispatcher cached at 0x80072884 (u) and 0x8006fa44 (v)):
 
-| Codes | Routine | VRAM page x | Cell | CLUT (plane) | Glyphs |
+| Codes | Routine | VRAM page x | Cell | Shades | Glyphs |
 |---|---|---|---|---|---|
-| 0x10-0x1f | 0x80013e8c | ? | 8 px wide | 0 | small set (guess) |
-| 0x20-0x9f | 0x80013cd8 | 832 (tpage 0xd) | 12 px, 21 per row: n=code-0x20 | 0 | punctuation, hiragana |
-| 0xa0-0x17f | 0x80013c1c | 832 | 16x16, col=n&15, v=0x60+(n&0xf0), 14 px advance; n=code-0xa0 | 0 | kana |
-| 0x180-0x1ff | 0x80013b64 | 832 | 8 px wide, v=0xf0 (half width; guess: digits/latin) | 0 | half width |
-| 0x200-0x2ff | 0x80013968 | 896 (0xe) | 16x16, col=c&15, row=c>>4&15 | 0 | kanji |
-| 0x300-0x3ff | 0x80013968 | 832 | same | 1 | kanji |
-| 0x400-0x4ff | 0x80013968 | 896 | same | 1 | kanji |
-| 0x500-0x5ff | 0x80013968 | 960 (0xf) | same | 0 | kanji |
+| 0x00 | end of line | - | - | - | - |
+| 0x01 / 0x02 | newline / wait for button | - | - | - | - |
+| 0x08 / 0x09 / 0x0a | advance 8 / 12 / 14 px | - | - | - | - |
+| 0x10-0x1f | 0x80013e8c | ? | 8 px wide | ? | small set (**not mapped**) |
+| 0x20-0x9f | 0x80013cd8 | 832 | 12 px: `u=(n%21)*12, v=(n//21)*16`, n=code-0x20 | 8-15 | digits, Latin, punctuation, kana |
+| 0xa0-0x13f | 0x80013c1c | 832 | 16x16: `u=(n&15)*16, v=(n&0xf0)+0x60` | 8-15 | kana |
+| 0x180-0x1ff | 0x80013b64 | 832 | 8 px wide, v=0xf0 | 8-15 | half width (**cell u not mapped**) |
+| 0x200-0x2ff | 0x80013968 | 896 | 16x16, `u=(n&15)*16, v=(n>>4&15)*16` | 1-7 | kanji |
+| 0x300-0x3ff | 0x80013968 | 832 | same | 1-7 | kanji |
+| 0x400-0x4ff | 0x80013968 | 896 | same | 8-15 | kanji |
+| 0x500-0x5ff | 0x80013968 | 960 | same | 8-15 | kanji/big Latin (**role unconfirmed**) |
+| >= 0x600 | 0x800138d4 high-nibble tree | - | - | - | script command, not a glyph |
 
-Plane 0 of page 832 (codes 0x20-0x17f) is the TIM in `ETC/MWSET.PAC.00.00` (**verified** by eye: `…` sits at the
-cell of code 0x74); it already has full-width A-Z a-z. The atlas is 4bpp with two 2-bit fonts per texel; CLUT 0x1e0 / 0x1e1 picks the plane. The code -> character table is
-not built yet (phase 4: crop the cells and transcribe; SNES `../dragon-knight-4/tbl` helps proof the names).
+**Two fonts per page (verified 2026-12-13).** Each page is a 4bpp TIM, so a texel is a 4-bit value: shades
+1-7 hold one font and shades 8-15 the other. Rendering `value != 0` shows the two overlaid, which is what
+made page 832 look like nothing but kanji. Split it and page 832 reads as: **shades 1-7** = the kanji grid
+(codes 0x300-0x3ff), **shades 8-15** = the text font (digits, Latin upper and lower case, punctuation,
+hiragana あいうえお…, katakana アイウエオ…, then a few specials). Page 896: shades 1-7 = codes 0x200-0x2ff,
+shades 8-15 = codes 0x400-0x4ff. Page 960: shades 8-15 are the big digits and Latin of the title/menus.
+Page 768 (`MWSET.PAC.01.00.00`) is the menu/UI page: ON/OFF/AUTO, NEW GAME, portraits, cursor.
 
-Seen specials: 0x74 `…`, 0x66 `、`, 0x67 `。`, 0x79 `［`, 0x7a `］` (speaker name).
+The code -> character table is `tbl/codes.tsv`, built by `tools/mktbl.py` (Dice overlap against MS Gothic
+at the same pixel size) and filtered by `tools/mkcodes.py`. **It is not finished**: about 90% of glyph
+tokens still escape as `[XXXX]`. Codes confirmed in game are marked `verified` in the table:
+0x74 `…`, 0x66 `、`, 0x67 `。`, 0x79 `［`, 0x7a `］`. The next work is to settle the 16x16 kana block, the
+0x10-0x1f set and the 0x180-0x1ff cells, then re-run the matcher; `work/analyze/glyphs.tsv` holds the
+measured code/u/v pairs (30 codes from the title/menu transition).
+
+## Text format (`script/`, `tools/dk4tbl.py`)
+Tokens below 0x600 are glyph codes; 0x0001 is a line break (written `\n`), 0x0002 waits for a button
+(written `{p}`); everything else is a script command and stays opaque as `[XXXX]`. Codes with no table
+entry are escapes too, so decode/encode round-trips byte for byte whether the table is complete or not.
+`[` and `{p}` are therefore reserved in the text files.
 
 ## Display loop
-0x80013704.. reads u16 line buffers at 0x8006fa70 (0x50 bytes per line) and calls the dispatcher per code;
-codes >= 0x600 set 0x8005d294 = (code-0x600)*2 instead of drawing (colour; guess).
-Glyphs are drawn as one GsSPRITE each (GsSortSprite at 0x80036b9c). Fixed pitch 14 px (kana 12) - English needs
-8 px (half-width path at 0x180+ exists) or a VWF hook in this loop (phase 5 decision).
+0x80013704.. reads u16 line buffers at 0x8006fa70 (0x50 bytes per line) and calls the dispatcher per code.
+Glyphs are drawn as one GsSPRITE each (GsSortSprite at 0x80036b9c). Fixed pitch 14 px (kana 12) - English
+needs 8 px (half-width path at 0x180+ exists) or a VWF hook in this loop (phase 5 decision).
 
 ## Script blocks
-- Layout: `u16 table[n]` of **word** offsets from the block start, n = table[0]; then the u16 token stream.
-  **verified** on OPEN.DAT (9 entries, tokens start at byte 0x12) and MAT00_A.PAC entry 4 (70 entries, tokens at
-  byte 0x8c). Whether every block follows it: check in phase 4.
-- Tokens: < 0x600 glyph; 0x0001 new line, 0x0002 wait for button (guess: `。 1 2 1` pattern); >= 0x8000-ish are
-  script commands (seen 0xA8xx, 0xAFxx, 0xB0xx, 0xE6B3, 0x1EAF..). Command set and argument counts: **not
-  mapped**; phase 4 needs the script interpreter disassembled, not guessed.
+- Layout (**verified** on all 115 blocks): a `u16` table of **word** offsets whose count `n = table[0]`
+  doubles as script 0's offset, so the streams start at byte `2*n`. `table[i]` is script i's start;
+  script i ends where script i+1 starts, and the last one ends at the end of the entry. Every stream is
+  u16, ends with 0x0000, and holds only glyph tokens and 0xA000-0xBFFF commands. The table tiles the
+  entry exactly: no gap, no padding, no leftover bytes - `tools/check_text.py` asserts this.
+- 115 blocks, 22,875 scripts, 1,136,733 glyph tokens. Sources: `ETC/OPEN.DAT` (bare file), `MAT1/MAT*_A.PAC`,
+  `HEX1/HEX*.PAC`, `HEX2/HEX*.PAC`, `MAT1/SHIN1.DAT`, `MAT2/SHIN2.DAT`, `MAT2/MAT*_A2.PAC`,
+  `MAT2/ENDING.PAC`, `MAT2/END_LYM.PAC` (see `script/index.tsv`).
 
 ## Where scripts live
-Mostly uncompressed entries inside PACs (see `files.md`), found by counting `67 00 01 00` / `79 00 .. 7a 00`:
+Mostly uncompressed entries inside PACs (see `files.md`). `tools/scripts.py list` prints every block.
 
-| Files | Content |
-|---|---|
-| `MAT1/MAT*_A.PAC`, `MAT2/MAT*_A2.PAC`, `ENDING.PAC`, `END_LYM.PAC` | story events (about 2/3 of all lines) |
-| `HEX1/HEX*A.PAC`, `HEX2/HEX*A.PAC` | map/battle dialogue |
-| `ETC/OPEN.DAT` | opening scene (bare script block) |
-| `MAT2/SHIN*.DAT` | more events |
-
-Code overlays `HEXBIN/H00-H32.BIN` hold 100-160 glyph-code runs each (from about file 0x1900-0x4000), mixed
-with 0xFA/0xFB/0xF9 bytes-as-words: battle/map messages or unit names (**guess**: phase 4 decodes them).
-`MACBIN*.BIN` show none. EXE: a code table at file 0x92a94 (name entry; guess).
-
-Raw Shift-JIS in the EXE: memory-card save titles (`ドラゴンナイト４カケルの冒険赤の本`) and the name-entry /
-charset rows at file 0x92500; menus are otherwise glyph codes or graphics (phase 4: sweep EXE and `*BIN/*.BIN`
-overlays for code runs).
+Code overlays `HEXBIN/H00-H32.BIN` and `MACBIN*/` hold **bytecode**, not block text: scanning them for
+glyph runs finds only the event scripts' own tokens and instruction data (**checked**; they are in
+`tbl/keep.tsv` as `code`). Whether they carry inline strings that code reaches without a pointer is still
+open - the phase 5 marker build is the check. Raw Shift-JIS in the EXE: memory-card save titles
+(`ドラゴンナイト４カケルの冒険赤の本`) and the name-entry charset rows at file 0x92500 (**not extracted**;
+name entry is graphics/input, phase 6 decides).

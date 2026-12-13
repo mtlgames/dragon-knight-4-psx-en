@@ -174,8 +174,11 @@ def english_script(toks, box, tl, names, codes, stats):
             continue
         stats['english'] += 1
         out += dk4tbl.encode(lead, codes)
-        if name is not None:
-            out += en_tokens('［%s］\n' % names.get(name, name))
+        if name in names:
+            out += en_tokens('［%s］\n' % names[name])
+        elif name is not None:
+            stats.setdefault('no_name', set()).add(name)
+            out += dk4tbl.encode('［%s］\n' % name, codes)
         out += en_tokens('{p}'.join('\n'.join(p) for p in wrap.paginate(en, box)))
         out += dk4tbl.encode(rest, codes)
     return out
@@ -226,6 +229,8 @@ def script_files(marker=True):
         out[rel] = pac.pack(items, align)
     if not marker:
         print('english: %(english)d of %(pages)d pages' % stats)
+        if stats.get('no_name'):
+            print('names missing from tbl/names.tsv (left in Japanese):', ' '.join(sorted(stats['no_name'])))
     return out, rows
 
 
@@ -264,18 +269,40 @@ def armips(exe_path):
         sys.exit('armips failed:\n' + r.stdout + r.stderr)
 
 
-def fix_table(exe_path, sizes):
-    """Point the EXE file table's size at each changed file's new size ({rel: (old, new)})."""
+def relocate(layout, sizes):
+    """{rel: new lba} for each file that needs more sectors than it had: moved past the last sector of the
+    disc, its <file offs> in the dumpsxiso layout rewritten (mkpsxiso honours offs)."""
+    disc = isols.files(DISC)
+    # past the last file and the layout's closing <dummy sectors="150"> (docs/re/files.md)
+    end = max(lba + -(-size // SECTOR) for lba, size in disc.values()) + 150
+    want = {rel: lba for rel, (lba, _) in disc.items()}  # a reused layout holds the last build's moves: reset all
+    moved = {}
+    for rel, (old, new) in sorted(sizes.items()):
+        if -(-new // SECTOR) > -(-old // SECTOR) or rel in os.environ.get('DK4_MOVE', '').split(','):
+            moved[rel] = want[rel] = end
+            end += -(-new // SECTOR)
+
+    def offs(m):
+        rel = m.group(2)
+        return m.group(1) + str(want.get(rel, m.group(3))) + '"'
+    xml = re.sub(r'(<file [^>]*source="files/([^"]+)"[^>]*offs=")(\d+)"', offs, open(layout, encoding='utf-8').read())
+    open(layout, 'w', encoding='utf-8', newline='\n').write(xml)
+    return moved
+
+
+def fix_table(exe_path, sizes, moved=None):
+    """Point the EXE file table at each changed file's new size ({rel: (old, new)}) and new lba ({rel: lba})."""
     disc = isols.files(DISC)
     exe = bytearray(open(exe_path, 'rb').read())
+    moved = moved or {}
     for rel, (old, new) in sizes.items():
         lba = disc[rel][0]
-        if -(-new // SECTOR) > -(-old // SECTOR):
+        if -(-new // SECTOR) > -(-old // SECTOR) and rel not in moved:
             sys.exit('%s grew from %d to %d bytes: more sectors, needs relocation' % (rel, old, new))
         hit = 0
         for i in range(filetable.TABLE, filetable.END, 8):
             if struct.unpack_from('<II', exe, i) == (lba, old):
-                struct.pack_into('<I', exe, i + 4, new)
+                struct.pack_into('<II', exe, i, moved.get(rel, lba), new)
                 hit += 1
         if not hit:
             sys.exit('%s (lba %d, %d bytes) is not in the EXE file table' % (rel, lba, old))
@@ -314,7 +341,12 @@ def apply(tree, marker=True):
     exe_path = os.path.join(tree, EXE)
     shutil.copyfile(os.path.join(PRISTINE, EXE), exe_path)
     armips(exe_path)
-    fix_table(exe_path, sizes)
+    for rel in filter(None, os.environ.get('DK4_MOVE', '').split(',')):  # debug: relocate a file anyway
+        sizes.setdefault(rel, (len(orig(rel)),) * 2)
+    moved = relocate(os.path.join(os.path.dirname(tree.rstrip('/\\')), 'layout.xml'), sizes)
+    fix_table(exe_path, sizes, moved)
+    if moved:
+        print('relocated past the end of the disc: %s' % ', '.join('%s@%d' % kv for kv in sorted(moved.items())))
     write_marker(rows)
     print('insert: %d files edited, %d grew or shrank, %d marker pages' % (len(edits) + 1, len(sizes), len(rows)))
     return rows

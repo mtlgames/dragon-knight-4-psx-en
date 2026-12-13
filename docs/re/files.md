@@ -19,8 +19,11 @@ takes about 4 s, so it runs in every commit's check. `build.py` (no flag) repack
 file that moves or changes size must be patched here. Not listed: XA streams (addressed some other way - **keep
 their LBAs**); `LOGO.STR`/`ROBO.STR` have their LBA listed with another size (sector-based).
 
-Space plan for insertion: keep every file at its LBA; a PAC that outgrows its sectors is appended at the end of the
-image (or over XADAMI1.XA once proven unused) and its table pair repointed. Not tried yet (phase 3/7).
+Relocation (**verified** 2026-12-14, `insert.relocate`): a file that outgrows its sectors gets a new `offs` past
+the last file + 150 sectors, and its table pair is repointed; every other file's `offs` is reset to the dump's LBA
+on each build (a reused `work/build/layout.xml` keeps the previous build's moves, which overlapped). A build with
+all 50 script PACs moved warps to m00 and shows its English box. `DK4_MOVE=rel,..` forces a move (debug).
+Our LZSS encoder packs a little worse than the original, so every edited PAC grows a few KB.
 
 ## PAC (**verified**: `tools/pac.py`, all 1345 LZ entries of the top level consume exactly their size)
 Entry table of 12 bytes `(u16 type, u32 offset, u32 size, u16 0)`, ending where the first entry's data starts.

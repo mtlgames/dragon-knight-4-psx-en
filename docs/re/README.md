@@ -12,7 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | [text.md](text.md) | character codes, font cells, draw path, script blocks, where the text is | codes and draw path verified; command set unmapped |
-| [files.md](files.md) | disc layout, EXE file table, PAC, LZSS, space | verified; RAM limits not measured |
+| [files.md](files.md) | disc layout, EXE file table, PAC, LZSS, space | verified; identity repack byte-identical (`build.py --identity`); RAM limits not measured |
 | [debug.md](debug.md) | story-step table, warp, string viewer, leftover developer menu | verified except where marked |
 | [graphics.md](graphics.md) | graphics-text survey | static TIM sweep + intro tour |
 

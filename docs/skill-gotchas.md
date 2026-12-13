@@ -5,3 +5,4 @@
 - emulator-qa.md: `scene_states.py regen` can't pass `--debugger`, so a PCSX-Redux warp.lua must not use breakpoints (poll in `L.on_frame`, patch RAM code to skip calls).
 - emulator-qa.md: PCSX-Redux `L.shot(name)` takes the full file name: without `.png` the file has no extension.
 - emulator-qa.md: PCSX-Redux `L.on_exec` must be registered at script load, not inside `L.on_frame` (exit 2).
+- platform-ps1.md: `mkpsxiso -o build/x.bin -c build/x.cue` exits 1 with just "Unable to create cue sheet" when `build/` does not exist; create the output folder first. `dumpsxiso -l` writes each file's LBA as `offs=` and a trailing `<dummy sectors=N>`, which is what makes the repack byte-identical (dk4: 449,944,656 bytes in ~4 s).

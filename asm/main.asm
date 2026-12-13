@@ -2,4 +2,6 @@
 .psx
 .open EXE, 0x8000f800          ; PS-X EXE: file offset 0x800 = 0x80010000
 .include "vwf.asm"
+.include "compact.asm"
+.include "attacks.asm"
 .close

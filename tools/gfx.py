@@ -19,7 +19,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import pac  # noqa: E402
 
-PRISTINE = os.path.join(ROOT, 'work', 'extract', 'files')
+PRISTINE = os.environ.get('DK4_SOURCE', os.path.join(ROOT, 'work', 'extract', 'files'))
 INDEX = os.path.join(ROOT, 'gfx', 'index.tsv')
 
 

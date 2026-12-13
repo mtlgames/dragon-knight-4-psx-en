@@ -1,0 +1,812 @@
+DATA/BTLBG/BTLBG00.PAC.02	0x4fe	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0x5d6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0x5fe	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0x6d6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0x6fe	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0x7d6	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0x7fe	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0x8d6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0x8fe	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0x9d6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0x9fe	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0xad6	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0xafe	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0xbd6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0xbe6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0xce6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG00.PAC.02	0xde6	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x8e	89409050	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0xb6	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x18e	89409060	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x1b6	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x28e	89409070	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x2b6	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x38e	89409080	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x3b6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x48e	89409090	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x4b6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x58e	894090a0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x5b6	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x68e	894090b0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x78e	894090c0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x88e	894090d0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0x98e	894090e0	sprite or tile data
+DATA/BTLBG/BTLBG02.PAC.02	0xa8e	894090f0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x96	9d809050	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0xbe	9d80e050	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0xd6	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x196	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x1be	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x1d6	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x296	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x2be	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x2d6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x396	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x3be	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x3d6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x4d6	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x5d6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x6d6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x7d6	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x8d6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0x9d6	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG03.PAC.02	0xad6	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x4a6	9d809050	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x4ce	9d80e050	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x5a6	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x5ce	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x6a6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x6ce	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x7a6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x7ce	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x8a6	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x8ce	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x9a6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0x9ce	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0xaa6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG04.PAC.02	0xace	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x96	9d809050	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0xbe	9d80e050	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0xd6	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x196	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x1be	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x1d6	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x296	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x2be	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x2d6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x396	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x3be	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x3d6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x4d6	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x5d6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x6d6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x7d6	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x8d6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0x9d6	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG05.PAC.02	0xad6	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0x6ae	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0x6d6	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0x7ae	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0x7d6	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0x8d6	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0x9d6	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0xad6	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0xbd6	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0xcd6	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0xdd6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG08.PAC.02	0xed6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x26	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x4e	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x126	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x14e	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x226	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x24e	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x326	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x34e	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x4fe	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x5d6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x5fe	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x6d6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x6f6	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x7ce	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x7f6	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x8ce	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x8f6	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x9ce	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0x9f6	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0xace	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0xaf6	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0xbce	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0xbf6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0xcce	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0xcf6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0xdce	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG10.PAC.02	0xdf6	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG11.PAC.02	0x6ae	9d80e050	sprite or tile data
+DATA/BTLBG/BTLBG11.PAC.02	0x8ae	9d80e050	sprite or tile data
+DATA/BTLBG/BTLBG11.PAC.02	0x98e	89409060	sprite or tile data
+DATA/BTLBG/BTLBG11.PAC.02	0x9b6	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG11.PAC.02	0xa8e	89409070	sprite or tile data
+DATA/BTLBG/BTLBG11.PAC.02	0xab6	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG11.PAC.02	0xbae	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG11.PAC.02	0xcae	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG11.PAC.02	0xdae	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0x4ce	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0x4f6	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0x5ce	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0x5f6	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0x6ce	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0x6f6	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0x7ce	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0x7f6	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0x8ce	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0x8f6	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xad6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xafe	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xbd6	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xbfe	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xd9e	9d80e040	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xdae	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xdd6	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xed6	9d809050	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xefe	9d80e050	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xfd6	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG12.PAC.02	0xffe	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0x26	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0x4e	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0x126	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0x14e	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0x226	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0x24e	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0x326	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0x34e	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0x4fe	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0x9f6	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0xbbe	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0xbe6	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0xcbe	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0xce6	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0xdbe	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0xde6	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0xebe	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG13.PAC.02	0xee6	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG14.PAC.02	0x6d6	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG14.PAC.02	0x6fe	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x26	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x4e	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x126	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x14e	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x226	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x24e	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x326	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x34e	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x4a6	89409050	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x4ce	9d80e050	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x5a6	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x5ce	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x6a6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x6ce	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x7a6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x7ce	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x8a6	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x8ce	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x9a6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0x9ce	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0xaa6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG15.PAC.02	0xace	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xfe	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xa96	89409070	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xabe	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xace	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xb96	89409080	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xbbe	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xbce	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xc96	89409090	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xcbe	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xcce	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xd96	894090a0	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xdbe	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xe96	894090b0	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xebe	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xf96	894090c0	sprite or tile data
+DATA/BTLBG/BTLBG16.PAC.02	0xfbe	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x4fe	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x5d6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x5fe	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x6d6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x6fe	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x7d6	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x7fe	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x8d6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x8fe	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x9d6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0x9fe	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0xad6	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0xafe	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0xbd6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0xbe6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0xce6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG17.PAC.02	0xde6	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xfe	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xa96	89409070	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xabe	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xace	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xb96	89409080	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xbbe	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xbce	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xc96	89409090	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xcbe	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xcce	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xd96	894090a0	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xdbe	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xe96	894090b0	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xebe	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xf96	894090c0	sprite or tile data
+DATA/BTLBG/BTLBG18.PAC.02	0xfbe	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0xd6	9d809050	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0xfe	9d80e050	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x1d6	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x1fe	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x2d6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x2fe	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x3d6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x3fe	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x4d6	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x4fe	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x5d6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x5fe	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x6d6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x6fe	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x7d6	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x7fe	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x8d6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x8fe	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x9d6	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0x9fe	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0xad6	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0xafe	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0xf8e	89409040	sprite or tile data
+DATA/BTLBG/BTLBG19.PAC.02	0xfb6	9d80e040	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x4fe	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x5d6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x5fe	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x6d6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x6fe	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x7d6	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x7fe	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x8d6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x8fe	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x9d6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0x9fe	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0xad6	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0xafe	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0xbd6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0xbe6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0xce6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG20.PAC.02	0xde6	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x8e	89409050	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0xb6	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x18e	89409060	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x1b6	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x28e	89409070	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x2b6	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x38e	89409080	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x3b6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x48e	89409090	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x4b6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x58e	894090a0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x5b6	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x68e	894090b0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x78e	894090c0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x88e	894090d0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0x98e	894090e0	sprite or tile data
+DATA/BTLBG/BTLBG21.PAC.02	0xa8e	894090f0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0x6d6	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0x6fe	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0x7d6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0x7fe	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0x8d6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0x8fe	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0x9d6	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0x9fe	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xad6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xafe	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xbd6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xbfe	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xcd6	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xcfe	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xdd6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xdfe	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xed6	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xefe	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xfd6	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG23.PAC.02	0xffe	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0x6d6	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0x6fe	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0x7d6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0x7fe	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0x8d6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0x8fe	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0x9d6	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0x9fe	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xad6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xafe	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xbd6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xbfe	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xcd6	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xcfe	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xdd6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xdfe	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xed6	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xefe	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xfd6	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG24.PAC.02	0xffe	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0xd6	9d809050	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x1d6	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x2d6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x3d6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x4d6	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x5d6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x5f6	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x6d6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x6f6	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x7d6	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x7f6	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x8d6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x8f6	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x9d6	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0x9f6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0xad6	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0xaf6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG25.PAC.02	0xbf6	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x96	9d809050	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0xbe	9d80e050	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0xd6	9d80e0b0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x196	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x1be	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x1d6	9d80e0c0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x296	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x2be	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x2d6	9d80e0d0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x396	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x3be	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x3d6	9d80e0e0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x4d6	9d80e0f0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x5d6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x6d6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x7d6	9d8090c0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x8d6	9d8090d0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0x9d6	9d8090e0	sprite or tile data
+DATA/BTLBG/BTLBG26.PAC.02	0xad6	9d8090f0	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x4a6	9d809050	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x4ce	9d80e050	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x5a6	9d809060	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x5ce	9d80e060	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x6a6	9d809070	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x6ce	9d80e070	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x7a6	9d809080	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x7ce	9d80e080	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x8a6	9d809090	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x8ce	9d80e090	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x9a6	9d8090a0	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0x9ce	9d80e0a0	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0xaa6	9d8090b0	sprite or tile data
+DATA/BTLBG/BTLBG27.PAC.02	0xace	9d80e0b0	sprite or tile data
+DATA/BTLP1A/BTLP000.PAC.01	0x2f8	90509050	sprite or tile data
+DATA/BTLP1A/BTLP000.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP001.PAC.03	0x71c	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP002.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP003.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP004.PAC.03	0x56c	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP005.PAC.03	0x56c	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP006.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP007.PAC.01	0x24c	98809aab	sprite or tile data
+DATA/BTLP1A/BTLP007.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP008.PAC.01	0x25c	985899a8	sprite or tile data
+DATA/BTLP1A/BTLP008.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP009.PAC.03	0x524	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP010.PAC.03	0x524	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP011.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP012.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP013.PAC.03	0x7cc	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP014.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP015.PAC.03	0x56c	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP016.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP017.PAC.03	0x7cc	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP018.PAC.01	0x55c	e0989080	sprite or tile data
+DATA/BTLP1A/BTLP018.PAC.03	0xa68	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP019.PAC.03	0xa68	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP020.PAC.03	0xa68	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP021.PAC.03	0xa68	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP022.PAC.03	0x524	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP023.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP024.PAC.01	0x2d8	98588d90	sprite or tile data
+DATA/BTLP1A/BTLP024.PAC.03	0x7cc	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP025.PAC.01	0x6cc	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP025.PAC.01	0x6f8	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP025.PAC.01	0x724	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP025.PAC.03	0x5cc	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP025.PAC.03	0x5e4	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP025.PAC.03	0x5fc	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP025.PAC.03	0x68c	98b09090	sprite or tile data
+DATA/BTLP1A/BTLP026.PAC.01	0x6f4	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP026.PAC.01	0x720	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP026.PAC.01	0x74c	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP026.PAC.03	0x5cc	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP026.PAC.03	0x5e4	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP026.PAC.03	0x5fc	987098b0	sprite or tile data
+DATA/BTLP1A/BTLP026.PAC.03	0x68c	98b09090	sprite or tile data
+DATA/BTLP1A/BTLP027.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP1A/BTLP028.PAC.03	0x56c	90d09090	sprite or tile data
+DATA/BTLP2A/BTLP029.PAC.03	0x43c	90d09090	sprite or tile data
+DATA/BTLP2A/BTLP030.PAC.03	0x524	90d09090	sprite or tile data
+DATA/BTLP2A/BTLP031.PAC.03	0x6f0	90d09090	sprite or tile data
+DATA/BTLP2A/BTLP032.PAC.01	0x6cc	987098a0	sprite or tile data
+DATA/BTLP2A/BTLP032.PAC.01	0x6f8	987098a0	sprite or tile data
+DATA/BTLP2A/BTLP032.PAC.01	0x724	987098a0	sprite or tile data
+DATA/BTLP2A/BTLP032.PAC.03	0x5cc	987098b0	sprite or tile data
+DATA/BTLP2A/BTLP032.PAC.03	0x5e4	987098b0	sprite or tile data
+DATA/BTLP2A/BTLP032.PAC.03	0x5fc	987098b0	sprite or tile data
+DATA/BTLP2A/BTLP032.PAC.03	0x68c	98b09090	sprite or tile data
+DATA/BTLP2A/HEALP000.PAC.01	0x2f8	90509050	sprite or tile data
+DATA/BTLP2A/HEALP000.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP001.PAC.03	0x71c	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP002.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP003.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP004.PAC.03	0x56c	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP005.PAC.03	0x56c	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP006.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP007.PAC.01	0x24c	98809aab	sprite or tile data
+DATA/BTLP2A/HEALP007.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP008.PAC.01	0x24c	985899a8	sprite or tile data
+DATA/BTLP2A/HEALP008.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP009.PAC.03	0x4fc	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP010.PAC.03	0x4fc	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP011.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP012.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP013.PAC.03	0x78c	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP014.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP015.PAC.03	0x56c	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP016.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP017.PAC.03	0x78c	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP018.PAC.01	0x55c	e0989080	sprite or tile data
+DATA/BTLP2A/HEALP018.PAC.03	0xa68	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP019.PAC.03	0xa68	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP020.PAC.03	0xa68	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP021.PAC.03	0xa68	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP022.PAC.03	0x4fc	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP023.PAC.03	0x484	90d09090	sprite or tile data
+DATA/BTLP2A/HEALP024.PAC.01	0x2d8	98588d90	sprite or tile data
+DATA/BTLP2A/HEALP024.PAC.03	0x78c	90d09090	sprite or tile data
+DATA/BTLP3A/HEALP025.PAC.01	0x6cc	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP025.PAC.01	0x6f8	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP025.PAC.01	0x724	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP025.PAC.03	0x5cc	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP025.PAC.03	0x5e4	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP025.PAC.03	0x5fc	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP025.PAC.03	0x68c	98b09090	sprite or tile data
+DATA/BTLP3A/HEALP026.PAC.01	0x6f4	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP026.PAC.01	0x720	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP026.PAC.01	0x74c	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP026.PAC.03	0x5cc	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP026.PAC.03	0x5e4	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP026.PAC.03	0x5fc	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP026.PAC.03	0x68c	98b09090	sprite or tile data
+DATA/BTLP3A/HEALP027.PAC.03	0x4a4	90d09090	sprite or tile data
+DATA/BTLP3A/HEALP028.PAC.03	0x56c	90d09090	sprite or tile data
+DATA/BTLP3A/HEALP029.PAC.03	0x43c	90d09090	sprite or tile data
+DATA/BTLP3A/HEALP030.PAC.03	0x4fc	90d09090	sprite or tile data
+DATA/BTLP3A/HEALP031.PAC.03	0x6f0	90d09090	sprite or tile data
+DATA/BTLP3A/HEALP032.PAC.01	0x6cc	987098a0	sprite or tile data
+DATA/BTLP3A/HEALP032.PAC.01	0x6f8	987098a0	sprite or tile data
+DATA/BTLP3A/HEALP032.PAC.01	0x724	987098a0	sprite or tile data
+DATA/BTLP3A/HEALP032.PAC.03	0x5cc	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP032.PAC.03	0x5e4	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP032.PAC.03	0x5fc	987098b0	sprite or tile data
+DATA/BTLP3A/HEALP032.PAC.03	0x68c	98b09090	sprite or tile data
+DATA/ETC/MWSET.PAC.01.00.01	0x150	90409178	sprite or tile data
+DATA/ETC/SOUND07.PAC.01	0x68f22	e140e056	sound bank
+DATA/ETC/SOUND08.PAC.01	0x627a2	e140e056	sound bank
+DATA/ETC/SOUND09.PAC.01	0x6c332	e140e056	sound bank
+DATA/HEX1/HEX00A.PAC.01	0x1be	90909090	map record
+DATA/HEX1/HEX00A.PAC.01	0x20e	90909090	map record
+DATA/HEX1/HEX00A.PAC.01	0x25e	90909090	map record
+DATA/HEX1/HEX00A.PAC.01	0x2ae	90909090	map record
+DATA/HEX1/HEX00A.PAC.01	0x2fe	90909090	map record
+DATA/HEX1/HEX00A.PAC.01	0x34e	90909090	map record
+DATA/HEX1/HEX01A.PAC.01	0x7e	90909090	map record
+DATA/HEX1/HEX01A.PAC.01	0xce	90909090	map record
+DATA/HEX1/HEX01A.PAC.01	0x11e	90909090	map record
+DATA/HEX1/HEX01A.PAC.01	0x16e	90909090	map record
+DATA/HEX1/HEX01A.PAC.01	0x1be	90909090	map record
+DATA/HEX1/HEX01A.PAC.01	0x20e	90909090	map record
+DATA/HEX1/HEX01A.PAC.01	0x25e	90909090	map record
+DATA/HEX1/HEX01A.PAC.01	0x2ae	90909090	map record
+DATA/HEX1/HEX01A.PAC.03.00	0xdb6	8980e090	sprite or tile data
+DATA/HEX1/HEX01A.PAC.03.00	0xeb6	8980e0a0	sprite or tile data
+DATA/HEX1/HEX01A.PAC.03.00	0xfb6	8980e0b0	sprite or tile data
+DATA/HEX1/HEX02A.PAC.01	0x7e	90909090	map record
+DATA/HEX1/HEX02A.PAC.01	0xce	90909090	map record
+DATA/HEX1/HEX02A.PAC.01	0x11e	90909090	map record
+DATA/HEX1/HEX02A.PAC.01	0x16e	90909090	map record
+DATA/HEX1/HEX02A.PAC.01	0x1be	90909090	map record
+DATA/HEX1/HEX02A.PAC.01	0x20e	90909090	map record
+DATA/HEX1/HEX02A.PAC.01	0x25e	90909090	map record
+DATA/HEX1/HEX02A.PAC.01	0x2ae	90909090	map record
+DATA/HEX1/HEX02A.PAC.01	0x2fe	90909090	map record
+DATA/HEX1/HEX02A.PAC.03.00	0xfb6	9ec0e0b0	sprite or tile data
+DATA/HEX1/HEX03A.PAC.01	0x1d2	90909090	map record
+DATA/HEX1/HEX03A.PAC.01	0x1fa	90909090	map record
+DATA/HEX1/HEX03A.PAC.01	0x24a	90909090	map record
+DATA/HEX1/HEX03A.PAC.01	0x3b2	90909090	map record
+DATA/HEX1/HEX03A.PAC.01	0x3da	90909090	map record
+DATA/HEX1/HEX03A.PAC.03.05	0x6b6	898090c0	sprite or tile data
+DATA/HEX1/HEX04A.PAC.01	0x7e	90909090	map record
+DATA/HEX1/HEX04A.PAC.01	0xce	90909090	map record
+DATA/HEX1/HEX04A.PAC.01	0x11e	90909090	map record
+DATA/HEX1/HEX04A.PAC.01	0x16e	90909090	map record
+DATA/HEX1/HEX04A.PAC.01	0x1be	90909090	map record
+DATA/HEX1/HEX04A.PAC.01	0x20e	90909090	map record
+DATA/HEX1/HEX04A.PAC.01	0x25e	90909090	map record
+DATA/HEX1/HEX04A.PAC.01	0x2ae	90909090	map record
+DATA/HEX1/HEX04A.PAC.01	0x2fe	90909090	map record
+DATA/HEX1/HEX05A.PAC.01	0x11e	90909090	map record
+DATA/HEX1/HEX05A.PAC.01	0x61e	90909090	map record
+DATA/HEX1/HEX05A.PAC.01	0x66e	90909090	map record
+DATA/HEX1/HEX06A.PAC.01	0x312	90909090	map record
+DATA/HEX1/HEX06A.PAC.01	0x38a	90909090	map record
+DATA/HEX1/HEX06A.PAC.01	0x402	90909090	map record
+DATA/HEX1/HEX06A.PAC.01	0x47a	90909090	map record
+DATA/HEX1/HEX06A.PAC.01	0x4f2	90909090	map record
+DATA/HEX1/HEX06A.PAC.01	0x5e2	90909090	map record
+DATA/HEX1/HEX06A.PAC.01	0x65a	90909090	map record
+DATA/HEX1/HEX06A.PAC.03.05	0xaf6	8980e0a0	sprite or tile data
+DATA/HEX1/HEX07A.PAC.03.07	0xcd6	8980e0f0	sprite or tile data
+DATA/HEX1/HEX08A.PAC.03.06	0x306	898098b8	sprite or tile data
+DATA/HEX1/HEX08A.PAC.03.06	0xfbe	9ec0e8e8	sprite or tile data
+DATA/HEX1/HEX10A.PAC.01	0x312	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x38a	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x402	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x47a	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x4f2	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x56a	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x5e2	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x6d2	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x74a	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x7c2	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x83a	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x8b2	90909090	map record
+DATA/HEX1/HEX10A.PAC.01	0x92a	90909090	map record
+DATA/HEX1/HEX11A.PAC.01	0xba	90909090	map record
+DATA/HEX1/HEX11A.PAC.01	0x132	90909090	map record
+DATA/HEX1/HEX11A.PAC.01	0x1aa	90909090	map record
+DATA/HEX1/HEX11A.PAC.01	0x222	90909090	map record
+DATA/HEX1/HEX11A.PAC.01	0x29a	90909090	map record
+DATA/HEX1/HEX11A.PAC.01	0x312	90909090	map record
+DATA/HEX1/HEX11A.PAC.01	0x38a	90909090	map record
+DATA/HEX1/HEX11A.PAC.01	0x9a2	90909090	map record
+DATA/HEX1/HEX11A.PAC.03.05	0x326	9ec0e060	sprite or tile data
+DATA/HEX1/HEX11A.PAC.03.05	0x426	9ec0e080	sprite or tile data
+DATA/HEX1/HEX11A.PAC.03.05	0xfbe	9ec0e0d0	sprite or tile data
+DATA/HEX1/HEX12A.PAC.01	0x8b2	90909090	map record
+DATA/HEX1/HEX12A.PAC.01	0x92a	90909090	map record
+DATA/HEX1/HEX12A.PAC.01	0x9a2	90909090	map record
+DATA/HEX1/HEX12A.PAC.03.05	0x89e	9ec09080	sprite or tile data
+DATA/HEX1/HEX12A.PAC.03.05	0x99e	9ec09090	sprite or tile data
+DATA/HEX1/HEX13A.PAC.01	0x29a	90909090	map record
+DATA/HEX1/HEX13A.PAC.01	0x312	90909090	map record
+DATA/HEX1/HEX13A.PAC.01	0x38a	90909090	map record
+DATA/HEX1/HEX13A.PAC.03.05	0x95e	9ec090e0	sprite or tile data
+DATA/HEX1/HEX15A.PAC.01	0x222	90909090	map record
+DATA/HEX1/HEX15A.PAC.01	0x29a	90909090	map record
+DATA/HEX1/HEX15A.PAC.01	0x312	90909090	map record
+DATA/HEX1/HEX15A.PAC.01	0x83a	90909090	map record
+DATA/HEX1/HEX15A.PAC.01	0x8b2	90909090	map record
+DATA/HEX1/HEX15A.PAC.01	0x92a	90909090	map record
+DATA/HEX1/HEX15A.PAC.01	0x9a2	90909090	map record
+DATA/HEX1/HEX15A.PAC.03.05	0xa56	8980e060	sprite or tile data
+DATA/HEX2/HEX16A.PAC.01	0x1be	90909090	map record
+DATA/HEX2/HEX16A.PAC.01	0x20e	90909090	map record
+DATA/HEX2/HEX16A.PAC.01	0x25e	90909090	map record
+DATA/HEX2/HEX16A.PAC.01	0x2ae	90909090	map record
+DATA/HEX2/HEX16A.PAC.01	0x2fe	90909090	map record
+DATA/HEX2/HEX16A.PAC.01	0x34e	90909090	map record
+DATA/HEX2/HEX17A.PAC.01	0x7e	90909090	map record
+DATA/HEX2/HEX17A.PAC.01	0xce	90909090	map record
+DATA/HEX2/HEX17A.PAC.01	0x11e	90909090	map record
+DATA/HEX2/HEX17A.PAC.01	0x16e	90909090	map record
+DATA/HEX2/HEX17A.PAC.01	0x1be	90909090	map record
+DATA/HEX2/HEX17A.PAC.01	0x20e	90909090	map record
+DATA/HEX2/HEX17A.PAC.01	0x25e	90909090	map record
+DATA/HEX2/HEX17A.PAC.01	0x2ae	90909090	map record
+DATA/HEX2/HEX17A.PAC.03.00	0xdb6	8980e090	sprite or tile data
+DATA/HEX2/HEX17A.PAC.03.00	0xeb6	8980e0a0	sprite or tile data
+DATA/HEX2/HEX17A.PAC.03.00	0xfb6	8980e0b0	sprite or tile data
+DATA/HEX2/HEX18A.PAC.01	0x7e	90909090	map record
+DATA/HEX2/HEX18A.PAC.01	0xce	90909090	map record
+DATA/HEX2/HEX18A.PAC.01	0x11e	90909090	map record
+DATA/HEX2/HEX18A.PAC.01	0x16e	90909090	map record
+DATA/HEX2/HEX18A.PAC.01	0x1be	90909090	map record
+DATA/HEX2/HEX18A.PAC.01	0x20e	90909090	map record
+DATA/HEX2/HEX18A.PAC.01	0x25e	90909090	map record
+DATA/HEX2/HEX18A.PAC.01	0x2ae	90909090	map record
+DATA/HEX2/HEX18A.PAC.01	0x2fe	90909090	map record
+DATA/HEX2/HEX18A.PAC.03.00	0xfb6	9ec0e0b0	sprite or tile data
+DATA/HEX2/HEX19A.PAC.01	0x1d2	90909090	map record
+DATA/HEX2/HEX19A.PAC.01	0x1fa	90909090	map record
+DATA/HEX2/HEX19A.PAC.01	0x24a	90909090	map record
+DATA/HEX2/HEX19A.PAC.01	0x3b2	90909090	map record
+DATA/HEX2/HEX19A.PAC.01	0x3da	90909090	map record
+DATA/HEX2/HEX19A.PAC.03.05	0x6b6	898090c0	sprite or tile data
+DATA/HEX2/HEX20A.PAC.01	0x7e	90909090	map record
+DATA/HEX2/HEX20A.PAC.01	0xce	90909090	map record
+DATA/HEX2/HEX20A.PAC.01	0x11e	90909090	map record
+DATA/HEX2/HEX20A.PAC.01	0x16e	90909090	map record
+DATA/HEX2/HEX20A.PAC.01	0x1be	90909090	map record
+DATA/HEX2/HEX20A.PAC.01	0x20e	90909090	map record
+DATA/HEX2/HEX20A.PAC.01	0x25e	90909090	map record
+DATA/HEX2/HEX20A.PAC.01	0x2ae	90909090	map record
+DATA/HEX2/HEX20A.PAC.01	0x2fe	90909090	map record
+DATA/HEX2/HEX21A.PAC.01	0x11e	90909090	map record
+DATA/HEX2/HEX21A.PAC.01	0x61e	90909090	map record
+DATA/HEX2/HEX21A.PAC.01	0x66e	90909090	map record
+DATA/HEX2/HEX22A.PAC.01	0x312	90909090	map record
+DATA/HEX2/HEX22A.PAC.01	0x38a	90909090	map record
+DATA/HEX2/HEX22A.PAC.01	0x402	90909090	map record
+DATA/HEX2/HEX22A.PAC.01	0x47a	90909090	map record
+DATA/HEX2/HEX22A.PAC.01	0x4f2	90909090	map record
+DATA/HEX2/HEX22A.PAC.01	0x5e2	90909090	map record
+DATA/HEX2/HEX22A.PAC.01	0x65a	90909090	map record
+DATA/HEX2/HEX22A.PAC.03.05	0xaf6	8980e0a0	sprite or tile data
+DATA/HEX2/HEX23A.PAC.03.07	0xcd6	8980e0f0	sprite or tile data
+DATA/HEX2/HEX24A.PAC.03.09	0x306	898098b8	sprite or tile data
+DATA/HEX2/HEX24A.PAC.03.09	0xfbe	9ec0e8e8	sprite or tile data
+DATA/HEX2/HEX25A.PAC.01	0xba	90909090	map record
+DATA/HEX2/HEX25A.PAC.01	0x132	90909090	map record
+DATA/HEX2/HEX25A.PAC.01	0x1aa	90909090	map record
+DATA/HEX2/HEX25A.PAC.01	0x29a	90909090	map record
+DATA/HEX2/HEX25A.PAC.01	0x312	90909090	map record
+DATA/HEX2/HEX25A.PAC.01	0x38a	90909090	map record
+DATA/HEX2/HEX25A.PAC.01	0x47a	90909090	map record
+DATA/HEX2/HEX25A.PAC.01	0x4f2	90909090	map record
+DATA/HEX2/HEX25A.PAC.01	0x56a	90909090	map record
+DATA/HEX2/HEX25A.PAC.01	0x5e2	90909090	map record
+DATA/HEX2/HEX25A.PAC.01	0x9a2	90909090	map record
+DATA/HEX2/HEX25A.PAC.03.05	0x506	898090a0	sprite or tile data
+DATA/HEX2/HEX26A.PAC.01	0x6aa	90909090	map record
+DATA/HEX2/HEX26A.PAC.01	0x6d2	90909090	map record
+DATA/HEX2/HEX26A.PAC.03.05	0xaee	898090c0	sprite or tile data
+DATA/HEX2/HEX27A.PAC.01	0x8b2	90909090	map record
+DATA/HEX2/HEX27A.PAC.01	0x92a	90909090	map record
+DATA/HEX2/HEX27A.PAC.01	0x9a2	90909090	map record
+DATA/HEX2/HEX27A.PAC.03.05	0x89e	9ec09080	sprite or tile data
+DATA/HEX2/HEX27A.PAC.03.05	0x99e	9ec09090	sprite or tile data
+DATA/HEX2/HEX28A.PAC.01	0x312	90909090	map record
+DATA/HEX2/HEX28A.PAC.01	0x38a	90909090	map record
+DATA/HEX2/HEX28A.PAC.01	0x402	90909090	map record
+DATA/HEX2/HEX28A.PAC.01	0x47a	90909090	map record
+DATA/HEX2/HEX28A.PAC.01	0x4f2	90909090	map record
+DATA/HEX2/HEX28A.PAC.01	0x56a	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0xba	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x132	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x29a	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x312	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x38a	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x402	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x47a	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x5e2	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x65a	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x6d2	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x74a	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x7c2	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x83a	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x8b2	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x92a	90909090	map record
+DATA/HEX2/HEX30A.PAC.01	0x9a2	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0xba	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x132	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x1aa	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x222	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x29a	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x312	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x38a	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x402	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x47a	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x4f2	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x56a	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x5e2	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x65a	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x6d2	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x74a	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x7c2	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x83a	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x8b2	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x92a	90909090	map record
+DATA/HEX2/HEX31A.PAC.01	0x9a2	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x42	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x6a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x92	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0xba	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0xe2	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x10a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x132	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x15a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x182	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x1aa	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x1d2	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x1fa	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x222	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x24a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x272	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x29a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x2c2	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x2ea	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x312	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x33a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x362	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x38a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x3b2	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x3da	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x402	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x42a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x452	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x47a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x5ba	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x5e2	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x60a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x632	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x65a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x682	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x83a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x862	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x88a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x8b2	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x8da	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x902	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x92a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x952	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x97a	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x9a2	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x9ca	90909090	map record
+DATA/HEX2/HEX32A.PAC.01	0x9f2	90909090	map record
+DATA/MAT1/MAT01_A.PAC.02.03	0x732	94949494	sprite or tile data
+DATA/MAT1/MAT01_A.PAC.02.03	0x796	94949494	sprite or tile data
+DATA/MAT1/MAT05_A.PAC.02.03	0x120a	838383838383	sprite or tile data
+DATA/MAT1/MAT05_A.PAC.02.03	0x1282	838383838383	sprite or tile data
+DATA/MAT1/MAT05_A.PAC.02.03	0x12fa	838383838383	sprite or tile data
+DATA/MAT1/MAT05_A.PAC.02.03	0x1372	838383838383	sprite or tile data
+DATA/MAT1/MAT13_A.PAC.01	0x3523	925a9e75	map data
+DATA/MAT2/MAT01_A2.PAC.02.03	0x732	94949494	sprite or tile data
+DATA/MAT2/MAT01_A2.PAC.02.03	0x796	94949494	sprite or tile data
+DATA/MAT2/MAT05_A2.PAC.02.03	0x120a	838383838383	sprite or tile data
+DATA/MAT2/MAT05_A2.PAC.02.03	0x1282	838383838383	sprite or tile data
+DATA/MAT2/MAT05_A2.PAC.02.03	0x12fa	838383838383	sprite or tile data
+DATA/MAT2/MAT05_A2.PAC.02.03	0x1372	838383838383	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x2ce	89809040	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x2f6	8980e040	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x36e	89809050	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x396	8980e050	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x40e	89809060	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x436	8980e060	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x4ae	89809070	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x4d6	8980e070	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x54e	89809080	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x576	8980e080	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x5ee	89809090	sprite or tile data
+DATA/VIS1/V018.PAC.04	0x616	8980e090	sprite or tile data
+SLPS_006.64	0x92500	829f82a182a382a582a782c182e182e382e5834083428344834683488362838383858387	SJIS glyph lookup row
+SLPS_006.64	0x9262c	9790926e8eb597d5906c8e45	SJIS glyph lookup row
+SLPS_006.64	0x92650	89e08b538d5795589792938097fa8fb88df78d6790bb8bb698548c6297f48d7e	SJIS glyph lookup row
+SLPS_006.64	0x92674	898a978b90b9906f8e618d7c906a946590af96d28cd597f39467926997b4895f	SJIS glyph lookup row
+SLPS_006.64	0x92698	96c58cdc959796438cf5949a926589f3906b8f7096ee8e6797d689cc8b468c9d	SJIS glyph lookup row
+SLPS_006.64	0x926bc	905b93568e6c8ee88ed79682918490c28d9e93c197a08f91905f896594929841	SJIS glyph lookup row
+SLPS_006.64	0x926e0	90c395aa8c828d958a439085906796e989ce89a48c958ae88e648e4f97ac938a	SJIS glyph lookup row
+SLPS_006.64	0x92704	8380838183828384838683888389838a838b838c838d838f839283938394	SJIS glyph lookup row
+SLPS_006.64	0x92728	836f8370837183728373837483758376837783788379837a837b837c837d837e	SJIS glyph lookup row
+SLPS_006.64	0x9274c	835e835f836083618363836483658366836783688369836a836b836c836d836e	SJIS glyph lookup row
+SLPS_006.64	0x92770	834e834f8350835183528353835483558356835783588359835a835b835c835d	SJIS glyph lookup row
+SLPS_006.64	0x92794	82e882e982ea82eb82ed82f082f183418343834583478349834a834b834c834d	SJIS glyph lookup row
+SLPS_006.64	0x927b8	82d582d682d782d882d982da82db82dc82dd82de82df82e082e282e482e682e7	SJIS glyph lookup row
+SLPS_006.64	0x927dc	82c582c682c782c882c982ca82cb82cc82cd82ce82cf82d082d182d282d382d4	SJIS glyph lookup row
+SLPS_006.64	0x92800	82b482b582b682b782b882b982ba82bb82bc82bd82be82bf82c082c282c382c4	SJIS glyph lookup row
+SLPS_006.64	0x92824	82a082a282a482a682a882a982aa82ab82ac82ad82ae82af82b082b182b282b3	SJIS glyph lookup row

@@ -9,9 +9,9 @@ ending	px	234	docs/screenshots/boxes/ending.png	ENDING/END_LYM: CG captions and 
 menu_system	px	83	docs/screenshots/boxes/menu_system.png	Battle system menu (MWSET 423, 426-430, 447-450), h09: window inner right edge ~x122, text from x=39; 'Battle Animation' drawn 68 px
 menu_confirm	px	110	docs/screenshots/boxes/menu_confirm.png	YES/NO window (MWSET 466-470), h09 'Head into battle?', h05 'Is this OK?': text x~111, window right edge x~224
 menu_message	px	240	docs/screenshots/boxes/menu_message.png	save-book message box (MWSET 471-505), title load screen: text from x=23 on a 320 px screen; 240 = widest JP line; max 3 lines
-menu_name	px	120	docs/screenshots/boxes/menu_system.png	MWSET 0-223. FIELD NOT SEEN in-game (shot = same VWF renderer only); limit = widest JP line the original draws here
-menu_attack	px	168	docs/screenshots/boxes/menu_system.png	MWSET 224-422. FIELD NOT SEEN in-game; limit = widest JP line
-menu_stats	px	182	docs/screenshots/boxes/menu_system.png	MWSET 424-425. FIELD NOT SEEN in-game; limit = widest JP line incl. [000A] 14 px and [0009] 12 px
-menu_prompt	px	234	docs/screenshots/boxes/menu_system.png	MWSET 431-446, 451-465 item/placement prompts. FIELD NOT SEEN in-game; limit = widest JP line
-menu_savetitle	px	160	docs/screenshots/boxes/menu_message.png	MWSET 506-549 save titles. FIELD NOT SEEN in-game (needs a save); limit = widest JP line
-menu_debug	px	236	docs/screenshots/boxes/menu_system.png	MWSET 550 debug town selector, unreachable in play; limit = widest JP line
+menu_name	px	120	docs/screenshots/boxes/unit152.png	MWSET 0-208 mini names also checked at 6 px each, 78 px from x20 to x98 before count. See unit56.png for a space. VWF squad field 209-222 including indent see mw209.png. 223 is Light Fall.
+menu_attack	px	104	docs/screenshots/boxes/mw279.png	MWSET 224-422 viewer, Gina's Special Burst Bomb x24..127. Battle animation overlays have a separate 8 px drawer with 312 px safe width.
+menu_stats	px	180	docs/screenshots/boxes/mw425.png	MWSET 424-425 viewer, Defense through Move Range x24..203 incl. seven 14 px advances. Count [0009] slots at 12 px.
+menu_prompt	px	143	docs/screenshots/boxes/mw446.png	MWSET 431-446, 451-465 viewer, Placement and Left plus three advances and one digit slot x24..166.
+menu_savetitle	px	155	docs/screenshots/boxes/mw520.png	MWSET 506-549 notebook viewer, Death Valley title x24..178 incl. two advances at line start, two lines above wait arrow.
+menu_debug	px	236	docs/screenshots/boxes/mw550.png	MWSET 550 developer selector, no normal route. Forced original 800205f0 at title. Text starts x44 y20, 12 lines, 236 px to symmetric right margin.

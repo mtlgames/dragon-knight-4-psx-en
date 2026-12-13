@@ -7,6 +7,7 @@ image rebuild and the sector/EDC handling before any English exists. It stays gr
 Run from the repo root: python -X utf8 tools/build.py [--identity] [--fresh]
 """
 import hashlib
+import os
 import shutil
 import subprocess
 import sys
@@ -75,13 +76,20 @@ def identity():
     print(f"identity build: {image.stat().st_size} bytes identical to the dump ({got})")
 
 
-def build(fresh, marker=False):
-    """The English image (--marker: id markers instead of the English): extract (unless work/build holds a
-    tree), then repack as build/dk4_en.*"""
+def prepare(work):
+    """Keep an immutable snapshot of the current dump for edits and the independent readback."""
     check_rom.check()
+    extract(work)
+    source = str(work / 'source')
+    shutil.copytree(work / 'files', source, ignore=shutil.ignore_patterns('*.XA', '*.STR'))
+    insert.PRISTINE = insert.scripts.FILES = insert.gfx.PRISTINE = source
+    os.environ['DK4_SOURCE'] = source
+
+
+def build(fresh, marker=False):
+    """Always start fresh, including when called with the legacy --fresh option."""
     work = ROOT / "work" / "build"
-    if fresh or not (work / "layout.xml").is_file():
-        extract(work)
+    prepare(work)
     insert.apply(str(work / "files"), marker)
     image, cue = ROOT / "build" / "dk4_en.bin", ROOT / "build" / "dk4_en.cue"
     repack(work / "layout.xml", image, cue)

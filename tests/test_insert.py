@@ -24,6 +24,16 @@ class HeaderTest(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.script('［全員］\n……。', {})
 
+    def test_interrobang(self):
+        self.assertEqual(self.script('⁉', {}), insert.en_tokens('?!'))
+        self.assertEqual(self.script('［全員］\n⁉', {'全員': 'Everyone'}),
+                         insert.en_tokens('［Everyone］\n?!'))
+
+    def test_header_cost(self):
+        body = '\n'.join(['a' * 29] * 3)
+        self.assertEqual(wrap.layout('［Everyone］\n' + body, 'battle').count('{p}'), 1)
+        self.assertEqual(wrap.layout(body, 'battle'), body)
+
 
 class MenuWidthTest(unittest.TestCase):
     def test_advances_count(self):

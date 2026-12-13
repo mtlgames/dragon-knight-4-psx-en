@@ -9,6 +9,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STEPS = (['-m', 'unittest', 'discover', '-s', 'tests', '-t', '.'], ['tools/check_text.py'],
          ['tools/batches.py', 'check'], ['tools/check_phase7.py'])
 for step in STEPS:
+    if step == ['tools/check_text.py']:
+        # The identity test just verified this extraction against the original dump.
+        os.environ['DK4_SOURCE'] = os.path.join(ROOT, 'work', 'id', 'files')
     r = subprocess.run([sys.executable, '-X', 'utf8', *step], cwd=ROOT)
     if r.returncode:
         sys.exit(r.returncode)

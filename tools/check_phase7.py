@@ -13,6 +13,7 @@
 
     python -X utf8 tools/check_phase7.py
 """
+import hashlib
 import os
 import shutil
 import struct
@@ -28,6 +29,9 @@ import numpy as np  # noqa: E402
 from PIL import Image  # noqa: E402
 
 import build  # noqa: E402
+import compact
+import attacks
+import cardscan
 import dk4tbl  # noqa: E402
 import enfont  # noqa: E402
 import filetable  # noqa: E402
@@ -55,8 +59,6 @@ def pristine(rel):
 
 
 def build_image():
-    build.check_rom.check()
-    build.extract(WORK)
     insert.apply(str(WORK / 'files'), marker=False)
     image = WORK / 'dk4.bin'
     build.repack(WORK / 'layout.xml', image, WORK / 'dk4.cue')
@@ -79,32 +81,67 @@ def overlay_writes():
     mini = [(off, struct.pack('<%dI' % len(words), *words)) for off, _, words in insert.MINIFONT_PATCH]
     mini.append((insert.MINIFONT_TABLE, bytes(gfx_make.mini_table())))
     out[rel] += [(off, data[off:off + len(new)], new) for off, new in mini]
+    out['DATA/MACBIN2/ENDING.BIN'].append((0x5568, bytes.fromhex('4010020021104600'),
+                                         struct.pack('<II', 0x08004ba4, 0x03e0d821)))
     return out
 
 
 def exe_writes(disc_o, disc_n):
     """armips on a pristine copy, then the file table entry of every file whose lba or size the new ISO changed."""
     orig = pristine(insert.EXE)
-    with tempfile.TemporaryDirectory() as tmp:
-        p = os.path.join(tmp, 'exe')
-        open(p, 'wb').write(orig)
-        insert.armips(p)
-        new = open(p, 'rb').read()
-    changed = {i for i in range(len(orig)) if orig[i] != new[i]}
-    writes, i = [], 0
-    for i in sorted(changed):
-        if writes and writes[-1][1] == i:
-            writes[-1][1] = i + 1
+    spans = [(i, i + 4) for i in (0x2724, 0x2a54, 0x3da4, 0x3fdc)]
+    for lo, hi in spans:
+        assert orig[lo:hi] == bytes.fromhex('08004224'), hex(lo)
+    start, end = 0x44d8, 0x468c
+    assert hashlib.sha256(orig[start:end]).hexdigest() == 'dd0c8d1a37eb528c4b4b5158348f30b794b60c9c43c3572fea965ca6d4eb8ffa'
+    spans.append((start, end))
+    assert hashlib.sha256(orig[0x35fc:0x3750]).hexdigest() == '8e5d2ef53fa30c023b9e9fb7f5883f6e2d55af9530d7b6bb96e04974c5efafa3'
+    assert orig[0x2634:0x263c] == bytes.fromhex('4010020021804400')
+    assert orig[0x9bb8:0x9bc0] == bytes.fromhex('4010020021104300')
+    spans.extend([(0x2634, 0x263c), (0x9bb8, 0x9bc0)])
+    spans.extend((lo, lo + 0x44) for lo in range(0x35fc, 0x3750, 0x44))
+    assert hashlib.sha256(orig[0x9c9b0:0x9cc3c]).hexdigest() == '881fadfd1df90a0d4c3b557a616b8ba9f4ec6dbae9a2817065f246483214e181'
+    spans.append((0x9c9b0, 0x9cc3c))
+    for addr, inst in [(0xae58c, 0x21100), (0xae5a0, 0x318c0), (0xae5cc, 0x31100),
+                       (0xae5d4, 0x718c0), (0xae5f8, 0x31900), (0xae614, 0x210c0)]:
+        lo = addr - 0xf800
+        assert struct.unpack_from('<I', orig, lo)[0] == inst
+        spans.append((lo, lo + 4))
+    for i in range(0x800, len(orig), 4):
+        if start <= i < end or 0x35fc <= i < 0x3750 or 0x9c9b0 <= i < 0x9cc3c:
+            continue
+        w, = struct.unpack_from('<I', orig, i)
+        op = w >> 26
+        if op in (2, 3):
+            target = ((w & 0x3ffffff) << 2) - 0xf800
+        elif op in (1, 4, 5, 6, 7):
+            target = i + 4 + 4 * ((w & 65535) - 65536 * bool(w & 32768))
         else:
-            writes.append([i, i + 1])
-    writes = [(lo, orig[lo:hi], new[lo:hi]) for lo, hi in writes]
+            continue
+        assert not any(lo < target < hi for lo, hi in spans), f'branch {i:x} into overwritten code at {target:x}'
+    p = WORK / 'probe'
+    def assemble(fill):
+        p.write_bytes(bytes([fill]) * len(orig))
+        insert.armips(str(p))
+        assert p.stat().st_size == len(orig)
+        return p.read_bytes()
+    new, ff = assemble(0), assemble(255)
+    mask = {i for lo, hi in spans for i in range(lo, hi)}
+    assert {i for i in range(len(orig)) if new[i] == ff[i]} == mask, 'unexpected armips write spans'
+    writes = [(lo, orig[lo:hi], new[lo:hi]) for lo, hi in spans]
+    for j, title in enumerate(insert.card_titles()):
+        i = insert.CARD + 64 * j
+        writes.append((i, orig[i:i + 64], title))
     for rel, old in disc_o.items():
         if disc_n[rel] == old:
             continue
         hits = [i for i in range(filetable.TABLE, filetable.END, 8) if struct.unpack_from('<II', orig, i) == old]
         assert hits, rel + ': changed on the disc but has no EXE file table entry'
         writes += [(i, orig[i:i + 8], struct.pack('<II', *disc_n[rel])) for i in hits]
-    return writes
+    ordered = sorted(writes)
+    for (off, old, _), (following, _, _) in zip(ordered, ordered[1:]):
+        assert off + len(old) <= following, f'overlapping EXE writes at {following:x}'
+    return ordered
 
 
 def romdiff(rel, orig, new, writes):
@@ -128,6 +165,13 @@ def check_block(bid, old, new):
     for i, ((s, e), (s2, e2)) in enumerate(zip(a, b)):
         was, now = scripts.tokens(old, s, e), scripts.tokens(new, s2, e2)
         sid = '%s:%d' % (bid, i)
+        if insert.group_of(bid, i) == 'battle':
+            used = 0
+            for token in now:
+                if token == dk4tbl.WAIT:
+                    used = 0
+                used += insert.is_glyph(token)
+                assert used <= 90, sid + ': battle sprite overflow'
         assert [t for t in was if t >= scripts.GLYPH_HI] == [t for t in now if t >= scripts.GLYPH_HI], \
             sid + ': engine commands changed'
         assert now.count(dk4tbl.WAIT) >= was.count(dk4tbl.WAIT), sid + ': lost a wait'
@@ -174,13 +218,15 @@ def expected_files():
     codes = dk4tbl.load_codes()
     stats = {'english': 0}
     exp, count = {}, {'blocks': 0, 'scripts': 0, 'gfx': 0}
-    for bid, data, regs in scripts.blocks():
+    blocks = scripts.blocks()
+    for bid, data, regs in blocks:
         rel, _, entry = bid.partition('#')
         new = insert.english_block(data, regs, bid, tl, names, codes, stats)
-        count['scripts'] += check_block(bid, data, new)
+        new = compact.pack(bid, new)
+        count['scripts'] += check_block(bid, data, compact.unpack(bid, new))
         count['blocks'] += 1
         exp.setdefault(rel, {})['.%02d' % int(entry) if entry else ''] = new
-    jp_pages = sum(bool(pages.JP.search(pages.parts(pg)[2])) for _, data, regs in scripts.blocks()
+    jp_pages = sum(bool(pages.JP.search(pages.parts(pg)[2])) for _, data, regs in blocks
                    for s, e in regs for pg in dk4tbl.decode(scripts.tokens(data, s, e), codes).split('{p}'))
     assert stats['english'] == jp_pages > 0, 'translated %d of %d Japanese pages' % (stats['english'], jp_pages)
     count['pages'] = jp_pages
@@ -195,10 +241,19 @@ def expected_files():
         exp.setdefault(rel, {})[key] = gfx_leaf(tim, rows)
         count['gfx'] += len(rows)
     assert count['gfx'] == len(gfx.rows()) > 0
+    for rel, patched, rows in attacks.files(insert.PRISTINE, tl):
+        exp[rel] = {'': patched}
+        base = pac.entries(patched)[-1][1] + 8
+        for pc, jp, en in rows:
+            pos = base + (struct.unpack_from('<H', patched, pc)[0] & 32767)
+            name = patched[pos:].partition(b'\0')[0]
+            assert name == bytes(enfont.CHARS[c] for c in en.replace(' ', '\u00a0')), (rel, jp)
+            assert len(name) * 8 <= 312
     return exp, count
 
 
 def check_leaves(rel, new, want):
+    insert.check_load(rel, new)
     if '' in want:  # a whole-file script block
         return [] if new == want[''] else [rel + ': script block differs from the expected one']
     old, got = leaves(pristine(rel)), leaves(new)
@@ -206,6 +261,8 @@ def check_leaves(rel, new, want):
         return [rel + ': PAC entry list changed']
     bad = []
     for path, (kind, body) in old.items():
+        if kind == 0x1001:
+            assert len(got[path][1]) <= len(body), (rel, path, 'LZSS exceeds original output buffer')
         if got[path] != (kind, want.get(path, body)):
             bad.append('%s %s: leaf differs from the expected one' % (rel, path))
     missing = set(want) - set(old)
@@ -238,6 +295,7 @@ def check_image(image):
                 bad.append(rel + ': changed, but the build has no reason to write it')
     for b in bad:
         print(b)
+    cardscan.check(image)
     count['moved'] = sum(disc_o[r][0] != disc_n[r][0] for r in disc_o)
     print('image: %d problems; verified %d blocks (%d scripts, %d Japanese pages), %d graphics rows, %d direct-write '
           'files, %d relocated files' % (len(bad), count['blocks'], count['scripts'], count['pages'], count['gfx'],
@@ -246,6 +304,7 @@ def check_image(image):
 
 
 def main():
+    build.prepare(WORK)
     ok = run('tools/batches.py', 'lint')
     ok = run('tools/check_boxes.py') and ok
     ok = run('tools/gfx.py', 'check') and ok

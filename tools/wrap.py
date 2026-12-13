@@ -71,7 +71,7 @@ def wrap_lines(en, box='town'):
     return out
 
 
-def paginate(en, box='town'):
+def paginate(en, box='town', header=''):
     """[[line, ..], ..] pages of at most LINES lines (and the box's glyph cap)."""
     if box.startswith('menu'):  # menu/UI strings (MWSET.PAC#2): the English keeps its own lines, no wrap, no new pages
         lines = en.replace('\\n', '\n').split('\n')
@@ -80,12 +80,17 @@ def paginate(en, box='town'):
                 raise ValueError('%s line too long (%d px): %r' % (box, px(ln), ln))
         return [lines]
     cap = PAGE_GLYPHS.get(box)
+    if header and not fits(header, box):
+        raise ValueError('speaker too long: ' + header)
+    used = glyphs(header)
     pages, cur = [], []
     for ln in wrap_lines(en, box):
-        if cur and (len(cur) == LINES or (cap and sum(map(glyphs, cur)) + glyphs(ln) > cap)):
+        if cur and (len(cur) == LINES or (cap and used + glyphs(ln) > cap)):
             pages.append(cur)
             cur = []
+            used = 0
         cur.append(ln)
+        used += glyphs(ln)
     pages.append(cur)
     return pages
 
@@ -108,7 +113,7 @@ def layout(en, box='town'):
     out = []
     for hdr, txt in segments(en):
         txt = txt.replace('\\n', '\n').strip(' \n').replace('\n', '\\n')
-        body = '{p}'.join('\n'.join(p) for p in paginate(txt, box)) if txt else ''
+        body = '{p}'.join('\n'.join(p) for p in paginate(txt, box, hdr)) if txt else ''
         out.append(hdr + ('\n' + body if hdr and body else body))
     return '\n'.join(s for s in out if s)
 

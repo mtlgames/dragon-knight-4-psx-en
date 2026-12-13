@@ -1,9 +1,9 @@
 """Apply the English (or marker) edits to an extracted disc tree before build.py repacks it.
 
-Every edited file is rebuilt from the pristine copy in work/extract/files, so a build never stacks edits.
+Every edited file is rebuilt from the verified extraction, so a build never stacks edits.
 Steps: font page 832 (tools/enfont.py) into DATA/ETC/MWSET.PAC, script blocks (marker text for now),
 asm/main.asm into the EXE (armips), then the EXE file table's size for every file whose size changed.
-Files keep their LBA: one that would need more sectors stops the build.
+Grown files are relocated on disc. RAM limits are checked independently.
 
 Marker text (phase 5): every glyph token 0x20-0x5ff of a script is replaced in place, page by page
 (a page = the glyphs between two {p} waits), by "<id> " + filler, where id = <block>.<script>.<page>
@@ -24,6 +24,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
+import attacks
+import compact
 import dk4tbl  # noqa: E402
 import enfont  # noqa: E402
 import filetable  # noqa: E402
@@ -35,7 +37,7 @@ import pages  # noqa: E402
 import scripts  # noqa: E402
 import wrap  # noqa: E402
 
-PRISTINE = os.path.join(ROOT, 'work', 'extract', 'files')
+PRISTINE = scripts.FILES
 DISC = os.path.join(ROOT, 'rom', 'Dragon Knight 4 (Japan).bin')
 EXE = 'SLPS_006.64'
 MWSET = 'DATA/ETC/MWSET.PAC'
@@ -165,7 +167,7 @@ def en_tokens(text):
 
 # Pages with no kana/kanji have no translation row: their Japanese punctuation becomes English here (the English
 # font reuses the original punctuation cells, so a copied code would draw another glyph).
-PUNCT = str.maketrans({'。': '.', '？': '?', '！': '!', '‼': '!!', '⁉': '!?', '（': '(', '）': ')'})
+PUNCT = str.maketrans({'。': '.', '？': '?', '！': '!', '‼': '!!', '⁉': '?!', '（': '(', '）': ')'})
 
 
 # Every glyph code an English build may draw: the English font, and the 8 px Latin stat labels (AT DF .. EXP).
@@ -187,13 +189,19 @@ def english_script(toks, box, tl, names, codes, stats):
             stats['english'] += 1
         else:
             en = body.translate(PUNCT)
-        out += dk4tbl.encode(lead, codes)
+        if box == 'menu_name' and re.fullmatch(r'(?:\[000A\])+', lead):
+            # Right-aligned squad labels. Keep only as much of the Japanese indent as fits.
+            while lead and wrap.px(lead + en) > wrap.LINE_PX[box]:
+                lead = lead[6:]
+        if lead:
+            out += dk4tbl.encode(lead, codes)
         if name is not None:
             if name not in names:
                 sys.exit('speaker %r is not in tbl/names.tsv' % name)
-            out += en_tokens('［%s］\n' % names[name])
+            en = '［%s］\n' % names[name] + en
         out += en_tokens(wrap.layout(en, box))
-        out += dk4tbl.encode(rest, codes)
+        if rest:
+            out += dk4tbl.encode(rest, codes)
     stray = sorted({t for t in out if is_glyph(t)} - ENGLISH_GLYPHS)
     if stray:
         sys.exit('glyph codes with no English glyph %s in %r' % ([hex(t) for t in stray], text))
@@ -228,7 +236,7 @@ def script_files(marker=True, base=None):
         if marker:
             new = block_bytes(data, regs, order.index(bid), rows, bid)
         else:
-            new = english_block(data, regs, bid, tl, names, codes, stats)
+            new = compact.pack(bid, english_block(data, regs, bid, tl, names, codes, stats))
         by_file.setdefault(rel, []).append((entry, new))
     out = {}
     for rel, parts in by_file.items():
@@ -273,6 +281,10 @@ def space_patch(data, sites):
 # Cells are 16 a row from (104, 200), redrawn by gfx_make.py hex_minifont. The end test < 0x28 becomes < 0x08 so
 # the space draws.
 MINIFONT_PATCH = (
+    (0x13d8, 0x26d60008, [0x26d60006]),  # five columns plus one shadow
+    (0x20f8, 0x24c60008, [0x24c60006]),  # left inset, both name paths
+    (0x211c, 0x24c60008, [0x24c60006]),
+    (0x1464, 0x2c820028, [0x2c820008]),  # loop test must allow spaces as well
     (0x122c, 0x2c820028, [0x2c820008]),  # sltiu v0, a0, 0x28 -> 0x08
     (0x1240, 0x3402006a, [
         0x2483ffce,  # addiu v1, a0, -0x32
@@ -311,8 +323,21 @@ def minifont_patch(data):
 
 # ---- EXE --------------------------------------------------------------------------------------------
 
+CARD = 0xb8048
+
+
+def card_titles():
+    for hero in ('Kakeru', 'Eto'):
+        for color in ('Red', 'Yellow', 'Green'):
+            title = f'Dragon Knight 4 {hero} {color}'
+            full = ''.join('　' if c == ' ' else chr(ord(c) + 0xfee0) for c in title)
+            raw = full.encode('shift_jis')
+            assert len(raw) <= 62
+            yield raw.ljust(64, b'\0')
+
+
 def armips(exe_path):
-    widths = os.path.join(ROOT, 'work', 'build', 'widths.bin')
+    widths = os.path.join(os.path.dirname(exe_path), 'widths.bin')
     with open(widths, 'wb') as f:
         f.write(enfont.widths())
     exe = [p for p in (os.path.join(ROOT, 'tools', 'armips', 'armips.exe'),) if os.path.exists(p)]
@@ -378,6 +403,27 @@ def write_marker(rows):
             f.write('%s\t%s\t%s\t\n' % (pid, grp, dk4tbl.decode(jp, codes).replace('\n', '\\n')))
 
 
+def check_load(rel, data):
+    """Sector-rounded CD destinations and first live neighbouring buffers, docs/re/files.md."""
+    if rel.endswith('.BIN'):
+        return  # same-length overlay writes
+    if rel.startswith('DATA/BTLP'):
+        assert pac.entries(data)[-1][2] - 8 <= 0x4000
+        return  # attacks.patch also verifies no additional sectors are read
+    if rel.startswith(('DATA/HEX1/', 'DATA/HEX2/')):
+        limit = 322 * SECTOR  # largest stock load (HEX24A), same destination and loader
+    elif '/SHIN' in rel:
+        limit = 0x148000 - 0x110000
+        assert all(s <= 0x1000 for _, _, s in pac.entries(data)), rel
+    elif rel.startswith(('DATA/MAT1/', 'DATA/MAT2/')):
+        limit = 0x16a000 - 0x110000
+    elif rel == 'DATA/ETC/OPEN.DAT':
+        limit = 0xec000 - 0xdc000
+    else:
+        limit = {'DATA/ETC/TITLE.PAC': 54, MWSET: 42}[rel] * SECTOR
+    assert (len(data) + SECTOR - 1) // SECTOR * SECTOR <= limit, (rel, len(data), limit)
+
+
 def apply(tree, marker=True):
     """Write every edited file into tree (a dumpsxiso files/ dir). Returns the marker rows."""
     def orig(rel):
@@ -388,11 +434,19 @@ def apply(tree, marker=True):
         edits[rel] = space_patch(orig(rel), sites)
     edits['DATA/HEXBIN/HEX.BIN'] = minifont_patch(edits['DATA/HEXBIN/HEX.BIN'])
     if not marker:
+        ending = 'DATA/MACBIN2/ENDING.BIN'
+        patch = bytearray(edits[ending])
+        assert patch[0x5568:0x5570] == bytes.fromhex('4010020021104600')
+        struct.pack_into('<II', patch, 0x5568, 0x08004ba4, 0x03e0d821)
+        edits[ending] = bytes(patch)
+        for rel, patched, _ in attacks.files(PRISTINE, load_english()[0]):
+            edits[rel] = patched
         edits = gfx.files(edits)  # redrawn graphics text (gfx/index.tsv)
     files, rows = script_files(marker, edits)
     edits.update(files)
     sizes = {}
     for rel, data in edits.items():
+        check_load(rel, data)
         old = len(orig(rel))
         if len(data) != old:
             sizes[rel] = (old, len(data))
@@ -401,6 +455,10 @@ def apply(tree, marker=True):
     exe_path = os.path.join(tree, EXE)
     shutil.copyfile(os.path.join(PRISTINE, EXE), exe_path)
     armips(exe_path)
+    if not marker:
+        with open(exe_path, 'r+b') as f:
+            f.seek(CARD)
+            f.write(b''.join(card_titles()))
     moved = relocate(os.path.join(os.path.dirname(tree.rstrip('/\\')), 'layout.xml'), sizes)
     fix_table(exe_path, sizes, moved)
     if moved:

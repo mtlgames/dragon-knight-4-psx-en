@@ -19,7 +19,7 @@ sys.path.insert(0, HERE)
 import dk4tbl  # noqa: E402
 import pac  # noqa: E402
 
-FILES = os.path.join(ROOT, 'work', 'extract', 'files')
+FILES = os.environ.get('DK4_SOURCE', os.path.join(ROOT, 'work', 'extract', 'files'))
 SKIP_EXT = ('.XA', '.STR')
 
 GLYPH_LO = 0x10

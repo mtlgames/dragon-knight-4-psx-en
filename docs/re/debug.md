@@ -31,6 +31,18 @@ is still on the disc. It loads at 0x801b0000 and its EXE calls all match this EX
 (map 0x1068, sound 0x1a54, visual 0x4140). Its map select calls the MACBIN entries without loading them, so the warp
 pokes the step instead. The visual select could help phase 8 check graphics (**guess**: not booted).
 
+## Menu stress probes
+
+Append `--script tools/debug/unit.lua --var UNIT=152 --var SETTLE=3600` to the h09 warp. It points
+Kakeru's name at Northallerton. UNIT=56 checks Eagle Feather. The 6-pixel advance fits 13 letters in
+the 78-pixel gap before the unit count. Both end tests in HEX.BIN must allow the 08 space.
+
+Run `--script tools/debug/menu.lua --var MENU=520 --frames 3800` without warp.lua to draw a MWSET
+entry through the notebook screen. 550 invokes the original developer selector routine. The other
+shots in docs/boxes.tsv bound the widest observed English ink and pen moves in this viewer. They
+do not prove that the same text is unobstructed by neighbouring fields in every native menu.
+
 ## Not covered
-Endings other than the last step's (`END_LYM.PAC` is loaded elsewhere), game over, save/load menus beyond the title.
+The ending warp loads END_LYM.PAC (index 448). ENDING.PAC (447), game over and the save/load
+menus beyond the title still need routes.
 No save editor: no user saves exist, so `--sav-cases` has nothing to test.

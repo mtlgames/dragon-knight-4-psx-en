@@ -19,4 +19,5 @@ draw through the same path (map battle box **verified** too, h00).
 - Map-battle portrait box (h00): 39 x 'm' (234 px) fits from x=78: box text width **>= 234 px**.
 - **Glyph sprite pool**: slot = 0xbe - (b[0x80073158] + b[0x8005ec88] + b[0x8005d290]), b[0x8005d290] counts the
   page's glyphs. A page of 9+1+39+1+39+1+39 glyphs lost its 4th line after 3 glyphs in h00; 78 glyphs drew whole.
-  So a page holds **about 80-90 glyphs** with the h00 map's sprites (other maps: unmeasured). Spaces cost a sprite.
+  So a page holds **about 80-90 glyphs** with the h00 map's sprites (other maps: unmeasured).
+  The English 08 space advances without a sprite. The final-stream gate includes speaker ink and both brackets.

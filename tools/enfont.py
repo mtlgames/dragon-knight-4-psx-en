@@ -8,6 +8,7 @@ the table `widths()` (one byte per code 0x20-0x9f).
 
 CLI: python -X utf8 tools/enfont.py  -> self-test + work/p5/enfont.png preview
 """
+from functools import cache
 import os
 import sys
 
@@ -25,6 +26,7 @@ SPARE = [c for c in list(range(0x66, 0x7f)) + list(range(0x89, 0x9e))]
 
 # extra glyphs beyond font_en: ellipsis, fullwidth name-tag brackets as the heavy brackets
 EXTRA = {
+    # A visible sprite slot with empty ink for side-view attack announcements.
     '…': (['.....', '.....', '.....', '.....', '.....', '.....', '.....', '.....', '#.#.#'], None),
     '$': (['..#..', '.####', '#.#..', '#.#..', '.###.', '..#.#', '..#.#', '####.', '..#..'], None),
     '@': (['.###.', '#...#', '#.###', '#.#.#', '#.#.#', '#.##.', '#....', '#...#', '.###.'], None),
@@ -34,6 +36,7 @@ EXTRA = {
     '|': (['#', '#', '#', '#', '#', '#', '#', '#', '#'], ['#', '#', '.']),
     '［': font_en.G['{'],
     '］': font_en.G['}'],
+    '\u00a0': font_en.G[' '],
 }
 
 
@@ -60,6 +63,7 @@ def shape(ch):
     return body + (desc or ['.' * w] * 3)
 
 
+@cache
 def widths():
     """bytes, one per code 0x20..0x9f: the pen advance in px (12 for codes this font leaves alone)."""
     w = bytearray([12] * (LAST - FIRST + 1))

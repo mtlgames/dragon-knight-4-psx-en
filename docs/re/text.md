@@ -68,6 +68,23 @@ Mostly uncompressed entries inside PACs (see `files.md`). `tools/scripts.py list
 Code overlays `HEXBIN/H00-H32.BIN` and `MACBIN*/` hold **bytecode**, not block text: scanning them for
 glyph runs finds only the event scripts' own tokens and instruction data (**checked**; they are in
 `tbl/keep.tsv` as `code`). Whether they carry inline strings that code reaches without a pointer is still
-open - the phase 5 marker build is the check. Raw Shift-JIS in the EXE: memory-card save titles
-(`ドラゴンナイト４カケルの冒険赤の本`) and the name-entry charset rows at file 0x92500 (**not extracted**;
-name entry is graphics/input, phase 6 decides).
+open - the phase 5 marker build is the check. The six Shift-JIS memory-card title slots at b8048 are 64 bytes
+each. The build writes fullwidth Latin game, hero and book colour, NUL padded. The character arrays at 92500
+are a sprite lookup table referenced from a5090, used by the original side-view renderer at 800ac1b0.
+They do not establish that a name-entry screen exists.
+
+### Side-view battle text
+
+The AA00 leaf in 33 BTLP archives contains executable code and 98 Shift-JIS attack announcements.
+The loader copies the leaf starting at +8 to 801e8000. LUI/ADDIU references in this code address the names.
+The animation copies one to 800b54e4 (strcpy at 800ac6ac), then calls 800ac43c from 800ae53c.
+The original 800ac1b0 maps Shift-JIS through the EXE charset to four-byte sprite descriptors.
+`tools/attacks.py` retargets the references to appended English glyph strings within the same sector budget,
+clears the old text and removes Japanese line splits. `asm/attacks.asm` maps glyphs to the English font,
+with an empty cell for spaces and 8 px centring. The longest is 25 cells (200 px).
+
+`tools/cardscan.py` runs the skill's jp_left DBCS scanner on the card slots and candidate NUL-delimited
+double-byte strings throughout the rebuilt image, descending into decoded PAC leaves. Exceptions in
+`tbl/sjis-reviewed.tsv` are keyed by leaf, offset and exact run. There is no blanket file exemption.
+The candidate scan excludes TIM pixels and XA/STR streams. It cannot detect tile art, unbounded strings
+embedded in code or captions baked into video. The custom token format is checked separately.

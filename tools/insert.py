@@ -45,6 +45,8 @@ def group_of(bid):
     """The box a block's text is drawn in (docs/boxes.tsv)."""
     if bid.startswith('DATA/ETC/OPEN.DAT'):
         return 'opening'
+    if bid.startswith('DATA/ETC/MWSET.PAC'):
+        return 'menu'
     if bid.startswith(('DATA/HEX1/', 'DATA/HEX2/')):
         return 'battle'
     if 'ENDING' in bid or 'END_LYM' in bid:
@@ -197,8 +199,9 @@ def english_block(data, regs, bid, tl, names, codes, stats):
     return struct.pack('<%dH' % len(offs), *offs) + b''.join(struct.pack('<%dH' % len(s), *s) for s in streams)
 
 
-def script_files(marker=True):
-    """{rel path: new bytes} for every file holding script blocks, plus the marker rows."""
+def script_files(marker=True, base=None):
+    """{rel path: new bytes} for every file holding script blocks, plus the marker rows. base: {rel: bytes}
+    already edited (the font in MWSET.PAC), used instead of the pristine file."""
     blocks = scripts.blocks()
     order = sorted({b[0] for b in blocks})
     by_file, rows = {}, []
@@ -215,7 +218,7 @@ def script_files(marker=True):
         by_file.setdefault(rel, []).append((entry, new))
     out = {}
     for rel, parts in by_file.items():
-        orig = open(os.path.join(PRISTINE, rel), 'rb').read()
+        orig = (base or {}).get(rel) or open(os.path.join(PRISTINE, rel), 'rb').read()
         if parts[0][0] == '':
             out[rel] = parts[0][1]
             continue
@@ -329,7 +332,7 @@ def apply(tree, marker=True):
     edits = {MWSET: font_pac(orig(MWSET))}
     for rel, sites in SPACE_SITES.items():
         edits[rel] = space_patch(orig(rel), sites)
-    files, rows = script_files(marker)
+    files, rows = script_files(marker, edits)
     edits.update(files)
     sizes = {}
     for rel, data in edits.items():

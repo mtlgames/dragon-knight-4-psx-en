@@ -62,6 +62,12 @@ def wrap_lines(en):
 
 def paginate(en, box='town'):
     """[[line, ..], ..] pages of at most LINES lines (and the box's glyph cap)."""
+    if box == 'menu':  # menu/UI strings (MWSET.PAC#2): the English keeps its own lines, no wrap, no new pages
+        lines = en.replace('\\n', '\n').split('\n')
+        for ln in lines:
+            if not fits(ln):
+                raise ValueError('menu line too long: %r' % ln)
+        return [lines]
     cap = PAGE_GLYPHS.get(box)
     pages, cur = [], []
     for ln in wrap_lines(en):

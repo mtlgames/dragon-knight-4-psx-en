@@ -22,7 +22,9 @@ SNES translation's glossary (`../dragon-knight-4`), whose names and terms carry 
   insert wraps it (39 characters x 3 lines per box page) and opens more pages; \n forces a break (lists, verse).
 - Stutters keep the hyphen form: "W-wait!". Laughs and sound effects in English: "Ahahaha!", "Munch munch".
   ククク (villain chuckle) -> "Heh heh heh" (not "Ku ku ku").
-- Speech tics: 〜じょ / baby talk etc. -> render in English voice, don't transliterate.
+- Speech tics: render in English voice; baby talk -> English baby talk. **Exceptions, kept on purpose (SNES
+  precedent, binding):** Rabbit's にょ -> ", nyo"; Tanyan's にゃん -> ", nya"; Chinese-style ある (Fu, Chifon,
+  Chan Ja) -> ", aru" with pidgin grammar. Reviewers: these are not untranslated tics.
 
 ## Characters (see tbl/names_en.tsv for every speaker tag)
 | JP | EN | notes | Avoid |
@@ -79,14 +81,22 @@ SNES translation's glossary (`../dragon-knight-4`), whose names and terms carry 
 | ルシフォン軍 | Lushifon's army | |
 | 黒い霧 | the Black Mist | |
 | 四天王 | the Four Heavenly Kings | |
-| 部隊 | unit / troops | SRPG squads |
 | 〜隊 | the X Squad | e.g. カルタス隊 = Cartas's Squad |
 | 力の種 | Seed of Power | |
 | 守りの種 | Seed of Defense | |
-| 三魔将 | the Three Demon Generals | |
+| 三魔将 | Three Demon Generals | "the"/"my" as the sentence needs |
+| ドニゴール | Donegal | |
+| サンチュウ | Sanchu | merchant |
+| 魔空間 | demon space | |
 | デスバレー | Death Valley | also written デス・バレー |
 | ストーンゴーレム | Stone Golem | |
 | 大砲隊 | Cannon Squad | not 砲術隊 (Gunnery Squad) |
+| 騎士隊 | Knight Squad | |
+| ヴェルトー | Verto | Hardis's dragon/servant |
+| ミネルバ大陸 | the Minerva continent | |
+| ストロベリーフィールズ | Strawberry Fields | |
+| ハラ・ショー | Harasho | = ハラーシヨ |
+| ドテチン村 | Dotechin village | |
 | すばやさの種 | Seed of Speed | raises Move Range (battle text) |
 | 攻撃力 | Attack | stat names as in the unit info box |
 | 防御力 | Defense | |

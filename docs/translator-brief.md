@@ -61,6 +61,11 @@ Run `python -X utf8 tools/batches.py check <batch>` and fix every reported id un
   aru"). Kansai dialect (Damon, Ed, Fiend, Beat): casual folksy English ("ya", "nothin'"), no fixed tic.
 - 部隊 = squad / troops; 〜隊 = Squad. 大砲隊 Cannon Squad (not Gunnery). デスバレーの村 the village of Death Valley.
 - Honorifics over SNES wording: Charon's ハーディス様 -> "Hardis-sama", 殿 -> "-dono" (the SNES "Master X" is out).
+- A ［name］ tag inside a page (a speaker change mid-page): write it as ［English name］ with the same fullwidth
+  brackets (the font has ［］ but no ASCII [ ]). That is the one allowed non-ASCII pair.
+- Item counts: "Seed of Power x2" (the check wants the exact glossary form). Choice menus: one option per line,
+  `\n` kept, "A: ..." for Ａ：. Passwords in kana stay romanized syllable by syllable.
+- 閣下 -> "Your Excellency"; 闇の世界 -> the world of darkness; 闇のとびら -> the door of darkness.
 - Enemy units in one battle often share lines: keep matching wording; party members saying the same thing in
   turn each keep their own voice.
 

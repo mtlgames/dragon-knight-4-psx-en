@@ -1,208 +1,208 @@
 id	box	speaker	jp	en	snes
-DATA_HEX2_HEX31A.PAC_5.0.0	battle	エト	こ、ここはどこだ？		
-DATA_HEX2_HEX31A.PAC_5.1.0	battle	カケル	身体が浮いてる⁉		
-DATA_HEX2_HEX31A.PAC_5.2.0	battle	ルシフォン	諸君、次元の狭間にようこそ……\nそしてここがお前達の\nはか場となるのだ。		
-DATA_HEX2_HEX31A.PAC_5.3.0	battle	マルレーネ	お願いです、あなたは\n最後の黒い石を持っているはず。		
-DATA_HEX2_HEX31A.PAC_5.3.1	battle	マルレーネ	それを使って、\n未来の魔界に戻ってください。		
-DATA_HEX2_HEX31A.PAC_5.4.0	battle	ルシフォン	黙れ、裏切り者めが。		
-DATA_HEX2_HEX31A.PAC_5.6.0	battle	ルシフォン	お前の大事な仲間はここで\nくち果てる……イノ、お前もだ。		
-DATA_HEX2_HEX31A.PAC_5.8.0	battle	ルシフォン	さあ、再び命を与えられた\n我が精鋭達よ、\nこれが最後の闘いだ。		
-DATA_HEX2_HEX31A.PAC_5.9.0	battle	カケル	ルシフォンは、\n僕がやっつけてやる‼		
-DATA_HEX2_HEX31A.PAC_5.10.0	battle	ルシフォン	カケル君、私が人間どもと\n闘っては四天王の地位に\n傷がつくからねえ。		
-DATA_HEX2_HEX31A.PAC_5.10.1	battle	ルシフォン	私はここで見物するとしよう、\nつまりカケル君は\n私に指一本触れる事が\nできないわけだ。		
-DATA_HEX2_HEX31A.PAC_5.11.0	battle	マルレーネ	私が……魔力を\nふうじてもですか？		
-DATA_HEX2_HEX31A.PAC_5.12.1	battle	ルシフォン	ふん、同じ事だ。		
-DATA_HEX2_HEX31A.PAC_5.13.0	battle	エト	何が同じ事だ、この馬鹿野郎が。		
-DATA_HEX2_HEX31A.PAC_5.14.0	battle	ルシフォン	ば、馬鹿野郎⁉		
-DATA_HEX2_HEX31A.PAC_5.15.0	battle	エト	ああ、お前は世界一の\n大馬鹿野郎だな。		
-DATA_HEX2_HEX31A.PAC_5.16.0	battle	ルシフォン	私はザコと話をする気がない、\n時間のムダだからね。		
-DATA_HEX2_HEX31A.PAC_5.17.0	battle	エト	私がザコかどうか、\nお前の身体でわからせてやる‼		
-DATA_HEX2_HEX31A.PAC_5.18.0	battle	リディア	おだまりなさい‼\nその様な口のきき方……\n許しませんよ‼		
-DATA_HEX2_HEX31A.PAC_5.19.0	battle	ルシフォン	くっくっく……まあよいリディア、\nただの余興だ。		
-DATA_HEX2_HEX31A.PAC_5.20.0	battle	リディア	は……。		
-DATA_HEX2_HEX31A.PAC_5.21.0	battle	ハーディス	くそっ……ルシフォンと\nリディアか……やっかいだな。		
-DATA_HEX2_HEX31A.PAC_5.22.0	battle	ベイリット	あたしを人として\n目覚めさせてくれた仲間を……\n裏切れやしない‼		
-DATA_HEX2_HEX31A.PAC_5.23.0	battle	エト	みんな、やつの言う通り\nこれが最後の決戦だ‼		
-DATA_HEX2_HEX31A.PAC_5.23.1	battle	エト	やつを倒せば、地上界には\n必ず平和が訪れる‼		
-DATA_HEX2_HEX31A.PAC_5.24.0	battle	マルレーネ	みんな、がんばりましょう‼		
-DATA_HEX2_HEX31A.PAC_5.25.0	battle	ルシフォン	よく周りを見る事だな。\n元気なのはごく一部だけで		
-DATA_HEX2_HEX31A.PAC_5.25.1	battle	ルシフォン	あとはみんな口が聞けないくらい\n緊張してるじゃないか。		
-DATA_HEX2_HEX31A.PAC_5.26.0	battle	セイル	へ、へ、平気だよっ‼		
-DATA_HEX2_HEX31A.PAC_5.27.0	battle	ルシフォン	さあ、もうおしゃべりは\nおしまいだ……。		
-DATA_HEX2_HEX31A.PAC_5.27.1	battle	ルシフォン	私のかわいい部下達をせっかく\n倒してここまできたのだろうが、\n……残念だな。\n私がよみがえらせたよ。		
-DATA_HEX2_HEX31A.PAC_5.27.2	battle	ルシフォン	みなの者……かかれ‼		
-DATA_HEX2_HEX31A.PAC_5.28.0	battle	エト	みんな行くぞ‼\n敵はルシフォン……\nこれが最後の闘いだ‼		
-DATA_HEX2_HEX31A.PAC_5.29.0	battle	カケル	ルシフォン、覚悟しろ‼		
-DATA_HEX2_HEX31A.PAC_5.30.0	battle	セイル	ラスカス、ルシフォンに火を\nふいてやるんだ‼		
-DATA_HEX2_HEX31A.PAC_5.31.0	battle	エト	ルシフォンめ、今までの思いを\n全てぶつけてやる‼		
-DATA_HEX2_HEX31A.PAC_5.32.0	battle	ナターシャ	カケル、大好きなの‼		
-DATA_HEX2_HEX31A.PAC_5.33.0	battle	カロン	ルシフォンめ、この私が\n倒してくれる‼		
-DATA_HEX2_HEX31A.PAC_5.34.0	battle	ネレイド	ルシフォンに魔法を\nかけてやるわ‼		
-DATA_HEX2_HEX31A.PAC_5.35.0	battle	カルタス	一発でいい、ルシフォンを\n蹴飛ばしてやりたいんだ。		
-DATA_HEX2_HEX31A.PAC_5.36.0	battle	ネプチューン	敵はルシフォン一人よ‼		
-DATA_HEX2_HEX31A.PAC_5.37.0	battle	ゴロンゴン	うおおっ‼\nルシフォンっ‼		
-DATA_HEX2_HEX31A.PAC_5.38.0	battle	マルレーネ	ルシフォン、未来に\n帰ってください‼		
-DATA_HEX2_HEX31A.PAC_5.39.0	battle	トルル	サイレス、ルシフォンめがけて\n突っ込むぞ‼		
-DATA_HEX2_HEX31A.PAC_5.40.0	battle	パンドラ	ルシフォン‼\nパパのかたきっ‼		
-DATA_HEX2_HEX31A.PAC_5.41.0	battle	メイフェア	ルシフォン、妹のクラリスを\n返してっ‼		
-DATA_HEX2_HEX31A.PAC_5.42.0	battle	クラリス	ルシフォン、メイフェアを\n返せっ‼		
-DATA_HEX2_HEX31A.PAC_5.43.0	battle	ビアンカ	よくもお父様を石に\nしてくれたわね‼		
-DATA_HEX2_HEX31A.PAC_5.44.0	battle	サントス	お前なんかに、この世界を\n取られてたまるかぁ‼		
-DATA_HEX2_HEX31A.PAC_5.45.0	battle	ガリバン	ルシフォンっ、覚悟するぞい‼		
-DATA_HEX2_HEX31A.PAC_5.46.0	battle	ロザリンド	おぢいちゃんのかたきっ‼		
-DATA_HEX2_HEX31A.PAC_5.47.0	battle	セイラ	ルシフォンっ‼\nあんたを倒してやるわ‼		
-DATA_HEX2_HEX31A.PAC_5.48.0	battle	ネクラマンサー	ぶつぶつぶつ、私より\n根暗なやつは許せん。		
-DATA_HEX2_HEX31A.PAC_5.49.0	battle	ジーナ	ルシフォンの顔に爆弾を\n投げつけてやるうっ。		
-DATA_HEX2_HEX31A.PAC_5.50.0	battle	ピエール	やつを倒せば、絶対に俺様の本が\n出版されるぞ。		
-DATA_HEX2_HEX31A.PAC_5.51.0	battle	ラビット	にょにょにょ、ルシフォンを\n倒すにょ。		
-DATA_HEX2_HEX31A.PAC_5.52.0	battle	パウエル	ルシフォン‼\n拙者が相手でござる‼		
-DATA_HEX2_HEX31A.PAC_5.53.0	battle	ターニャン	にゃんっ‼		
-DATA_HEX2_HEX31A.PAC_5.54.0	battle	バルカン	むむむ、ルシフォンを\nなぐってやるぞ‼		
-DATA_HEX2_HEX31A.PAC_5.55.0	battle	レア	ルシフォンの心臓に、私の矢を\n突き刺してあげます‼		
-DATA_HEX2_HEX31A.PAC_5.56.0	battle	ロイドン	ぼ、僕だってがんばるぞ‼		
-DATA_HEX2_HEX31A.PAC_5.57.0	battle	ヘレネ	みなさんっ、けがをしたら早めに\n私の所へきてください‼		
-DATA_HEX2_HEX31A.PAC_5.58.0	battle	ハーディス	ルシフォンっ‼\n今までの借り、まとめて返すぞ‼		
-DATA_HEX2_HEX31A.PAC_5.59.0	battle	ベイリット	私は負けはしない……絶対に‼		
-DATA_HEX2_HEX31A.PAC_5.60.0	battle	サラ	悪は滅ぶべし‼\n私が引導を渡してあげるわ‼		
-DATA_HEX2_HEX31A.PAC_5.61.0	battle	カケル	くっ、ルシフォンさえたたけば‼		
-DATA_HEX2_HEX31A.PAC_5.62.0	battle	セイル	僕とラスカスの強さを\n見せてやるっ‼		
-DATA_HEX2_HEX31A.PAC_5.63.0	battle	ナターシャ	私達の未来のためにも、\n負けるわけにはいかない‼		
-DATA_HEX2_HEX31A.PAC_5.64.0	battle	エト	ルシフォン……私が貴様を討つ‼		
-DATA_HEX2_HEX31A.PAC_5.65.0	battle	マルレーネ	ルシフォン‼		
-DATA_HEX2_HEX31A.PAC_5.66.0	battle	ルシフォン	ここまで来るとはな……\nいいだろう、\n遊んでやろう‼		
-DATA_HEX2_HEX31A.PAC_5.67.0	battle	ルシフォン	私にはむかうとはいい度胸だ‼\n今こそ思い知るがよい‼		
-DATA_HEX2_HEX31A.PAC_5.68.0	battle	ルシフォン	カケル君は違うと\n思ったのだが……残念だな。		
-DATA_HEX2_HEX31A.PAC_5.69.0	battle	ルシフォン	貴様……何者だ⁉\n誰も私の邪魔はさせぬ‼		
-DATA_HEX2_HEX31A.PAC_5.70.0	battle	ルシフォン	人間か……\nよかろう、かかってきたまえ。		
-DATA_HEX2_HEX31A.PAC_5.71.0	battle	ルシフォン	目ざわりなヤツらだ……。\n虫の分際で……消えろ‼		
-DATA_HEX2_HEX31A.PAC_5.72.0	battle	ルシフォン	引き際は美しい方がいいぞ、\nカケル君……さらばだ‼		
-DATA_HEX2_HEX31A.PAC_5.73.0	battle	ルシフォン	なぜ勝てぬと分かっていても\nそんな顔をする⁉\n気にいらんな……。		
-DATA_HEX2_HEX31A.PAC_5.74.0	battle	ルシフォン	人間はしょせん人間……\n魔族とは違うのだよ‼		
-DATA_HEX2_HEX31A.PAC_5.75.0	battle	ルシフォン	貴様達は負けると分かっていて\nなぜ闘う⁉		
-DATA_HEX2_HEX31A.PAC_5.76.0	battle	マルレーネ	ルシフォン……\nかわいそうな人……。		
-DATA_HEX2_HEX31A.PAC_5.77.0	battle	ルシフォン	魔界になるのも時間の問題……\nくくく……カケル君、\n後悔しても、もう遅いのだよ。		
-DATA_HEX2_HEX31A.PAC_5.78.0	battle	ルシフォン	貴様は人間ではないな⁉\nくっ……目ざわりだ‼		
-DATA_HEX2_HEX31A.PAC_5.79.0	battle	ルシフォン	よくもこの私をここまで\n追いつめたな……		
-DATA_HEX2_HEX31A.PAC_5.79.1	battle	ルシフォン	くくく、ほうびをやろう……\n受け取るがよい‼		
-DATA_HEX2_HEX31A.PAC_5.80.0	battle	ルシフォン	ふっ……よかろう、\n魔力をふうじられても\n私には関係のない事だと……		
-DATA_HEX2_HEX31A.PAC_5.80.1	battle	ルシフォン	そろそろ分からせてやろう‼		
-DATA_HEX2_HEX31A.PAC_5.81.0	battle	ルシフォン	カケル君……\n私はまだ力は出せるのだよ。\nくくくっ……試してみるかな？		
-DATA_HEX2_HEX31A.PAC_5.82.0	battle	ルシフォン	魔力をふうじられたといっても\n貴様を殺す程度の事は\n造作もない……		
-DATA_HEX2_HEX31A.PAC_5.82.1	battle	ルシフォン	さあ、死ぬんだな‼		
-DATA_HEX2_HEX31A.PAC_5.83.0	battle	ルシフォン	くっ……人間がここまでやる\nとはな……しかし私とてこのまま\n黙っているわけにはいかぬ‼		
-DATA_HEX2_HEX31A.PAC_5.84.0	battle	ルシフォン	私を本気で怒らせた様だな‼		
-DATA_HEX2_HEX31A.PAC_5.85.0	battle	ルシフォン	カケル君、そろそろお別れだ……\n非常に残念だがな……。		
-DATA_HEX2_HEX31A.PAC_5.86.0	battle	ルシフォン	ふふ……そろそろまくを\n下ろさせてもらうぞ‼		
-DATA_HEX2_HEX31A.PAC_5.87.0	battle	リディア	この前はゆだんしました。\nしかしこの闘いは……\nゆずれません‼		
-DATA_HEX2_HEX31A.PAC_5.88.0	battle	リディア	……ルシフォン様に対する\nその無礼な態度、万死に値します‼		
-DATA_HEX2_HEX31A.PAC_5.89.0	battle	リディア	そろそろ終わりにしましょう……。		
-DATA_HEX2_HEX31A.PAC_5.90.0	battle	リディア	私はルシフォン様を守るために\n生きるのです‼		
-DATA_HEX2_HEX31A.PAC_5.91.0	battle	リディア	くっ……私は負けません‼		
-DATA_HEX2_HEX31A.PAC_5.98.0	battle	ゲレート	貴様らはここで終わりだ‼		
-DATA_HEX2_HEX31A.PAC_5.99.0	battle	ゲレート	ルシフォン様を怒らせや\nがって……\n貴様ら生かしてはおけぬ‼		
-DATA_HEX2_HEX31A.PAC_5.100.0	battle	ヒューイ	ヒューイ、ここにふっかーつ‼\n……ってかあ？		
-DATA_HEX2_HEX31A.PAC_5.101.0	battle	ヒューイ	おいおい、やるってかあ⁉\nパワーアップした俺は強いぜ‼		
-DATA_HEX2_HEX31A.PAC_5.102.0	battle	ヒューイ	これ……最後のステージだろ？\nまじでやばいってかあ⁉		
-DATA_HEX2_HEX31A.PAC_5.103.0	battle	シャイア	またあんた達と闘えるとはねえ\n……これが最後だよ‼		
-DATA_HEX2_HEX31A.PAC_5.104.0	battle	シャイア	さあ……強くなった私を\n見せてあげるよ‼		
-DATA_HEX2_HEX31A.PAC_5.106.0	battle	フェスト	この私がいる限り、これ以上の\n好き勝手は許しませんよ‼		
-DATA_HEX2_HEX31A.PAC_5.107.0	battle	フェスト	ま、まだまだあなた達と\nやれるだけの力はあります‼		
-DATA_HEX2_HEX31A.PAC_5.108.0	battle	ショウ	俺は戻ってきたぜオォース‼		
-DATA_HEX2_HEX31A.PAC_5.109.0	battle	ショウ	俺のこぶしは痛えぜ‼\nオラオラァ‼		
-DATA_HEX2_HEX31A.PAC_5.110.0	battle	ショウ	こうなりゃいちかばちかの\n大勝負‼		
-DATA_HEX2_HEX31A.PAC_5.111.0	battle	クアトロ	もうようしゃはしない‼\n絶対にな‼		
-DATA_HEX2_HEX31A.PAC_5.112.0	battle	クアトロ	ルシフォン様の敵はこの俺が\n全て討つ！		
-DATA_HEX2_HEX31A.PAC_5.113.0	battle	クアトロ	ま、まだ負けはしないっ‼		
-DATA_HEX2_HEX31A.PAC_5.114.0	battle	エリオン	今度こそ……今度こそ貴様らを\n倒す‼		
-DATA_HEX2_HEX31A.PAC_5.115.0	battle	エリオン	……貴様らなど相手にもならん‼		
-DATA_HEX2_HEX31A.PAC_5.116.0	battle	エリオン	き、貴様らに勝ち目は\nないんだぞ‼		
-DATA_HEX2_HEX31A.PAC_5.117.0	battle	ダイン	今度こそ、あんたらをしとめに\n帰ってきたぜ‼		
-DATA_HEX2_HEX31A.PAC_5.120.0	battle	キャライ	はっはっはっ、\n三度目のなんとやらだ。\n覚悟してもらおうか‼		
-DATA_HEX2_HEX31A.PAC_5.121.0	battle	キャライ	僕の矢は当たると\nものすっげー痛いよ‼		
-DATA_HEX2_HEX31A.PAC_5.122.0	battle	キャライ	当たらない……かも。\nいや、そんな事はないっ‼		
-DATA_HEX2_HEX31A.PAC_5.123.0	battle	ヨイチ	ふっ……また会いましたね、\n皆様方。		
-DATA_HEX2_HEX31A.PAC_5.124.0	battle	ヨイチ	おのが力のなさをお恨みなさい。		
-DATA_HEX2_HEX31A.PAC_5.126.0	battle	シダラ	さあこれで最後の闘い‼\n私が天に送ってやろう‼		
-DATA_HEX2_HEX31A.PAC_5.131.0	battle	クーリエ	お久しぶりだな元気してたかい‼		
-DATA_HEX2_HEX31A.PAC_5.132.0	battle	クーリエ	今までの私とは違うんだ‼		
-DATA_HEX2_HEX31A.PAC_5.133.0	battle	クーリエ	……こうなりゃヤケだ‼\n突撃だぜ‼		
-DATA_HEX2_HEX31A.PAC_5.134.0	battle	リューイ	みんなーっ、俺のこと覚えてて\nくれたかぁーい‼		
-DATA_HEX2_HEX31A.PAC_5.135.0	battle	リューイ	俺のこと、忘れているんなら\n思い出させてやるぜぇ‼		
-DATA_HEX2_HEX31A.PAC_5.136.0	battle	リューイ	ま、まだまだいくぜぇ‼		
-DATA_HEX2_HEX31A.PAC_5.137.0	battle	エクシリア	前は油断しててやられたが\n今度こそは‼		
-DATA_HEX2_HEX31A.PAC_5.138.0	battle	エクシリア	貴様らの命の花を、この俺が\n散らしてやろう‼		
-DATA_HEX2_HEX31A.PAC_5.139.0	battle	エクシリア	散らない花は美しくないと\n言ったはずだぞ‼		
-DATA_HEX2_HEX31A.PAC_5.140.0	battle	ギルモア	私が生き返ったからには、\n貴様らの明日はないと思え‼		
-DATA_HEX2_HEX31A.PAC_5.141.0	battle	ギルモア	死ぬ覚悟は\nできているのだろうな‼		
-DATA_HEX2_HEX31A.PAC_5.142.0	battle	ギルモア	ここからが真の闘いだ‼		
-DATA_HEX2_HEX31A.PAC_5.149.0	battle	ルシフォン	この私の元へとたどりついた\nその勇気……大したものだ……\nさあ、相手をしてやろう。		
-DATA_HEX2_HEX31A.PAC_5.150.0	battle	ルシフォン	貴様ら……私に勝てるとでも\n思っているのか？\nふん……まあよいわ。		
-DATA_HEX2_HEX31A.PAC_5.150.1	battle	ルシフォン	こい、ザコどもが‼		
-DATA_HEX2_HEX31A.PAC_5.151.0	battle	ルシフォン	カケル君が私を……？\nじょうだんはやめたまえ。\n君では倒せないのだよ、君では。		
-DATA_HEX2_HEX31A.PAC_5.152.0	battle	ルシフォン	おい人間、私に闘いを\nいどむとは……\n馬鹿げていると思わないか？		
-DATA_HEX2_HEX31A.PAC_5.153.0	battle	ルシフォン	私に闘いをいどむ\nおろかな人間どもが‼		
-DATA_HEX2_HEX31A.PAC_5.154.0	battle	ルシフォン	魔族という事を忘れ、\n人間に味方した罪……\n高くつくぞ。		
-DATA_HEX2_HEX31A.PAC_5.155.0	battle	ルシフォン	この私を倒して\n平和を手に入れる……だと？\nおかしな事を……。		
-DATA_HEX2_HEX31A.PAC_5.156.0	battle	カケル	おかしくなんかないやい‼\n僕は絶対お前を倒すっ‼		
-DATA_HEX2_HEX31A.PAC_5.157.0	battle	ルシフォン	いいだろう……やってみろ‼		
-DATA_HEX2_HEX31A.PAC_5.158.0	battle	ルシフォン	貴様……なぜ私にたてつく⁉		
-DATA_HEX2_HEX31A.PAC_5.159.0	battle	ルシフォン	この私がここまで人間に\n手こずるとは……‼		
-DATA_HEX2_HEX31A.PAC_5.160.0	battle	ルシフォン	この程度では私はやられはせぬ‼\nマノのためにも……‼		
-DATA_HEX2_HEX31A.PAC_5.161.0	battle	ハーディス	貴様ではマノを幸せには出来ん‼\n覚悟しろ、ルシフォン‼		
-DATA_HEX2_HEX31A.PAC_5.162.0	battle	ルシフォン	正直おどろいたよ。\n君達がここまで私を\n手こずらせてくれるとはな……。		
-DATA_HEX2_HEX31A.PAC_5.163.0	battle	ルシフォン	この程度で調子に乗るな‼		
-DATA_HEX2_HEX31A.PAC_5.164.0	battle	ルシフォン	や、やるではないか……\n人間の分際で‼		
-DATA_HEX2_HEX31A.PAC_5.165.0	battle	ルシフォン	き、貴様ら……よくもここまで\nやってくれたものだな‼		
-DATA_HEX2_HEX31A.PAC_5.166.0	battle	ルシフォン	イノ‼\n魔力をふうじるのをやめろ‼		
-DATA_HEX2_HEX31A.PAC_5.167.0	battle	ルシフォン	や、やるではないか……\nだか私はまだやられはせぬ‼		
-DATA_HEX2_HEX31A.PAC_5.168.0	battle	ルシフォン	こ、ここまで人間ごときが\n私を追いつめるとは……‼		
-DATA_HEX2_HEX31A.PAC_5.169.0	battle	エト	エトは私で最後にせねば……。\nさあルシフォン……とどめだ‼		
-DATA_HEX2_HEX31A.PAC_5.170.0	battle	ルシフォン	私とて四天王の一人……\nマノのためにも負けはせぬ‼		
-DATA_HEX2_HEX31A.PAC_5.171.0	battle	ルシフォン	き……貴様らごときに\nやられはせぬ‼		
-DATA_HEX2_HEX31A.PAC_5.172.0	battle	ルシフォン	さすが神の子……\nと言いたい所だか……\n私とて負けはせぬ‼		
-DATA_HEX2_HEX31A.PAC_5.173.0	battle	ルシフォン	くっ……マノ……力をくれっ‼		
-DATA_HEX2_HEX31A.PAC_5.174.0	battle	リディア	どうあがこうとも……あなた達に\n勝ち目はありませんよ……。		
-DATA_HEX2_HEX31A.PAC_5.175.0	battle	リディア	その程度の力で\n私を攻撃するのですか？		
-DATA_HEX2_HEX31A.PAC_5.176.0	battle	リディア	私は命をかけてルシフォン様を\nお守りするための女……\nここで死ぬわけにはいきません‼		
-DATA_HEX2_HEX31A.PAC_5.177.0	battle	リディア	……おやめなさい‼		
-DATA_HEX2_HEX31A.PAC_5.184.0	battle	ゲレート	俺は貴様らが今まで闘ってきた\nやつらとはちょっと違うぜ‼		
-DATA_HEX2_HEX31A.PAC_5.185.0	battle	ゲレート	そう簡単にやられはしねえよ‼		
-DATA_HEX2_HEX31A.PAC_5.187.0	battle	ヒューイ	この俺に近寄るなあぁぁぁっ‼		
-DATA_HEX2_HEX31A.PAC_5.188.0	battle	シャイア	ほらほら来なよ‼\n遠慮せずにさぁ‼		
-DATA_HEX2_HEX31A.PAC_5.190.0	battle	フェスト	私はそう簡単に負けませんよ‼		
-DATA_HEX2_HEX31A.PAC_5.191.0	battle	フェスト	……まだくる⁉		
-DATA_HEX2_HEX31A.PAC_5.192.0	battle	ショウ	ようし、かかってこいオラァ‼		
-DATA_HEX2_HEX31A.PAC_5.193.0	battle	ショウ	ちくしょう……。\nもうやめろよオラァ‼		
-DATA_HEX2_HEX31A.PAC_5.196.0	battle	エリオン	返り討ちにしてやるっ‼		
-DATA_HEX2_HEX31A.PAC_5.202.0	battle	ヨイチ	三度もやられる私では\nありません‼		
-DATA_HEX2_HEX31A.PAC_5.203.0	battle	ヨイチ	ま、まずい……やられる‼		
-DATA_HEX2_HEX31A.PAC_5.209.0	battle	クーリエ	さあ、どんどんかかってこい‼		
-DATA_HEX2_HEX31A.PAC_5.210.0	battle	クーリエ	も、もうやめてくれーっ‼		
-DATA_HEX2_HEX31A.PAC_5.211.0	battle	リューイ	魔空間って不思議な所だな……。\nおっと、闘おうってのかい？		
-DATA_HEX2_HEX31A.PAC_5.212.0	battle	リューイ	俺……大ピンチッ‼		
-DATA_HEX2_HEX31A.PAC_5.213.0	battle	エクシリア	ふっ……くるとこまで来たか。		
-DATA_HEX2_HEX31A.PAC_5.214.0	battle	エクシリア	やーめーてーっ‼		
-DATA_HEX2_HEX31A.PAC_5.215.0	battle	ギルモア	その程度で、この私に\nかなうものか‼		
-DATA_HEX2_HEX31A.PAC_5.216.0	battle	ギルモア	ぬう……ただでは死なん‼		
-DATA_HEX2_HEX31A.PAC_5.223.0	battle	リディア	ルシフォ……ン……様……‼		
-DATA_HEX2_HEX31A.PAC_5.224.0	battle	ルシフォン	……リディアがいったか……\nふふ、まあよい……。		
-DATA_HEX2_HEX31A.PAC_5.224.1	battle	ルシフォン	しょせんただの人形だ……\n壊れたら捨てるまでの事……\nさあ、これからが本当の闘いだ‼\nこい、人間達よ‼		
-DATA_HEX2_HEX31A.PAC_5.228.0	battle	ゲレート	この……俺が……ぎゃあぁぁっ‼		
-DATA_HEX2_HEX31A.PAC_5.229.0	battle	ヒューイ	やっぱり死ぬうぅぅぅ‼		
-DATA_HEX2_HEX31A.PAC_5.230.0	battle	シャイア	もう……だめ、\nきゃあぁぁぁぁぁっ‼		
-DATA_HEX2_HEX31A.PAC_5.231.0	battle	フェスト	この私がやられるなんて……。		
-DATA_HEX2_HEX31A.PAC_5.232.0	battle	ショウ	ちくしょう、しくじったあぁぁ‼		
-DATA_HEX2_HEX31A.PAC_5.233.0	battle	クアトロ	また死ぬはめになるとは……。		
-DATA_HEX2_HEX31A.PAC_5.234.0	battle	エリオン	な……し、死にたくないーっ‼		
-DATA_HEX2_HEX31A.PAC_5.235.0	battle	ダイン	ちくしょう……だめか……。		
-DATA_HEX2_HEX31A.PAC_5.237.0	battle	ヨイチ	な……なぜ勝てんのだ……。		
-DATA_HEX2_HEX31A.PAC_5.238.0	battle	シダラ	げ……げふっ‼		
-DATA_HEX2_HEX31A.PAC_5.240.0	battle	クーリエ	やめてって言ったのにぃーっ‼		
-DATA_HEX2_HEX31A.PAC_5.241.0	battle	リューイ	覚えてろよ……って\n次はもうないのか……。		
-DATA_HEX2_HEX31A.PAC_5.242.0	battle	エクシリア	し、死にたくなぁーーーーい‼		
-DATA_HEX2_HEX31A.PAC_5.246.0	battle	ルシフォン	……では皆の者、かかれっ‼		
-DATA_HEX2_HEX31A.PAC_5.247.0	battle	エリオン	はっ‼\nよし、では我らが最初にやつらを\nうちとる……いくぞっ‼		
-DATA_HEX2_HEX31A.PAC_5.248.0	battle	バルバラ	さあ……我らの番が来た‼\n皆の者……進めえっ‼		
-DATA_HEX2_HEX31A.PAC_5.249.0	battle	エクシリア	ふん、やっとこの時が来たか……\nルシフォン様の御前である‼\n我らでうちとるぞ‼		
-DATA_HEX2_HEX31A.PAC_5.250.0	battle	リディア	……ルシフォン様に\nさからう者は許しません‼\n行きますよ‼		
-DATA_HEX2_HEX31A.PAC_5.251.0	battle	ルシフォン	さあ……ついに来たな。\n待ちかねたぞ、人間共‼		
+DATA_HEX2_HEX31A.PAC_5.0.0	battle	エト	こ、ここはどこだ？	Wh-where are we?	
+DATA_HEX2_HEX31A.PAC_5.1.0	battle	カケル	身体が浮いてる⁉	I'm floating?!	
+DATA_HEX2_HEX31A.PAC_5.2.0	battle	ルシフォン	諸君、次元の狭間にようこそ……\nそしてここがお前達の\nはか場となるのだ。	Welcome, all of you, to the rift between dimensions... And this is where you will be buried.	
+DATA_HEX2_HEX31A.PAC_5.3.0	battle	マルレーネ	お願いです、あなたは\n最後の黒い石を持っているはず。	Please, you must still have the last black stone.	
+DATA_HEX2_HEX31A.PAC_5.3.1	battle	マルレーネ	それを使って、\n未来の魔界に戻ってください。	Use it, and go back to the Demon World of the future.	
+DATA_HEX2_HEX31A.PAC_5.4.0	battle	ルシフォン	黙れ、裏切り者めが。	Silence, traitor.	
+DATA_HEX2_HEX31A.PAC_5.6.0	battle	ルシフォン	お前の大事な仲間はここで\nくち果てる……イノ、お前もだ。	Your precious friends will rot away here... and so will you, Ino.	
+DATA_HEX2_HEX31A.PAC_5.8.0	battle	ルシフォン	さあ、再び命を与えられた\n我が精鋭達よ、\nこれが最後の闘いだ。	Now, my elite warriors, given life once more: this is the final battle.	
+DATA_HEX2_HEX31A.PAC_5.9.0	battle	カケル	ルシフォンは、\n僕がやっつけてやる‼	I'll take Lushifon down myself!!	
+DATA_HEX2_HEX31A.PAC_5.10.0	battle	ルシフォン	カケル君、私が人間どもと\n闘っては四天王の地位に\n傷がつくからねえ。	Kakeru-kun, if I fought mere humans myself, it would tarnish my standing as one of the Four Heavenly Kings, you see.	
+DATA_HEX2_HEX31A.PAC_5.10.1	battle	ルシフォン	私はここで見物するとしよう、\nつまりカケル君は\n私に指一本触れる事が\nできないわけだ。	So I shall watch from here. In other words, Kakeru-kun, you will not lay a single finger on me.	
+DATA_HEX2_HEX31A.PAC_5.11.0	battle	マルレーネ	私が……魔力を\nふうじてもですか？	Even... if I seal your magic?	
+DATA_HEX2_HEX31A.PAC_5.12.1	battle	ルシフォン	ふん、同じ事だ。	Hmph, it makes no difference.	
+DATA_HEX2_HEX31A.PAC_5.13.0	battle	エト	何が同じ事だ、この馬鹿野郎が。	No difference? You damn fool.	
+DATA_HEX2_HEX31A.PAC_5.14.0	battle	ルシフォン	ば、馬鹿野郎⁉	D-damn fool?!	
+DATA_HEX2_HEX31A.PAC_5.15.0	battle	エト	ああ、お前は世界一の\n大馬鹿野郎だな。	Yes, you're the biggest damn fool in the world.	
+DATA_HEX2_HEX31A.PAC_5.16.0	battle	ルシフォン	私はザコと話をする気がない、\n時間のムダだからね。	I have no interest in talking to small fry. It is a waste of time.	
+DATA_HEX2_HEX31A.PAC_5.17.0	battle	エト	私がザコかどうか、\nお前の身体でわからせてやる‼	Small fry or not, I'll make you feel the answer in your own flesh!!	
+DATA_HEX2_HEX31A.PAC_5.18.0	battle	リディア	おだまりなさい‼\nその様な口のきき方……\n許しませんよ‼	Hold your tongue!! Speaking in such a manner... I will not allow it!!	
+DATA_HEX2_HEX31A.PAC_5.19.0	battle	ルシフォン	くっくっく……まあよいリディア、\nただの余興だ。	Heh heh heh... Let it be, Lydia. It is merely a bit of entertainment.	
+DATA_HEX2_HEX31A.PAC_5.20.0	battle	リディア	は……。	Yes...	
+DATA_HEX2_HEX31A.PAC_5.21.0	battle	ハーディス	くそっ……ルシフォンと\nリディアか……やっかいだな。	Damn... Lushifon and Lydia... this'll be nasty.	
+DATA_HEX2_HEX31A.PAC_5.22.0	battle	ベイリット	あたしを人として\n目覚めさせてくれた仲間を……\n裏切れやしない‼	I can't betray the friends who awakened the human in me...!!	
+DATA_HEX2_HEX31A.PAC_5.23.0	battle	エト	みんな、やつの言う通り\nこれが最後の決戦だ‼	Everyone, just as he says, this is the final battle!!	
+DATA_HEX2_HEX31A.PAC_5.23.1	battle	エト	やつを倒せば、地上界には\n必ず平和が訪れる‼	If we beat him, peace will surely come to the surface world!!	
+DATA_HEX2_HEX31A.PAC_5.24.0	battle	マルレーネ	みんな、がんばりましょう‼	Everyone, let's do our best!!	
+DATA_HEX2_HEX31A.PAC_5.25.0	battle	ルシフォン	よく周りを見る事だな。\n元気なのはごく一部だけで	Take a good look around you. Only a handful of you are in high spirits;	
+DATA_HEX2_HEX31A.PAC_5.25.1	battle	ルシフォン	あとはみんな口が聞けないくらい\n緊張してるじゃないか。	the rest are so tense they can barely speak.	
+DATA_HEX2_HEX31A.PAC_5.26.0	battle	セイル	へ、へ、平気だよっ‼	I-I-I'm fine!!	
+DATA_HEX2_HEX31A.PAC_5.27.0	battle	ルシフォン	さあ、もうおしゃべりは\nおしまいだ……。	Now, enough chatter...	
+DATA_HEX2_HEX31A.PAC_5.27.1	battle	ルシフォン	私のかわいい部下達をせっかく\n倒してここまできたのだろうが、\n……残念だな。\n私がよみがえらせたよ。	You went to the trouble of defeating my dear subordinates to get here, but... how unfortunate. I have brought them back to life.	
+DATA_HEX2_HEX31A.PAC_5.27.2	battle	ルシフォン	みなの者……かかれ‼	All of you... attack!!	
+DATA_HEX2_HEX31A.PAC_5.28.0	battle	エト	みんな行くぞ‼\n敵はルシフォン……\nこれが最後の闘いだ‼	Let's go, everyone!! Our enemy is Lushifon... This is the final battle!!	
+DATA_HEX2_HEX31A.PAC_5.29.0	battle	カケル	ルシフォン、覚悟しろ‼	Lushifon, get ready!!	
+DATA_HEX2_HEX31A.PAC_5.30.0	battle	セイル	ラスカス、ルシフォンに火を\nふいてやるんだ‼	Lascus, breathe fire on Lushifon!!	
+DATA_HEX2_HEX31A.PAC_5.31.0	battle	エト	ルシフォンめ、今までの思いを\n全てぶつけてやる‼	Lushifon, I'll hit you with everything I've carried all this time!!	
+DATA_HEX2_HEX31A.PAC_5.32.0	battle	ナターシャ	カケル、大好きなの‼	Kakeru, I love you!!	
+DATA_HEX2_HEX31A.PAC_5.33.0	battle	カロン	ルシフォンめ、この私が\n倒してくれる‼	Lushifon, I shall defeat you myself!!	
+DATA_HEX2_HEX31A.PAC_5.34.0	battle	ネレイド	ルシフォンに魔法を\nかけてやるわ‼	I'll cast a spell on Lushifon!!	
+DATA_HEX2_HEX31A.PAC_5.35.0	battle	カルタス	一発でいい、ルシフォンを\n蹴飛ばしてやりたいんだ。	Just one shot, that's all I want. I wanna kick Lushifon.	
+DATA_HEX2_HEX31A.PAC_5.36.0	battle	ネプチューン	敵はルシフォン一人よ‼	Our enemy is Lushifon alone!!	
+DATA_HEX2_HEX31A.PAC_5.37.0	battle	ゴロンゴン	うおおっ‼\nルシフォンっ‼	Uoooh!! Lushifon!!	
+DATA_HEX2_HEX31A.PAC_5.38.0	battle	マルレーネ	ルシフォン、未来に\n帰ってください‼	Lushifon, please go back to the future!!	
+DATA_HEX2_HEX31A.PAC_5.39.0	battle	トルル	サイレス、ルシフォンめがけて\n突っ込むぞ‼	Cyres, we're charging straight at Lushifon!!	
+DATA_HEX2_HEX31A.PAC_5.40.0	battle	パンドラ	ルシフォン‼\nパパのかたきっ‼	Lushifon!! This is for Papa!!	
+DATA_HEX2_HEX31A.PAC_5.41.0	battle	メイフェア	ルシフォン、妹のクラリスを\n返してっ‼	Lushifon, give my sister Clarice back!!	
+DATA_HEX2_HEX31A.PAC_5.42.0	battle	クラリス	ルシフォン、メイフェアを\n返せっ‼	Lushifon, give Mayfair back!!	
+DATA_HEX2_HEX31A.PAC_5.43.0	battle	ビアンカ	よくもお父様を石に\nしてくれたわね‼	How dare you turn Father to stone!!	
+DATA_HEX2_HEX31A.PAC_5.44.0	battle	サントス	お前なんかに、この世界を\n取られてたまるかぁ‼	I won't let the likes of you take this world!!	
+DATA_HEX2_HEX31A.PAC_5.45.0	battle	ガリバン	ルシフォンっ、覚悟するぞい‼	Lushifon, prepare yerself, I tell ye!!	
+DATA_HEX2_HEX31A.PAC_5.46.0	battle	ロザリンド	おぢいちゃんのかたきっ‼	This is for Grampy!!	
+DATA_HEX2_HEX31A.PAC_5.47.0	battle	セイラ	ルシフォンっ‼\nあんたを倒してやるわ‼	Lushifon!! I'm going to take you down!!	
+DATA_HEX2_HEX31A.PAC_5.48.0	battle	ネクラマンサー	ぶつぶつぶつ、私より\n根暗なやつは許せん。	Mutter mutter mutter, I can't forgive anyone gloomier than me.	
+DATA_HEX2_HEX31A.PAC_5.49.0	battle	ジーナ	ルシフォンの顔に爆弾を\n投げつけてやるうっ。	I'm gonna throw a bomb right in Lushifon's face!	
+DATA_HEX2_HEX31A.PAC_5.50.0	battle	ピエール	やつを倒せば、絶対に俺様の本が\n出版されるぞ。	If I beat him, my book is sure to get published.	
+DATA_HEX2_HEX31A.PAC_5.51.0	battle	ラビット	にょにょにょ、ルシフォンを\n倒すにょ。	Nyonyonyo, we're gonna beat Lushifon, nyo.	
+DATA_HEX2_HEX31A.PAC_5.52.0	battle	パウエル	ルシフォン‼\n拙者が相手でござる‼	Lushifon!! I shall be your opponent, good sir!!	
+DATA_HEX2_HEX31A.PAC_5.53.0	battle	ターニャン	にゃんっ‼	Nya!!	
+DATA_HEX2_HEX31A.PAC_5.54.0	battle	バルカン	むむむ、ルシフォンを\nなぐってやるぞ‼	Mmmm, I'm gonna punch Lushifon!!	
+DATA_HEX2_HEX31A.PAC_5.55.0	battle	レア	ルシフォンの心臓に、私の矢を\n突き刺してあげます‼	I'll drive my arrow through Lushifon's heart!!	
+DATA_HEX2_HEX31A.PAC_5.56.0	battle	ロイドン	ぼ、僕だってがんばるぞ‼	I-I'll do my best too!!	
+DATA_HEX2_HEX31A.PAC_5.57.0	battle	ヘレネ	みなさんっ、けがをしたら早めに\n私の所へきてください‼	Everyone, if you get hurt, come to me right away!!	
+DATA_HEX2_HEX31A.PAC_5.58.0	battle	ハーディス	ルシフォンっ‼\n今までの借り、まとめて返すぞ‼	Lushifon!! I'll pay you back for everything, all at once!!	
+DATA_HEX2_HEX31A.PAC_5.59.0	battle	ベイリット	私は負けはしない……絶対に‼	I won't lose... never!!	
+DATA_HEX2_HEX31A.PAC_5.60.0	battle	サラ	悪は滅ぶべし‼\n私が引導を渡してあげるわ‼	Evil must perish!! I'll be the one to send you off!!	
+DATA_HEX2_HEX31A.PAC_5.61.0	battle	カケル	くっ、ルシフォンさえたたけば‼	Ngh, if I can just hit Lushifon!!	
+DATA_HEX2_HEX31A.PAC_5.62.0	battle	セイル	僕とラスカスの強さを\n見せてやるっ‼	I'll show you how strong Lascus and I are!!	
+DATA_HEX2_HEX31A.PAC_5.63.0	battle	ナターシャ	私達の未来のためにも、\n負けるわけにはいかない‼	For the sake of our future, we can't lose!!	
+DATA_HEX2_HEX31A.PAC_5.64.0	battle	エト	ルシフォン……私が貴様を討つ‼	Lushifon... I will strike you down!!	
+DATA_HEX2_HEX31A.PAC_5.65.0	battle	マルレーネ	ルシフォン‼	Lushifon!!	
+DATA_HEX2_HEX31A.PAC_5.66.0	battle	ルシフォン	ここまで来るとはな……\nいいだろう、\n遊んでやろう‼	So you made it this far... Very well, I shall play with you!!	
+DATA_HEX2_HEX31A.PAC_5.67.0	battle	ルシフォン	私にはむかうとはいい度胸だ‼\n今こそ思い知るがよい‼	You have some nerve, defying me!! Now you shall learn your place!!	
+DATA_HEX2_HEX31A.PAC_5.68.0	battle	ルシフォン	カケル君は違うと\n思ったのだが……残念だな。	I thought you were different, Kakeru-kun... What a pity.	
+DATA_HEX2_HEX31A.PAC_5.69.0	battle	ルシフォン	貴様……何者だ⁉\n誰も私の邪魔はさせぬ‼	You... who are you?! No one shall stand in my way!!	
+DATA_HEX2_HEX31A.PAC_5.70.0	battle	ルシフォン	人間か……\nよかろう、かかってきたまえ。	A human... Very well, come at me.	
+DATA_HEX2_HEX31A.PAC_5.71.0	battle	ルシフォン	目ざわりなヤツらだ……。\n虫の分際で……消えろ‼	What an eyesore you are... Mere insects... vanish!!	
+DATA_HEX2_HEX31A.PAC_5.72.0	battle	ルシフォン	引き際は美しい方がいいぞ、\nカケル君……さらばだ‼	It is best to bow out gracefully, Kakeru-kun... Farewell!!	
+DATA_HEX2_HEX31A.PAC_5.73.0	battle	ルシフォン	なぜ勝てぬと分かっていても\nそんな顔をする⁉\n気にいらんな……。	Why make such a face when you know you cannot win?! I do not like it...	
+DATA_HEX2_HEX31A.PAC_5.74.0	battle	ルシフォン	人間はしょせん人間……\n魔族とは違うのだよ‼	Humans are only human, after all... They are nothing like demons!!	
+DATA_HEX2_HEX31A.PAC_5.75.0	battle	ルシフォン	貴様達は負けると分かっていて\nなぜ闘う⁉	You know you will lose, so why do you fight?!	
+DATA_HEX2_HEX31A.PAC_5.76.0	battle	マルレーネ	ルシフォン……\nかわいそうな人……。	Lushifon... you poor man...	
+DATA_HEX2_HEX31A.PAC_5.77.0	battle	ルシフォン	魔界になるのも時間の問題……\nくくく……カケル君、\n後悔しても、もう遅いのだよ。	It is only a matter of time before this becomes the Demon World... Heh heh heh... Kakeru-kun, it is too late for regrets now.	
+DATA_HEX2_HEX31A.PAC_5.78.0	battle	ルシフォン	貴様は人間ではないな⁉\nくっ……目ざわりだ‼	You are not human, are you?! Tch... what an eyesore!!	
+DATA_HEX2_HEX31A.PAC_5.79.0	battle	ルシフォン	よくもこの私をここまで\n追いつめたな……	How dare you drive me this far into a corner...	
+DATA_HEX2_HEX31A.PAC_5.79.1	battle	ルシフォン	くくく、ほうびをやろう……\n受け取るがよい‼	Heh heh heh, I shall give you a reward... Take it!!	
+DATA_HEX2_HEX31A.PAC_5.80.0	battle	ルシフォン	ふっ……よかろう、\n魔力をふうじられても\n私には関係のない事だと……	Heh... Very well. Even with my magic sealed, it makes no difference to me...	
+DATA_HEX2_HEX31A.PAC_5.80.1	battle	ルシフォン	そろそろ分からせてやろう‼	Time I made you understand that!!	
+DATA_HEX2_HEX31A.PAC_5.81.0	battle	ルシフォン	カケル君……\n私はまだ力は出せるのだよ。\nくくくっ……試してみるかな？	Kakeru-kun... I still have power to spare, you know. Heh heh heh... Shall we put it to the test?	
+DATA_HEX2_HEX31A.PAC_5.82.0	battle	ルシフォン	魔力をふうじられたといっても\n貴様を殺す程度の事は\n造作もない……	My magic may be sealed, but killing you is no trouble at all...	
+DATA_HEX2_HEX31A.PAC_5.82.1	battle	ルシフォン	さあ、死ぬんだな‼	Now, die!!	
+DATA_HEX2_HEX31A.PAC_5.83.0	battle	ルシフォン	くっ……人間がここまでやる\nとはな……しかし私とてこのまま\n黙っているわけにはいかぬ‼	Tch... to think a human could do this much... But I cannot simply stand by and take it!!	
+DATA_HEX2_HEX31A.PAC_5.84.0	battle	ルシフォン	私を本気で怒らせた様だな‼	It seems you have truly made me angry!!	
+DATA_HEX2_HEX31A.PAC_5.85.0	battle	ルシフォン	カケル君、そろそろお別れだ……\n非常に残念だがな……。	Kakeru-kun, it is almost time to say goodbye... a great pity, truly...	
+DATA_HEX2_HEX31A.PAC_5.86.0	battle	ルシフォン	ふふ……そろそろまくを\n下ろさせてもらうぞ‼	Heh heh... Time I brought down the curtain!!	
+DATA_HEX2_HEX31A.PAC_5.87.0	battle	リディア	この前はゆだんしました。\nしかしこの闘いは……\nゆずれません‼	I was careless last time. But this battle... I will not yield!!	
+DATA_HEX2_HEX31A.PAC_5.88.0	battle	リディア	……ルシフォン様に対する\nその無礼な態度、万死に値します‼	...Such insolence toward Lushifon-sama deserves ten thousand deaths!!	
+DATA_HEX2_HEX31A.PAC_5.89.0	battle	リディア	そろそろ終わりにしましょう……。	Let us bring this to an end...	
+DATA_HEX2_HEX31A.PAC_5.90.0	battle	リディア	私はルシフォン様を守るために\n生きるのです‼	I live to protect Lushifon-sama!!	
+DATA_HEX2_HEX31A.PAC_5.91.0	battle	リディア	くっ……私は負けません‼	Ngh... I will not lose!!	
+DATA_HEX2_HEX31A.PAC_5.98.0	battle	ゲレート	貴様らはここで終わりだ‼	This is the end of the line for you!!	
+DATA_HEX2_HEX31A.PAC_5.99.0	battle	ゲレート	ルシフォン様を怒らせや\nがって……\n貴様ら生かしてはおけぬ‼	You made Lushifon-sama angry... I can't let you live!!	
+DATA_HEX2_HEX31A.PAC_5.100.0	battle	ヒューイ	ヒューイ、ここにふっかーつ‼\n……ってかあ？	Huey is back from the dead!! ...Or somethin', ya think?	
+DATA_HEX2_HEX31A.PAC_5.101.0	battle	ヒューイ	おいおい、やるってかあ⁉\nパワーアップした俺は強いぜ‼	Whoa whoa, you wanna go, ya think?! I'm powered up and I'm tough!!	
+DATA_HEX2_HEX31A.PAC_5.102.0	battle	ヒューイ	これ……最後のステージだろ？\nまじでやばいってかあ⁉	This is... the final stage, right? We're in serious trouble, ya think?!	
+DATA_HEX2_HEX31A.PAC_5.103.0	battle	シャイア	またあんた達と闘えるとはねえ\n……これが最後だよ‼	Never thought I'd get to fight you lot again... This is the last time!!	
+DATA_HEX2_HEX31A.PAC_5.104.0	battle	シャイア	さあ……強くなった私を\n見せてあげるよ‼	C'mon... let me show you how strong I've gotten!!	
+DATA_HEX2_HEX31A.PAC_5.106.0	battle	フェスト	この私がいる限り、これ以上の\n好き勝手は許しませんよ‼	As long as I am here, I will not let you do as you please any longer!!	
+DATA_HEX2_HEX31A.PAC_5.107.0	battle	フェスト	ま、まだまだあなた達と\nやれるだけの力はあります‼	I-I still have more than enough strength to take you on!!	
+DATA_HEX2_HEX31A.PAC_5.108.0	battle	ショウ	俺は戻ってきたぜオォース‼	I'm baaack! Osu!!	
+DATA_HEX2_HEX31A.PAC_5.109.0	battle	ショウ	俺のこぶしは痛えぜ‼\nオラオラァ‼	My fists hurt, y'know!! Hyah hyah hyah!!	
+DATA_HEX2_HEX31A.PAC_5.110.0	battle	ショウ	こうなりゃいちかばちかの\n大勝負‼	Then it's all or nothing!!	
+DATA_HEX2_HEX31A.PAC_5.111.0	battle	クアトロ	もうようしゃはしない‼\n絶対にな‼	No more mercy!! None at all!!	
+DATA_HEX2_HEX31A.PAC_5.112.0	battle	クアトロ	ルシフォン様の敵はこの俺が\n全て討つ！	I'll strike down every last enemy of Lushifon-sama!	
+DATA_HEX2_HEX31A.PAC_5.113.0	battle	クアトロ	ま、まだ負けはしないっ‼	I-I'm not beaten yet!!	
+DATA_HEX2_HEX31A.PAC_5.114.0	battle	エリオン	今度こそ……今度こそ貴様らを\n倒す‼	This time... this time I will defeat you!!	
+DATA_HEX2_HEX31A.PAC_5.115.0	battle	エリオン	……貴様らなど相手にもならん‼	...You're no match for me!!	
+DATA_HEX2_HEX31A.PAC_5.116.0	battle	エリオン	き、貴様らに勝ち目は\nないんだぞ‼	Y-you have no chance of winning!!	
+DATA_HEX2_HEX31A.PAC_5.117.0	battle	ダイン	今度こそ、あんたらをしとめに\n帰ってきたぜ‼	This time I've come back to finish you off!!	
+DATA_HEX2_HEX31A.PAC_5.120.0	battle	キャライ	はっはっはっ、\n三度目のなんとやらだ。\n覚悟してもらおうか‼	Ha ha ha, third time's the charm, as they say. Prepare yourselves!!	
+DATA_HEX2_HEX31A.PAC_5.121.0	battle	キャライ	僕の矢は当たると\nものすっげー痛いよ‼	My arrows hurt like crazy when they hit!!	
+DATA_HEX2_HEX31A.PAC_5.122.0	battle	キャライ	当たらない……かも。\nいや、そんな事はないっ‼	They might... miss. No, no way!!	
+DATA_HEX2_HEX31A.PAC_5.123.0	battle	ヨイチ	ふっ……また会いましたね、\n皆様方。	Heh... We meet again, everyone.	
+DATA_HEX2_HEX31A.PAC_5.124.0	battle	ヨイチ	おのが力のなさをお恨みなさい。	Blame your own lack of strength.	
+DATA_HEX2_HEX31A.PAC_5.126.0	battle	シダラ	さあこれで最後の闘い‼\n私が天に送ってやろう‼	Now, this is the final battle!! I'll send you to the heavens!!	
+DATA_HEX2_HEX31A.PAC_5.131.0	battle	クーリエ	お久しぶりだな元気してたかい‼	Long time no see, how've you been!!	
+DATA_HEX2_HEX31A.PAC_5.132.0	battle	クーリエ	今までの私とは違うんだ‼	I'm not the same as before!!	
+DATA_HEX2_HEX31A.PAC_5.133.0	battle	クーリエ	……こうなりゃヤケだ‼\n突撃だぜ‼	...Then it's do or die!! Charge!!	
+DATA_HEX2_HEX31A.PAC_5.134.0	battle	リューイ	みんなーっ、俺のこと覚えてて\nくれたかぁーい‼	Heeey, everyone, did you remember meee?!	
+DATA_HEX2_HEX31A.PAC_5.135.0	battle	リューイ	俺のこと、忘れているんなら\n思い出させてやるぜぇ‼	If you forgot me, I'll make you remember!!	
+DATA_HEX2_HEX31A.PAC_5.136.0	battle	リューイ	ま、まだまだいくぜぇ‼	I-I'm just getting started!!	
+DATA_HEX2_HEX31A.PAC_5.137.0	battle	エクシリア	前は油断しててやられたが\n今度こそは‼	I let my guard down and lost before, but this time!!	
+DATA_HEX2_HEX31A.PAC_5.138.0	battle	エクシリア	貴様らの命の花を、この俺が\n散らしてやろう‼	I'll scatter the flowers of your lives!!	
+DATA_HEX2_HEX31A.PAC_5.139.0	battle	エクシリア	散らない花は美しくないと\n言ったはずだぞ‼	I told you, a flower that never falls has no beauty!!	
+DATA_HEX2_HEX31A.PAC_5.140.0	battle	ギルモア	私が生き返ったからには、\n貴様らの明日はないと思え‼	Now that I've been brought back to life, consider yourselves without a tomorrow!!	
+DATA_HEX2_HEX31A.PAC_5.141.0	battle	ギルモア	死ぬ覚悟は\nできているのだろうな‼	I trust you're ready to die!!	
+DATA_HEX2_HEX31A.PAC_5.142.0	battle	ギルモア	ここからが真の闘いだ‼	The real battle starts now!!	
+DATA_HEX2_HEX31A.PAC_5.149.0	battle	ルシフォン	この私の元へとたどりついた\nその勇気……大したものだ……\nさあ、相手をしてやろう。	The courage it took to reach me... is admirable... Come, I shall face you.	
+DATA_HEX2_HEX31A.PAC_5.150.0	battle	ルシフォン	貴様ら……私に勝てるとでも\n思っているのか？\nふん……まあよいわ。	You... do you actually think you can beat me? Hmph... well, no matter.	
+DATA_HEX2_HEX31A.PAC_5.150.1	battle	ルシフォン	こい、ザコどもが‼	Come, small fry!!	
+DATA_HEX2_HEX31A.PAC_5.151.0	battle	ルシフォン	カケル君が私を……？\nじょうだんはやめたまえ。\n君では倒せないのだよ、君では。	Kakeru-kun, against me...? Do not jest. You cannot defeat me. Not you.	
+DATA_HEX2_HEX31A.PAC_5.152.0	battle	ルシフォン	おい人間、私に闘いを\nいどむとは……\n馬鹿げていると思わないか？	You there, human, challenging me to battle... Don't you think that is absurd?	
+DATA_HEX2_HEX31A.PAC_5.153.0	battle	ルシフォン	私に闘いをいどむ\nおろかな人間どもが‼	Foolish humans, daring to challenge me!!	
+DATA_HEX2_HEX31A.PAC_5.154.0	battle	ルシフォン	魔族という事を忘れ、\n人間に味方した罪……\n高くつくぞ。	You forgot you are a demon and sided with humans... That crime will cost you dearly.	
+DATA_HEX2_HEX31A.PAC_5.155.0	battle	ルシフォン	この私を倒して\n平和を手に入れる……だと？\nおかしな事を……。	Defeat me and win peace... you say? How absurd...	
+DATA_HEX2_HEX31A.PAC_5.156.0	battle	カケル	おかしくなんかないやい‼\n僕は絶対お前を倒すっ‼	It's not absurd at all!! I'm gonna beat you for sure!!	
+DATA_HEX2_HEX31A.PAC_5.157.0	battle	ルシフォン	いいだろう……やってみろ‼	Very well... try it!!	
+DATA_HEX2_HEX31A.PAC_5.158.0	battle	ルシフォン	貴様……なぜ私にたてつく⁉	You... why do you defy me?!	
+DATA_HEX2_HEX31A.PAC_5.159.0	battle	ルシフォン	この私がここまで人間に\n手こずるとは……‼	To think humans could give me this much trouble...!!	
+DATA_HEX2_HEX31A.PAC_5.160.0	battle	ルシフォン	この程度では私はやられはせぬ‼\nマノのためにも……‼	This is not enough to finish me!! For Mano's sake...!!	
+DATA_HEX2_HEX31A.PAC_5.161.0	battle	ハーディス	貴様ではマノを幸せには出来ん‼\n覚悟しろ、ルシフォン‼	You can't make Mano happy!! Prepare yourself, Lushifon!!	
+DATA_HEX2_HEX31A.PAC_5.162.0	battle	ルシフォン	正直おどろいたよ。\n君達がここまで私を\n手こずらせてくれるとはな……。	Frankly, I am surprised. To think you would give me this much trouble...	
+DATA_HEX2_HEX31A.PAC_5.163.0	battle	ルシフォン	この程度で調子に乗るな‼	Don't get carried away over this much!!	
+DATA_HEX2_HEX31A.PAC_5.164.0	battle	ルシフォン	や、やるではないか……\n人間の分際で‼	N-not bad at all... for mere humans!!	
+DATA_HEX2_HEX31A.PAC_5.165.0	battle	ルシフォン	き、貴様ら……よくもここまで\nやってくれたものだな‼	Y-you... how dare you go this far!!	
+DATA_HEX2_HEX31A.PAC_5.166.0	battle	ルシフォン	イノ‼\n魔力をふうじるのをやめろ‼	Ino!! Stop sealing my magic!!	
+DATA_HEX2_HEX31A.PAC_5.167.0	battle	ルシフォン	や、やるではないか……\nだか私はまだやられはせぬ‼	N-not bad at all... But I am not finished yet!!	
+DATA_HEX2_HEX31A.PAC_5.168.0	battle	ルシフォン	こ、ここまで人間ごときが\n私を追いつめるとは……‼	T-to think mere humans could corner me like this...!!	
+DATA_HEX2_HEX31A.PAC_5.169.0	battle	エト	エトは私で最後にせねば……。\nさあルシフォン……とどめだ‼	I must be the last Eto... Now, Lushifon... this is the end!!	
+DATA_HEX2_HEX31A.PAC_5.170.0	battle	ルシフォン	私とて四天王の一人……\nマノのためにも負けはせぬ‼	I too am one of the Four Heavenly Kings... For Mano's sake, I will not lose!!	
+DATA_HEX2_HEX31A.PAC_5.171.0	battle	ルシフォン	き……貴様らごときに\nやられはせぬ‼	I... will not fall to the likes of you!!	
+DATA_HEX2_HEX31A.PAC_5.172.0	battle	ルシフォン	さすが神の子……\nと言いたい所だか……\n私とて負けはせぬ‼	Just what I'd expect from the child of the gods... is what I would like to say... but I will not lose either!!	
+DATA_HEX2_HEX31A.PAC_5.173.0	battle	ルシフォン	くっ……マノ……力をくれっ‼	Ngh... Mano... give me strength!!	
+DATA_HEX2_HEX31A.PAC_5.174.0	battle	リディア	どうあがこうとも……あなた達に\n勝ち目はありませんよ……。	No matter how you struggle... you have no chance of winning...	
+DATA_HEX2_HEX31A.PAC_5.175.0	battle	リディア	その程度の力で\n私を攻撃するのですか？	You would attack me with so little power?	
+DATA_HEX2_HEX31A.PAC_5.176.0	battle	リディア	私は命をかけてルシフォン様を\nお守りするための女……\nここで死ぬわけにはいきません‼	I am the woman who protects Lushifon-sama with her life... I cannot die here!!	
+DATA_HEX2_HEX31A.PAC_5.177.0	battle	リディア	……おやめなさい‼	...Stop this!!	
+DATA_HEX2_HEX31A.PAC_5.184.0	battle	ゲレート	俺は貴様らが今まで闘ってきた\nやつらとはちょっと違うぜ‼	I'm a little different from the guys you've fought so far!!	
+DATA_HEX2_HEX31A.PAC_5.185.0	battle	ゲレート	そう簡単にやられはしねえよ‼	I won't go down that easy!!	
+DATA_HEX2_HEX31A.PAC_5.187.0	battle	ヒューイ	この俺に近寄るなあぁぁぁっ‼	Stay awaaay from meee!!	
+DATA_HEX2_HEX31A.PAC_5.188.0	battle	シャイア	ほらほら来なよ‼\n遠慮せずにさぁ‼	C'mon, c'mon!! Don't be shy!!	
+DATA_HEX2_HEX31A.PAC_5.190.0	battle	フェスト	私はそう簡単に負けませんよ‼	I will not lose so easily!!	
+DATA_HEX2_HEX31A.PAC_5.191.0	battle	フェスト	……まだくる⁉	...Still coming?!	
+DATA_HEX2_HEX31A.PAC_5.192.0	battle	ショウ	ようし、かかってこいオラァ‼	All right, bring it on, rrraah!!	
+DATA_HEX2_HEX31A.PAC_5.193.0	battle	ショウ	ちくしょう……。\nもうやめろよオラァ‼	Dammit... Knock it off already, rrraah!!	
+DATA_HEX2_HEX31A.PAC_5.196.0	battle	エリオン	返り討ちにしてやるっ‼	I'll turn the tables on you!!	
+DATA_HEX2_HEX31A.PAC_5.202.0	battle	ヨイチ	三度もやられる私では\nありません‼	I am not one to be beaten three times!!	
+DATA_HEX2_HEX31A.PAC_5.203.0	battle	ヨイチ	ま、まずい……やられる‼	Th-this is bad... I'm finished!!	
+DATA_HEX2_HEX31A.PAC_5.209.0	battle	クーリエ	さあ、どんどんかかってこい‼	Come on, keep 'em coming!!	
+DATA_HEX2_HEX31A.PAC_5.210.0	battle	クーリエ	も、もうやめてくれーっ‼	S-stop it alreadyyy!!	
+DATA_HEX2_HEX31A.PAC_5.211.0	battle	リューイ	魔空間って不思議な所だな……。\nおっと、闘おうってのかい？	This demon space sure is a weird place... Whoa, you wanna fight?	
+DATA_HEX2_HEX31A.PAC_5.212.0	battle	リューイ	俺……大ピンチッ‼	I'm... in big trouble!!	
+DATA_HEX2_HEX31A.PAC_5.213.0	battle	エクシリア	ふっ……くるとこまで来たか。	Heh... so it's come to this.	
+DATA_HEX2_HEX31A.PAC_5.214.0	battle	エクシリア	やーめーてーっ‼	Stooop iiit!!	
+DATA_HEX2_HEX31A.PAC_5.215.0	battle	ギルモア	その程度で、この私に\nかなうものか‼	As if that much could match me!!	
+DATA_HEX2_HEX31A.PAC_5.216.0	battle	ギルモア	ぬう……ただでは死なん‼	Nngh... I won't die alone!!	
+DATA_HEX2_HEX31A.PAC_5.223.0	battle	リディア	ルシフォ……ン……様……‼	Lushifo...n...-sama...!!	
+DATA_HEX2_HEX31A.PAC_5.224.0	battle	ルシフォン	……リディアがいったか……\nふふ、まあよい……。	...So Lydia has fallen... Heh heh, no matter...	
+DATA_HEX2_HEX31A.PAC_5.224.1	battle	ルシフォン	しょせんただの人形だ……\n壊れたら捨てるまでの事……\nさあ、これからが本当の闘いだ‼\nこい、人間達よ‼	She was only a doll in the end... When it breaks, one simply throws it away... Now, the real battle begins!! Come, humans!!	
+DATA_HEX2_HEX31A.PAC_5.228.0	battle	ゲレート	この……俺が……ぎゃあぁぁっ‼	Me... beaten... gyaaaah!!	
+DATA_HEX2_HEX31A.PAC_5.229.0	battle	ヒューイ	やっぱり死ぬうぅぅぅ‼	I knew I'd diiiie!!	
+DATA_HEX2_HEX31A.PAC_5.230.0	battle	シャイア	もう……だめ、\nきゃあぁぁぁぁぁっ‼	I'm... done for... kyaaaaah!!	
+DATA_HEX2_HEX31A.PAC_5.231.0	battle	フェスト	この私がやられるなんて……。	To think I would be defeated...	
+DATA_HEX2_HEX31A.PAC_5.232.0	battle	ショウ	ちくしょう、しくじったあぁぁ‼	Dammit, I blew iiit!!	
+DATA_HEX2_HEX31A.PAC_5.233.0	battle	クアトロ	また死ぬはめになるとは……。	To think I'd end up dying again...	
+DATA_HEX2_HEX31A.PAC_5.234.0	battle	エリオン	な……し、死にたくないーっ‼	Wha... I-I don't wanna diiie!!	
+DATA_HEX2_HEX31A.PAC_5.235.0	battle	ダイン	ちくしょう……だめか……。	Dammit... no good...	
+DATA_HEX2_HEX31A.PAC_5.237.0	battle	ヨイチ	な……なぜ勝てんのだ……。	Wh-why can't I win...?	
+DATA_HEX2_HEX31A.PAC_5.238.0	battle	シダラ	げ……げふっ‼	Gh... gehh!!	
+DATA_HEX2_HEX31A.PAC_5.240.0	battle	クーリエ	やめてって言ったのにぃーっ‼	I told you to stoooop!!	
+DATA_HEX2_HEX31A.PAC_5.241.0	battle	リューイ	覚えてろよ……って\n次はもうないのか……。	You'll pay for this... Wait, there's no next time, huh...	
+DATA_HEX2_HEX31A.PAC_5.242.0	battle	エクシリア	し、死にたくなぁーーーーい‼	I-I don't wanna diiiiiie!!	
+DATA_HEX2_HEX31A.PAC_5.246.0	battle	ルシフォン	……では皆の者、かかれっ‼	...Now, all of you, attack!!	
+DATA_HEX2_HEX31A.PAC_5.247.0	battle	エリオン	はっ‼\nよし、では我らが最初にやつらを\nうちとる……いくぞっ‼	Yes, sir!! Right, we'll be the first to cut them down... Let's go!!	
+DATA_HEX2_HEX31A.PAC_5.248.0	battle	バルバラ	さあ……我らの番が来た‼\n皆の者……進めえっ‼	Now... our turn has come!! Everyone... advance!!	
+DATA_HEX2_HEX31A.PAC_5.249.0	battle	エクシリア	ふん、やっとこの時が来たか……\nルシフォン様の御前である‼\n我らでうちとるぞ‼	Hmph, the moment has finally come... We stand before Lushifon-sama!! We will cut them down ourselves!!	
+DATA_HEX2_HEX31A.PAC_5.250.0	battle	リディア	……ルシフォン様に\nさからう者は許しません‼\n行きますよ‼	...I will not forgive those who defy Lushifon-sama!! Here I come!!	
+DATA_HEX2_HEX31A.PAC_5.251.0	battle	ルシフォン	さあ……ついに来たな。\n待ちかねたぞ、人間共‼	So... you have finally come. I have been waiting for you, humans!!	

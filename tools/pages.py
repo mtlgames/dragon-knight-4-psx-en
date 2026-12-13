@@ -32,6 +32,8 @@ JP = re.compile(r'[぀-ヿ㐀-鿿]')
 def group_of(stem):
     if stem.startswith('DATA_ETC_OPEN'):
         return 'opening'
+    if stem.startswith('DATA_ETC_MWSET'):
+        return 'menu'
     if stem.startswith(('DATA_HEX1_', 'DATA_HEX2_')):
         return 'battle'
     if 'ENDING' in stem or 'END_LYM' in stem:

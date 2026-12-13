@@ -54,7 +54,7 @@ def read_header(data):
         for t in toks:
             if t < GLYPH_HI:
                 continue
-            if CMD_LO <= t < CMD_HI:
+            if CMD_LO <= t < CMD_HI or t == 0x602:  # 0x602: once, in MWSET.PAC#2's debug town selector
                 continue
             return None
         out.append((s, e))

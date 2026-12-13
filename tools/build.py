@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 
 import check_rom
+import insert
 
 ROOT = Path(__file__).resolve().parents[1]
 CUE = ROOT / "rom" / "Dragon Knight 4 (Japan).cue"
@@ -80,6 +81,7 @@ def build(fresh):
     work = ROOT / "work" / "build"
     if fresh or not (work / "layout.xml").is_file():
         extract(work)
+    insert.apply(str(work / "files"))
     image, cue = ROOT / "build" / "dk4_en.bin", ROOT / "build" / "dk4_en.cue"
     repack(work / "layout.xml", image, cue)
     print(f"built {rel(image)} + {rel(cue)}: {image.stat().st_size} bytes")

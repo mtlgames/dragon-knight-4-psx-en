@@ -51,6 +51,59 @@ def lzss_decode(src):
     return bytes(out[:size]), i
 
 
+def lzss_encode(data):
+    """Inverse of lzss_decode: greedy longest match (3..18) over the last 4096 bytes, ring start 0xFEE.
+    Positions before the first byte are the ring's zero fill, so leading zero runs can match there too."""
+    out = bytearray(struct.pack('<I', len(data)))
+    buf = bytes(0xFEE) + data            # window index k = ring pos (k & 0xFFF) for k >= 0
+    heads = {}                           # 3-byte prefix -> recent window indices
+    i, n = 0xFEE, len(buf)
+    for k in range(0xFEE - 2, 0xFEE):    # zero-fill positions reachable as match sources
+        heads.setdefault(buf[k:k + 3], []).append(k)
+    while i < n:
+        flag_at, flags = len(out), 0
+        out.append(0)
+        for bit in range(8):
+            if i >= n:
+                break
+            best, best_k = 0, 0
+            for k in reversed(heads.get(buf[i:i + 3], [])[-64:]):
+                if i - k > 4096 - 18:
+                    break
+                m = 0
+                while m < 18 and i + m < n and buf[k + m] == buf[i + m]:
+                    m += 1
+                if m > best:
+                    best, best_k = m, k
+                    if m == 18:
+                        break
+            if best >= 3:
+                p = best_k & 0xFFF
+                out += bytes((p & 0xFF, (p >> 4) & 0xF0 | (best - 3)))
+                step = best
+            else:
+                flags |= 1 << bit
+                out.append(buf[i])
+                step = 1
+            for k in range(i, i + step):
+                heads.setdefault(buf[k:k + 3], []).append(k)
+            i += step
+        out[flag_at] = flags
+    return bytes(out)
+
+
+def pack(items, align=1):
+    """Inverse of entries(): [(type, body)] -> PAC bytes, each body after the 12-byte table starting on a
+    multiple of align (zero padding; HEX*.PAC use 4, MWSET.PAC 1). No padding after the last body."""
+    pos = 12 * len(items)
+    head, body = bytearray(), bytearray()
+    for kind, data in items:
+        body += bytes(-(pos + len(body)) % align)
+        head += struct.pack('<HIIH', kind, pos + len(body), len(data), 0)
+        body += data
+    return bytes(head + body)
+
+
 def walk(data, path=''):
     """Yield (index path, type, unpacked bytes) for every leaf entry, through nested PACs."""
     for i, (kind, off, size) in enumerate(entries(data) or []):

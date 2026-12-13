@@ -14,3 +14,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-13 | Specs and plans | need approval, pre-approved | Pre-approved; run unattended under a harness. |
 | D7 | 2026-12-13 | Saves / memory cards from the user | provided, none | None; build the debug tool. |
 | D8 | 2026-12-13 | Review agent | claude, codex, opencode | codex (harness setting). |
+| D9 | 2026-12-14 | English font path (phase 5, pre-approved per D6) | half-width 8 px cells; VWF in the glyph routine; render lines to VRAM | VWF in the game's own per-glyph sprite routine (cheapest, each glyph is already a sprite), SNES project's font at 1x; space = control 0x08 so it costs no sprite. Render-to-VRAM kept in reserve if the map-battle 90-glyph page cap can't be lifted. |

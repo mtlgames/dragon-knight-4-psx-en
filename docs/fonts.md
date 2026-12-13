@@ -5,5 +5,5 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `tools/font_en.py` + extras in `tools/enfont.py` | drawn for the SNES project (`../dragon-knight-4`) | MIT, same as repo | yes | dialogue VWF, font page 832 cells 0x32-0x9d | drawn at 1x (SNES: 2x hi-res); added $ @ backslash ^ backtick pipe, `…` and the heavy name-tag brackets for ［ ］ |
+| Game font pages (`DATA/ETC/MWSET.PAC`) | original game | elf / Banpresto; not in this repo | not redistributed (patch carries only the redrawn cells' diff) | kanji, kana, UI arrows | - |

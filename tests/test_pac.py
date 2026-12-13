@@ -21,6 +21,18 @@ class Pac(unittest.TestCase):
         data = build((0x100, build((0x2100, b'hi'))), (0, b'xyz'))
         self.assertEqual(list(pac.walk(data)), [('.00.00', 0x2100, b'hi'), ('.01', 0, b'xyz')])
 
+    def test_lzss_encode_roundtrip(self):
+        import random
+        rnd = random.Random(4)
+        for data in (b'', b'\0' * 40, b'abc' * 2000, bytes(rnd.randrange(4) for _ in range(9000))):
+            enc = pac.lzss_encode(data)
+            self.assertEqual(pac.lzss_decode(enc), (data, len(enc)))
+
+    def test_pack_inverts_entries(self):
+        data = pac.pack([(0x1001, b'abcd'), (0, b''), (0x2200, b'xy')])
+        self.assertEqual([(k, data[o:o + s]) for k, o, s in pac.entries(data)],
+                         [(0x1001, b'abcd'), (0, b''), (0x2200, b'xy')])
+
 
 if __name__ == '__main__':
     unittest.main()

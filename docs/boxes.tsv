@@ -1,0 +1,7 @@
+# group	wrap	line_max	shot	note
+# Text groups of the script blocks (tools/insert.py group_of). px = VWF width owned by the project lint (tools/entext.py width).
+# Limits measured in the marker build with tools/debug/view.lua rulers (docs/re/vwf.md). Every box draws only the stored breaks.
+town	px	234	docs/screenshots/boxes/town.png	MAT*_A.PAC/SHIN*.DAT portrait box, m05: name line + 3 lines; 39 x m = 234 px fits from x=78 (screen edge ~312); EXE line buffer: max 39 tokens per line incl. spaces; 121 glyphs on one page drew whole (no page cap)
+battle	px	234	docs/screenshots/boxes/battle.png	HEX*.PAC map-battle portrait box, h00: name line + 3 lines, 234 px fits from x=78; PAGE CAP 90 glyph sprites (spaces free), see battle_cap90.png
+opening	px	234	docs/screenshots/boxes/opening_torture.png	OPEN.DAT captions under the CGs (x=16): torture line + 39 x m drawn whole; wider not yet measured; max 39 tokens per line
+ending	px	234	docs/screenshots/boxes/ending.png	ENDING/END_LYM: CG captions and the portrait box (ENDING.BIN's own loops); markers shown, budget taken from the town box (smallest of the two)

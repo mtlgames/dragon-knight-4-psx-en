@@ -1,0 +1,36 @@
+# Debug tool: warps, string viewer, story flow
+
+## Story flow (**verified** by disassembly and by warping; `tools/steps.py`)
+- Main loop 0x800239a8: title (`0x800c7038`), then `table[step]()` until step == 100. Table of 44 wrappers at
+  0x800103d0; step byte at **0x8009F4AC** (zeroed at boot by 0x80023a40; New Game starts at 0).
+- A wrapper: load `MACBIN/M##.BIN` (town/story overlay, at `*0x80010484`), call it, then usually load `HEX.BIN` and
+  `HEXBIN*/H##.BIN` (at 0x801f0000) and call the map battle, then `step++`.
+- Steps: 0 opening, 1-22 m00..m24 (no m11/m13/m17 of their own: called inside other steps), 23-43 the `R` route,
+  43 ends with `ENDING.BIN` (`0x800cebe8`).
+- File loader `0x8007bf58(index, dest, 0)`; index -> file: `tools/filetable.py`.
+
+## Warp (`tools/debug/warp.lua`, scenes `tools/debug/scenes.tsv`)
+Cold boot, poke the step byte while the title is loading, press Start then circle. Scenes: `opening`, `m##`/`m##r`
+(town/story part), `h##` (map battle: the warp NOPs the wrapper's town calls, because towns are free-roam), `ending`.
+A scene counts as reached when the overlay in RAM equals the file on disc. Party/flag state is New Game's.
+`python -X utf8 tools/check_scenes.py` regenerates every state into `work/states/` (77/77 on the original disc,
+about 15 min). PCSX-Redux sometimes exits 0xC0000374 while quitting under 6 parallel jobs; the check retries misses.
+
+## String viewer (`tools/debug/view.lua`)
+Warps to `opening` and writes the wanted string over OPEN.DAT's first line in RAM (loaded at 0x801dc000) before it is
+drawn, so it shows in the game's own dialogue box. **verified** with `DATA/ETC/OPEN.DAT:1ee`. String id until phase 4
+= `file:hex offset`. Usage in the file's header.
+
+Box text is drawn **once** (not every frame): writing the line buffer 0x8006fa70 during a box changes nothing.
+Dispatcher callers: EXE 0x80011fa0 / 0x80012b90 (town), OPENING overlay 0x800c8860 (one glyph every few frames).
+Map battle boxes did not call the dispatcher at all after frame 4700 (font looks different; drawer not found yet).
+
+## Leftover developer menu (not used)
+`DATA/HEXBIN/DEBUGSIO.BIN` ("debug program for Dragon Knight 4": map select, sound select, visual select, 236 CGs)
+is still on the disc. It loads at 0x801b0000 and its EXE calls all match this EXE; main menu table at file 0xf0
+(map 0x1068, sound 0x1a54, visual 0x4140). Its map select calls the MACBIN entries without loading them, so the warp
+pokes the step instead. The visual select could help phase 8 check graphics (**guess**: not booted).
+
+## Not covered
+Endings other than the last step's (`END_LYM.PAC` is loaded elsewhere), game over, save/load menus beyond the title.
+No save editor: no user saves exist, so `--sav-cases` has nothing to test.

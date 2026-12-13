@@ -8,7 +8,7 @@ Reference: the finished SNES translation in `../dragon-knight-4` (glossary, scri
 - Build:    `python -X utf8 build.py` -> build/dk4_en.bin + .cue (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dk4_en.cue --out work/qa/smoke --frames 2600 --smoke` (route `tools/routes/boot.txt` once it exists)
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dk4_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dk4_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 9000 --sheet` (scenes: `tools/debug/scenes.tsv`; all states: `tools/check_scenes.py`; `docs/re/debug.md`; never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta vs the .bin; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py`
 

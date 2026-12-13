@@ -1,4 +1,7 @@
 # Skill gotchas
 
 - platform-ps1.md: text may be neither Shift-JIS nor findable by relative search (DK4: custom u16 cell codes). Fast route: find the glyph sprite packets (GP0 0x64) in a RAM dump -> write watchpoint on the GsSPRITE u/v -> exec hook on the draw dispatcher logs the codes.
+- emulator-qa.md: PCSX-Redux sometimes crashes on quit (exit 0xC0000374) after the state is saved when `scene_states.py regen` runs 6 jobs; scene_states counts it as a miss, rerun with `--resume`.
+- emulator-qa.md: `scene_states.py regen` can't pass `--debugger`, so a PCSX-Redux warp.lua must not use breakpoints (poll in `L.on_frame`, patch RAM code to skip calls).
+- emulator-qa.md: PCSX-Redux `L.shot(name)` takes the full file name: without `.png` the file has no extension.
 - emulator-qa.md: PCSX-Redux `L.on_exec` must be registered at script load, not inside `L.on_frame` (exit 2).

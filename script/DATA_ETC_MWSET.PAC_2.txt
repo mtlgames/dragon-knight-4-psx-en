@@ -665,8 +665,8 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:221 (9 glyphs, 2 escapes, bytes 3928..3952)
 [000A]ストーンゴーレム隊
 [0000]
-=== DATA/ETC/MWSET.PAC#2:222 (3 glyphs, 9 escapes, bytes 3952..3976)
-[000A][000A][000A][000A][000A][000A][000A]僧[055E]隊
+=== DATA/ETC/MWSET.PAC#2:222 (3 glyphs, 8 escapes, bytes 3952..3976)
+[000A][000A][000A][000A][000A][000A][000A]僧侶隊
 [0000]
 === DATA/ETC/MWSET.PAC#2:223 (7 glyphs, 1 escapes, bytes 3976..3994)
 ライトフォール
@@ -692,14 +692,14 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:230 (5 glyphs, 1 escapes, bytes 4098..4112)
 四天輪聖剣
 [0000]
-=== DATA/ETC/MWSET.PAC#2:231 (3 glyphs, 2 escapes, bytes 4112..4122)
-壊[0562]斬
+=== DATA/ETC/MWSET.PAC#2:231 (3 glyphs, 1 escapes, bytes 4112..4122)
+壊塵斬
 [0000]
-=== DATA/ETC/MWSET.PAC#2:232 (3 glyphs, 2 escapes, bytes 4122..4132)
-[0564]針剣
+=== DATA/ETC/MWSET.PAC#2:232 (3 glyphs, 1 escapes, bytes 4122..4132)
+鋼針剣
 [0000]
-=== DATA/ETC/MWSET.PAC#2:233 (3 glyphs, 2 escapes, bytes 4132..4142)
-[0566]王斬
+=== DATA/ETC/MWSET.PAC#2:233 (3 glyphs, 1 escapes, bytes 4132..4142)
+覇王斬
 [0000]
 === DATA/ETC/MWSET.PAC#2:234 (5 glyphs, 1 escapes, bytes 4142..4156)
 トルネード
@@ -734,8 +734,8 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:244 (3 glyphs, 1 escapes, bytes 4326..4336)
 流星槍
 [0000]
-=== DATA/ETC/MWSET.PAC#2:245 (5 glyphs, 3 escapes, bytes 4336..4350)
-[0568][0569]撃滅槍
+=== DATA/ETC/MWSET.PAC#2:245 (5 glyphs, 1 escapes, bytes 4336..4350)
+猛虎撃滅槍
 [0000]
 === DATA/ETC/MWSET.PAC#2:246 (3 glyphs, 1 escapes, bytes 4350..4360)
 海烈剣
@@ -743,8 +743,8 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:247 (5 glyphs, 1 escapes, bytes 4360..4374)
 深青波三段
 [0000]
-=== DATA/ETC/MWSET.PAC#2:248 (3 glyphs, 2 escapes, bytes 4374..4384)
-[056D]神剣
+=== DATA/ETC/MWSET.PAC#2:248 (3 glyphs, 1 escapes, bytes 4374..4384)
+龍神剣
 [0000]
 === DATA/ETC/MWSET.PAC#2:249 (4 glyphs, 1 escapes, bytes 4384..4396)
 二本射ち
@@ -776,11 +776,11 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:258 (5 glyphs, 1 escapes, bytes 4518..4532)
 五投手裏剣
 [0000]
-=== DATA/ETC/MWSET.PAC#2:259 (3 glyphs, 2 escapes, bytes 4532..4542)
-[0570]分身
+=== DATA/ETC/MWSET.PAC#2:259 (3 glyphs, 1 escapes, bytes 4532..4542)
+霞分身
 [0000]
-=== DATA/ETC/MWSET.PAC#2:260 (5 glyphs, 2 escapes, bytes 4542..4556)
-鬼神[0572]滅斬
+=== DATA/ETC/MWSET.PAC#2:260 (5 glyphs, 1 escapes, bytes 4542..4556)
+鬼神晃滅斬
 [0000]
 === DATA/ETC/MWSET.PAC#2:261 (3 glyphs, 1 escapes, bytes 4556..4566)
 爆撃砲
@@ -800,20 +800,20 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:266 (9 glyphs, 1 escapes, bytes 4624..4646)
 ソーラーレイソード
 [0000]
-=== DATA/ETC/MWSET.PAC#2:267 (3 glyphs, 2 escapes, bytes 4646..4656)
-氷撃[0574]
+=== DATA/ETC/MWSET.PAC#2:267 (3 glyphs, 1 escapes, bytes 4646..4656)
+氷撃嵐
 [0000]
 === DATA/ETC/MWSET.PAC#2:268 (3 glyphs, 1 escapes, bytes 4656..4666)
 凍風撃
 [0000]
-=== DATA/ETC/MWSET.PAC#2:269 (3 glyphs, 3 escapes, bytes 4666..4676)
-氷[0576][0577]
+=== DATA/ETC/MWSET.PAC#2:269 (3 glyphs, 1 escapes, bytes 4666..4676)
+氷簾昇
 [0000]
-=== DATA/ETC/MWSET.PAC#2:270 (1 glyphs, 2 escapes, bytes 4676..4682)
-[0578]
+=== DATA/ETC/MWSET.PAC#2:270 (1 glyphs, 1 escapes, bytes 4676..4682)
+桜
 [0000]
-=== DATA/ETC/MWSET.PAC#2:271 (1 glyphs, 2 escapes, bytes 4682..4688)
-[0570]
+=== DATA/ETC/MWSET.PAC#2:271 (1 glyphs, 1 escapes, bytes 4682..4688)
+霞
 [0000]
 === DATA/ETC/MWSET.PAC#2:272 (2 glyphs, 1 escapes, bytes 4688..4696)
 紅連
@@ -854,8 +854,8 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:284 (13 glyphs, 1 escapes, bytes 4952..4982)
 カーネルエクスプロージョン
 [0000]
-=== DATA/ETC/MWSET.PAC#2:285 (3 glyphs, 2 escapes, bytes 4982..4992)
-炎[0570]弾
+=== DATA/ETC/MWSET.PAC#2:285 (3 glyphs, 1 escapes, bytes 4982..4992)
+炎霞弾
 [0000]
 === DATA/ETC/MWSET.PAC#2:286 (3 glyphs, 1 escapes, bytes 4992..5002)
 震烈弾
@@ -929,8 +929,8 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:309 (3 glyphs, 1 escapes, bytes 5426..5436)
 狂影拳
 [0000]
-=== DATA/ETC/MWSET.PAC#2:310 (5 glyphs, 2 escapes, bytes 5436..5450)
-夜魔[057C]撃拳
+=== DATA/ETC/MWSET.PAC#2:310 (5 glyphs, 1 escapes, bytes 5436..5450)
+夜魔狼撃拳
 [0000]
 === DATA/ETC/MWSET.PAC#2:311 (7 glyphs, 1 escapes, bytes 5450..5468)
 ドラゴシュート
@@ -984,14 +984,14 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:327 (5 glyphs, 1 escapes, bytes 5734..5748)
 四天輪聖剣
 [0000]
-=== DATA/ETC/MWSET.PAC#2:328 (3 glyphs, 2 escapes, bytes 5748..5758)
-壊[0562]斬
+=== DATA/ETC/MWSET.PAC#2:328 (3 glyphs, 1 escapes, bytes 5748..5758)
+壊塵斬
 [0000]
-=== DATA/ETC/MWSET.PAC#2:329 (3 glyphs, 2 escapes, bytes 5758..5768)
-[0564]針剣
+=== DATA/ETC/MWSET.PAC#2:329 (3 glyphs, 1 escapes, bytes 5758..5768)
+鋼針剣
 [0000]
-=== DATA/ETC/MWSET.PAC#2:330 (3 glyphs, 2 escapes, bytes 5768..5778)
-[0566]王斬
+=== DATA/ETC/MWSET.PAC#2:330 (3 glyphs, 1 escapes, bytes 5768..5778)
+覇王斬
 [0000]
 === DATA/ETC/MWSET.PAC#2:331 (5 glyphs, 1 escapes, bytes 5778..5792)
 トルネード
@@ -1027,8 +1027,8 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:341 (3 glyphs, 1 escapes, bytes 5964..5974)
 流星槍
 [0000]
-=== DATA/ETC/MWSET.PAC#2:342 (5 glyphs, 3 escapes, bytes 5974..5988)
-[0568][0569]撃滅槍
+=== DATA/ETC/MWSET.PAC#2:342 (5 glyphs, 1 escapes, bytes 5974..5988)
+猛虎撃滅槍
 [0000]
 === DATA/ETC/MWSET.PAC#2:343 (3 glyphs, 1 escapes, bytes 5988..5998)
 海烈剣
@@ -1036,8 +1036,8 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:344 (5 glyphs, 1 escapes, bytes 5998..6012)
 深青波三段
 [0000]
-=== DATA/ETC/MWSET.PAC#2:345 (3 glyphs, 2 escapes, bytes 6012..6022)
-[056D]神剣
+=== DATA/ETC/MWSET.PAC#2:345 (3 glyphs, 1 escapes, bytes 6012..6022)
+龍神剣
 [0000]
 === DATA/ETC/MWSET.PAC#2:346 (4 glyphs, 1 escapes, bytes 6022..6034)
 二本射ち
@@ -1069,11 +1069,11 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:355 (5 glyphs, 1 escapes, bytes 6156..6170)
 五投手裏剣
 [0000]
-=== DATA/ETC/MWSET.PAC#2:356 (3 glyphs, 2 escapes, bytes 6170..6180)
-[0570]分身
+=== DATA/ETC/MWSET.PAC#2:356 (3 glyphs, 1 escapes, bytes 6170..6180)
+霞分身
 [0000]
-=== DATA/ETC/MWSET.PAC#2:357 (5 glyphs, 2 escapes, bytes 6180..6194)
-鬼神[0572]滅斬
+=== DATA/ETC/MWSET.PAC#2:357 (5 glyphs, 1 escapes, bytes 6180..6194)
+鬼神晃滅斬
 [0000]
 === DATA/ETC/MWSET.PAC#2:358 (3 glyphs, 1 escapes, bytes 6194..6204)
 爆撃砲
@@ -1093,20 +1093,20 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:363 (9 glyphs, 1 escapes, bytes 6262..6284)
 ソーラーレイソード
 [0000]
-=== DATA/ETC/MWSET.PAC#2:364 (3 glyphs, 2 escapes, bytes 6284..6294)
-氷撃[0574]
+=== DATA/ETC/MWSET.PAC#2:364 (3 glyphs, 1 escapes, bytes 6284..6294)
+氷撃嵐
 [0000]
 === DATA/ETC/MWSET.PAC#2:365 (3 glyphs, 1 escapes, bytes 6294..6304)
 凍風撃
 [0000]
-=== DATA/ETC/MWSET.PAC#2:366 (3 glyphs, 3 escapes, bytes 6304..6314)
-氷[0576][0577]
+=== DATA/ETC/MWSET.PAC#2:366 (3 glyphs, 1 escapes, bytes 6304..6314)
+氷簾昇
 [0000]
-=== DATA/ETC/MWSET.PAC#2:367 (1 glyphs, 2 escapes, bytes 6314..6320)
-[0578]
+=== DATA/ETC/MWSET.PAC#2:367 (1 glyphs, 1 escapes, bytes 6314..6320)
+桜
 [0000]
-=== DATA/ETC/MWSET.PAC#2:368 (1 glyphs, 2 escapes, bytes 6320..6326)
-[0570]
+=== DATA/ETC/MWSET.PAC#2:368 (1 glyphs, 1 escapes, bytes 6320..6326)
+霞
 [0000]
 === DATA/ETC/MWSET.PAC#2:369 (2 glyphs, 1 escapes, bytes 6326..6334)
 紅連
@@ -1153,8 +1153,8 @@ P・ゴーレム
 カーネル
 エクスプロージョン
 [0000]
-=== DATA/ETC/MWSET.PAC#2:382 (3 glyphs, 2 escapes, bytes 6632..6642)
-炎[0570]弾
+=== DATA/ETC/MWSET.PAC#2:382 (3 glyphs, 1 escapes, bytes 6632..6642)
+炎霞弾
 [0000]
 === DATA/ETC/MWSET.PAC#2:383 (3 glyphs, 1 escapes, bytes 6642..6652)
 震烈弾
@@ -1235,8 +1235,8 @@ P・ゴーレム
 === DATA/ETC/MWSET.PAC#2:406 (3 glyphs, 1 escapes, bytes 7090..7100)
 狂影拳
 [0000]
-=== DATA/ETC/MWSET.PAC#2:407 (5 glyphs, 2 escapes, bytes 7100..7114)
-夜魔[057C]撃拳
+=== DATA/ETC/MWSET.PAC#2:407 (5 glyphs, 1 escapes, bytes 7100..7114)
+夜魔狼撃拳
 [0000]
 === DATA/ETC/MWSET.PAC#2:408 (7 glyphs, 1 escapes, bytes 7114..7132)
 ドラゴシュート
@@ -1411,8 +1411,8 @@ LV[0009][0009][0009][0009][0009]残存数／
 === DATA/ETC/MWSET.PAC#2:464 (9 glyphs, 1 escapes, bytes 7936..7958)
 ストーンゴーレム隊
 [0000]
-=== DATA/ETC/MWSET.PAC#2:465 (3 glyphs, 2 escapes, bytes 7958..7968)
-僧[055E]隊
+=== DATA/ETC/MWSET.PAC#2:465 (3 glyphs, 1 escapes, bytes 7958..7968)
+僧侶隊
 [0000]
 === DATA/ETC/MWSET.PAC#2:466 (7 glyphs, 1 escapes, bytes 7968..7986)
 撤退しますか？

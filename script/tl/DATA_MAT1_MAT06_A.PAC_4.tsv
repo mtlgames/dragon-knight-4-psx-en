@@ -434,65 +434,65 @@ DATA_MAT1_MAT06_A.PAC_4.112.5	town	メイフェア	ほ、本当ですか⁉困�
 DATA_MAT1_MAT06_A.PAC_4.112.6	town	メイフェア	これじゃあエトさんと話す時、\nヘンにいしきしてしまいます。	Now I'll get all self-conscious whenever I talk with Eto-san.	
 DATA_MAT1_MAT06_A.PAC_4.112.8	town	メイフェア	……そうですか……。	...I see...	
 DATA_MAT1_MAT06_A.PAC_4.112.12	town	メイフェア	それではカケルさんに頼んじゃいます‼	Then I'll leave it to you, Kakeru-san!!	
-DATA_MAT1_MAT06_A.PAC_4.113.0	town	カケル	パンドラ……ひょっとして……\nまた飲んでるの？		
-DATA_MAT1_MAT06_A.PAC_4.113.1	town	パンドラ	そうよ……飲んじゃいけないっていうの？		
-DATA_MAT1_MAT06_A.PAC_4.113.2	town	カケル	そんな事は言わないけどさ……\n飲み過ぎないようにしなよ。		
-DATA_MAT1_MAT06_A.PAC_4.113.3	town	パンドラ	やさしいのね、カケルって。\n好きになっちゃうわ。		
-DATA_MAT1_MAT06_A.PAC_4.113.4	town	カケル	……だといいのにな。		
-DATA_MAT1_MAT06_A.PAC_4.113.5	town	パンドラ	えっ⁉何か言った？		
-DATA_MAT1_MAT06_A.PAC_4.113.6	town	カケル	……なんにもっ‼		
-DATA_MAT1_MAT06_A.PAC_4.113.7	town	パンドラ	ヘンなカケルね。		
-DATA_MAT1_MAT06_A.PAC_4.113.8	town	カケル	……とにかく体に気をつけてね。		
-DATA_MAT1_MAT06_A.PAC_4.113.9	town	パンドラ	ええ、大丈夫よ。		
-DATA_MAT1_MAT06_A.PAC_4.114.0	town		A：（ナターシャの大切な物って何かな。）\nB：（エトとの事聞こうかな。）\nC：（僕の事どう思ってるのかなあ。）		
-DATA_MAT1_MAT06_A.PAC_4.115.0	town	カケル	ねえ、ナターシャの大切な物ってなあに？		
-DATA_MAT1_MAT06_A.PAC_4.115.1	town	ナターシャ	私の大切な物……？いろいろあるけど、私は\n好きな人と一緒にいる時間が大切なの。		
-DATA_MAT1_MAT06_A.PAC_4.115.2	town	カケル	……好きな人？		
-DATA_MAT1_MAT06_A.PAC_4.115.3	town	ナターシャ	ほ、ほら、黒い霧がどんどん迫って来るし、		
-DATA_MAT1_MAT06_A.PAC_4.115.4	town	ナターシャ	ゆっくり好きな人と、落ち着いてお話する\n時間ってすごく大切だと思うの……。\nカケルもそう思わない？		
-DATA_MAT1_MAT06_A.PAC_4.115.5	town	カケル	そうだなあ……でも別に好きな人とだけ\nじゃなくてもいいんじゃないの？		
-DATA_MAT1_MAT06_A.PAC_4.115.6	town	ナターシャ	そうだけど……\nでも好きな人って特別でしょ？		
-DATA_MAT1_MAT06_A.PAC_4.115.7	town	カケル	そうかなあ？みんな一緒だよ。		
-DATA_MAT1_MAT06_A.PAC_4.115.8	town	ナターシャ	……カケルってほんと鈍いのね⁉		
-DATA_MAT1_MAT06_A.PAC_4.115.9	town	カケル	？？？\n（一体何が言いたいんだ？）		
-DATA_MAT1_MAT06_A.PAC_4.116.0	town	カケル	最近、ナターシャってエトと仲がいいね……。		
-DATA_MAT1_MAT06_A.PAC_4.116.1	town	ナターシャ	……そんな事ないわよ。\nでもどうしてそんな事聞くの？		
-DATA_MAT1_MAT06_A.PAC_4.116.2	town	カケル	え……その……よく一緒にいるから……。		
-DATA_MAT1_MAT06_A.PAC_4.116.3	town	ナターシャ	ふーん……ひょっとしてカケル、\n気にしてくれてるの？		
-DATA_MAT1_MAT06_A.PAC_4.116.4	town	カケル	そういうわけじゃないよ……エトと\nつき合ってるってうわさを聞いたからね……。		
-DATA_MAT1_MAT06_A.PAC_4.116.5	town	ナターシャ	そんなうわさたってるの⁉		
-DATA_MAT1_MAT06_A.PAC_4.116.6	town	カケル	もうみんな知ってるよ。		
-DATA_MAT1_MAT06_A.PAC_4.116.7	town	ナターシャ	いやだ……困ったわ。		
-DATA_MAT1_MAT06_A.PAC_4.116.8	town	カケル	どうしてさ。いつも一緒にいるからでしょ？		
-DATA_MAT1_MAT06_A.PAC_4.116.9	town	ナターシャ	……カケルのせいよ。		
-DATA_MAT1_MAT06_A.PAC_4.116.10	town	カケル	僕は関係ないじゃないか‼		
-DATA_MAT1_MAT06_A.PAC_4.116.11	town	ナターシャ	大ありよ‼\nカケルって子供なんだから……。		
-DATA_MAT1_MAT06_A.PAC_4.116.12	town	カケル	ちぇっ……自分だって子供じゃないか。		
-DATA_MAT1_MAT06_A.PAC_4.117.0	town	カケル	僕の事どう思うの？		
-DATA_MAT1_MAT06_A.PAC_4.117.1	town	ナターシャ	（どきっ‼）\n……そ、それは……。		
-DATA_MAT1_MAT06_A.PAC_4.117.2	town	カケル	どうせ僕とはただの幼なじみだし、\nナターシャって最近エトと仲がいいから……。		
-DATA_MAT1_MAT06_A.PAC_4.117.3	town	ナターシャ	そんな事……カケルがそんな風に\n思ってたなんて……。		
-DATA_MAT1_MAT06_A.PAC_4.117.4	town	カケル	しくしくしく……。		
-DATA_MAT1_MAT06_A.PAC_4.117.5	town	ナターシャ	カケル……な、泣いてるの⁉		
-DATA_MAT1_MAT06_A.PAC_4.117.6	town	カケル	あはははっ‼ナターシャのその顔‼		
-DATA_MAT1_MAT06_A.PAC_4.117.7	town	ナターシャ	よくもだましたわねぇーーっ‼\nこらーっ‼カケル、待ちなさいっ‼		
-DATA_MAT1_MAT06_A.PAC_4.117.8	town	カケル	（やっぱり明るいナターシャがいいな……\nおっとナターシャが来ちゃう‼）		
-DATA_MAT1_MAT06_A.PAC_4.118.0	town	カケル	ねえ……ネレイドって、もしかして、\nエトの事……。		
-DATA_MAT1_MAT06_A.PAC_4.118.1	town	ネレイド	エ、エトさん⁉\nエトさんが何か……？		
-DATA_MAT1_MAT06_A.PAC_4.118.2	town	カケル	ネレイドってエトの事が好きなんでしょ。		
-DATA_MAT1_MAT06_A.PAC_4.118.3	town	ネレイド	えっ⁉		
-DATA_MAT1_MAT06_A.PAC_4.118.5	town	ネレイド	……カケルさん……その事、みんなには\n内緒にしておいてくださいね。		
-DATA_MAT1_MAT06_A.PAC_4.118.7	town	カケル	別に……内緒にするのはいいんだけど……\nもうみんな気付いていると思うけどなあ。		
-DATA_MAT1_MAT06_A.PAC_4.119.0	town	カケル	エトと話はできなかったの？		
-DATA_MAT1_MAT06_A.PAC_4.119.1	town	ネプチューン	だめだめ。\nエトったら、いつも他の女と一緒だもの。		
-DATA_MAT1_MAT06_A.PAC_4.119.2	town	カケル	あはははは。		Ahahahaha.
-DATA_MAT1_MAT06_A.PAC_4.119.3	town	ネプチューン	な、何が可笑しいのよ‼\nこっちは気がたってるんだからね‼		
-DATA_MAT1_MAT06_A.PAC_4.119.4	town	カケル	ぷっ‼だって……その顔‼		
-DATA_MAT1_MAT06_A.PAC_4.119.5	town	ネプチューン	わ、私の顔がどうだっていうのよ‼		
-DATA_MAT1_MAT06_A.PAC_4.119.6	town	カケル	あはは‼なんだかとってもかわいいよ。		
-DATA_MAT1_MAT06_A.PAC_4.119.7	town	ネプチューン	もう……大人をからかわないの‼		
-DATA_MAT1_MAT06_A.PAC_4.119.8	town	カケル	ごめんごめん。		
-DATA_MAT1_MAT06_A.PAC_4.119.9	town	ネプチューン	でもうれしいわ。		
-DATA_MAT1_MAT06_A.PAC_4.119.10	town	カケル	ほんとに？		
-DATA_MAT1_MAT06_A.PAC_4.119.11	town	ネプチューン	……なんだか急に照れちゃうわねえ。\n……またね。		
-DATA_MAT1_MAT06_A.PAC_4.119.12	town	カケル	うん、ばいばい‼\n（よし、いい感じだぞっ‼）		
+DATA_MAT1_MAT06_A.PAC_4.113.0	town	カケル	パンドラ……ひょっとして……\nまた飲んでるの？	Pandora... don't tell me... you're drinking again?	
+DATA_MAT1_MAT06_A.PAC_4.113.1	town	パンドラ	そうよ……飲んじゃいけないっていうの？	Yes... You saying I'm not allowed to drink?	
+DATA_MAT1_MAT06_A.PAC_4.113.2	town	カケル	そんな事は言わないけどさ……\n飲み過ぎないようにしなよ。	I'm not saying that... Just don't overdo it, okay?	
+DATA_MAT1_MAT06_A.PAC_4.113.3	town	パンドラ	やさしいのね、カケルって。\n好きになっちゃうわ。	You're so sweet, Kakeru. I might just fall for you.	
+DATA_MAT1_MAT06_A.PAC_4.113.4	town	カケル	……だといいのにな。	...I wish.	
+DATA_MAT1_MAT06_A.PAC_4.113.5	town	パンドラ	えっ⁉何か言った？	Huh?! Did you say something?	
+DATA_MAT1_MAT06_A.PAC_4.113.6	town	カケル	……なんにもっ‼	...Nothing!!	
+DATA_MAT1_MAT06_A.PAC_4.113.7	town	パンドラ	ヘンなカケルね。	You're a funny one, Kakeru.	
+DATA_MAT1_MAT06_A.PAC_4.113.8	town	カケル	……とにかく体に気をつけてね。	...Anyway, take care of yourself.	
+DATA_MAT1_MAT06_A.PAC_4.113.9	town	パンドラ	ええ、大丈夫よ。	Sure, I'll be fine.	
+DATA_MAT1_MAT06_A.PAC_4.114.0	town		A：（ナターシャの大切な物って何かな。）\nB：（エトとの事聞こうかな。）\nC：（僕の事どう思ってるのかなあ。）	A: (I wonder what Natasha treasures most.)\nB: (Should I ask about her and Eto?)\nC: (I wonder what she thinks of me.)	
+DATA_MAT1_MAT06_A.PAC_4.115.0	town	カケル	ねえ、ナターシャの大切な物ってなあに？	Hey, Natasha, what's the thing you treasure most?	
+DATA_MAT1_MAT06_A.PAC_4.115.1	town	ナターシャ	私の大切な物……？いろいろあるけど、私は\n好きな人と一緒にいる時間が大切なの。	What I treasure...? There are lots of things, but what I treasure is time spent with the person I like.	
+DATA_MAT1_MAT06_A.PAC_4.115.2	town	カケル	……好きな人？	...The person you like?	
+DATA_MAT1_MAT06_A.PAC_4.115.3	town	ナターシャ	ほ、ほら、黒い霧がどんどん迫って来るし、	W-well, you know, with the Black Mist closing in and all,	
+DATA_MAT1_MAT06_A.PAC_4.115.4	town	ナターシャ	ゆっくり好きな人と、落ち着いてお話する\n時間ってすごく大切だと思うの……。\nカケルもそう思わない？	I think time to sit and talk quietly with the person you like is really precious... Don't you think so too, Kakeru?	
+DATA_MAT1_MAT06_A.PAC_4.115.5	town	カケル	そうだなあ……でも別に好きな人とだけ\nじゃなくてもいいんじゃないの？	I guess... But does it have to be just with someone you like?	
+DATA_MAT1_MAT06_A.PAC_4.115.6	town	ナターシャ	そうだけど……\nでも好きな人って特別でしょ？	No, but... the person you like is special, right?	
+DATA_MAT1_MAT06_A.PAC_4.115.7	town	カケル	そうかなあ？みんな一緒だよ。	Is it? Everybody's the same to me.	
+DATA_MAT1_MAT06_A.PAC_4.115.8	town	ナターシャ	……カケルってほんと鈍いのね⁉	...Kakeru, you're really dense, you know that?!	
+DATA_MAT1_MAT06_A.PAC_4.115.9	town	カケル	？？？\n（一体何が言いたいんだ？）	???\n(What is she even trying to say?)	
+DATA_MAT1_MAT06_A.PAC_4.116.0	town	カケル	最近、ナターシャってエトと仲がいいね……。	Lately you and Eto seem pretty close, Natasha...	
+DATA_MAT1_MAT06_A.PAC_4.116.1	town	ナターシャ	……そんな事ないわよ。\nでもどうしてそんな事聞くの？	...That's not true. But why do you ask?	
+DATA_MAT1_MAT06_A.PAC_4.116.2	town	カケル	え……その……よく一緒にいるから……。	Uh... well... you're together a lot...	
+DATA_MAT1_MAT06_A.PAC_4.116.3	town	ナターシャ	ふーん……ひょっとしてカケル、\n気にしてくれてるの？	Hmm... Kakeru, could it be you're worried about me?	
+DATA_MAT1_MAT06_A.PAC_4.116.4	town	カケル	そういうわけじゃないよ……エトと\nつき合ってるってうわさを聞いたからね……。	It's not like that... I just heard a rumor that you and Eto are going out...	
+DATA_MAT1_MAT06_A.PAC_4.116.5	town	ナターシャ	そんなうわさたってるの⁉	There's a rumor like that going around?!	
+DATA_MAT1_MAT06_A.PAC_4.116.6	town	カケル	もうみんな知ってるよ。	Everybody knows already.	
+DATA_MAT1_MAT06_A.PAC_4.116.7	town	ナターシャ	いやだ……困ったわ。	Oh no... This is awful.	
+DATA_MAT1_MAT06_A.PAC_4.116.8	town	カケル	どうしてさ。いつも一緒にいるからでしょ？	Why? It's because you're always together, right?	
+DATA_MAT1_MAT06_A.PAC_4.116.9	town	ナターシャ	……カケルのせいよ。	...It's your fault, Kakeru.	
+DATA_MAT1_MAT06_A.PAC_4.116.10	town	カケル	僕は関係ないじゃないか‼	What's it got to do with me?!	
+DATA_MAT1_MAT06_A.PAC_4.116.11	town	ナターシャ	大ありよ‼\nカケルって子供なんだから……。	Everything!! You're such a kid, Kakeru...	
+DATA_MAT1_MAT06_A.PAC_4.116.12	town	カケル	ちぇっ……自分だって子供じゃないか。	Tch... Like you're not a kid too.	
+DATA_MAT1_MAT06_A.PAC_4.117.0	town	カケル	僕の事どう思うの？	What do you think of me?	
+DATA_MAT1_MAT06_A.PAC_4.117.1	town	ナターシャ	（どきっ‼）\n……そ、それは……。	(Ba-dump!!)\n...W-well, that's...	
+DATA_MAT1_MAT06_A.PAC_4.117.2	town	カケル	どうせ僕とはただの幼なじみだし、\nナターシャって最近エトと仲がいいから……。	I'm just your childhood friend anyway, and lately you're so close with Eto, Natasha...	
+DATA_MAT1_MAT06_A.PAC_4.117.3	town	ナターシャ	そんな事……カケルがそんな風に\n思ってたなんて……。	That's not... I never knew you felt that way, Kakeru...	
+DATA_MAT1_MAT06_A.PAC_4.117.4	town	カケル	しくしくしく……。	Sob sob sob...	
+DATA_MAT1_MAT06_A.PAC_4.117.5	town	ナターシャ	カケル……な、泣いてるの⁉	Kakeru... a-are you crying?!	
+DATA_MAT1_MAT06_A.PAC_4.117.6	town	カケル	あはははっ‼ナターシャのその顔‼	Ahahaha!! Look at your face, Natasha!!	
+DATA_MAT1_MAT06_A.PAC_4.117.7	town	ナターシャ	よくもだましたわねぇーーっ‼\nこらーっ‼カケル、待ちなさいっ‼	How dare you trick me!! Hey!! Kakeru, get back here!!	
+DATA_MAT1_MAT06_A.PAC_4.117.8	town	カケル	（やっぱり明るいナターシャがいいな……\nおっとナターシャが来ちゃう‼）	(Yeah, I like Natasha best when she's cheerful... Whoops, here she comes!!)	
+DATA_MAT1_MAT06_A.PAC_4.118.0	town	カケル	ねえ……ネレイドって、もしかして、\nエトの事……。	Hey... Nereid, could it be that you... Eto...	
+DATA_MAT1_MAT06_A.PAC_4.118.1	town	ネレイド	エ、エトさん⁉\nエトさんが何か……？	E-Eto-san?! What about Eto-san...?	
+DATA_MAT1_MAT06_A.PAC_4.118.2	town	カケル	ネレイドってエトの事が好きなんでしょ。	You like Eto, don't you, Nereid?	
+DATA_MAT1_MAT06_A.PAC_4.118.3	town	ネレイド	えっ⁉	Huh?!	
+DATA_MAT1_MAT06_A.PAC_4.118.5	town	ネレイド	……カケルさん……その事、みんなには\n内緒にしておいてくださいね。	...Kakeru-san... please keep that a secret from everyone, okay?	
+DATA_MAT1_MAT06_A.PAC_4.118.7	town	カケル	別に……内緒にするのはいいんだけど……\nもうみんな気付いていると思うけどなあ。	Sure... I don't mind keeping it secret... but I bet everyone's already noticed.	
+DATA_MAT1_MAT06_A.PAC_4.119.0	town	カケル	エトと話はできなかったの？	Couldn't you talk to Eto?	
+DATA_MAT1_MAT06_A.PAC_4.119.1	town	ネプチューン	だめだめ。\nエトったら、いつも他の女と一緒だもの。	No luck. Eto's always with some other woman.	
+DATA_MAT1_MAT06_A.PAC_4.119.2	town	カケル	あはははは。	Ahahahaha.	Ahahahaha.
+DATA_MAT1_MAT06_A.PAC_4.119.3	town	ネプチューン	な、何が可笑しいのよ‼\nこっちは気がたってるんだからね‼	Wh-what's so funny?! I'm in a bad mood here, you know!!	
+DATA_MAT1_MAT06_A.PAC_4.119.4	town	カケル	ぷっ‼だって……その顔‼	Pfft!! But... your face!!	
+DATA_MAT1_MAT06_A.PAC_4.119.5	town	ネプチューン	わ、私の顔がどうだっていうのよ‼	Wh-what about my face?!	
+DATA_MAT1_MAT06_A.PAC_4.119.6	town	カケル	あはは‼なんだかとってもかわいいよ。	Ahaha!! It's really cute, somehow.	
+DATA_MAT1_MAT06_A.PAC_4.119.7	town	ネプチューン	もう……大人をからかわないの‼	Oh, you... Don't tease a grown-up!!	
+DATA_MAT1_MAT06_A.PAC_4.119.8	town	カケル	ごめんごめん。	Sorry, sorry.	
+DATA_MAT1_MAT06_A.PAC_4.119.9	town	ネプチューン	でもうれしいわ。	But I'm happy.	
+DATA_MAT1_MAT06_A.PAC_4.119.10	town	カケル	ほんとに？	Really?	
+DATA_MAT1_MAT06_A.PAC_4.119.11	town	ネプチューン	……なんだか急に照れちゃうわねえ。\n……またね。	...Now I'm all embarrassed, out of nowhere... See you.	
+DATA_MAT1_MAT06_A.PAC_4.119.12	town	カケル	うん、ばいばい‼\n（よし、いい感じだぞっ‼）	Yeah, bye-bye!!\n(All right, that went great!!)	

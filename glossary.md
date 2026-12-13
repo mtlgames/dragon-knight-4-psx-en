@@ -92,6 +92,14 @@ SNES translation's glossary (`../dragon-knight-4`), whose names and terms carry 
 | ストーンゴーレム | Stone Golem | |
 | 大砲隊 | Cannon Squad | not 砲術隊 (Gunnery Squad) |
 | 騎士隊 | Knight Squad | |
+| 魔法隊 | Magic Squad | |
+| 戦斧隊 | Axe Squad | |
+| 格闘隊 | Brawler Squad | |
+| 弓矢隊 | Archery Squad | |
+| 僧侶隊 | Priest Squad | |
+| 光の種 | Seed of Light | |
+| 特殊攻撃 | Special Attack | |
+| 隠れ身のお札 | Hiding Charm | |
 | ヴェルトー | Verto | Hardis's dragon/servant |
 | ミネルバ大陸 | the Minerva continent | |
 | ストロベリーフィールズ | Strawberry Fields | |

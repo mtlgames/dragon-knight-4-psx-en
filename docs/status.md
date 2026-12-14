@@ -27,7 +27,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   names on the plate (Northallerton, Eagle Feather: fit), save book at steps 1/15/30/42 (titles are original Latin
   art). Not covered: max numbers (stats/play time; addresses unknown: the roster is not plain AT/DF bytes in RAM).
 - **Phase 8 left:** (1) `hex_select` "Choose a unit." never seen in-game: the h09 placement grid shows "LAST 0"
-  (New Game party, nothing to place); need a scene or RAM poke with reserve units (find the LAST counter). (2) max
+  (New Game party, nothing to place); need a scene or RAM poke with reserve units (find the LAST counter / party
+  roster: not plain AT/DF bytes). Tried: Kakeru onto the castle (h09: circle on him, left x3, up, circle; "+40%"),
+  next turn circle on him there just ends the turn, no call menu (empty roster). Routes in `work/qa/yn/walk*.txt`. (2) max
   numbers stress case. (3) FMV captions (owner ruling, below). Then flip phase 8.
   `docs/polish.md` has ~1000 unticked Minor items from the story pass (release gate, phase 9).
 - **Done:** phases 0-5 (RE notes `docs/re/`, debug tool `tools/debug/`, identity build, extraction, VWF + marker

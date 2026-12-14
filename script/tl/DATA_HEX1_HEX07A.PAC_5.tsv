@@ -63,12 +63,12 @@ DATA_HEX1_HEX07A.PAC_5.72.0	battle	ゴロンゴン	この近くの街に\nひな
 DATA_HEX1_HEX07A.PAC_5.73.0	battle	マルレーネ	さあ、早くお逃げなさい‼\n追っ手が来るかもしれません。	Now, hurry and flee!! Pursuers may be coming.	
 DATA_HEX1_HEX07A.PAC_5.74.0	battle	パンドラ	早く逃げた方がいいわ。	You'd better hurry and run.	
 DATA_HEX1_HEX07A.PAC_5.75.0	battle	メイフェア	さあ早く安全な所へ‼	Now, quickly, somewhere safe!!	
-DATA_HEX1_HEX07A.PAC_5.76.0	battle	クラリス	早く安全な場所に\n逃げた方がいいぜ。	You'd better hurry and run somewhere safe.	
+DATA_HEX1_HEX07A.PAC_5.76.0	battle	クラリス	早く安全な場所に\n逃げた方がいいぜ。	Better hurry and get somewhere safe, and quick!	
 DATA_HEX1_HEX07A.PAC_5.77.0	battle	ビアンカ	さあ、早く安全な場所へ\nお逃げなさい‼	Now, hurry and flee somewhere safe!!	
 DATA_HEX1_HEX07A.PAC_5.78.0	battle	サントス	どこかに逃げた方がいいぞ。	You'd better run off somewhere.	
 DATA_HEX1_HEX07A.PAC_5.79.0	battle	ガリバン	もしかしたら追っ手が\n来るかもしれないぞい。	Pursuers might be coming after ye, I tell ye.	
 DATA_HEX1_HEX07A.PAC_5.80.0	battle	ロザリンド	早くどこかに逃げた方がいいわ‼	You'd better hurry and run off somewhere!!	
-DATA_HEX1_HEX07A.PAC_5.81.0	battle	セイラ	私の脚よりは遅いと思うけど、\n早く逃げた方がいいんじゃない？	You're probably slower than my legs, but shouldn't you hurry and run?	
+DATA_HEX1_HEX07A.PAC_5.81.0	battle	セイラ	私の脚よりは遅いと思うけど、\n早く逃げた方がいいんじゃない？	I bet you're no match for my legs, but shouldn't you hurry and run?	
 DATA_HEX1_HEX07A.PAC_5.82.0	battle	ネクラマンサー	ぶつぶつぶつ……\n逃げた方がいい……。	Mutter mutter mutter... You'd better run...	
 DATA_HEX1_HEX07A.PAC_5.83.0	battle	ジーナ	安心するなら早くここを\n逃げた方がいいよ。	If you want to be safe, you'd better hurry and get away from here.	
 DATA_HEX1_HEX07A.PAC_5.84.0	battle	ピエール	とりあえずここから\n逃げた方がいいぜ。	For now, you'd better get out of here.	
@@ -98,7 +98,7 @@ DATA_HEX1_HEX07A.PAC_5.130.0	battle	ユング	しょせんは人だ‼	You're on
 DATA_HEX1_HEX07A.PAC_5.131.0	battle	ユング	私が負ける？\nじょうだん言うな。	Me, lose? Don't make me laugh.	
 DATA_HEX1_HEX07A.PAC_5.132.0	battle	レア	くっ……ヘレネさえ人質に\n取られていなければ‼	Ngh... If only they didn't have Helene as a hostage!!	
 DATA_HEX1_HEX07A.PAC_5.133.0	battle	レア	ごめんなさい‼	I'm sorry!!	
-DATA_HEX1_HEX07A.PAC_5.134.0	battle	レア	あなたたちとは\n闘いたくないのに‼	I don't want to fight you people!!	
+DATA_HEX1_HEX07A.PAC_5.134.0	battle	レア	あなたたちとは\n闘いたくないのに‼	I don't even want to fight you!!	
 DATA_HEX1_HEX07A.PAC_5.135.0	battle	レア	お願いです。\n軍を引いて下さい‼	Please, I'm begging you. Pull your army back!!	
 DATA_HEX1_HEX07A.PAC_5.136.0	battle	ラディン	お久しぶりですね。	Long time no see.	
 DATA_HEX1_HEX07A.PAC_5.140.0	battle	ザック	お前達を倒さぬと\n夜も眠れんわ。	Until I beat you lot, I can't even sleep at night.	

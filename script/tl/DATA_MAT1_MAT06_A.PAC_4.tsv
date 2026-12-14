@@ -27,7 +27,7 @@ DATA_MAT1_MAT06_A.PAC_4.8.2	town	エト	仕方がない。ベッドに運んで\
 DATA_MAT1_MAT06_A.PAC_4.9.0	town	メイフェア	……う……うん……。	...Mm... mmm...	
 DATA_MAT1_MAT06_A.PAC_4.9.1	town	エト	お、目を覚ましたか。	Oh, you're awake.	Oh, you're awake.
 DATA_MAT1_MAT06_A.PAC_4.9.2	town	メイフェア	え？あぁ……エトさん……？\n……ええ⁉	Huh? Ah... Eto-san...? ...Wha?!	
-DATA_MAT1_MAT06_A.PAC_4.9.3	town	メイフェア	……きゃあああああああっ‼	...Kyaaaaaaaah!!	
+DATA_MAT1_MAT06_A.PAC_4.9.3	town	メイフェア	……きゃあああああああっ‼	...Eeeeeeeeek!!	
 DATA_MAT1_MAT06_A.PAC_4.9.4	town	エト	どわわわわわっ‼	Whoaaaaaa!!	
 DATA_MAT1_MAT06_A.PAC_4.9.5	town	メイフェア	え、え、エトさん！わ、私が眠っている間に\n一体何をなさったんですか‼	E-e-Eto-san! J-just what did you do to me while I was asleep?!	
 DATA_MAT1_MAT06_A.PAC_4.9.6	town	エト	ご、誤解だ！私は別に何もなさってないぞ！	Y-you misunderstand! I did not do anything of the kind!	
@@ -44,7 +44,7 @@ DATA_MAT1_MAT06_A.PAC_4.9.16	town	エト	い、いや……君があまりにも
 DATA_MAT1_MAT06_A.PAC_4.9.17	town	エト	（わ、私は何を言っているのだ？）	(Wh-what am I saying?)	
 DATA_MAT1_MAT06_A.PAC_4.9.18	town	メイフェア	え……？	Huh...?	Huh...?
 DATA_MAT1_MAT06_A.PAC_4.9.19	town	エト	すまなかった、君があまりに美しいもの\nだから私はつい……。	Forgive me. You were simply so beautiful that I couldn't help myself...	
-DATA_MAT1_MAT06_A.PAC_4.9.20	town	エト	（ま、待て、止まれ、私の口！）	(W-wait, stop, my mouth!)	
+DATA_MAT1_MAT06_A.PAC_4.9.20	town	エト	（ま、待て、止まれ、私の口！）	(W-wait, stop! Shut up, mouth!)	
 DATA_MAT1_MAT06_A.PAC_4.9.21	town	メイフェア	え……ええ⁉（ぽっ）	Wh... what?! (*blush*)	
 DATA_MAT1_MAT06_A.PAC_4.9.22	town	カケル	（あ、メイフェアがまっかになった）	(Whoa, Mayfair's turned bright red.)	(Whoa, Mayfair's turned bright red.)
 DATA_MAT1_MAT06_A.PAC_4.9.23	town	メイフェア	……本当ですか？今の言葉。	...Do you really mean it? What you just said?	
@@ -202,7 +202,7 @@ DATA_MAT1_MAT06_A.PAC_4.46.1	town	カケル	ううん、全然。	Nope, not at a
 DATA_MAT1_MAT06_A.PAC_4.46.2	town	カロン	カケル殿は……エト殿と仲が\nいいようだが。	Kakeru-dono... you seem to be close with Eto-dono.	
 DATA_MAT1_MAT06_A.PAC_4.46.4	town	カロン	好きなのか？	Do you like him?	
 DATA_MAT1_MAT06_A.PAC_4.46.6	town	カロン	エト殿が……好きなのか？	Do you... like Eto-dono?	
-DATA_MAT1_MAT06_A.PAC_4.46.7	town	カケル	一緒に闘う仲間で、嫌いな人\nなんかいないよ。	There's nobody I dislike among the friends I fight alongside.	
+DATA_MAT1_MAT06_A.PAC_4.46.7	town	カケル	一緒に闘う仲間で、嫌いな人\nなんかいないよ。	I like everybody I fight alongside!	
 DATA_MAT1_MAT06_A.PAC_4.46.8	town	カロン	私も一緒に闘う仲間だから\n……好きなのだな？	And I am also a friend you fight alongside... So you like me, yes?	
 DATA_MAT1_MAT06_A.PAC_4.46.9	town	カケル	うん、好きだよ。	Yeah, I like you.	
 DATA_MAT1_MAT06_A.PAC_4.46.10	town	カロン	そうかそうか、わっはっはっ。\n……今日はいい夢が見られ\nそうだな。	I see, I see, wahahaha. ...I believe I shall have sweet dreams tonight.	
@@ -458,7 +458,7 @@ DATA_MAT1_MAT06_A.PAC_4.115.9	town	カケル	？？？\n（一体何が言いた
 DATA_MAT1_MAT06_A.PAC_4.116.0	town	カケル	最近、ナターシャってエトと仲がいいね……。	Lately you and Eto seem pretty close, Natasha...	
 DATA_MAT1_MAT06_A.PAC_4.116.1	town	ナターシャ	……そんな事ないわよ。\nでもどうしてそんな事聞くの？	...That's not true. But why do you ask?	
 DATA_MAT1_MAT06_A.PAC_4.116.2	town	カケル	え……その……よく一緒にいるから……。	Uh... well... you're together a lot...	
-DATA_MAT1_MAT06_A.PAC_4.116.3	town	ナターシャ	ふーん……ひょっとしてカケル、\n気にしてくれてるの？	Hmm... Kakeru, could it be that it bothers you?	
+DATA_MAT1_MAT06_A.PAC_4.116.3	town	ナターシャ	ふーん……ひょっとしてカケル、\n気にしてくれてるの？	Hmm... Kakeru, could it be you actually care?	
 DATA_MAT1_MAT06_A.PAC_4.116.4	town	カケル	そういうわけじゃないよ……エトと\nつき合ってるってうわさを聞いたからね……。	It's not like that... I just heard a rumor that you and Eto are going out...	
 DATA_MAT1_MAT06_A.PAC_4.116.5	town	ナターシャ	そんなうわさたってるの⁉	There's a rumor like that going around?!	
 DATA_MAT1_MAT06_A.PAC_4.116.6	town	カケル	もうみんな知ってるよ。	Everybody knows already.	

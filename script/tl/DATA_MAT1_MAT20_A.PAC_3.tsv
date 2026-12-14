@@ -1,7 +1,7 @@
 id	box	speaker	jp	en	snes
 DATA_MAT1_MAT20_A.PAC_3.0.0	town	エト	よーし、ポーの港街を\n解放したぞっ‼	All right, we've liberated Poe!!	
 DATA_MAT1_MAT20_A.PAC_3.0.1	town	カケル	エト、解放したのはいいけど、\n……やっぱり誰もいないね。	Eto, it's great we liberated it, but... there's still nobody here.	
-DATA_MAT1_MAT20_A.PAC_3.0.2	town	エト	住人がいないのはいいが、\n……問題は船があるかどうかだ。	No townspeople is fine... the question is whether there's a ship.	
+DATA_MAT1_MAT20_A.PAC_3.0.2	town	エト	住人がいないのはいいが、\n……問題は船があるかどうかだ。	Never mind the empty town... the question is whether there's a ship.	
 DATA_MAT1_MAT20_A.PAC_3.0.3	town	エト	船がないと、ドラゴニア大陸を\n離れる事ができないからな。\n……カケル、船があるかどうか\n船着場を見て来てくれないか。	Without a ship, we can't leave the Dragonia continent. ...Kakeru, would you go check the docks and see if there's a ship?	
 DATA_MAT1_MAT20_A.PAC_3.0.4	town	カケル	ちぇっ……なんでも僕に\n頼むんだから。	Tch... He always makes me do everything.	Tch... He always makes me do everything.
 DATA_MAT1_MAT20_A.PAC_3.0.5	town	エト	わっはっはっ‼それだけカケルの\n事を頼りにしてるってことさ。	Wahahaha!! That just shows how much I rely on you, Kakeru.	
@@ -24,7 +24,7 @@ DATA_MAT1_MAT20_A.PAC_3.6.4	town	セイル	えーと……どうしてそう\n�
 DATA_MAT1_MAT20_A.PAC_3.6.5	town	ロザリンド	好きじゃないなら、どうして\nキスしたの？	If you don't like me, then why did you kiss me?	If you don't like me, then why did you kiss me?
 DATA_MAT1_MAT20_A.PAC_3.6.6	town	セイル	あ……でも、それは……。	Ah... but, that was...	Ah... but, that was...
 DATA_MAT1_MAT20_A.PAC_3.6.7	town	ロザリンド	好きじゃないなら……どうして\n胸にさわったりしたの？	If you don't like me... then why did you touch my chest?	
-DATA_MAT1_MAT20_A.PAC_3.6.8	town	セイル	だ、だって……それは全部\nロザリンドから……。	B-but... all of that was you, Rosalind...	
+DATA_MAT1_MAT20_A.PAC_3.6.8	town	セイル	だ、だって……それは全部\nロザリンドから……。	B-but... it was you who started all that, Rosalind...	
 DATA_MAT1_MAT20_A.PAC_3.6.9	town	ロザリンド	あたし……初めてだったのに……。	But... it was my first time...	That was... my first time, too...
 DATA_MAT1_MAT20_A.PAC_3.6.11	town	ロザリンド	好きだから……好きになって\nくれたと思ったから……。	Because I like you... because I thought you'd come to like me too...	
 DATA_MAT1_MAT20_A.PAC_3.6.12	town	セイル	……ロザリンド……。	...Rosalind...	
@@ -190,9 +190,9 @@ DATA_MAT1_MAT20_A.PAC_3.51.2	town	サントス	決まってるじゃないか、
 DATA_MAT1_MAT20_A.PAC_3.51.3	town	カケル	サントス、自分で言ってて\n恥ずかしくなあい？	Santos, doesn't saying that out loud embarrass you?	
 DATA_MAT1_MAT20_A.PAC_3.51.5	town	サントス	ちょっとだけな。	Just a little.	
 DATA_MAT1_MAT20_A.PAC_3.52.0	town	サントス	マルレーネに愛の告白して、\n……そして二人で、新たな冒険の\n旅に出るんだ。	I'll confess my love to Marlene... and then the two of us will set off on a new adventure.	
-DATA_MAT1_MAT20_A.PAC_3.53.0	town	ガリバン	カケル殿……ここは酒場だぞい？	Kakeru-dono... this here's a tavern, I tell ye?	
+DATA_MAT1_MAT20_A.PAC_3.53.0	town	ガリバン	カケル殿……ここは酒場だぞい？	Kakeru-dono... this here's a tavern, ain't it?	
 DATA_MAT1_MAT20_A.PAC_3.53.1	town	カケル	うん……そうだったみたいだね。	Yeah... looks like it used to be.	
-DATA_MAT1_MAT20_A.PAC_3.53.2	town	ガリバン	酒場なら、どうして酒が\nないのだぞい？	If it's a tavern, then why ain't there any liquor, I tell ye?	
+DATA_MAT1_MAT20_A.PAC_3.53.2	town	ガリバン	酒場なら、どうして酒が\nないのだぞい？	If it's a tavern, then why ain't there any liquor, eh?	
 DATA_MAT1_MAT20_A.PAC_3.53.3	town	カケル	ルシフォン軍に、全部飲まれ\nちゃったんじゃないの？	Maybe Lushifon's army drank it all?	Maybe Lushifon's army drank it all?
 DATA_MAT1_MAT20_A.PAC_3.53.4	town	ガリバン	むむむ……これでまた一つ、\nルシフォン軍をにくむ理由が\nできたぞい。	Grrr... That's one more reason to hate Lushifon's army, I tell ye.	
 DATA_MAT1_MAT20_A.PAC_3.54.0	town	ガリバン	カケル殿……船旅が終れば、\nそこはもうライムリン大陸だぞい。	Kakeru-dono... Once this voyage is over, we'll be on the Limerin continent, I tell ye.	Master Kakeru... Once this voyage is over, we'll be on the Limerin continent, I tell ye.
@@ -284,7 +284,7 @@ DATA_MAT1_MAT20_A.PAC_3.81.16	town	カケル	ベイリット……人が大切�
 DATA_MAT1_MAT20_A.PAC_3.81.18	town	カケル	ロイドンにとって小説を書くって\nいう事は僕達がルシフォンと闘う\n事と同じ位大事な事なんだから。	To Roydon, writing his novel is just as important as fighting Lushifon is to us.	
 DATA_MAT1_MAT20_A.PAC_3.81.19	town	ベイリット	……なぜかしら……。	...I wonder why...	
 DATA_MAT1_MAT20_A.PAC_3.81.21	town	ベイリット	……あいつの事を考えると無性に\nイライラするのよ。	...Whenever I think about him, I get so irritated.	
-DATA_MAT1_MAT20_A.PAC_3.81.22	town	ベイリット	……このあたしに理解できない\n人間が存在する……それだけが\n理由なのかしら……わからない。	...A human exists that even I can't understand... Is that the only reason? I don't know.	
+DATA_MAT1_MAT20_A.PAC_3.81.22	town	ベイリット	……このあたしに理解できない\n人間が存在する……それだけが\n理由なのかしら……わからない。	...Is it just because there's a human even I can't understand...? I don't know.	
 DATA_MAT1_MAT20_A.PAC_3.81.23	town	カケル	……なんかベイリットが人間じゃ\nないみたいな言い方だね。	...You make it sound like you're not human, Bayrit.	
 DATA_MAT1_MAT20_A.PAC_3.81.24	town	ベイリット	（びくっ）	(*flinch*)	
 DATA_MAT1_MAT20_A.PAC_3.81.25	town	カケル	そこまで話が難しくなってくると、\n僕じゃわからないや。\n後はエトにでも相談してよ。	When it gets that complicated, it's beyond me. Talk to Eto about the rest.	
@@ -364,7 +364,7 @@ DATA_MAT1_MAT20_A.PAC_3.103.33	town	ハーディス	ル、ルシフォン……\
 DATA_MAT1_MAT20_A.PAC_3.103.34	town	リディア	『利用？利用とは、使えるものを使うことだ。\n貴様は利用するにも値しない。	'Use you? One uses only what is of use. You are not even worth using.	
 DATA_MAT1_MAT20_A.PAC_3.103.35	town	リディア	ただ、マノを呼び捨てにしたことと、\nその無能ぶりは万死に値する』	But for daring to call Mano by her name alone, and for your incompetence, you deserve ten thousand deaths.'	
 DATA_MAT1_MAT20_A.PAC_3.103.36	town	リディア	『消えよ、ハーディス。黄泉の国へゆけ‼』	'Begone, Hardis. Go to the land of the dead!!'	
-DATA_MAT1_MAT20_A.PAC_3.103.37	town	ハーディス	む、無念だ……マ、マ…ノ……。	I-I have failed... M-Ma...no...	
+DATA_MAT1_MAT20_A.PAC_3.103.37	town	ハーディス	む、無念だ……マ、マ…ノ……。	C-curses... M-Ma...no...	
 DATA_MAT1_MAT20_A.PAC_3.103.38	town	カケル	ハ、ハーディス……。	H-Hardis...	H-Hardis...
 DATA_MAT1_MAT20_A.PAC_3.103.39	town	ルシフォン	『フ……カケルと言ったな。\nなかなかやるではないか。	'Heh... Kakeru, was it? You're quite good.	
 DATA_MAT1_MAT20_A.PAC_3.103.40	town	ルシフォン	本当にハーディスを敗るとはな』	To think you actually defeated Hardis.'	
@@ -564,7 +564,7 @@ DATA_MAT1_MAT20_A.PAC_3.116.19	town	パンドラ	あ、この人形の事は内�
 DATA_MAT1_MAT20_A.PAC_3.116.20	town	カケル	わかってるよ……誰にも言わないよ。	I know... I won't tell anyone.	
 DATA_MAT1_MAT20_A.PAC_3.116.21	town	パンドラ	約束よ……。	It's a promise...	
 DATA_MAT1_MAT20_A.PAC_3.117.0	town	カケル	セイラっていつもきれいだね‼	You always look so pretty, Sayla!!	
-DATA_MAT1_MAT20_A.PAC_3.117.1	town	セイラ	ほほほっ‼当然の事言わないでよ。	Ohohoho!! Don't state the obvious.	
+DATA_MAT1_MAT20_A.PAC_3.117.1	town	セイラ	ほほほっ‼当然の事言わないでよ。	Oh ho ho!! Don't state the obvious.	
 DATA_MAT1_MAT20_A.PAC_3.117.2	town	カケル	……ねえ、セイラはどうしてそんなに\n自分が一番でいたいの？	...Hey, Sayla, why do you want to be number one so badly?	
 DATA_MAT1_MAT20_A.PAC_3.117.3	town	セイラ	それは……私が二番だったら嫌だからよ。	That's... because I'd hate being number two.	
 DATA_MAT1_MAT20_A.PAC_3.117.4	town	カケル	そ、そうなんだ……。	O-oh, I see...	
@@ -577,7 +577,7 @@ DATA_MAT1_MAT20_A.PAC_3.117.10	town	セイラ	どう？少しは私の事分か�
 DATA_MAT1_MAT20_A.PAC_3.117.11	town	カケル	うん‼セイラの事、よくわかったよ‼	Yeah!! I totally get you now, Sayla!!	
 DATA_MAT1_MAT20_A.PAC_3.117.12	town	セイラ	じゃあ一番美しい脚の持ち主は……？	Then who has the most beautiful legs...?	
 DATA_MAT1_MAT20_A.PAC_3.117.13	town	カケル	セイラ‼	Sayla!!	
-DATA_MAT1_MAT20_A.PAC_3.117.14	town	セイラ	それでいいわ‼ほーっほっほっ。	That's the answer!! Ohhhohoho.	
+DATA_MAT1_MAT20_A.PAC_3.117.14	town	セイラ	それでいいわ‼ほーっほっほっ。	That's the answer!! Oh ho ho ho!	
 DATA_MAT1_MAT20_A.PAC_3.117.15	town	カケル	（よ、よかったのかな……？）	(W-was that okay...?)	
 DATA_MAT1_MAT20_A.PAC_3.118.0	town	カケル	やあ、ターニャン。	Hi, Tanyan.	
 DATA_MAT1_MAT20_A.PAC_3.118.3	town	カケル	どうしたの、ターニャン？	What's wrong, Tanyan?	
@@ -597,7 +597,7 @@ DATA_MAT1_MAT20_A.PAC_3.118.16	town	カケル	ターニャンが眠っている�
 DATA_MAT1_MAT20_A.PAC_3.118.17	town	カケル	それなら、恐くないだろ？	Then you won't be scared, right?	
 DATA_MAT1_MAT20_A.PAC_3.118.18	town	ターニャン	にゃにゃにゃ、何を言い出すのかと思えば、\nそんな恥ずかしい事、出来ないにゃん。	Nya-nya-nya, what are you saying? I can't do something that embarrassing, nya.	
 DATA_MAT1_MAT20_A.PAC_3.118.19	town	ターニャン	私は一人で大丈夫にゃん。\n気を使わなくてもいいにゃん。	I'll be fine on my own, nya. You don't need to worry about me, nya.	
-DATA_MAT1_MAT20_A.PAC_3.118.21	town	ターニャン	カケルの気持ちだけもらっとくにゃん。\n……とってもうれしかったにゃん。	I'll just take the thought, Kakeru, nya. ...It made me really happy, nya.	
+DATA_MAT1_MAT20_A.PAC_3.118.21	town	ターニャン	カケルの気持ちだけもらっとくにゃん。\n……とってもうれしかったにゃん。	Just the thought is enough, Kakeru, nya. ...It made me really happy, nya.	
 DATA_MAT1_MAT20_A.PAC_3.118.22	town	カケル	……ターニャン、寂しかったのかも\nしれないなあ。	...Maybe Tanyan was lonely.	
 DATA_MAT1_MAT20_A.PAC_3.119.0	town	カケル	ナターシャ……あんまり自分を\n責めないでね。	Natasha... don't blame yourself so much, okay?	
 DATA_MAT1_MAT20_A.PAC_3.119.1	town	ナターシャ	ええ……ありがとう、カケル。	Okay... thank you, Kakeru.	
@@ -615,7 +615,7 @@ DATA_MAT1_MAT20_A.PAC_3.120.3	town	ネレイド	私……そんなの絶対嫌�
 DATA_MAT1_MAT20_A.PAC_3.120.4	town	カケル	僕だって嫌だよ。	I don't want that either.	
 DATA_MAT1_MAT20_A.PAC_3.120.5	town	ネレイド	負けられないですね……。	We can't lose, can we...	
 DATA_MAT1_MAT20_A.PAC_3.120.6	town	カケル	うん……絶対勝たなきゃいけないんだ。\nみんなのためにもね。	Yeah... We've absolutely gotta win. For everyone's sake, too.	
-DATA_MAT1_MAT20_A.PAC_3.120.7	town	ネレイド	カケルさん……なんだか大人になりましたね。	Kakeru-san... you've grown up somehow.	
+DATA_MAT1_MAT20_A.PAC_3.120.7	town	ネレイド	カケルさん……なんだか大人になりましたね。	Kakeru-san... you seem kind of grown-up now.	
 DATA_MAT1_MAT20_A.PAC_3.120.8	town	カケル	そっかなあ？	Ya think?	
 DATA_MAT1_MAT20_A.PAC_3.120.9	town	ネレイド	と、とにかく、がんばりましょうね‼	A-anyway, let's do our best!!	
 DATA_MAT1_MAT20_A.PAC_3.121.0	town	カケル	ネプチューンって、恋人がいたんだよね。	Neptune, you had a boyfriend, right?	

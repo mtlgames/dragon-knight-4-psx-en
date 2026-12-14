@@ -6,10 +6,10 @@ DATA_HEX1_HEX10A.PAC_5.3.0	battle	リディア	ふふ……ルシフォン様、
 DATA_HEX1_HEX10A.PAC_5.3.1	battle	リディア	我が僕どもよ、準備はよいな？	My servants, are you ready?	
 DATA_HEX1_HEX10A.PAC_5.4.0	battle	I・ゴーレム	うおぉぉぉぉぉっ‼	Uooooooooh!!	
 DATA_HEX1_HEX10A.PAC_5.5.0	battle	カケル	うわあ……かたそうだなあ。	Whoa... It looks really hard.	
-DATA_HEX1_HEX10A.PAC_5.6.0	battle	エト	みんな、この村を出るには\nリディアとかいうヤツを\n倒さなければだめだ‼	Everyone, to get out of this village, we have to beat this Lydia person!!	
+DATA_HEX1_HEX10A.PAC_5.6.0	battle	エト	みんな、この村を出るには\nリディアとかいうヤツを\n倒さなければだめだ‼	Everyone, to get out of this village, we have to defeat whoever this Lydia is!!	
 DATA_HEX1_HEX10A.PAC_5.6.1	battle	エト	こんな所でみちくさを食ってる\n場合じゃないぞ‼\n……行くぞっ‼	We have no time to dawdle here!! ...Let's go!!	
 DATA_HEX1_HEX10A.PAC_5.7.0	battle	リディア	……私はハーディスとは違います。\nあなた方がどれほどの力か\n見てさしあげます。	...I am not like Hardis. Let me see just how strong you all are.	
-DATA_HEX1_HEX10A.PAC_5.8.0	battle	エト	みんなっ‼まだ望みはある、\n最後まであきらめるな‼	Everyone!! There's still hope, don't give up till the end!!	
+DATA_HEX1_HEX10A.PAC_5.8.0	battle	エト	みんなっ‼まだ望みはある、\n最後まであきらめるな‼	Everyone!! There's still hope! Never give up until the very end!!	
 DATA_HEX1_HEX10A.PAC_5.9.0	battle	カケル	くっそお‼ナターシャを返せっ‼	Dammit!! Give Natasha back!!	
 DATA_HEX1_HEX10A.PAC_5.10.0	battle	セイル	だから何かあるって\n言ったんだよう‼	I told you something was up!!	
 DATA_HEX1_HEX10A.PAC_5.11.0	battle	カロン	まだ、あきらめたわけじゃない‼	I have not given up yet!!	
@@ -23,9 +23,9 @@ DATA_HEX1_HEX10A.PAC_5.26.0	battle	Iゴーレム	ぐお……おぉぉっ‼	Guo
 DATA_HEX1_HEX10A.PAC_5.27.0	battle	Pゴーレム	があああぁぁぁぁぁっ‼	Gaaaaaaaaah!!	
 DATA_HEX1_HEX10A.PAC_5.28.0	battle	Pゴーレム	がああぁぁぁぁ‼	Gaaaaaah!!	
 DATA_HEX1_HEX10A.PAC_5.29.0	battle	Pゴーレム	があ……あぁぁっ‼	Ga... aaaah!!	
-DATA_HEX1_HEX10A.PAC_5.30.0	battle	Tゴーレム	ぐげええぇぇぇぇぇっ‼	Gugeeeeeeeeh!!	
-DATA_HEX1_HEX10A.PAC_5.31.0	battle	Tゴーレム	ぐげえぇぇぇぇ‼	Gugeeeeeh!!	
-DATA_HEX1_HEX10A.PAC_5.32.0	battle	Tゴーレム	ぐげ……えぇぇっ‼	Guge... eeeeh!!	
+DATA_HEX1_HEX10A.PAC_5.30.0	battle	Tゴーレム	ぐげええぇぇぇぇぇっ‼	Graaaaaaaaagh!!	
+DATA_HEX1_HEX10A.PAC_5.31.0	battle	Tゴーレム	ぐげえぇぇぇぇ‼	Graaaaagh!!	
+DATA_HEX1_HEX10A.PAC_5.32.0	battle	Tゴーレム	ぐげ……えぇぇっ‼	Gra... aaagh!!	
 DATA_HEX1_HEX10A.PAC_5.35.0	battle	ヒスバルト	泉は……どこかな……。	Where... is the spring...	
 DATA_HEX1_HEX10A.PAC_5.40.0	battle	リディア	…………死になさい。	......You may die now.	
 DATA_HEX1_HEX10A.PAC_5.41.0	battle	リディア	…………死ね。	......Die.	
@@ -45,7 +45,7 @@ DATA_HEX1_HEX10A.PAC_5.113.0	battle	フォウディ	ち、ちょっと待って�
 DATA_HEX1_HEX10A.PAC_5.116.0	battle	ジキール	し、しまったあぁぁぁ‼	D-damn iiiit!!	
 DATA_HEX1_HEX10A.PAC_5.117.0	battle	Iゴーレム	ぐうおおおおぉぉぉぉぁぁぁっ‼	Guuooooooooooaaaah!!	
 DATA_HEX1_HEX10A.PAC_5.118.0	battle	Pゴーレム	があああああぁぁぁぁぁぁぁっ‼	Gaaaaaaaaaaaaaah!!	
-DATA_HEX1_HEX10A.PAC_5.119.0	battle	Tゴーレム	ぐげええええぇぇぇぇぇぇぇっ‼	Gugeeeeeeeeeeeeeh!!	
+DATA_HEX1_HEX10A.PAC_5.119.0	battle	Tゴーレム	ぐげええええぇぇぇぇぇぇぇっ‼	Graaaaaaaaaaaaagh!!	
 DATA_HEX1_HEX10A.PAC_5.121.0	battle	キャライ	ぐはっ‼	Gwah!!	
 DATA_HEX1_HEX10A.PAC_5.127.0	battle	レダ	そんなばかなあ‼	That's impossible!!	
 DATA_HEX1_HEX10A.PAC_5.128.0	battle	ブレイド	えっ……死んでる？	Huh... Am I dead?	

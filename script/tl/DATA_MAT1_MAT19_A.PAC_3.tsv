@@ -3,7 +3,7 @@ DATA_MAT1_MAT19_A.PAC_3.0.0	town	エト	よーし、ここがドワラルの村�
 DATA_MAT1_MAT19_A.PAC_3.0.1	town	カケル	エト、みんなに歓迎してもらって\nって……誰もいないみたいだよ。	Eto, "everyone's warm welcome"... There's nobody here, though.	
 DATA_MAT1_MAT19_A.PAC_3.0.2	town	エト	わっはっはっ‼そんな事は\nわかってる……わざと言って\nみたんだ。	Wahahaha!! I know that... I said it on purpose.	
 DATA_MAT1_MAT19_A.PAC_3.0.3	town	エト	みんな、ここの村は私達の\n貸し切りみたいだ。\n……それぞれ好きな場所で身体を\n休めてくれ‼	Everyone, looks like we have this village all to ourselves. ...Rest up wherever you like!!	
-DATA_MAT1_MAT19_A.PAC_3.1.0	town	セイル	げろげろっ……ドラゴン酔いを\nして、気持ちが悪いんだ。	Blehhh... I got dragonsick, I feel awful.	
+DATA_MAT1_MAT19_A.PAC_3.1.0	town	セイル	げろげろっ……ドラゴン酔いを\nして、気持ちが悪いんだ。	Blehhh... I got dragonsick. I feel awful.	
 DATA_MAT1_MAT19_A.PAC_3.1.2	town	カケル	セイルって……本当にドラゴン\nナイトの血を引いてるのかな？	Seil... are you really descended from a Dragon Knight?	Seil... are you really descended from a Dragon Knight?
 DATA_MAT1_MAT19_A.PAC_3.3.0	town	セイル	カケル……ロザリンドを\n知らない？	Kakeru... have you seen Rosalind?	Kakeru... have you seen Rosalind?
 DATA_MAT1_MAT19_A.PAC_3.3.1	town	カケル	へえ、セイルがロザリンドを\nさがしてるなんて……めずらしい\n事もあるなあ。	Huh, Seil looking for Rosalind... Now that's a first.	
@@ -15,7 +15,7 @@ DATA_MAT1_MAT19_A.PAC_3.6.2	town	セイル	ぼ、僕に話しかけないで…�
 DATA_MAT1_MAT19_A.PAC_3.8.0	town	カケル	エト……何やってるの？	Eto... what are you doing?	
 DATA_MAT1_MAT19_A.PAC_3.8.1	town	エト	ふん。	Hmph.	Hmph.
 DATA_MAT1_MAT19_A.PAC_3.8.3	town	エト	いや……なんでもない。	No... it's nothing.	
-DATA_MAT1_MAT19_A.PAC_3.9.0	town	エト	私はちょっと機嫌が悪い。\n……あっちに行ってくれ。	I'm in a bit of a bad mood. ...Go over there.	
+DATA_MAT1_MAT19_A.PAC_3.9.0	town	エト	私はちょっと機嫌が悪い。\n……あっちに行ってくれ。	I'm in a bit of a foul mood. ...Leave me be.	
 DATA_MAT1_MAT19_A.PAC_3.10.0	town	カケル	（あ……マルレーネだ）	(Oh... it's Marlene.)	(Oh... it's Marlene.)
 DATA_MAT1_MAT19_A.PAC_3.10.2	town	カケル	（なんか……寂しそうだなあ）	(She looks kinda... lonely.)	
 DATA_MAT1_MAT19_A.PAC_3.11.0	town	マルレーネ	カケルさん……そこで何をしてるんですか？	Kakeru-san... what are you doing there?	
@@ -129,7 +129,7 @@ DATA_MAT1_MAT19_A.PAC_3.43.0	town	ガリバン	カケル殿、ドワラルの村
 DATA_MAT1_MAT19_A.PAC_3.44.0	town	ビアンカ	カケルさん……ドラゴンが味方に\nついてくれると、やはり心強い\nですね。	Kakeru-san... having dragons on our side is reassuring after all, isn't it?	
 DATA_MAT1_MAT19_A.PAC_3.44.1	town	カケル	うん、ルシフォン軍もびっくり\nしてるよ。	Yeah, Lushifon's army must be shocked.	
 DATA_MAT1_MAT19_A.PAC_3.44.2	town	カケル	……まさかホワイトドラゴンが、\n僕達の味方につくなんて思っても\nみなかっただろうから。	...They never dreamed the White Dragons would join our side.	
-DATA_MAT1_MAT19_A.PAC_3.44.3	town	ビアンカ	思ってもみなかったと言えば……\nエトさんとナターシャさん\nですよね。	Speaking of never dreaming... there's Eto-san and Natasha-san, isn't there?	Speaking of never dreaming... there's Eto and Natasha, isn't there?
+DATA_MAT1_MAT19_A.PAC_3.44.3	town	ビアンカ	思ってもみなかったと言えば……\nエトさんとナターシャさん\nですよね。	Speaking of things we never expected... there's Eto-san and Natasha-san, isn't there?	Speaking of never dreaming... there's Eto and Natasha, isn't there?
 DATA_MAT1_MAT19_A.PAC_3.44.4	town	カケル	いきなり話題を変えないでよ、\nビアンカ。	Don't change the subject out of nowhere, Bianca.	Don't change the subject out of nowhere, Bianca.
 DATA_MAT1_MAT19_A.PAC_3.44.5	town	ビアンカ	カケルさんは悔しくないの\nですか？……おさななじみ\nであるナターシャさんを取られて。	Doesn't it frustrate you, Kakeru-san? ...Having your childhood friend Natasha-san taken from you?	
 DATA_MAT1_MAT19_A.PAC_3.44.7	town	カケル	ビアンカ……もうその話は\nやめよう。僕は今ナターシャを\n助けだすことに集中したいんだ。	Bianca... let's drop it. Right now I just want to focus on rescuing Natasha.	
@@ -202,7 +202,7 @@ DATA_MAT1_MAT19_A.PAC_3.63.0	town	ジーナ	彼の事を考えると、身体が
 DATA_MAT1_MAT19_A.PAC_3.63.1	town	カケル	ううん、変じゃないと思うよ。\n……ジーナには好きな人が\nいるんだね。	No, I don't think there's anything wrong with you. ...So there's somebody you like, Gina.	
 DATA_MAT1_MAT19_A.PAC_3.63.2	town	ジーナ	好きよ……大好き。	I like him... I love him.	
 DATA_MAT1_MAT19_A.PAC_3.64.0	town	ジーナ	ルシフォンを倒したら……あの人\nとデートがしたい。	Once we defeat Lushifon... I want to go on a date with him.	Once we defeat Lushifon... I want to go on a date with him.
-DATA_MAT1_MAT19_A.PAC_3.65.0	town	ジーナ	カケルさん……私、恥ずかしい。\n私ね……カケルさんの事が大好き。	Kakeru-san... this is so embarrassing. You see... I really, really like you, Kakeru-san.	
+DATA_MAT1_MAT19_A.PAC_3.65.0	town	ジーナ	カケルさん……私、恥ずかしい。\n私ね……カケルさんの事が大好き。	Kakeru-san... this is so embarrassing. You see... I love you, Kakeru-san.	
 DATA_MAT1_MAT19_A.PAC_3.65.1	town	カケル	僕もジーナが好きだよ……爆弾の\n使い方もうまいし。	I like you too, Gina... and you're great with bombs, too.	I like you too, Gina... and you're great with bombs, too.
 DATA_MAT1_MAT19_A.PAC_3.65.3	town	ジーナ	私が普通の女の子だったら、\n……嫌い？	If I were just a normal girl... would you hate me?	
 DATA_MAT1_MAT19_A.PAC_3.65.4	town	カケル	好きだよ……だって、仲間だもの。	I'd still like you... 'cause we're friends.	
@@ -216,7 +216,7 @@ DATA_MAT1_MAT19_A.PAC_3.66.4	town	カケル	ジーナ、どうしてそんな事
 DATA_MAT1_MAT19_A.PAC_3.66.5	town	ジーナ	あのね、私がどうしてそう\n思ったかと言うと……	Well, the reason I think so is...	
 DATA_MAT1_MAT19_A.PAC_3.66.6	town	ジーナ	ナターシャさんがカケルさんを\n見る時のしせんなの。	It's the way Natasha-san looks at you, Kakeru-san.	
 DATA_MAT1_MAT19_A.PAC_3.66.7	town	カケル	しせん？	The way she looks at me?	
-DATA_MAT1_MAT19_A.PAC_3.66.8	town	ジーナ	同じ女の子だからわかるけど、\n……あのしせんは、好きな人を\n見る時の目だわ。	I'm a girl too, so I can tell... ...Those are the eyes of someone looking at the person she loves.	
+DATA_MAT1_MAT19_A.PAC_3.66.8	town	ジーナ	同じ女の子だからわかるけど、\n……あのしせんは、好きな人を\n見る時の目だわ。	I'm a girl too, so I can tell... That's the look of someone gazing at the person she loves.	
 DATA_MAT1_MAT19_A.PAC_3.67.0	town	ジーナ	私ね……カケルさんと一緒に\nいれればいいの。	You know... I'm happy as long as I can be with you, Kakeru-san.	
 DATA_MAT1_MAT19_A.PAC_3.68.0	town	ラビット	にょにょにょにょ。\n……カケルだにょ。	Nyo nyo nyo nyo. ...It's Kakeru, nyo.	
 DATA_MAT1_MAT19_A.PAC_3.68.1	town	カケル	やあラビット。\n……だいぶ活躍してるよね。	Hi, Rabbit. ...You've really been pulling your weight lately.	
@@ -252,7 +252,7 @@ DATA_MAT1_MAT19_A.PAC_3.79.4	town	ベイリット	それとも女のあたし相
 DATA_MAT1_MAT19_A.PAC_3.79.5	town	ロイドン	でも……仲間同士があらそう必要\nなんてないだろう？	But... there's no need for comrades to fight each other, is there?	
 DATA_MAT1_MAT19_A.PAC_3.79.6	town	ベイリット	誰が……！	Who's your...!	
 DATA_MAT1_MAT19_A.PAC_3.79.7	town	カケル	やあ、ロイドンにベイリット。	Hi, Roydon, Bayrit.	
-DATA_MAT1_MAT19_A.PAC_3.79.8	town	ベイリット	きゃあああっ！\n突然出て来ないでってばっ！\n何回言ったらわかるのよ、もう！	Kyaaaah! Quit popping up out of nowhere! How many times do I have to tell you, geez!	
+DATA_MAT1_MAT19_A.PAC_3.79.8	town	ベイリット	きゃあああっ！\n突然出て来ないでってばっ！\n何回言ったらわかるのよ、もう！	Eeeek! Quit popping up out of nowhere! How many times do I have to tell you, geez!	
 DATA_MAT1_MAT19_A.PAC_3.79.9	town	カケル	何してたの？	What were you doing?	
 DATA_MAT1_MAT19_A.PAC_3.79.10	town	ロイドン	いや……なんでもないよ。	Oh... nothing, really.	
 DATA_MAT1_MAT19_A.PAC_3.79.11	town	ロイドン	ちょっと小説を書くための\n謎解きにつきあってもらって\nいただけだから。	I was just having her help me work through a mystery for my novel.	
@@ -285,7 +285,7 @@ DATA_MAT1_MAT19_A.PAC_3.86.0	town	サイレス	しっしっしっ、あっちに
 DATA_MAT1_MAT19_A.PAC_3.87.0	town	ライナス	はあはあはあ……ちくしょう、\nやっとドラゴンの砦から逃げ\n出せた。	Huff, huff, huff... Dammit, I finally got away from the Dragon Fortress.	Huff, huff, huff... Dwat it, I finally got away fwom the Dragon Fortress.
 DATA_MAT1_MAT19_A.PAC_3.87.1	town	ライナス	……あいつらときたら、\nこの俺様をルシフォンの仲間と\nかん違いしやがって……	...Those idiots went and mistook me, the mighty Linus, for one of Lushifon's buddies...	
 DATA_MAT1_MAT19_A.PAC_3.87.2	town	カケル	ライナスっ‼	Linus!!	
-DATA_MAT1_MAT19_A.PAC_3.87.3	town	ライナス	ぎゃあああああっ‼\nドラゴンのやつらが追っかけて\nきたあ……って、なんだお前か。	Gyaaaaaah!! The dragons came after me... Oh, it's just you.	
+DATA_MAT1_MAT19_A.PAC_3.87.3	town	ライナス	ぎゃあああああっ‼\nドラゴンのやつらが追っかけて\nきたあ……って、なんだお前か。	Aaaaaagh!! The dragons came after me... Oh, it's just you.	
 DATA_MAT1_MAT19_A.PAC_3.87.4	town	カケル	ねえ、ライナスも僕達と一緒に\n闘おうよ。	Hey, Linus, come fight with us.	
 DATA_MAT1_MAT19_A.PAC_3.87.5	town	カケル	相手がライナスだったら、\nルシフォン軍も逃げ出したくなる\nこと間違いなしだよ。	If they had to face you, Linus, Lushifon's army would wanna run away for sure.	
 DATA_MAT1_MAT19_A.PAC_3.87.6	town	カケル	……いろんな意味で。	...In more ways than one.	
@@ -364,7 +364,7 @@ DATA_MAT1_MAT19_A.PAC_3.110.12	town	カケル	僕はマルレーネが好きだ�
 DATA_MAT1_MAT19_A.PAC_3.110.13	town	マルレーネ	カケルさん……。\nあ……ひとつお願いがあります。	Kakeru-san... Oh... I do have one request.	
 DATA_MAT1_MAT19_A.PAC_3.110.14	town	カケル	えっ⁉なになに⁉	Huh?! What is it, what is it?!	
 DATA_MAT1_MAT19_A.PAC_3.110.15	town	マルレーネ	私とずっと一緒にいる事……これが\n私のお願いです。	Stay with me always... That is my request.	
-DATA_MAT1_MAT19_A.PAC_3.110.16	town	カケル	そんな事簡単さ‼\n僕とマルレーネはずっと一緒だよ。	That's easy!! You and me'll be together forever, Marlene.	
+DATA_MAT1_MAT19_A.PAC_3.110.16	town	カケル	そんな事簡単さ‼\n僕とマルレーネはずっと一緒だよ。	That's easy!! We'll be together forever, Marlene.	
 DATA_MAT1_MAT19_A.PAC_3.110.17	town	マルレーネ	一緒にいたいです……いつまでも……\nずっと……。	I want to be with you... forever... always...	
 DATA_MAT1_MAT19_A.PAC_3.110.18	town	カケル	うん、大丈夫だって‼\nだって僕、マルレーネの事好きだもの。	Yeah, don't worry!! 'Cause I like you, Marlene.	
 DATA_MAT1_MAT19_A.PAC_3.110.19	town	マルレーネ	……ありがとうカケルさん……。	...Thank you, Kakeru-san...	
@@ -379,7 +379,7 @@ DATA_MAT1_MAT19_A.PAC_3.111.7	town	ビアンカ	そういうわけでは……�
 DATA_MAT1_MAT19_A.PAC_3.111.8	town	カケル	ねえねえ、お城ではどんな料理が出たの？	Hey, hey, what kind of food did they serve at the castle?	
 DATA_MAT1_MAT19_A.PAC_3.111.9	town	ビアンカ	そうですね……私が特に好きでしたのは、	Let me see... My particular favorites were,	
 DATA_MAT1_MAT19_A.PAC_3.111.10	town	ビアンカ	ウェイリス海でだけとれる\n雷魚・ヴェルラッチオのリヨン風\nクリームソース煮とか……	Verlaccio, a thunderfish caught only in the Wayris Sea, simmered Lyon-style in cream sauce...	
-DATA_MAT1_MAT19_A.PAC_3.111.11	town	ビアンカ	ボン・ソラージュのヴェイトセン風味とか、\n初秋にとったクシュリの実なんてのも\nはずすわけにはまいりませんわね。ほほほ。	Bon Solage with a hint of Veitsen, and of course one simply mustn't leave out kushuri berries picked in early autumn. Ohohoho.	
+DATA_MAT1_MAT19_A.PAC_3.111.11	town	ビアンカ	ボン・ソラージュのヴェイトセン風味とか、\n初秋にとったクシュリの実なんてのも\nはずすわけにはまいりませんわね。ほほほ。	Bon Solage with a hint of Veitsen, and of course one simply mustn't leave out kushuri berries picked in early autumn. Oh ho ho.	
 DATA_MAT1_MAT19_A.PAC_3.111.12	town	カケル	な、何それ。全部食べ物の名前？	Wh-what's all that? Are those all names of food?	
 DATA_MAT1_MAT19_A.PAC_3.111.13	town	カケル	さすがに王族ともなると食べている物が\n違うなあ。僕だったら食べる前にまず\n自分のしたをかみそうだよ。	Royalty really does eat different stuff. I'd bite my tongue before I even got to eat it.	
 DATA_MAT1_MAT19_A.PAC_3.112.0	town	ビアンカ	ふふふ……闘いが終わったらロンボニ王国に\nいらっしゃい。ごちそうしてあげますわ。	Hee hee... Once the fighting's over, come visit the Kingdom of Romboni. I'll treat you to a feast.	
@@ -487,7 +487,7 @@ DATA_MAT1_MAT19_A.PAC_3.125.3	town	ターニャン	……人を何だと思っ�
 DATA_MAT1_MAT19_A.PAC_3.125.4	town	カケル	……ごめん。	...Sorry.	
 DATA_MAT1_MAT19_A.PAC_3.125.5	town	ターニャン	それに、盗むような物をもってる仲間は\nいないにゃん。	Besides, nobody in our group has anything worth stealing, nya.	
 DATA_MAT1_MAT19_A.PAC_3.125.6	town	カケル	……結局、物色してるんじゃないか……。	...So you HAVE been checking out their stuff...	
-DATA_MAT1_MAT19_A.PAC_3.125.7	town	ターニャン	し、しまったにゃん。	Oh no, I slipped, nya.	
+DATA_MAT1_MAT19_A.PAC_3.125.7	town	ターニャン	し、しまったにゃん。	O-oops, I slipped, nya.	
 DATA_MAT1_MAT19_A.PAC_3.125.8	town	カケル	なんか、ターニャンってよくそういうボロを\nだすね。	You know, Tanyan, you give yourself away like that a lot.	
 DATA_MAT1_MAT19_A.PAC_3.125.9	town	ターニャン	そうかにゃん？	Do I, nya?	
 DATA_MAT1_MAT19_A.PAC_3.125.10	town	カケル	だって、僕の時もそうだったじゃないか。	Well, you did it with me too, didn't you?	

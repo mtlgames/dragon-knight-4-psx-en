@@ -154,7 +154,7 @@ DATA_MAT1_MAT15_A.PAC_3.34.5	town	ネプチューン	……ああ、なんて不
 DATA_MAT1_MAT15_A.PAC_3.35.0	town	ネプチューン	カケル……孤島にずっといたから、\n剣の使い方を忘れちゃったんじゃ\nない？	Kakeru... After all that time on the island, didn't you forget how to use a sword?	Kakeru... After all that time on the island, didn't you forget how to use a sword?
 DATA_MAT1_MAT15_A.PAC_3.36.0	town	ゴロンゴン	カケル、見てくれ……さっそく\nバナナを並べさせてもらったぜ。	Kakeru, look... I went right ahead and set out my bananas.	Kakeru, look... I went right ahead and set out my bananas.
 DATA_MAT1_MAT15_A.PAC_3.36.1	town	ゴロンゴン	もちろんなえだって持ってきたぜ。\n……これでルシフォンを倒した\n後は、俺は世界一のバナナ屋さん\nになれるな。	And of course I brought the saplings too. ...Now, once we beat Lushifon, I can be the world's number one banana seller.	
-DATA_MAT1_MAT15_A.PAC_3.37.0	town	ゴロンゴン	誰か買ってくれないかなあ……。\nわくわく、わくわく。	I wonder if somebody'll buy some... Oh, I'm so excited.	
+DATA_MAT1_MAT15_A.PAC_3.37.0	town	ゴロンゴン	誰か買ってくれないかなあ……。\nわくわく、わくわく。	I wonder if somebody'll buy some... Ooh, I can't wait, I can't wait!	
 DATA_MAT1_MAT15_A.PAC_3.37.1	town	カケル	ゴロンゴン、この街には僕達しか\nいないんだよ。	Gorongon, there's nobody in this town but us.	
 DATA_MAT1_MAT15_A.PAC_3.37.2	town	ゴロンゴン	そ、そうか……そうだったな。	O-oh... Right, that's so.	O-oh... Right, that's so.
 DATA_MAT1_MAT15_A.PAC_3.38.0	town	ゴロンゴン	かわいいかわいいバナナちゃん。\n誰か買ってくれないかなあ……。	My cute little bananas. I wonder if somebody'll buy you...	
@@ -272,7 +272,7 @@ DATA_MAT1_MAT15_A.PAC_3.70.3	town	カケル	お前が盗んだんだろう？\n�
 DATA_MAT1_MAT15_A.PAC_3.70.4	town	ターニャン	私は知らないにゃん。\n……何を言ってるにゃん？	I don't know anything, nya. ...What are you saying, nya?	
 DATA_MAT1_MAT15_A.PAC_3.70.5	town	カケル	それにしては、今にも逃げようとしてる\n雰囲気じゃないか。	Then how come you look like you're about to run off any second?	
 DATA_MAT1_MAT15_A.PAC_3.70.6	town	カケル	……何も悪いことをしてないなら、\nどうどうとしてればいいだろう？	...If you didn't do anything wrong, you can stand there with your head held high, right?	
-DATA_MAT1_MAT15_A.PAC_3.70.7	town	ターニャン	大きなお世話にゃん……このポーズが\n私にとってはどうどうとしてるにゃん。	Mind your own business, nya... For me, this pose IS head held high, nya.	
+DATA_MAT1_MAT15_A.PAC_3.70.7	town	ターニャン	大きなお世話にゃん……このポーズが\n私にとってはどうどうとしてるにゃん。	Mind your own business, nya... For me, this pose IS standing tall, nya.	
 DATA_MAT1_MAT15_A.PAC_3.70.8	town	カケル	能書きはいいから、\nとにかくお守りを返してよ。	Enough excuses, just give my charm back.	
 DATA_MAT1_MAT15_A.PAC_3.70.9	town	カケル	……あれは僕にとって大事な物なんだ。	...It's really important to me.	
 DATA_MAT1_MAT15_A.PAC_3.70.10	town	ターニャン	知らないにゃん。	I don't know, nya.	
@@ -321,7 +321,7 @@ DATA_MAT1_MAT15_A.PAC_3.74.1	town	カケル	なんだよ……\nびんぼう人�
 DATA_MAT1_MAT15_A.PAC_3.74.2	town	ターニャン	そんなこと、言わないにゃん。\n……今日から仲間だにゃん、\n仲よくするにゃん。	Don't say that, nya. ...We're comrades from today on, nya, so let's get along, nya.	
 DATA_MAT1_MAT15_A.PAC_3.74.3	town	カケル	ちぇっ……調子がいいなあ。	Tch... You sure change your tune fast.	Tch... You sure change your tune fast.
 DATA_MAT1_MAT15_A.PAC_3.74.4	town	ターニャン	よろしくにゃん……もう二度と\nスリなんかしないにゃん。	Nice to meet you, nya... I'll never pick pockets again, nya.	
-DATA_MAT1_MAT15_A.PAC_3.74.7	town	ターニャン	するとしたら、ルシフォン軍の\nやつらからだにゃん。	If I do, it'll be from those Lushifon's army guys, nya.	
+DATA_MAT1_MAT15_A.PAC_3.74.7	town	ターニャン	するとしたら、ルシフォン軍の\nやつらからだにゃん。	If I do, it'll be from soldiers in Lushifon's army, nya.	
 DATA_MAT1_MAT15_A.PAC_3.75.0	town	ターニャン	東にはデスバレーの村が\nあるにゃん。	To the east is the village of Death Valley, nya.	
 DATA_MAT1_MAT15_A.PAC_3.76.0	town	バルカン	ふむ……お前達が、ルシフォン軍\nをドラゴニア大陸に撤退させた\nやつらか？	Hmm... So you're the ones who drove Lushifon's army back to the Dragonia continent?	
 DATA_MAT1_MAT15_A.PAC_3.76.1	town	カケル	うん、そうだよ……\nおじさんはだあれ？	Yeah, that's right... Who are you, mister?	
@@ -409,7 +409,7 @@ DATA_MAT1_MAT15_A.PAC_3.91.0	town		バルカン隊\nやめる	Vulcan's Squad\nCa
 DATA_MAT1_MAT15_A.PAC_3.92.0	town		ターニャン隊\nバルカン隊\nやめる	Tanyan's Squad\nVulcan's Squad\nCancel	
 DATA_MAT1_MAT15_A.PAC_3.94.0	town	トルヘス	何度も言うが、こいつは忍者隊だ\nそうだ……どこの街の出身か\nわからんがね。	Like I keep saying, this one's apparently a Ninja Squad... No idea what town they're from, though.	
 DATA_MAT1_MAT15_A.PAC_3.94.1	town	トルヘス	どうするカケル、\nこいつにするかい？	What'll it be, Kakeru? You want this one?	
-DATA_MAT1_MAT15_A.PAC_3.95.0	town	トルヘス	あれれ……こんなやつ、\n登録してたっけな？	Huh... Did I register a guy like this?	Huh... Did I register a guy like this?
+DATA_MAT1_MAT15_A.PAC_3.95.0	town	トルヘス	あれれ……こんなやつ、\n登録してたっけな？	Huh... Did I ever register somebody like this?	Huh... Did I register a guy like this?
 DATA_MAT1_MAT15_A.PAC_3.95.2	town	トルヘス	まあいいや、こいつはどこの\n出身かわからんが……\nこの登録用紙には忍者隊って\n書いてあるぞ。	Oh well. No idea where this one's from... but this registration form says Ninja Squad.	
 DATA_MAT1_MAT15_A.PAC_3.95.3	town	トルヘス	男か女かもわからないが……\nどうするカケル、\nこいつにするかい？	Can't even tell if it's a man or a woman... What'll it be, Kakeru? You want this one?	
 DATA_MAT1_MAT15_A.PAC_3.96.0	town		そうか、ターニャン隊に決めるん\nだな……こいつはなんとか捜し\n出して、俺から連絡しておくぜ‼	So you're going with Tanyan's Squad... I'll track 'em down somehow and get word to 'em myself!!	
@@ -532,7 +532,7 @@ DATA_MAT1_MAT15_A.PAC_3.128.4	town	カケル	あの……ビアンカ？	Um... B
 DATA_MAT1_MAT15_A.PAC_3.128.7	town	カケル	あれ⁉だまって行っちゃった……。	Huh?! She left without a word...	
 DATA_MAT1_MAT15_A.PAC_3.129.0	town	カケル	うーん、あこがれはしないけど……。	Hmm, I wouldn't say I admire them, but...	
 DATA_MAT1_MAT15_A.PAC_3.129.1	town	ビアンカ	しないけど……何です？	You don't, but... what?	
-DATA_MAT1_MAT15_A.PAC_3.129.2	town	カケル	誰もがその「お姫様」っていうものに\n夢見ているんじゃないかなあ？	Don't you think everybody dreams about that thing called a "princess"?	
+DATA_MAT1_MAT15_A.PAC_3.129.2	town	カケル	誰もがその「お姫様」っていうものに\n夢見ているんじゃないかなあ？	Don't you think everybody kinda dreams about this whole "princess" thing?	
 DATA_MAT1_MAT15_A.PAC_3.129.3	town	カケル	特に子供なんかそうだと思うよ。	Especially kids, I bet.	
 DATA_MAT1_MAT15_A.PAC_3.129.4	town	ビアンカ	……夢……ですか？	...Dreams...?	
 DATA_MAT1_MAT15_A.PAC_3.129.6	town	ビアンカ	私は……夢を与えているのですか。	So I... give people dreams.	

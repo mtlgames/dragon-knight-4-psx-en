@@ -21,7 +21,7 @@ DATA_MAT1_MAT03_A.PAC_3.8.5	town	カケル	な、なんだよ……\n変な目�
 DATA_MAT1_MAT03_A.PAC_3.8.6	town	ナターシャ	カケル、あのね……。	Kakeru, you know...	Kakeru, you know...
 DATA_MAT1_MAT03_A.PAC_3.8.8	town	ナターシャ	私、本当はね……魔導師の修業を\nするためじゃなくて……。	The truth is... I didn't really come to train as a sorceress...	The truth is... I didn't really come to train as a sorceress...
 DATA_MAT1_MAT03_A.PAC_3.8.10	town	ナターシャ	やーめた……危うく変な事を\n言いそうになっちゃった。	Never mind... I almost said something weird.	
-DATA_MAT1_MAT03_A.PAC_3.8.12	town	ナターシャ	それよりカケル、エトはどこに\nいるのかしら？	More importantly, Kakeru, where do you suppose Eto is?	More importantly, Kakeru, where do you suppose Eto is?
+DATA_MAT1_MAT03_A.PAC_3.8.12	town	ナターシャ	それよりカケル、エトはどこに\nいるのかしら？	Anyway, Kakeru, where do you suppose Eto is?	More importantly, Kakeru, where do you suppose Eto is?
 DATA_MAT1_MAT03_A.PAC_3.8.14	town	カケル	知らない。	Dunno.	Dunno.
 DATA_MAT1_MAT03_A.PAC_3.8.15	town	ナターシャ	そう……どこに行っちゃったの\nかしら？	I see... Where could he have gone?	I see... Where could he have gone?
 DATA_MAT1_MAT03_A.PAC_3.9.0	town	ナターシャ	エトはどこに行ったのかしら？	I wonder where Eto went.	
@@ -102,7 +102,7 @@ DATA_MAT1_MAT03_A.PAC_3.24.5	town	ゴロンゴン	ふっふっふっ、俺をた
 DATA_MAT1_MAT03_A.PAC_3.24.6	town	ゴロンゴン	俺はこれでも、訓練所に\n登録してる騎士隊の隊長なんだ。	Believe it or not, I'm the captain of a Knight Squad registered at the training ground.	
 DATA_MAT1_MAT03_A.PAC_3.24.7	town	ゴロンゴン	別にバナナが\n好きなわけじゃないぞ……\n部下を養うために、\n仕方なくこんな事をしてるんだ。	It's not like I like bananas or anything... I'm only doing this because I have to feed my men.	
 DATA_MAT1_MAT03_A.PAC_3.24.8	town	ゴロンゴン	重ねて言っておくが、\nバナナ売りが\n俺の本業じゃないからな……。	Let me say it again: selling bananas is not my real job...	
-DATA_MAT1_MAT03_A.PAC_3.24.9	town	ゴロンゴン	そんなことを言ったら、お前の\nポケットに、くさったバナナを\n突っ込むぞ‼	Say that again and I'll stuff a rotten banana in your pocket!!	
+DATA_MAT1_MAT03_A.PAC_3.24.9	town	ゴロンゴン	そんなことを言ったら、お前の\nポケットに、くさったバナナを\n突っ込むぞ‼	Say it is and I'll stuff a rotten banana in your pocket!!	
 DATA_MAT1_MAT03_A.PAC_3.25.0	town	ゴロンゴン	バナナちゃん……どうしてお前は\nそんなにかわいいの？	Banana-chan... why are you so cute?	
 DATA_MAT1_MAT03_A.PAC_3.25.2	town	ゴロンゴン	はっ⁉\n……お、お前、今の言葉を\n聞いたな⁉	Ah?! ...Y-you, you heard what I just said, didn't you?!	
 DATA_MAT1_MAT03_A.PAC_3.25.4	town	ゴロンゴン	わっはっはっ‼\n私はこうやって、ルシフォンの\n軍隊を惑わしたのだ。	Wahahaha!! That's how I bewildered Lushifon's army.	
@@ -230,7 +230,7 @@ DATA_MAT1_MAT03_A.PAC_3.65.0	town	カケル	やっぱり……\n一人で行っ�
 DATA_MAT1_MAT03_A.PAC_3.65.1	town	エト	こらこらこらっ‼カケルうっ‼	Hey, hey, HEY!! Kakeruuu!!	
 DATA_MAT1_MAT03_A.PAC_3.66.0	town	エト	はあはあはあ……。\n何度同じ事を言わせるつもりだ⁉	Huff, huff, huff... How many times must I tell you the same thing?!	
 DATA_MAT1_MAT03_A.PAC_3.66.1	town	カケル	わかったよ、エト……。\n一人では行かないよ。	Okay, Eto... I won't go alone.	
-DATA_MAT1_MAT03_A.PAC_3.68.2	town	エト	カケル、身体をちゃんと\n休めるんだ……。	Kakeru, rest your body properly...	
+DATA_MAT1_MAT03_A.PAC_3.68.2	town	エト	カケル、身体をちゃんと\n休めるんだ……。	Kakeru, make sure you get some proper rest...	
 DATA_MAT1_MAT03_A.PAC_3.68.3	town	エト	ベッドに入って、\n少し眠った方がいいぞ。	You'd better get into bed and sleep a little.	
 DATA_MAT1_MAT03_A.PAC_3.68.4	town	カケル	うん、わかったよ……エト。	Okay, got it... Eto.	Okay, got it... Eto.
 DATA_MAT1_MAT03_A.PAC_3.70.0	town	カケル	まだ出発しないのかなあ……。	Aren't we leaving yet...?	Aren't we leaving yet...?
@@ -272,7 +272,7 @@ DATA_MAT1_MAT03_A.PAC_3.82.7	town	ルシフォン	フ、その通りだ。\nせ�
 DATA_MAT1_MAT03_A.PAC_3.82.8	town	ルシフォン	貴様が手こずる様な事は……\nまさかあるまいな？	Surely there is no chance... that they will give you any trouble?	
 DATA_MAT1_MAT03_A.PAC_3.82.9	town	ハーディス	もちろんです。ま、見ていて下さい。	Of course not. Just watch me.	
 DATA_MAT1_MAT03_A.PAC_3.82.10	town	ルシフォン	フフフ、その言葉、忘れるな。	Heh heh heh, do not forget those words.	Heh heh heh, do not forget those words.
-DATA_MAT1_MAT03_A.PAC_3.82.11	town	ルシフォン	我がために……我が愛するマノのために力を\nつくすのだ‼\n貴様だってマノを救ってやりたいだろう？	For my sake... for the sake of my beloved Mano, give it your all!! Surely you, too, wish to save Mano?	
+DATA_MAT1_MAT03_A.PAC_3.82.11	town	ルシフォン	我がために……我が愛するマノのために力を\nつくすのだ‼\n貴様だってマノを救ってやりたいだろう？	For my sake... for the sake of my beloved Mano, spare no effort!! Surely you, too, wish to save Mano?	
 DATA_MAT1_MAT03_A.PAC_3.82.12	town	ハーディス	当然です‼魔界の王・ミナクス様のご息女\nともあろう方を、	Of course!! The daughter of Minax-sama, King of the Demon World, a lady of her standing...	
 DATA_MAT1_MAT03_A.PAC_3.82.13	town	ハーディス	いつまでもあの様な苦しい立場に\n置いておくわけにはまいりませんっ‼	cannot be left in so painful a position forever!!	
 DATA_MAT1_MAT03_A.PAC_3.82.14	town	ルシフォン	ハハハ、おもしろい。\nマノのことになると貴様はいつも熱くなる。	Hahaha, how amusing. You always grow so heated where Mano is concerned.	Hahaha, how amusing. You always grow so heated where Mano is concerned.
@@ -305,8 +305,8 @@ DATA_MAT1_MAT03_A.PAC_3.85.4	town	マノ	……しかし魔界のおきてはき
 DATA_MAT1_MAT03_A.PAC_3.85.5	town	マノ	あなたのその感情、決して他では\n見せてはいけません。\n……特にお父様の前では、ね。	Those feelings of yours... you must never show them anywhere else. ...Especially not in front of Father.	
 DATA_MAT1_MAT03_A.PAC_3.85.6	town	ハーディス	……はい‼	...Yes!!	
 DATA_MAT1_MAT03_A.PAC_3.85.7	town	マノ	じゃあハーディス、ひとつだけ約束して。	Then, Hardis, promise me just one thing.	Then, Hardis, promise me just one thing.
-DATA_MAT1_MAT03_A.PAC_3.85.8	town	マノ	あなたはいつ、いかなる時でもこの私を\n護ってくれると。\n私の騎士となってくれると。	That you will protect me always, at any time. That you will be my knight.	That you will protect me always, at any time. That you will be my knight.
-DATA_MAT1_MAT03_A.PAC_3.85.9	town	ハーディス	私は、いつ、いかなる時もあなたを\n護る事を……ちかいます。	I swear... that I will protect you always, at any time.	
+DATA_MAT1_MAT03_A.PAC_3.85.8	town	マノ	あなたはいつ、いかなる時でもこの私を\n護ってくれると。\n私の騎士となってくれると。	That you will protect me always, whatever may come. That you will be my knight.	That you will protect me always, at any time. That you will be my knight.
+DATA_MAT1_MAT03_A.PAC_3.85.9	town	ハーディス	私は、いつ、いかなる時もあなたを\n護る事を……ちかいます。	I swear... that I will protect you always, whatever may come.	
 DATA_MAT1_MAT03_A.PAC_3.85.10	town	マノ	ふふ……。	Hee hee...	Hee hee...
 DATA_MAT1_MAT03_A.PAC_3.85.11	town	マノ	では、これをあなたに……。	Then I give this to you...	Then I give this to you...
 DATA_MAT1_MAT03_A.PAC_3.85.12	town	ハーディス	？これは……ペンダント？	? This is... a pendant?	
@@ -322,7 +322,7 @@ DATA_MAT1_MAT03_A.PAC_3.85.22	town	マノ	あなたの気持ちはとっても�
 DATA_MAT1_MAT03_A.PAC_3.85.23	town	マノ	……うれしかった。	...happy.	...happy.
 DATA_MAT1_MAT03_A.PAC_3.86.0	town	ハーディス	……マノ様……。	...Mano-sama...	...Lady Mano...
 DATA_MAT1_MAT03_A.PAC_3.87.0	town		……必ずっ‼	...I will, without fail!!	
-DATA_MAT1_MAT03_A.PAC_3.88.0	town	カケル	ねえナターシャ、\n魔導師の修業ってそんなに大変なの？	Hey, Natasha, is sorcerer training really that hard?	
+DATA_MAT1_MAT03_A.PAC_3.88.0	town	カケル	ねえナターシャ、\n魔導師の修業ってそんなに大変なの？	Hey, Natasha, is training to be a sorceress really that hard?	
 DATA_MAT1_MAT03_A.PAC_3.88.1	town	ナターシャ	……大変……じゃないけど大変なの‼\nでもどうしてそんな事聞くの？	...It's not... hard, but it IS hard!! Why are you asking, anyway?	
 DATA_MAT1_MAT03_A.PAC_3.88.2	town	カケル	だってナターシャ、全然強くないもの。	'Cause, Natasha, you're not strong at all.	
 DATA_MAT1_MAT03_A.PAC_3.88.3	town	ナターシャ	カケル……ひどいわ‼\nこれでも一生けん命がんばってるのに……。	Kakeru... that's so mean!! And here I am trying my very best...	
@@ -353,7 +353,7 @@ DATA_MAT1_MAT03_A.PAC_3.91.1	town	ネレイド	い、いきなり何ですか⁉
 DATA_MAT1_MAT03_A.PAC_3.91.2	town	カケル	ううん、ただ聞いてみただけだよ。\nほ、ほら、エトってかっこいいし。	Nah, I was just asking. Y-y'know, 'cause Eto's cool.	
 DATA_MAT1_MAT03_A.PAC_3.91.3	town	ネレイド	……ぽっ。	......*blush*	......*blush*
 DATA_MAT1_MAT03_A.PAC_3.91.4	town	カケル	あれれ……もしかしてネレイドって……	Huh... Nereid, don't tell me you're...	
-DATA_MAT1_MAT03_A.PAC_3.91.5	town	ネレイド	ますますぽっ。	Even more *blush*.	
+DATA_MAT1_MAT03_A.PAC_3.91.5	town	ネレイド	ますますぽっ。	*Blushes even more*	
 DATA_MAT1_MAT03_A.PAC_3.91.6	town	カケル	かぜひいてるんじゃない？	...coming down with a cold?	
 DATA_MAT1_MAT03_A.PAC_3.91.8	town	ネレイド	失礼します。	Excuse me.	
 DATA_MAT1_MAT03_A.PAC_3.91.9	town	カケル	僕……何かまずい事言った？	Did I... say something wrong?	

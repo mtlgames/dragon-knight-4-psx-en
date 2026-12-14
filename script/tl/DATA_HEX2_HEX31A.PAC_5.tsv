@@ -16,7 +16,7 @@ DATA_HEX2_HEX31A.PAC_5.13.0	battle	エト	何が同じ事だ、この馬鹿野�
 DATA_HEX2_HEX31A.PAC_5.14.0	battle	ルシフォン	ば、馬鹿野郎⁉	D-damn fool?!	
 DATA_HEX2_HEX31A.PAC_5.15.0	battle	エト	ああ、お前は世界一の\n大馬鹿野郎だな。	Yes, you're the biggest damn fool in the world.	
 DATA_HEX2_HEX31A.PAC_5.16.0	battle	ルシフォン	私はザコと話をする気がない、\n時間のムダだからね。	I have no interest in talking to small fry. It is a waste of time.	
-DATA_HEX2_HEX31A.PAC_5.17.0	battle	エト	私がザコかどうか、\nお前の身体でわからせてやる‼	Small fry or not, I'll make you feel the answer in your own flesh!!	
+DATA_HEX2_HEX31A.PAC_5.17.0	battle	エト	私がザコかどうか、\nお前の身体でわからせてやる‼	Small fry or not... I'll beat the answer into you myself!!	
 DATA_HEX2_HEX31A.PAC_5.18.0	battle	リディア	おだまりなさい‼\nその様な口のきき方……\n許しませんよ‼	Hold your tongue!! Speaking in such a manner... I will not allow it!!	
 DATA_HEX2_HEX31A.PAC_5.19.0	battle	ルシフォン	くっくっく……まあよいリディア、\nただの余興だ。	Heh heh heh... Let it be, Lydia. It is merely a bit of entertainment.	
 DATA_HEX2_HEX31A.PAC_5.20.0	battle	リディア	は……。	Yes...	
@@ -40,7 +40,7 @@ DATA_HEX2_HEX31A.PAC_5.33.0	battle	カロン	ルシフォンめ、この私が\n
 DATA_HEX2_HEX31A.PAC_5.34.0	battle	ネレイド	ルシフォンに魔法を\nかけてやるわ‼	I'll cast a spell on Lushifon!!	
 DATA_HEX2_HEX31A.PAC_5.35.0	battle	カルタス	一発でいい、ルシフォンを\n蹴飛ばしてやりたいんだ。	Just one shot, that's all I want. I wanna kick Lushifon.	
 DATA_HEX2_HEX31A.PAC_5.36.0	battle	ネプチューン	敵はルシフォン一人よ‼	Our enemy is Lushifon alone!!	
-DATA_HEX2_HEX31A.PAC_5.37.0	battle	ゴロンゴン	うおおっ‼\nルシフォンっ‼	Uoooh!! Lushifon!!	
+DATA_HEX2_HEX31A.PAC_5.37.0	battle	ゴロンゴン	うおおっ‼\nルシフォンっ‼	Raaagh!! Lushifon!!	
 DATA_HEX2_HEX31A.PAC_5.38.0	battle	マルレーネ	ルシフォン、未来に\n帰ってください‼	Lushifon, please go back to the future!!	
 DATA_HEX2_HEX31A.PAC_5.39.0	battle	トルル	サイレス、ルシフォンめがけて\n突っ込むぞ‼	Cyres, we're charging straight at Lushifon!!	
 DATA_HEX2_HEX31A.PAC_5.40.0	battle	パンドラ	ルシフォン‼\nパパのかたきっ‼	Lushifon!! This is for Papa!!	
@@ -53,8 +53,8 @@ DATA_HEX2_HEX31A.PAC_5.46.0	battle	ロザリンド	おぢいちゃんのかた�
 DATA_HEX2_HEX31A.PAC_5.47.0	battle	セイラ	ルシフォンっ‼\nあんたを倒してやるわ‼	Lushifon!! I'm going to take you down!!	
 DATA_HEX2_HEX31A.PAC_5.48.0	battle	ネクラマンサー	ぶつぶつぶつ、私より\n根暗なやつは許せん。	Mutter mutter mutter, I can't forgive anyone gloomier than me.	
 DATA_HEX2_HEX31A.PAC_5.49.0	battle	ジーナ	ルシフォンの顔に爆弾を\n投げつけてやるうっ。	I'm gonna throw a bomb right in Lushifon's face!	
-DATA_HEX2_HEX31A.PAC_5.50.0	battle	ピエール	やつを倒せば、絶対に俺様の本が\n出版されるぞ。	If I beat him, my book is sure to get published.	
-DATA_HEX2_HEX31A.PAC_5.51.0	battle	ラビット	にょにょにょ、ルシフォンを\n倒すにょ。	Nyonyonyo, we're gonna beat Lushifon, nyo.	
+DATA_HEX2_HEX31A.PAC_5.50.0	battle	ピエール	やつを倒せば、絶対に俺様の本が\n出版されるぞ。	If I beat him, my biography's sure to get published.	
+DATA_HEX2_HEX31A.PAC_5.51.0	battle	ラビット	にょにょにょ、ルシフォンを\n倒すにょ。	Nyo nyo nyo, we're gonna beat Lushifon, nyo.	
 DATA_HEX2_HEX31A.PAC_5.52.0	battle	パウエル	ルシフォン‼\n拙者が相手でござる‼	Lushifon!! I shall be your opponent, good sir!!	
 DATA_HEX2_HEX31A.PAC_5.53.0	battle	ターニャン	にゃんっ‼	Nya!!	
 DATA_HEX2_HEX31A.PAC_5.54.0	battle	バルカン	むむむ、ルシフォンを\nなぐってやるぞ‼	Mmmm, I'm gonna punch Lushifon!!	
@@ -63,7 +63,7 @@ DATA_HEX2_HEX31A.PAC_5.56.0	battle	ロイドン	ぼ、僕だってがんばる�
 DATA_HEX2_HEX31A.PAC_5.57.0	battle	ヘレネ	みなさんっ、けがをしたら早めに\n私の所へきてください‼	Everyone, if you get hurt, come to me right away!!	
 DATA_HEX2_HEX31A.PAC_5.58.0	battle	ハーディス	ルシフォンっ‼\n今までの借り、まとめて返すぞ‼	Lushifon!! I'll pay you back for everything, all at once!!	
 DATA_HEX2_HEX31A.PAC_5.59.0	battle	ベイリット	私は負けはしない……絶対に‼	I won't lose... never!!	
-DATA_HEX2_HEX31A.PAC_5.60.0	battle	サラ	悪は滅ぶべし‼\n私が引導を渡してあげるわ‼	Evil must perish!! I'll be the one to send you off!!	
+DATA_HEX2_HEX31A.PAC_5.60.0	battle	サラ	悪は滅ぶべし‼\n私が引導を渡してあげるわ‼	Evil must perish!! I'll give you your last rites myself!!	
 DATA_HEX2_HEX31A.PAC_5.61.0	battle	カケル	くっ、ルシフォンさえたたけば‼	Ngh, if I can just take down Lushifon!!	
 DATA_HEX2_HEX31A.PAC_5.62.0	battle	セイル	僕とラスカスの強さを\n見せてやるっ‼	I'll show you how strong Lascus and I are!!	
 DATA_HEX2_HEX31A.PAC_5.63.0	battle	ナターシャ	私達の未来のためにも、\n負けるわけにはいかない‼	For the sake of our future, we can't lose!!	
@@ -132,7 +132,7 @@ DATA_HEX2_HEX31A.PAC_5.136.0	battle	リューイ	ま、まだまだいくぜぇ�
 DATA_HEX2_HEX31A.PAC_5.137.0	battle	エクシリア	前は油断しててやられたが\n今度こそは‼	I let my guard down and lost before, but this time!!	
 DATA_HEX2_HEX31A.PAC_5.138.0	battle	エクシリア	貴様らの命の花を、この俺が\n散らしてやろう‼	I'll scatter the flowers of your lives!!	
 DATA_HEX2_HEX31A.PAC_5.139.0	battle	エクシリア	散らない花は美しくないと\n言ったはずだぞ‼	I told you, a flower that never falls has no beauty!!	
-DATA_HEX2_HEX31A.PAC_5.140.0	battle	ギルモア	私が生き返ったからには、\n貴様らの明日はないと思え‼	Now that I've been brought back to life, consider yourselves without a tomorrow!!	
+DATA_HEX2_HEX31A.PAC_5.140.0	battle	ギルモア	私が生き返ったからには、\n貴様らの明日はないと思え‼	Now that I've been brought back to life, you have no tomorrow!!	
 DATA_HEX2_HEX31A.PAC_5.141.0	battle	ギルモア	死ぬ覚悟は\nできているのだろうな‼	I trust you're ready to die!!	
 DATA_HEX2_HEX31A.PAC_5.142.0	battle	ギルモア	ここからが真の闘いだ‼	The real battle starts now!!	
 DATA_HEX2_HEX31A.PAC_5.149.0	battle	ルシフォン	この私の元へとたどりついた\nその勇気……大したものだ……\nさあ、相手をしてやろう。	The courage it took to reach me... is admirable... Come, I shall face you.	
@@ -184,12 +184,12 @@ DATA_HEX2_HEX31A.PAC_5.213.0	battle	エクシリア	ふっ……くるとこま�
 DATA_HEX2_HEX31A.PAC_5.214.0	battle	エクシリア	やーめーてーっ‼	Stooop iiit!!	
 DATA_HEX2_HEX31A.PAC_5.215.0	battle	ギルモア	その程度で、この私に\nかなうものか‼	As if that much could match me!!	
 DATA_HEX2_HEX31A.PAC_5.216.0	battle	ギルモア	ぬう……ただでは死なん‼	Nngh... I won't die alone!!	
-DATA_HEX2_HEX31A.PAC_5.223.0	battle	リディア	ルシフォ……ン……様……‼	Lushifo...n...-sama...!!	
+DATA_HEX2_HEX31A.PAC_5.223.0	battle	リディア	ルシフォ……ン……様……‼	Lushi...fon-sama...!!	
 DATA_HEX2_HEX31A.PAC_5.224.0	battle	ルシフォン	……リディアがいったか……\nふふ、まあよい……。	...So Lydia has fallen... Heh heh, no matter...	
 DATA_HEX2_HEX31A.PAC_5.224.1	battle	ルシフォン	しょせんただの人形だ……\n壊れたら捨てるまでの事……\nさあ、これからが本当の闘いだ‼\nこい、人間達よ‼	She was only a doll in the end... When it breaks, one simply throws it away... Now, the real battle begins!! Come, humans!!	
-DATA_HEX2_HEX31A.PAC_5.228.0	battle	ゲレート	この……俺が……ぎゃあぁぁっ‼	Me... beaten... gyaaaah!!	
+DATA_HEX2_HEX31A.PAC_5.228.0	battle	ゲレート	この……俺が……ぎゃあぁぁっ‼	Me... beaten... Aaaagh!!	
 DATA_HEX2_HEX31A.PAC_5.229.0	battle	ヒューイ	やっぱり死ぬうぅぅぅ‼	I knew I'd diiiie!!	
-DATA_HEX2_HEX31A.PAC_5.230.0	battle	シャイア	もう……だめ、\nきゃあぁぁぁぁぁっ‼	I'm... done for... kyaaaaah!!	
+DATA_HEX2_HEX31A.PAC_5.230.0	battle	シャイア	もう……だめ、\nきゃあぁぁぁぁぁっ‼	I'm... done for... Aaaaaah!!	
 DATA_HEX2_HEX31A.PAC_5.231.0	battle	フェスト	この私がやられるなんて……。	To think I would be defeated...	
 DATA_HEX2_HEX31A.PAC_5.232.0	battle	ショウ	ちくしょう、しくじったあぁぁ‼	Dammit, I blew iiit!!	
 DATA_HEX2_HEX31A.PAC_5.233.0	battle	クアトロ	また死ぬはめになるとは……。	To think I'd end up dying again...	

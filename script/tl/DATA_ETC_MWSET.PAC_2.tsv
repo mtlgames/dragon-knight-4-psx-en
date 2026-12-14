@@ -349,7 +349,7 @@ DATA_ETC_MWSET.PAC_2.437.0	menu_prompt		守りの種	Seed of Defense
 DATA_ETC_MWSET.PAC_2.438.0	menu_prompt		力の種	Seed of Power	
 DATA_ETC_MWSET.PAC_2.439.0	menu_prompt		光の種	Seed of Light	
 DATA_ETC_MWSET.PAC_2.440.0	menu_prompt		いくつ使いますか？	How many will you use?	
-DATA_ETC_MWSET.PAC_2.441.0	menu_prompt		誰に使いますか	Use it on whom?	
+DATA_ETC_MWSET.PAC_2.441.0	menu_prompt		誰に使いますか	Who will you use it on?	
 DATA_ETC_MWSET.PAC_2.442.0	menu_prompt		主人公ユニットの配置です	Place the hero's unit.	
 DATA_ETC_MWSET.PAC_2.443.0	menu_prompt		あと	Place	
 DATA_ETC_MWSET.PAC_2.444.0	menu_prompt		人	more	
@@ -371,7 +371,7 @@ DATA_ETC_MWSET.PAC_2.475.1	menu_message		どの街まで書き込んだか\nわ�
 DATA_ETC_MWSET.PAC_2.476.0	menu_message		どのノートに書き込むんだい？	Which notebook shall I write in?	
 DATA_ETC_MWSET.PAC_2.477.0	menu_message		よし、書き込んだぞ‼	There, all written down!!	
 DATA_ETC_MWSET.PAC_2.478.0	menu_message		おや、メモリーカードを\n抜いたらいけないよ。	Whoa, don't pull out\nthe memory card.	
-DATA_ETC_MWSET.PAC_2.479.0	menu_message		冒険の記録の途中に\nメモリーカードを抜いたら\n記録できないぞ。	If you pull out the memory card\nwhile I'm recording your adventure,\nI can't record it.	
+DATA_ETC_MWSET.PAC_2.479.0	menu_message		冒険の記録の途中に\nメモリーカードを抜いたら\n記録できないぞ。	If you pull out the memory card\nwhile I'm saving, your adventure\nwon't be recorded.	
 DATA_ETC_MWSET.PAC_2.480.0	menu_message		おや、初期化が出来ないようだぞ。\nメモリーカードが\n壊れているのかもしれないぞ。	Hmm, I can't seem to format it.\nThe memory card\nmay be damaged.	
 DATA_ETC_MWSET.PAC_2.480.1	menu_message		すまないけどもう一度\nさしなおしてもらえるかい？	Sorry, but could you\nreinsert it once more?	
 DATA_ETC_MWSET.PAC_2.481.0	menu_message		初期化の途中にメモリーカードを\n抜いたらいけないよ。	Don't pull out the memory card\nwhile it's formatting.	

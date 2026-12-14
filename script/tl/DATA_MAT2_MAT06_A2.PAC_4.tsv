@@ -37,7 +37,7 @@ DATA_MAT2_MAT06_A2.PAC_4.10.10	town	エト	おいおい、いい意味で言っ�
 DATA_MAT2_MAT06_A2.PAC_4.10.11	town	ナターシャ	じゃあエトにとっては、マルレーネさんが\n特別なのね。	Then for you, Eto, Marlene-san must be special.	Then for you, Eto, Marlene must be special.
 DATA_MAT2_MAT06_A2.PAC_4.10.12	town	エト	な、なんだ……いきなり。	Wh-what is this... all of a sudden?	Wh-what is this... all of a sudden?
 DATA_MAT2_MAT06_A2.PAC_4.10.13	town	ナターシャ	ふふっ……なんでもないわ。	Hehe... It's nothing.	
-DATA_MAT2_MAT06_A2.PAC_4.10.14	town	エト	と、とにかくカケルにとっては、ナターシャ\nが特別な存在なんだ。	A-anyway, for Kakeru, Natasha is someone special.	A-anyway, for Kakeru, Natasha is someone special.
+DATA_MAT2_MAT06_A2.PAC_4.10.14	town	エト	と、とにかくカケルにとっては、ナターシャ\nが特別な存在なんだ。	A-anyway, you're someone special to Kakeru, Natasha.	A-anyway, for Kakeru, Natasha is someone special.
 DATA_MAT2_MAT06_A2.PAC_4.10.15	town	ナターシャ	大嫌いだって特別な存在だわ。	Someone you can't stand is special too, you know.	
 DATA_MAT2_MAT06_A2.PAC_4.10.16	town	エト	カケルに嫌われる理由が、ナターシャには\nないじゃないか	There's no reason for Kakeru to dislike you, Natasha.	
 DATA_MAT2_MAT06_A2.PAC_4.10.17	town	エト	……あいつはきっと、ナターシャが\n好きなんだよ。	...I bet he likes you, Natasha.	
@@ -88,7 +88,7 @@ DATA_MAT2_MAT06_A2.PAC_4.22.3	town	カルタス	ああ……俺達の国はあ�
 DATA_MAT2_MAT06_A2.PAC_4.22.5	town	カルタス	勝たなきゃあな……絶対。	We've gotta win... no matter what.	
 DATA_MAT2_MAT06_A2.PAC_4.23.0	town	カルタス	なあエト、カケルにも同じことを\n言ったんだが……こうやって\n出会ったのも、何かの運命だよな。	Hey, Eto, I said the same thing to Kakeru... but us meeting like this must be some kind of fate, huh.	
 DATA_MAT2_MAT06_A2.PAC_4.23.2	town	カルタス	平和な世の中だった時は、\nこうやって船で旅をするなんて\n……思いもしなかったよ。	Back when the world was at peace, I never dreamed... I'd be traveling by ship like this.	
-DATA_MAT2_MAT06_A2.PAC_4.24.0	town	カルタス	カケルって、エトに似てるよな。\n……顔とかじゃなくて、雰囲気の\n話だけど。	Kakeru's a lot like you, Eto. ...Not in looks or anything, I mean the vibe.	
+DATA_MAT2_MAT06_A2.PAC_4.24.0	town	カルタス	カケルって、エトに似てるよな。\n……顔とかじゃなくて、雰囲気の\n話だけど。	Kakeru's a lot like you, Eto. ...I don't mean looks. It's more the air about him.	
 DATA_MAT2_MAT06_A2.PAC_4.25.0	town	カロン	エト殿……カケル殿はどこに\nいるのだ？	Eto-dono... where is Kakeru-dono?	Master Eto... where is Master Kakeru?
 DATA_MAT2_MAT06_A2.PAC_4.25.1	town	エト	あれれ、寝てたんじゃないのか？	Huh? Weren't you asleep?	Huh? Weren't you asleep?
 DATA_MAT2_MAT06_A2.PAC_4.25.2	town	カロン	ふふふ……こうやってカケル殿を\n待っておるのだ。	Heh heh heh... This is how I wait for Kakeru-dono.	
@@ -121,8 +121,8 @@ DATA_MAT2_MAT06_A2.PAC_4.31.5	town	ネプチューン	あーらエト、彼女�
 DATA_MAT2_MAT06_A2.PAC_4.31.6	town	ネプチューン	じまんじゃないですけど、私も\nふくめて肉親を殺されたのは\n彼女だけじゃないわ。	Not that it's anything to brag about, but she's not the only one who's had family killed. So have I.	
 DATA_MAT2_MAT06_A2.PAC_4.31.7	town	エト	確かに……そうだな。	That's true... you're right.	
 DATA_MAT2_MAT06_A2.PAC_4.31.8	town	ネプチューン	彼女に言っておいてよ……一緒に\n闘うんだったら、もっと私に気を\n使いなさいって。	Tell her for me... If she's going to fight with us, she'd better be more considerate of me.	
-DATA_MAT2_MAT06_A2.PAC_4.31.10	town	エト	ネプチューンって……けっこう\n恐い性格をしてないか？	Neptune... don't you have kind of a scary personality?	Neptune... don't you have kind of a scary personality?
-DATA_MAT2_MAT06_A2.PAC_4.31.11	town	ネプチューン	失礼ね……はっきり、すっきり\nした性格って言ってくれない\nかしら？	How rude... Couldn't you call it a frank, straightforward personality?	
+DATA_MAT2_MAT06_A2.PAC_4.31.10	town	エト	ネプチューンって……けっこう\n恐い性格をしてないか？	Neptune... you're pretty scary, aren't you?	Neptune... don't you have kind of a scary personality?
+DATA_MAT2_MAT06_A2.PAC_4.31.11	town	ネプチューン	失礼ね……はっきり、すっきり\nした性格って言ってくれない\nかしら？	How rude... Couldn't you call me frank and straightforward instead?	
 DATA_MAT2_MAT06_A2.PAC_4.32.0	town	ネプチューン	エトは……マルレーネのことが\n好きなんでしょ？	Eto... you like Marlene, don't you?	
 DATA_MAT2_MAT06_A2.PAC_4.32.1	town	エト	好きだよ……ネプチューンと同じ\nくらいにね。	I do like her... about as much as I like you, Neptune.	
 DATA_MAT2_MAT06_A2.PAC_4.32.3	town	ネプチューン	パパが生きてた頃によく\n言われたわ……そういう言い方を\nする男には気をつけろってね。	When Papa was alive, he often told me... to watch out for men who talk like that.	
@@ -185,7 +185,7 @@ DATA_MAT2_MAT06_A2.PAC_4.49.3	town	エト	船長をやめてどうするんだ�
 DATA_MAT2_MAT06_A2.PAC_4.49.4	town	ザム船長	俺にはお前達みたいに闘う勇気も\nないしな……まあ、これから\n考えてみるさ。	I don't have the guts to fight like you folks... Well, I'll think about it from here.	
 DATA_MAT2_MAT06_A2.PAC_4.50.1	town	エト	そうだなあ……	Let's see...	
 DATA_MAT2_MAT06_A2.PAC_4.50.2	town	エト	世捨人\nペンペン草\n腐った死体\nサナダ虫	Hermit\nRoadside weed\nRotting corpse\nTapeworm	
-DATA_MAT2_MAT06_A2.PAC_4.51.0	town		なんてのはどうだ？	How about one of those?	
+DATA_MAT2_MAT06_A2.PAC_4.51.0	town		なんてのはどうだ？	How does that sound?	
 DATA_MAT2_MAT06_A2.PAC_4.51.2	town	ザム船長	冗談だったら許してやるよ。	I'll let it slide if that was a joke.	
 DATA_MAT2_MAT06_A2.PAC_4.52.0	town	商人モンブ	私はレイモンド大陸にある山の中\nに隠れてたんだが、そこにも黒い\n霧が迫ってきたんだ。	I was hiding in the mountains on the Raymond continent, but the Black Mist closed in there, too.	
 DATA_MAT2_MAT06_A2.PAC_4.52.2	town	商人モンブ	ようするに、東に逃げるしか\n助かる方法がないのさ。	In short, fleeing east is the only way to survive.	
@@ -251,7 +251,7 @@ DATA_MAT2_MAT06_A2.PAC_4.92.3	town	エト	クラリス？	Clarice?
 DATA_MAT2_MAT06_A2.PAC_4.92.5	town	エト	あっ、あのなクラリス……。	Ah, l-listen, Clarice...	
 DATA_MAT2_MAT06_A2.PAC_4.92.7	town	エト	お、落ちついて私の話をだな……。	C-calm down and hear what I have to say...	
 DATA_MAT2_MAT06_A2.PAC_4.92.9	town	クラリス	……あはっ。	...Aha.	
-DATA_MAT2_MAT06_A2.PAC_4.92.11	town	クラリス	……エトが……「きれいだ」……だって。\nあはっ……あはっあはっあはっ。	...Eto said... "you're beautiful"... he said. Aha... ahaha ahaha ahaha.	
+DATA_MAT2_MAT06_A2.PAC_4.92.11	town	クラリス	……エトが……「きれいだ」……だって。\nあはっ……あはっあはっあはっ。	...Eto... called me... "beautiful"... Aha... ahaha ahaha ahaha.	
 DATA_MAT2_MAT06_A2.PAC_4.92.12	town	エト	ちょっ……まってくれクラリス‼\n私の話を聞いてくれ‼	Wh... wait, Clarice!! Hear me out!!	
 DATA_MAT2_MAT06_A2.PAC_4.92.13	town	どんどん去っていくクラリス	あはっあはっあはっ……。	Ahaha ahaha ahaha...	
 DATA_MAT2_MAT06_A2.PAC_4.92.14	town	エト	わ、私の……私の話……。	M-my... what I had to say...	
@@ -280,7 +280,7 @@ DATA_MAT2_MAT06_A2.PAC_4.95.1	town	エト	そう言えばナターシャの今�
 DATA_MAT2_MAT06_A2.PAC_4.95.2	town	ナターシャ	え？\n私の一番大切な物……？	Huh? The most important thing to me...?	
 DATA_MAT2_MAT06_A2.PAC_4.95.3	town	ナターシャ	そうね……。\nいろいろあるけど、私は好きな人と\n一緒にいる時間が大切なの。	Let's see... There are lots of things, but what matters to me is the time I spend with the person I love.	
 DATA_MAT2_MAT06_A2.PAC_4.95.4	town	エト	好きな人といる時間……か。	Time spent with the person you love... huh.	
-DATA_MAT2_MAT06_A2.PAC_4.95.5	town	ナターシャ	うん、黒い霧がどんどん迫って来るし、	Yeah. With the Black Mist closing in closer and closer,	
+DATA_MAT2_MAT06_A2.PAC_4.95.5	town	ナターシャ	うん、黒い霧がどんどん迫って来るし、	Yeah. With the Black Mist drawing closer and closer,	
 DATA_MAT2_MAT06_A2.PAC_4.95.6	town	ナターシャ	ゆっくり好きな人と、落ち着いてお話する\n時間ってすごく大切だと思うの……。\nエトもそう思わない？	I think time to relax and talk calmly with the person you love is really precious... Don't you think so too, Eto?	
 DATA_MAT2_MAT06_A2.PAC_4.95.7	town	エト	ああ、同感だな。	Yes, I agree.	
 DATA_MAT2_MAT06_A2.PAC_4.95.9	town	エト	ん？\nどうした？ナターシャ。	Hm? What's wrong, Natasha?	
@@ -307,7 +307,7 @@ DATA_MAT2_MAT06_A2.PAC_4.97.5	town	ネプチューン	あら……エトの口�
 DATA_MAT2_MAT06_A2.PAC_4.97.6	town	エト	……どういう意味だ？	...What's that supposed to mean?	
 DATA_MAT2_MAT06_A2.PAC_4.97.7	town	ネプチューン	そういう意味よ。	Just what it sounds like.	
 DATA_MAT2_MAT06_A2.PAC_4.97.8	town	エト	ネプチューン……\n私の事を誤解してないか？	Neptune... aren't you misunderstanding me?	
-DATA_MAT2_MAT06_A2.PAC_4.97.9	town	ネプチューン	あら、正確に理解しているつもりだけど？	Oh, I think I understand you perfectly, don't you?	
+DATA_MAT2_MAT06_A2.PAC_4.97.9	town	ネプチューン	あら、正確に理解しているつもりだけど？	Oh, I'd say I understand you perfectly.	
 DATA_MAT2_MAT06_A2.PAC_4.97.10	town	エト	……誤解だ。	...You've got it wrong.	
 DATA_MAT2_MAT06_A2.PAC_4.97.11	town	ネプチューン	私……エトの方が他の女の人といるところを\nよく見るわよ。	I... see you with other women a lot more often, Eto.	
 DATA_MAT2_MAT06_A2.PAC_4.97.12	town	エト	それはみんなの体調を調べているのだ。	That's me checking on everyone's health.	

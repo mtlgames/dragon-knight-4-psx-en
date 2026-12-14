@@ -17,7 +17,7 @@ DATA_MAT2_MAT02_A2.PAC_3.4.1	town	カケル	よし、行くか。\nまだだめ�
 DATA_MAT2_MAT02_A2.PAC_3.5.0	town	エト	いや、まだだめだ。	No, not yet.	
 DATA_MAT2_MAT02_A2.PAC_3.6.0	town	エト	（しかたがない……カケルの\n言う通り、この街にいると\n黒い霧が来てしまう）	(Can't be helped... Kakeru's right. If we stay in this town, the Black Mist will reach us.)	
 DATA_MAT2_MAT02_A2.PAC_3.7.1	town	エト	（き、きたあ‼）	(H-here they come!!)	
-DATA_MAT2_MAT02_A2.PAC_3.7.3	town	カロン	私はこれから、ラビニアにいるルシフォンの\n軍勢をけ散らしに行ってくる。\n誰かこの女を引きとってくれいっ‼	I go now to scatter Lushifon's forces in Lavinia. Will someone not take this woman off my hands?!	
+DATA_MAT2_MAT02_A2.PAC_3.7.3	town	カロン	私はこれから、ラビニアにいるルシフォンの\n軍勢をけ散らしに行ってくる。\n誰かこの女を引きとってくれいっ‼	I go now to scatter Lushifon's forces in Lavinia. Someone take this woman off my hands, I say!!	
 DATA_MAT2_MAT02_A2.PAC_3.7.6	town	エト	わ、私が引き取るぞ‼	I-I'll take her!!	
 DATA_MAT2_MAT02_A2.PAC_3.7.7	town	カロン	お前はこの女の知り合いか？	Are you an acquaintance of this woman?	Are you an acquaintance of this woman?
 DATA_MAT2_MAT02_A2.PAC_3.7.9	town	カロン	むう、顔を見せてみろ……	Hmm, show me your face...	Hmm, show me your face...
@@ -112,7 +112,7 @@ DATA_MAT2_MAT02_A2.PAC_3.34.0	town	ネレイド	誰か、私達を仲間に\n加
 DATA_MAT2_MAT02_A2.PAC_3.35.0	town	ネレイド	あーあ……\n誰か、私達を仲間に\n加えてくれないかしら……。	Ahh... I wish someone would take us on as allies...	
 DATA_MAT2_MAT02_A2.PAC_3.36.1	town	ネレイド	私、がんばりますから……\n見捨てないでくださいね。	I'll do my best... so please don't abandon me.	
 DATA_MAT2_MAT02_A2.PAC_3.38.0	town	カルタス	お前がエトってやつかい？\n……俺様がつくった部隊を\n選んでくれたんだろ？	You the guy they call Eto? ...You picked the unit I put together, right?	
-DATA_MAT2_MAT02_A2.PAC_3.38.1	town	カルタス	この街を解放してくれた\n軍隊に参加できて、\n俺もうれしいぜ……	I'm glad to join the army that freed this town...	
+DATA_MAT2_MAT02_A2.PAC_3.38.1	town	カルタス	この街を解放してくれた\n軍隊に参加できて、\n俺もうれしいぜ……	Feels good to be joining the army that freed this town...	
 DATA_MAT2_MAT02_A2.PAC_3.38.2	town	カルタス	言っておくが、俺の剣の腕は\n一流だからな。	Let me tell you, my swordsmanship is first-rate.	Let me tell you, my swordsmanship is first-rate.
 DATA_MAT2_MAT02_A2.PAC_3.38.3	town	カルタス	ぼやぼやしてると、\nルシフォンの軍隊を俺一人で\nやっつけちまうかも\nしれないぜ……わっはっはっ‼	If you dawdle, I might just take out Lushifon's army all by myself... Wahahaha!!	
 DATA_MAT2_MAT02_A2.PAC_3.39.1	town	カルタス	早く出発しないと……\nルシフォンの軍隊が、また\nこの街を攻めにやってくるぜ。	If we don't hurry up and leave... Lushifon's army will come to attack this town again.	
@@ -164,7 +164,7 @@ DATA_MAT2_MAT02_A2.PAC_3.57.0	town	トルヘス	ネレイド隊は魔導師の�
 DATA_MAT2_MAT02_A2.PAC_3.58.0	town		そうかスケベ、ネレイド隊に\n決めるんだな……彼女には\n俺から連絡しておくぜ‼	Okay, you lech, so you're going with Nereid's Squad... I'll let her know myself!!	
 DATA_MAT2_MAT02_A2.PAC_3.61.0	town	ロットン	ひいいっ‼助けてくれえっ‼	Eeeek!! Save meee!!	
 DATA_MAT2_MAT02_A2.PAC_3.61.1	town	ロットン	……なんぢゃって？ルシフォンの\n軍隊は、お前らが追っ払った\nぢゃと？	...What's that? You lot drove off Lushifon's army?	
-DATA_MAT2_MAT02_A2.PAC_3.61.2	town	ロットン	ふわぁっふわぁっ……\nそうかそうか、ううむルシフォン\nの軍隊め、今度会ったら\nこのワシが退治してくれるわい。	Fwah fwah... I see, I see. Hmm, blasted Lushifon's army, next time I see 'em, I'll wipe 'em out myself!	
+DATA_MAT2_MAT02_A2.PAC_3.61.2	town	ロットン	ふわぁっふわぁっ……\nそうかそうか、ううむルシフォン\nの軍隊め、今度会ったら\nこのワシが退治してくれるわい。	Hoh hoh... I see, I see. Hmm, blasted Lushifon's army, next time I see 'em, I'll wipe 'em out myself!	
 DATA_MAT2_MAT02_A2.PAC_3.62.0	town	ロットン	ドラゴンナイトって、いい一族\nだと思ってたのにのう……	And here I thought the Dragon Knights were a fine clan...	
 DATA_MAT2_MAT02_A2.PAC_3.62.1	town	ロットン	ルシフォンは、本当に\nドラゴンナイトの\n一族なのぢゃろうか？	Is Lushifon really of the Dragon Knight clan?	
 DATA_MAT2_MAT02_A2.PAC_3.62.2	town	エト	違うな。	He isn't.	
@@ -202,7 +202,7 @@ DATA_MAT2_MAT02_A2.PAC_3.76.0	town	商人バイナナ	お、俺は見たぞ…�
 DATA_MAT2_MAT02_A2.PAC_3.76.1	town	商人バイナナ	黒い霧が街を包みだすと、\n人々は悲鳴を上げる間もなく\n石になってしまったんだ……\nぶるぶるぶる。	Once the Black Mist started engulfing the town, people turned to stone before they could even scream... Brrr, brrr, brrr.	
 DATA_MAT2_MAT02_A2.PAC_3.76.3	town	商人バイナナ	君もここから逃げた方がいい……\nもっとも、逃げる場所など\nないかもしれないけどな。	You'd better get away from here too... Not that there's anywhere left to run, maybe.	
 DATA_MAT2_MAT02_A2.PAC_3.77.0	town	商人バイナナ	レイモンド王はタケルとバーンを\n呼んで、なんとかしてもらおうと\n考えていたらしい……。	Seems the King of Raymond was planning to call on Takeru and Bahn to do something about it...	
-DATA_MAT2_MAT02_A2.PAC_3.77.1	town	商人バイナナ	しかし、そのタケルとバーンの\n住んでいる大陸は、とっくに\n黒い霧に包まれているって話だ。	But word is, the continent where Takeru and Bahn live was swallowed by the Black Mist long ago.	
+DATA_MAT2_MAT02_A2.PAC_3.77.1	town	商人バイナナ	しかし、そのタケルとバーンの\n住んでいる大陸は、とっくに\n黒い霧に包まれているって話だ。	But word is, the continent where Takeru and Bahn live has already been swallowed by the Black Mist.	
 DATA_MAT2_MAT02_A2.PAC_3.77.2	town	商人バイナナ	もう俺達を助けてくれる\n勇者はいない……要するに、\nどうすることもできない\nってことだな。	There are no heroes left to save us... In short, there's nothing anyone can do.	
 DATA_MAT2_MAT02_A2.PAC_3.78.0	town	商人バイナナ	俺は……ラビニアの街に\n行ってみるよ。	I... I'm gonna try going to Lavinia.	I... I'm gonna try going to the town of Lavinia.
 DATA_MAT2_MAT02_A2.PAC_3.78.1	town	商人バイナナ	この街に留まるより、\n生きのびられる可能性が\n高いような気がするんだ……\nじゃあな‼	I've got a feeling my chances of surviving are better there than if I stay in this town... See ya!!	

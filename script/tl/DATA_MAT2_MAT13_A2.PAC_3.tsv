@@ -138,7 +138,7 @@ DATA_MAT2_MAT13_A2.PAC_3.23.11	town	ナターシャ	そんなことまでカケ�
 DATA_MAT2_MAT13_A2.PAC_3.23.12	town	エト	その時の傷が……ほら、頭のここに。	The scar from that time... look, right here on my head.	The scar from that time... look, right here on my head.
 DATA_MAT2_MAT13_A2.PAC_3.23.13	town	ナターシャ	そ、その顔は……カ、カ、カ。	Th-that face... K-K-K...	Th-that face... K-K-K...
 DATA_MAT2_MAT13_A2.PAC_3.23.16	town	ナターシャ	だ、だめ‼兜をかぶらないで‼\nも、もう一度見せて‼	N-no!! Don't put your helmet back on!! L-let me see one more time!!	
-DATA_MAT2_MAT13_A2.PAC_3.23.17	town	エト	だめだ……誰かに見られたら、\n取り返しのつかないことに\nなってしまう。	No... If someone saw me, it would be beyond undoing.	
+DATA_MAT2_MAT13_A2.PAC_3.23.17	town	エト	だめだ……誰かに見られたら、\n取り返しのつかないことに\nなってしまう。	No... If anyone saw me, there'd be no turning back.	
 DATA_MAT2_MAT13_A2.PAC_3.23.19	town	エト	お、おい……ナターシャ⁉	H-hey... Natasha?!	
 DATA_MAT2_MAT13_A2.PAC_3.23.21	town	エト	し、しっかりしろ。	S-snap out of it!	
 DATA_MAT2_MAT13_A2.PAC_3.23.23	town	エト	しっかりするんだ、ナターシャ。	Come on, Natasha, snap out of it!	
@@ -265,7 +265,7 @@ DATA_MAT2_MAT13_A2.PAC_3.71.29	town	エト	なにいいいいいぃっ！	Whaaaa
 DATA_MAT2_MAT13_A2.PAC_3.71.30	town	サラ	ふっ、アンタはアタシを理解して\nいないようね。	Hmph, you don't seem to understand me at all.	
 DATA_MAT2_MAT13_A2.PAC_3.71.31	town	サラ	そこまで言われると、かえって\nぜひとも会ってみたくなるのが\nアタシの性分なのよ。	When someone goes that far to stop me, it just makes me want to meet her all the more. That's the kind of girl I am.	
 DATA_MAT2_MAT13_A2.PAC_3.71.32	town	エト	だ……だめだ！	N... no!	
-DATA_MAT2_MAT13_A2.PAC_3.71.33	town	サラ	……じゃあさっそく行かせて\nいただくわね！ほほほほほほっ！	...Well then, I'll be on my way right now! Ohohohohoho!	
+DATA_MAT2_MAT13_A2.PAC_3.71.33	town	サラ	……じゃあさっそく行かせて\nいただくわね！ほほほほほほっ！	...Well then, I'll be on my way right now! Oh ho ho ho ho ho!	
 DATA_MAT2_MAT13_A2.PAC_3.71.34	town	エト	だめだ！行ってはいけない！	No! You mustn't go!	
 DATA_MAT2_MAT13_A2.PAC_3.71.35	town	サラ	じゃあ理由を説明して。	Then explain why.	
 DATA_MAT2_MAT13_A2.PAC_3.71.36	town	エト	……せ、世界を救うためだ。	...T-to save the world.	
@@ -291,7 +291,7 @@ DATA_MAT2_MAT13_A2.PAC_3.74.5	town	ベイリット	ただ……ちょっとい�
 DATA_MAT2_MAT13_A2.PAC_3.74.6	town	エト	（……さて、今晩は彼女の動きに\n注意しないとな……）	(...Now, tonight I'll have to keep an eye on what she does...)	
 DATA_MAT2_MAT13_A2.PAC_3.76.0	town	エト	（見つけた！サラと……\nベイリットだっ！）	(Found them! Sara and... Bayrit!)	
 DATA_MAT2_MAT13_A2.PAC_3.77.0	town	カケル	……二人とも……\nケンカしないでよ。	...You two... don't fight, okay?	
-DATA_MAT2_MAT13_A2.PAC_3.77.2	town	サラ	ケンカなんかする理由は……\nありませんよね？\nベイリットさん。おほほほっ。	We have no reason... to fight, do we, Bayrit-san? Ohohoho.	
+DATA_MAT2_MAT13_A2.PAC_3.77.2	town	サラ	ケンカなんかする理由は……\nありませんよね？\nベイリットさん。おほほほっ。	We have no reason... to fight, do we, Bayrit-san? Oh ho ho.	
 DATA_MAT2_MAT13_A2.PAC_3.77.4	town	カケル	……二人とも……目が笑って\nないよ……。	...You two... your eyes aren't smiling...	
 DATA_MAT2_MAT13_A2.PAC_3.77.5	town	エト	（かろうじて……まにあったか。\nしかし、この後どうする？）	(Just barely... made it in time. But what do I do now?)	
 DATA_MAT2_MAT13_A2.PAC_3.77.6	town	サラ	じゃあ、おやすみなさい、\nカケルさん。	Well then, good night, Kakeru-san.	

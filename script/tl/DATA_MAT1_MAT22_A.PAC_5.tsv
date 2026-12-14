@@ -33,7 +33,7 @@ DATA_MAT1_MAT22_A.PAC_5.7.10	town	ナターシャ	エト……悲しくなるこ
 DATA_MAT1_MAT22_A.PAC_5.7.11	town	エト	さあナターシャ……みんながいる所に戻ろう。	Come, Natasha... Let's go back to the others.	
 DATA_MAT1_MAT22_A.PAC_5.7.13	town	エト	ナターシャ……わがままを言うな。	Natasha... Don't be selfish.	
 DATA_MAT1_MAT22_A.PAC_5.7.14	town	ナターシャ	最後のわがままなのに……聞いて\nくれないの？	It's my last selfish request... and you won't grant it?	
-DATA_MAT1_MAT22_A.PAC_5.7.16	town	エト	わかった……もう少しここにいよう。	Very well... I will stay here a little longer.	Very well... I will stay here a little longer.
+DATA_MAT1_MAT22_A.PAC_5.7.16	town	エト	わかった……もう少しここにいよう。	Very well... Let's stay here a little longer.	Very well... I will stay here a little longer.
 DATA_MAT1_MAT22_A.PAC_5.8.0	town	カケル	（まだ……やってる）	(They're... still at it.)	(They're... still at it.)
 DATA_MAT1_MAT22_A.PAC_5.8.1	town	ナターシャ	もう少しだけ……こうしていたい。	I want to stay like this... just a little longer.	I want to stay like this... just a little longer.
 DATA_MAT1_MAT22_A.PAC_5.8.3	town	ナターシャ	あなたの……心臓の音が聞こえる。	I can hear... your heartbeat.	
@@ -74,9 +74,9 @@ DATA_MAT1_MAT22_A.PAC_5.22.0	town	カルタス	よう、カケル……やっぱ
 DATA_MAT1_MAT22_A.PAC_5.22.1	town	カケル	違うってば。	I said no!	
 DATA_MAT1_MAT22_A.PAC_5.22.2	town	カルタス	はっはっはっ‼冗談だよ。	Hahaha!! Just kidding.	
 DATA_MAT1_MAT22_A.PAC_5.23.0	town	カルタス	俺は寝るぞ……ベッドで寝るぞ。	I'm gonna sleep... I'm gonna sleep in a bed.	I'm gonna sleep... I'm gonna sleep in a bed.
-DATA_MAT1_MAT22_A.PAC_5.24.0	town	カロン	カケル殿……我々の軍隊の\n強さには、きっとルシフォン\nだって驚いてるぞ。	Kakeru-dono... I bet even Lushifon is amazed at how strong our army is.	Master Kakeru... I bet even Lushifon is amazed at how strong our army is.
+DATA_MAT1_MAT22_A.PAC_5.24.0	town	カロン	カケル殿……我々の軍隊の\n強さには、きっとルシフォン\nだって驚いてるぞ。	Kakeru-dono... Surely even Lushifon is astonished at the strength of our army.	Master Kakeru... I bet even Lushifon is amazed at how strong our army is.
 DATA_MAT1_MAT22_A.PAC_5.24.1	town	カケル	ルシフォンが驚いているかは\nわからないけど、今まで一度も\n負けたことがないよね。	I don't know if Lushifon's amazed, but we haven't lost a single time so far, have we?	
-DATA_MAT1_MAT22_A.PAC_5.24.2	town	カロン	このままずっと勝ち続けたいもの\nだな。	I would like to keep on winning like this.	
+DATA_MAT1_MAT22_A.PAC_5.24.2	town	カロン	このままずっと勝ち続けたいもの\nだな。	May we keep on winning like this.	
 DATA_MAT1_MAT22_A.PAC_5.24.3	town	カロン	……そうすればきっと、\nルシフォンがいる場所にたどり\n着くことが出来るだろう。	...Then surely we shall be able to reach the place where Lushifon is.	
 DATA_MAT1_MAT22_A.PAC_5.25.0	town	カロン	カケル殿……ルシフォンと私と、\n……どっちが好きだ？	Kakeru-dono... Lushifon or me... which do you like better?	
 DATA_MAT1_MAT22_A.PAC_5.25.2	town	カロン	だから聞いておるのだ。\n……ルシフォンと私とどっちが\n好きかと。	That is why I am asking. ...Which do you like better, Lushifon or me?	
@@ -129,7 +129,7 @@ DATA_MAT1_MAT22_A.PAC_5.43.3	town	ビアンカ	いいえ、何も……見える
 DATA_MAT1_MAT22_A.PAC_5.43.4	town	カケル	西の景色はどうなんだろ？	How's the view to the west?	How's the view to the west?
 DATA_MAT1_MAT22_A.PAC_5.43.5	town	ビアンカ	黒い雲におおわれてますわ。\n……雨でも降ってるのかしら？	It is covered in black clouds. ...Perhaps it is raining there?	
 DATA_MAT1_MAT22_A.PAC_5.43.6	town	カケル	そ、それって……黒い霧じゃ\nない？	Th-that's... isn't that the Black Mist?	Th-that's... isn't that the Black Mist?
-DATA_MAT1_MAT22_A.PAC_5.43.7	town	ビアンカ	た、大変ですわ……また黒い霧が\n動き始めたのですね。	Oh, how terrible... So the Black Mist has started moving again.	Oh, how terrible... So the Black Mist has started moving again.
+DATA_MAT1_MAT22_A.PAC_5.43.7	town	ビアンカ	た、大変ですわ……また黒い霧が\n動き始めたのですね。	Th-this is terrible... So the Black Mist has started moving again.	Oh, how terrible... So the Black Mist has started moving again.
 DATA_MAT1_MAT22_A.PAC_5.44.0	town	ビアンカ	カケルさん、早くここを\n出発しませんと……	Kakeru-san, we must set out from here at once...	Kakeru, we must set out from here at once...
 DATA_MAT1_MAT22_A.PAC_5.44.1	town	ビアンカ	せっかくライムリン大陸に来た\nことがむだになってしまいますわ。	or coming all the way to the Limerin continent will have been for nothing.	
 DATA_MAT1_MAT22_A.PAC_5.45.0	town	ネクラマンサー	ぶつぶつぶつぶつ……。\nぶつぶつぶつぶつ……。	Mutter mutter mutter... Mutter mutter mutter...	
@@ -320,7 +320,7 @@ DATA_MAT1_MAT22_A.PAC_5.117.3	town	ベイリット	泣いてなんか……い�
 DATA_MAT1_MAT22_A.PAC_5.117.4	town	カケル	泣いてるよ……でもどうして泣いてるの？	You are crying... But why?	
 DATA_MAT1_MAT22_A.PAC_5.117.5	town	ベイリット	……どうして？どうしてって……\n自分でも……わからない……。	...Why? Why, you ask... I don't... know myself...	
 DATA_MAT1_MAT22_A.PAC_5.117.6	town	カケル	何か悲しい事があったんだね。	Something sad happened, didn't it?	
-DATA_MAT1_MAT22_A.PAC_5.117.7	town	ベイリット	悲しい事……？\nあれがあたしにとって悲しい事……？	Something sad...? That was something sad for me...?	
+DATA_MAT1_MAT22_A.PAC_5.117.7	town	ベイリット	悲しい事……？\nあれがあたしにとって悲しい事……？	Something sad...? That... was something sad, for me...?	
 DATA_MAT1_MAT22_A.PAC_5.117.8	town	カケル	あれってもしかして……？	By "that," do you mean...?	
 DATA_MAT1_MAT22_A.PAC_5.117.9	town	ベイリット	ち、違うっ‼あたしはあの方が……‼	N-no!! It's my lord I...!!	
 DATA_MAT1_MAT22_A.PAC_5.117.10	town	カケル	ねえねえ、どうしちゃったの？	Hey, hey, what's wrong?	
@@ -370,7 +370,7 @@ DATA_MAT1_MAT22_A.PAC_5.121.13	town	マルレーネ	でも……カケルさん�
 DATA_MAT1_MAT22_A.PAC_5.121.14	town	カケル	うん。僕だってマルレーネの事好きだよ。\nナターシャとは違う“好き”なんだ。	Yeah. I like you too, Marlene. It's a different kind of "like" than with Natasha.	
 DATA_MAT1_MAT22_A.PAC_5.121.15	town	マルレーネ	結論ばかりをあせる必要はありません。\nその途中の方が大切な事もあるのです。	There is no need to rush to a conclusion. Sometimes the journey there matters more.	
 DATA_MAT1_MAT22_A.PAC_5.121.16	town	カケル	む、難しい事はよく分かんないけど、	I-I don't really get the hard stuff, but	
-DATA_MAT1_MAT22_A.PAC_5.121.17	town	カケル	マルレーネも僕の事\n好きって言ってくれたし……。\nよかった。	Marlene said she likes me too... so I'm glad.	
+DATA_MAT1_MAT22_A.PAC_5.121.17	town	カケル	マルレーネも僕の事\n好きって言ってくれたし……。\nよかった。	you said you like me too, Marlene... so I'm glad.	
 DATA_MAT1_MAT22_A.PAC_5.122.0	town	カケル	ねえ、前から気になっていたんだけどさ。	Hey, there's something I've been wondering about for a while.	
 DATA_MAT1_MAT22_A.PAC_5.122.1	town	カケル	ビアンカって……\n自分がお姫様なのが嫌なの？	Bianca... do you hate being a princess?	
 DATA_MAT1_MAT22_A.PAC_5.122.2	town	ビアンカ	……どうしてそんな事を？	...Why do you ask that?	
@@ -394,7 +394,7 @@ DATA_MAT1_MAT22_A.PAC_5.124.2	town	ビアンカ	知ったような事は言わ�
 DATA_MAT1_MAT22_A.PAC_5.124.3	town	ビアンカ	そ、そんな事はわかっているんです！\nだから……っ‼	I-I know that already! That's why...!!	
 DATA_MAT1_MAT22_A.PAC_5.124.4	town	ビアンカ	……だから……余計に苦しいのよ……。	...That's why... it hurts all the more...	
 DATA_MAT1_MAT22_A.PAC_5.125.0	town	カケル	元気を出してよビアンカ。	Cheer up, Bianca.	
-DATA_MAT1_MAT22_A.PAC_5.125.1	town	カケル	ごめん、確かに僕は君の事を\nちゃんとわかっていないよ。	Sorry, you're right that I don't really understand you.	
+DATA_MAT1_MAT22_A.PAC_5.125.1	town	カケル	ごめん、確かに僕は君の事を\nちゃんとわかっていないよ。	Sorry, it's true I don't really understand you.	
 DATA_MAT1_MAT22_A.PAC_5.125.2	town	カケル	……だからなぐさめの言葉なんか\nかけられないけど……。	...So I can't say anything to comfort you, but...	
 DATA_MAT1_MAT22_A.PAC_5.125.3	town	カケル	たった一つだけ、\n僕にも言える事があるよ。	There's just one thing even I can say.	
 DATA_MAT1_MAT22_A.PAC_5.125.4	town	ビアンカ	……言える事？	...One thing you can say?	
@@ -417,10 +417,10 @@ DATA_MAT1_MAT22_A.PAC_5.126.8	town	クラリス	A：石にされたみんなの�
 DATA_MAT1_MAT22_A.PAC_5.127.0	town	カケル	石にされたみんなのためさ。	For everyone who got turned to stone.	
 DATA_MAT1_MAT22_A.PAC_5.127.1	town	カケル	僕のお父さんもお母さんも……\nセイルのお父さんも……\nみーんな石になっちゃったからね。	My dad and mom... Seil's dad too... they all got turned to stone.	
 DATA_MAT1_MAT22_A.PAC_5.127.2	town	クラリス	そうか……私の家族もルシフォン軍に\n全滅させられてしまった……。	I see... my family was wiped out by Lushifon's army too...	
-DATA_MAT1_MAT22_A.PAC_5.127.3	town	カケル	そうだったね……。	Oh yeah, that's right...	Oh yeah, that's right...
+DATA_MAT1_MAT22_A.PAC_5.127.3	town	カケル	そうだったね……。	Yeah... I remember...	Oh yeah, that's right...
 DATA_MAT1_MAT22_A.PAC_5.127.4	town	クラリス	だから、絶対ルシフォンが許せないんだっ‼	That's why I'll never forgive Lushifon!!	
 DATA_MAT1_MAT22_A.PAC_5.127.6	town	クラリス	あんなに平和だった村は、もう戻りはしない。\nでも……でも‼	Our village was so peaceful, and it'll never come back. But... but!!	
-DATA_MAT1_MAT22_A.PAC_5.127.7	town	カケル	クラリス、もう泣かないで‼\n僕も一緒にがんばるから……ね？	Clarice, don't cry anymore!! I'll do my best with you... okay?	
+DATA_MAT1_MAT22_A.PAC_5.127.7	town	カケル	クラリス、もう泣かないで‼\n僕も一緒にがんばるから……ね？	Clarice, don't cry anymore!! I'll keep fighting right alongside you... okay?	
 DATA_MAT1_MAT22_A.PAC_5.127.8	town	クラリス	ありがとう……カケル。\nカケルがいてくれると、心強いよ。	Thanks... Kakeru. Having you around makes me feel stronger.	
 DATA_MAT1_MAT22_A.PAC_5.127.9	town	カケル	ほんと……？	Really...?	
 DATA_MAT1_MAT22_A.PAC_5.127.10	town	クラリス	うん……。\n一緒にいよう……な。	Yeah... Let's stick together... okay?	
@@ -453,7 +453,7 @@ DATA_MAT1_MAT22_A.PAC_5.131.2	town	メイフェア	そうですか……私の�
 DATA_MAT1_MAT22_A.PAC_5.131.4	town	メイフェア	だから絶対ルシフォンが許せないのです‼	That is why I will never forgive Lushifon!!	
 DATA_MAT1_MAT22_A.PAC_5.131.5	town	カケル	メイフェア……。	Mayfair...	
 DATA_MAT1_MAT22_A.PAC_5.131.6	town	メイフェア	あんなに平和だった村はもう戻らない……。\nでも……でも‼	Our village was so peaceful, and it will never come back... But... but!!	
-DATA_MAT1_MAT22_A.PAC_5.131.7	town	カケル	メイフェア、もう泣かないで‼\n僕も一緒にがんばるから……ね？	Mayfair, don't cry anymore!! I'll do my best with you... okay?	
+DATA_MAT1_MAT22_A.PAC_5.131.7	town	カケル	メイフェア、もう泣かないで‼\n僕も一緒にがんばるから……ね？	Mayfair, don't cry anymore!! I'll keep fighting right alongside you... okay?	
 DATA_MAT1_MAT22_A.PAC_5.131.8	town	メイフェア	ありがとう……カケルさん。\nカケルさんがいてくれると心強いです。	Thank you... Kakeru-san. Having you here makes me feel stronger.	
 DATA_MAT1_MAT22_A.PAC_5.131.10	town	メイフェア	うん……。\n一緒にいてください……ね。	Yes... Please stay with me... all right?	
 DATA_MAT1_MAT22_A.PAC_5.131.11	town	カケル	（僕もがんばるぞ‼\nメイフェアをもう泣かすもんかっ‼）	(I'm gonna do my best!! I won't let Mayfair cry ever again!!)	
@@ -480,7 +480,7 @@ DATA_MAT1_MAT22_A.PAC_5.134.8	town	ジーナ	うん‼もっちろんよ‼	Yeah
 DATA_MAT1_MAT22_A.PAC_5.135.0	town	ジーナ	ね？けっこういい所でしょう。	See? Pretty nice spot, right?	
 DATA_MAT1_MAT22_A.PAC_5.135.1	town	カケル	へえ……こんな所があったのかあ。	Wow... I didn't know there was a place like this.	
 DATA_MAT1_MAT22_A.PAC_5.136.0	town	ジーナ	さあさあ、お弁当広げて……ほら。	C'mon, c'mon, let's spread out the lunch... there.	
-DATA_MAT1_MAT22_A.PAC_5.137.0	town	カケル	へえ……すごいや。\nかやくご飯のおにぎりだね。	Wow... amazing. Firecracker rice balls!	
+DATA_MAT1_MAT22_A.PAC_5.137.0	town	カケル	へえ……すごいや。\nかやくご飯のおにぎりだね。	Wow... amazing. Rice balls with all the fixings!	
 DATA_MAT1_MAT22_A.PAC_5.137.1	town	ジーナ	へへへぇ。おいしそうでしょ？	Heh heh heh. Looks yummy, right?	
 DATA_MAT1_MAT22_A.PAC_5.138.0	town	カケル	うん……ばくばく……おいひい……\nごくん……よ。	Yeah... munch munch... 's good... gulp... really.	
 DATA_MAT1_MAT22_A.PAC_5.138.1	town	ジーナ	よかった……まだまだあるのよ。\nどんどん食べてね。	I'm so glad... There's lots more. Eat up!	
@@ -546,11 +546,11 @@ DATA_MAT1_MAT22_A.PAC_5.145.1	town	セイラ	あら……そう？	Oh... is it?
 DATA_MAT1_MAT22_A.PAC_5.145.2	town	カケル	うん……だって最初はエトの事が\n好きなのかと思っていたもの。	Yeah... 'cause at first I thought you liked Eto.	
 DATA_MAT1_MAT22_A.PAC_5.145.3	town	セイラ	私はあんな不まじめな人より……	Rather than a frivolous man like him...	
 DATA_MAT1_MAT22_A.PAC_5.145.4	town	セイラ	やっぱり男はまじめでなくっちゃね‼	A man has to be serious, after all!!	
-DATA_MAT1_MAT22_A.PAC_5.145.5	town	カケル	ま、まあ……エトは確かに\n不まじめなところがあるけど……。	W-well... Eto does have his frivolous side...	
+DATA_MAT1_MAT22_A.PAC_5.145.5	town	カケル	ま、まあ……エトは確かに\n不まじめなところがあるけど……。	W-well... Eto does fool around sometimes...	
 DATA_MAT1_MAT22_A.PAC_5.145.6	town	セイラ	カケルもナターシャとつき合ったら？	Kakeru, why don't you go out with Natasha too?	
 DATA_MAT1_MAT22_A.PAC_5.145.7	town	カケル	な、なんでナターシャなんだよ⁉\n僕はマルレーネがいいのっ‼	Wh-why Natasha?! I want Marlene!!	
 DATA_MAT1_MAT22_A.PAC_5.145.8	town	セイラ	またまたうそ言っちゃって……。	Oh, there you go, fibbing again...	
-DATA_MAT1_MAT22_A.PAC_5.145.9	town	セイラ	でもマルレーネにしてもナターシャにしても\n私達以上には仲良くなれないわよ。\nおっほっほっほっ‼	But whether it's Marlene or Natasha, you'll never get closer than we are. Ohohohoho!!	
+DATA_MAT1_MAT22_A.PAC_5.145.9	town	セイラ	でもマルレーネにしてもナターシャにしても\n私達以上には仲良くなれないわよ。\nおっほっほっほっ‼	But whether it's Marlene or Natasha, you'll never get closer than we are. Oh ho ho ho!!	
 DATA_MAT1_MAT22_A.PAC_5.146.0	town	カケル	お似合いのカップルだね。	You two make a great couple.	
 DATA_MAT1_MAT22_A.PAC_5.146.1	town	セイラ	ありがと、カケル。	Thanks, Kakeru.	
 DATA_MAT1_MAT22_A.PAC_5.146.2	town	カケル	ねえねえ、ロイドンとどんな事を話すの？	Hey, hey, what do you and Roydon talk about?	

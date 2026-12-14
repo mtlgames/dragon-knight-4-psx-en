@@ -31,7 +31,7 @@ DATA_MAT1_MAT23_A.PAC_3.5.1	town	サラ	その時どうしてあなたの名前�
 DATA_MAT1_MAT23_A.PAC_3.5.2	town	カケル	あっ……！そ、それじゃあ⁉	Ah...! Th-then that means...?!	
 DATA_MAT1_MAT23_A.PAC_3.5.3	town	サラ	ベイリット……魔族の格闘士……。	Bayrit... demon martial artist...	
 DATA_MAT1_MAT23_A.PAC_3.5.4	town	サラ	ハーディスと同じくルシフォンの配下が一人。\nあの島でアタシにそう名乗ったのは、\nアンタだったわよね？	One of Lushifon's underlings, same as Hardis. That's what you called yourself to me on that island, wasn't it?	
-DATA_MAT1_MAT23_A.PAC_3.6.0	town	ベイリット	もう……終わりね。ロイドン……あたしは\nたぶん……いえ、きっと……。	It's... over, then. Roydon... I probably... no, surely...	
+DATA_MAT1_MAT23_A.PAC_3.6.0	town	ベイリット	もう……終わりね。ロイドン……あたしは\nたぶん……いえ、きっと……。	It's... over, then. Roydon... I think I... no, I know I...	
 DATA_MAT1_MAT23_A.PAC_3.7.0	town	サラ	……さあ、なんとか言ったらどうなの、\nスパイさん‼	...Well? Why don't you say something, Miss Spy!!	
 DATA_MAT1_MAT23_A.PAC_3.7.1	town	ベイリット	ふ、ふふ……そうよ。その女の言う通り……。	Heh, heh heh... That's right. It's just as that woman says...	
 DATA_MAT1_MAT23_A.PAC_3.7.2	town	カケル	ベ、ベイリット！	B-Bayrit!	
@@ -50,7 +50,7 @@ DATA_MAT1_MAT23_A.PAC_3.9.6	town	ベイリット	ぐ……！	Ngh...!
 DATA_MAT1_MAT23_A.PAC_3.9.8	town	エト	ベイリット……今ならまだ間に\nあう。自分の心に正直になれ！	Bayrit... it's not too late yet. Be honest with your own heart!	
 DATA_MAT1_MAT23_A.PAC_3.9.9	town	エト	我々とともに……ルシフォンと\n闘ってくれ！	Join us... and fight Lushifon!	
 DATA_MAT1_MAT23_A.PAC_3.9.10	town	ベイリット	そんな……。	But...	
-DATA_MAT1_MAT23_A.PAC_3.9.11	town	ベイリット	そんなこと……。	Something like that...	
+DATA_MAT1_MAT23_A.PAC_3.9.11	town	ベイリット	そんなこと……。	How could I...	
 DATA_MAT1_MAT23_A.PAC_3.9.13	town	ベイリット	出来るわけがないっ‼	I could never do it!!	
 DATA_MAT1_MAT23_A.PAC_3.9.14	town	ロイドン	ベイリットっ！	Bayrit!	
 DATA_MAT1_MAT23_A.PAC_3.9.15	town	ベイリット	うるさいっ‼\nあたしは……あたしが愛したのは\n……ルシフォン様だ！	Shut up!! I... the one I loved... is Lushifon-sama!	
@@ -67,15 +67,15 @@ DATA_MAT1_MAT23_A.PAC_3.14.0	town	マルレーネ	ベイリット……！\n…�
 DATA_MAT1_MAT23_A.PAC_3.14.1	town	ベイリット	うるさ……っ！……に……を\n取られて……るかっ！	Shut... up...! ...As if... I'd let... be taken... from me...!	
 DATA_MAT1_MAT23_A.PAC_3.15.0	town	カケル	やめるんだ、マルレーネ。\nベイリットぉっ！	Stop it, Marlene. Bayrit!	
 DATA_MAT1_MAT23_A.PAC_3.16.0	town	ベイリット	ふふ……いい所に来たわね、\nカケル。最後だから教えて\nあげるわ。この女もあたしと……	Heh heh... you came at a good time, Kakeru. Since this is the end, I'll tell you. This woman, like me, is...	
-DATA_MAT1_MAT23_A.PAC_3.16.1	town	マルレーネ	……‼黙れぇっ！	...!! Silence!	
+DATA_MAT1_MAT23_A.PAC_3.16.1	town	マルレーネ	……‼黙れぇっ！	...!! Shut up!	
 DATA_MAT1_MAT23_A.PAC_3.16.2	town	エト	マルレーネ……何を⁉	Marlene... what are you...?!	
 DATA_MAT1_MAT23_A.PAC_3.16.3	town	ベイリット	がっ……はっ⁉イ……あ……‼	Gah... hah?! I... ah...!!	
 DATA_MAT1_MAT23_A.PAC_3.16.4	town	サラ	マ、マルレーネ⁉\n（なぜアタシより強い魔法を……⁉）	M-Marlene?! (How is her magic stronger than mine...?!)	
 DATA_MAT1_MAT23_A.PAC_3.16.5	town	カケル	ベ……ベイリットーーーーーっ‼	B... BAYRIT!!	
 DATA_MAT1_MAT23_A.PAC_3.17.0	town	ロイドン	ベイリット‼しっかりするんだ‼\n死んじゃいけないっ‼	Bayrit!! Hang in there!! You can't die!!	
-DATA_MAT1_MAT23_A.PAC_3.17.1	town	ベイリット	ロ……イ……。	Ro... y...	
+DATA_MAT1_MAT23_A.PAC_3.17.1	town	ベイリット	ロ……イ……。	Roy... d...	
 DATA_MAT1_MAT23_A.PAC_3.17.2	town	ベイリット	あ……あい……。	I... lo...	
-DATA_MAT1_MAT23_A.PAC_3.17.3	town	ロイドン	ベイリッ……ト……？	Bayri...t...?	
+DATA_MAT1_MAT23_A.PAC_3.17.3	town	ロイドン	ベイリッ……ト……？	Bay... rit...?	
 DATA_MAT1_MAT23_A.PAC_3.17.4	town	ロイドン	お、おい、ベイリット‼返事をしてくれ‼\nベイリットーっ‼	H-hey, Bayrit!! Answer me!! Bayrit!!	
 DATA_MAT1_MAT23_A.PAC_3.17.5	town	ロイドン	何も……何も殺す事はなかったでしょう⁉\nたとえ彼女が魔族であっても……\n魔族であったとしても……‼	There was... there was no need to kill her, was there?! Even if she was a demon... even if she was a demon...!!	
 DATA_MAT1_MAT23_A.PAC_3.17.7	town	セイル	し、死んじゃったの……？	Sh-she's dead...?	
@@ -95,7 +95,7 @@ DATA_MAT1_MAT23_A.PAC_3.22.2	town	カケル	セイル、変な事を言わない
 DATA_MAT1_MAT23_A.PAC_3.22.4	town	セイル	へえ……カケルって、ナターシャ\nからお守りをもらってるんだ。	Huh... so Natasha gave you a charm, Kakeru.	
 DATA_MAT1_MAT23_A.PAC_3.23.0	town	セイル	寝られないなあ……。	I can't sleep...	I can't sleep...
 DATA_MAT1_MAT23_A.PAC_3.24.0	town	マルレーネ	は、離して下さいっ‼	L-let go of me!!	
-DATA_MAT1_MAT23_A.PAC_3.24.1	town	エト	だめだっ！……君は同じことを繰り返す\nつもりなのかっ⁉	No! ...Do you intend to repeat the same thing again?!	
+DATA_MAT1_MAT23_A.PAC_3.24.1	town	エト	だめだっ！……君は同じことを繰り返す\nつもりなのかっ⁉	No! ...Are you going to do the same thing all over again?!	
 DATA_MAT1_MAT23_A.PAC_3.24.2	town	マルレーネ	あなたには関係のないことです‼	This has nothing to do with you!!	
 DATA_MAT1_MAT23_A.PAC_3.24.3	town	エト	そうはいくか、\n仲間の命がかかっているんだ‼	Like I'd let it go, when our comrades' lives are at stake!!	
 DATA_MAT1_MAT23_A.PAC_3.24.4	town	カケル	エト、マルレーネをいじめないでよ。	Eto, stop picking on Marlene.	Eto, stop picking on Marlene.
@@ -118,15 +118,15 @@ DATA_MAT1_MAT23_A.PAC_3.26.8	town	エト	……しかしカケルがいなくな
 DATA_MAT1_MAT23_A.PAC_3.26.10	town	エト	いいかカケル、私達はルシフォン\nの目の前にいるようなものだぞ。	Listen, Kakeru. We're practically standing right in front of Lushifon.	
 DATA_MAT1_MAT23_A.PAC_3.26.11	town	エト	……次の闘いがどんなに厳しいか、\n想像できるではないか。	...Surely you can imagine how fierce the next battle will be.	
 DATA_MAT1_MAT23_A.PAC_3.26.13	town	エト	お前がいなければ、戦力は\n半げんするだろう……。	Without you, our fighting strength would be cut in half...	
-DATA_MAT1_MAT23_A.PAC_3.26.14	town	エト	みんなお前の事が好きなんだぞ？\nそのお前がいなくなれば精神的\nにもダメージを受ける。	Everyone likes you, you know? If you disappeared, it would hit them hard in spirit, too.	
-DATA_MAT1_MAT23_A.PAC_3.26.15	town	エト	……残る仲間の中には、\nナターシャだっているのだぞ。	...And among the comrades left behind is Natasha.	
+DATA_MAT1_MAT23_A.PAC_3.26.14	town	エト	みんなお前の事が好きなんだぞ？\nそのお前がいなくなれば精神的\nにもダメージを受ける。	Everyone loves you, you know? If you were gone, it would be a blow to their spirits, too.	
+DATA_MAT1_MAT23_A.PAC_3.26.15	town	エト	……残る仲間の中には、\nナターシャだっているのだぞ。	...And Natasha is one of the comrades you'd be leaving behind.	
 DATA_MAT1_MAT23_A.PAC_3.26.17	town	エト	今はマルレーネの事は忘れて……\nお前はここに残るんだ。	Forget about Marlene for now... You're staying here.	
 DATA_MAT1_MAT23_A.PAC_3.26.19	town	エト	心配するな……お前はまた、\nマルレーネに会うことが出来る\n……必ずな。	Don't worry... You will see Marlene again... I promise you.	
 DATA_MAT1_MAT23_A.PAC_3.27.0	town	エト	だめだ……ここを出る時は、\nみんなと一緒だ。	No... when we leave here, we leave together.	
 DATA_MAT1_MAT23_A.PAC_3.28.0	town	エト	カケル……\nそんなに出発したいのか？	Kakeru... do you want to set out that badly?	Kakeru... do you want to set out that badly?
 DATA_MAT1_MAT23_A.PAC_3.29.0	town	カケル	お願いだよ、エト……。	Please, Eto...	Please, Eto...
 DATA_MAT1_MAT23_A.PAC_3.29.2	town	エト	わかった……もう少し休んだ方が\nいいとは思うが、あまりのんびり\nしてると黒い霧がやって来る\nだろうしな。	All right... I think we should rest a little longer, but if we dawdle too much, the Black Mist will catch up to us.	
-DATA_MAT1_MAT23_A.PAC_3.29.3	town	エト	よーし、みんな聞いてくれ‼\n……この街を出て東に行けば、\nお待ちかねのライムリン王国だ‼	All right, everyone, listen up!! ...Leave this town and head east, and the Kingdom of Limerin you've all been waiting for lies ahead!!	
+DATA_MAT1_MAT23_A.PAC_3.29.3	town	エト	よーし、みんな聞いてくれ‼\n……この街を出て東に行けば、\nお待ちかねのライムリン王国だ‼	All right, everyone, listen up!! ...Head east out of this town, and you'll reach the Kingdom of Limerin you've all been waiting for!!	
 DATA_MAT1_MAT23_A.PAC_3.29.4	town	エト	……やつらをやっつけ、\nルシフォンがいる城へ一気に\n攻め込むぞ‼	...We'll crush them and storm the castle where Lushifon waits in one fell swoop!!	
 DATA_MAT1_MAT23_A.PAC_3.30.1	town	カケル	ナターシャ、今日はエトと一緒じゃないんだ。	Natasha, you're not with Eto today.	Natasha, you're not with Eto today.
 DATA_MAT1_MAT23_A.PAC_3.30.2	town	ナターシャ	そんなにエトと一緒にいて欲しい？	You want me to be with Eto that badly?	
@@ -135,7 +135,7 @@ DATA_MAT1_MAT23_A.PAC_3.30.4	town	ナターシャ	ふふふっ……。	Hee hee.
 DATA_MAT1_MAT23_A.PAC_3.30.5	town	カケル	何がおかしいんだよう。	What's so funny?	
 DATA_MAT1_MAT23_A.PAC_3.30.6	town	ナターシャ	ごめんなさい……気を悪くしたかしら？	I'm sorry... did I upset you?	I'm sorry... did I upset you?
 DATA_MAT1_MAT23_A.PAC_3.30.8	town	カケル	ううん、してない。	Nope, you didn't.	Nope, you didn't.
-DATA_MAT1_MAT23_A.PAC_3.30.9	town	ナターシャ	カケルって、ユリシーズの街で会った時より\n……ずっと大人になったわね。	Kakeru, you've grown up so much... since we met in Ulysses.	
+DATA_MAT1_MAT23_A.PAC_3.30.9	town	ナターシャ	カケルって、ユリシーズの街で会った時より\n……ずっと大人になったわね。	Kakeru, you've grown up so much... since that time in Ulysses.	
 DATA_MAT1_MAT23_A.PAC_3.30.10	town	ナターシャ	ううん、大人って言うか……たくましい青年\nって感じだわ。	No, not "grown up" exactly... more like a strong young man.	
 DATA_MAT1_MAT23_A.PAC_3.30.11	town	カケル	ナターシャだってきれいになったよ。	You've gotten really pretty too, Natasha.	You've gotten really pretty too, Natasha.
 DATA_MAT1_MAT23_A.PAC_3.30.12	town	ナターシャ	やだ……しゃこうじれいみたいな言い方を\nしないで。	Oh, stop... don't say it like some empty compliment.	
@@ -165,7 +165,7 @@ DATA_MAT1_MAT23_A.PAC_3.36.0	town	カルタス	うーん……だめだ。	Hmmm.
 DATA_MAT1_MAT23_A.PAC_3.36.1	town	カケル	なんだ、カルタス……寝てるのか\nと思った。	Oh, Cartas... I thought you were asleep.	Oh, Cartas... I thought you were asleep.
 DATA_MAT1_MAT23_A.PAC_3.36.2	town	カルタス	寝られないんだよ、これが。\nついにライムリン王国にたどり\n着けると思うと興奮しちまってさ。	I can't sleep, is the thing. Thinking we're finally gonna reach the Kingdom of Limerin's got me all fired up.	
 DATA_MAT1_MAT23_A.PAC_3.37.0	town	カルタス	寝たいけど……寝られない。	I wanna sleep... but I can't.	I wanna sleep... but I can't.
-DATA_MAT1_MAT23_A.PAC_3.38.0	town	カロン	カケル殿……私は興奮しておるぞ。	Kakeru-dono... I am so excited.	Master Kakeru... I am so excited.
+DATA_MAT1_MAT23_A.PAC_3.38.0	town	カロン	カケル殿……私は興奮しておるぞ。	Kakeru-dono... my blood is stirring.	Master Kakeru... I am so excited.
 DATA_MAT1_MAT23_A.PAC_3.38.1	town	カロン	ついにルシフォンと闘うことが\n出来る……今までのくろうが、\nこれでむくわれるというものだな。	At last I can fight Lushifon... All my hardships until now shall finally be rewarded.	
 DATA_MAT1_MAT23_A.PAC_3.38.2	town	カケル	ゆだんしちゃだめだよ……喜ぶ\nのはルシフォンを倒して、平和な\n世の中になった時にしようよ。	Don't let your guard down... Let's save the celebrating for when we've beaten Lushifon and the world's at peace.	
 DATA_MAT1_MAT23_A.PAC_3.38.3	town	カロン	うむ、カケル殿……ルシフォンを\n倒したら、言いたい事があるのだ。	Indeed, Kakeru-dono... Once Lushifon is defeated, there is something I wish to tell you.	
@@ -185,11 +185,11 @@ DATA_MAT1_MAT23_A.PAC_3.43.3	town	ゴロンゴン	知らん。	Dunno.	Dunno.
 DATA_MAT1_MAT23_A.PAC_3.44.0	town	ゴロンゴン	バナナ屋さんだ……ごっくん。	A banana seller... *gulp*.	A banana seller... *gulp*.
 DATA_MAT1_MAT23_A.PAC_3.45.0	town	パンドラ	カケル、なんか落ち着かないわ。\n……この街の東には、ライムリン\n王国があるのよね。	Kakeru, I just can't settle down. ...The Kingdom of Limerin is east of this town, isn't it.	
 DATA_MAT1_MAT23_A.PAC_3.45.1	town	カケル	パンドラと最初に会ったのは……\n確かシーボーズの港街だったよね。	The first time I met you, Pandora... it was in the port town of Seaboze, right?	The first time I met you, Pandora... it was in the port town of Seaboze, right?
-DATA_MAT1_MAT23_A.PAC_3.45.2	town	パンドラ	そう、私はそこで酔っ払い相手に\n商売をしてたのよ……今から\n考えると、ウソみたいな話だわ。	Right, I did business with drunks there... Looking back, it's hard to believe.	Right, I did business with drunks there... Looking back, it's hard to believe.
+DATA_MAT1_MAT23_A.PAC_3.45.2	town	パンドラ	そう、私はそこで酔っ払い相手に\n商売をしてたのよ……今から\n考えると、ウソみたいな話だわ。	Right, I used to serve drinks to drunks there... Looking back now, it's hard to believe.	Right, I did business with drunks there... Looking back, it's hard to believe.
 DATA_MAT1_MAT23_A.PAC_3.45.3	town	カケル	パンドラも強くなったよね。\n……びっくりしちゃったよ。	You've gotten strong too, Pandora. ...It totally surprised me.	
 DATA_MAT1_MAT23_A.PAC_3.45.5	town	パンドラ	カケルのおかげよ……私を仲間に\n入れてくれたんだから。	It's all thanks to you, Kakeru... for letting me join the group.	It's all thanks to you, Kakeru... for letting me join the group.
 DATA_MAT1_MAT23_A.PAC_3.46.0	town	パンドラ	もう少しでパパのかたきが\n討てるのね……。	Soon I'll finally be able to avenge my papa...	Soon I'll finally be able to avenge my papa...
-DATA_MAT1_MAT23_A.PAC_3.47.0	town	メイフェア	カケルさん……いよいよ決戦\nですね。	Kakeru-san... the final battle is finally here.	
+DATA_MAT1_MAT23_A.PAC_3.47.0	town	メイフェア	カケルさん……いよいよ決戦\nですね。	Kakeru-san... at last, the final battle is upon us.	
 DATA_MAT1_MAT23_A.PAC_3.47.1	town	カケル	ルシフォンを倒したら、\nメイフェアともお別れだ。	Once we defeat Lushifon, it'll be goodbye to you too, Mayfair.	Once we defeat Lushifon, it'll be goodbye to you too, Mayfair.
 DATA_MAT1_MAT23_A.PAC_3.47.3	town	メイフェア	私、ルシフォンを倒したら\nトリアノンの村に戻ります……。\nカケルさんはどうするんですか？	Once Lushifon is defeated, I will go back to Trianon... What will you do, Kakeru-san?	
 DATA_MAT1_MAT23_A.PAC_3.47.4	town	カケル	僕もミネルバ大陸に戻るよ。	I'm going back to the Minerva continent too.	I'm going back to the Minerva continent too.
@@ -201,7 +201,7 @@ DATA_MAT1_MAT23_A.PAC_3.49.0	town	メイフェア	エトさんって……女性
 DATA_MAT1_MAT23_A.PAC_3.49.1	town	カケル	ルシフォンを倒した後に、\n思い切ってエトに告白して\nみたら？	Why not work up the nerve and confess to Eto after we beat Lushifon?	
 DATA_MAT1_MAT23_A.PAC_3.49.2	town	メイフェア	ルシフォンを倒した後じゃ\nだめです……クラリスの無事を\n確認してから告白してみます。	After defeating Lushifon won't do... I'll confess once I've made sure Clarice is safe.	
 DATA_MAT1_MAT23_A.PAC_3.50.0	town	メイフェア	クラリスも……ライムリン王国の\nどこかにいるのかしら？	I wonder if Clarice... is somewhere in the Kingdom of Limerin too?	I wonder if Clarice... is somewhere in the Kingdom of Limerin too?
-DATA_MAT1_MAT23_A.PAC_3.51.0	town	クラリス	ようカケル……いよいよ決戦だな。	Hey, Kakeru... the final battle's finally here.	
+DATA_MAT1_MAT23_A.PAC_3.51.0	town	クラリス	ようカケル……いよいよ決戦だな。	Hey, Kakeru... it's finally showdown time, huh?	
 DATA_MAT1_MAT23_A.PAC_3.51.1	town	クラリス	準備はばっちりだぜ……弓のツル\nも張り替えたし、新しい矢も\nたくさん用意したんだ。	I'm all set... I restrung my bow and got lots of new arrows ready, too.	
 DATA_MAT1_MAT23_A.PAC_3.51.2	town	カケル	クラリス……脚が震えてるよ。	Clarice... your legs are shaking.	Clarice... your legs are shaking.
 DATA_MAT1_MAT23_A.PAC_3.51.3	town	クラリス	ば、ばっかやろう。\n……武者震いだよ。	Y-you idiot. ...I'm shaking with excitement.	
@@ -255,8 +255,8 @@ DATA_MAT1_MAT23_A.PAC_3.66.8	town	ロイドン	ああ……セイラ……‼	Ah
 DATA_MAT1_MAT23_A.PAC_3.67.0	town	セイラ	ああ……ロイドン……好きよ……。	Ah... Roydon... I love you...	
 DATA_MAT1_MAT23_A.PAC_3.68.0	town	ロザリンド	ねえ、ルシフォンを倒したら、\nセイルはどうするのかな？	Hey, what do you think Seil will do after we defeat Lushifon?	Hey, what do you think Seil will do after we defeat Lushifon?
 DATA_MAT1_MAT23_A.PAC_3.68.1	town	カケル	たぶん、僕と一緒にミネルバ大陸\nに戻るんじゃないかな。	He'll probably go back to the Minerva continent with me, I guess.	He'll probably go back to the Minerva continent with me, I guess.
-DATA_MAT1_MAT23_A.PAC_3.68.3	town	ロザリンド	ぽっ……その時に、バーンお父様\nにお会い出来るのね。	*blush*... Then I'll get to meet Father Bahn-sama.	
-DATA_MAT1_MAT23_A.PAC_3.68.4	town	カケル	バーン……お父様⁉	"Father" Bahn-sama?!	
+DATA_MAT1_MAT23_A.PAC_3.68.3	town	ロザリンド	ぽっ……その時に、バーンお父様\nにお会い出来るのね。	*blush*... Then I'll get to meet Father Bahn.	
+DATA_MAT1_MAT23_A.PAC_3.68.4	town	カケル	バーン……お父様⁉	Bahn... "Father"?!	
 DATA_MAT1_MAT23_A.PAC_3.69.0	town	ロザリンド	セイルの事、絶対に離さないん\nだから。	I'm never letting go of Seil, you know.	
 DATA_MAT1_MAT23_A.PAC_3.70.0	town	ピエール	うわっと‼あ、危ないじゃないか、\nカケル。	Whoa!! Th-that was dangerous, Kakeru!	
 DATA_MAT1_MAT23_A.PAC_3.70.1	town	カケル	どうしたの……ここで泳ぐ\nつもり？	What's up... You planning to swim here?	
@@ -287,10 +287,10 @@ DATA_MAT1_MAT23_A.PAC_3.78.0	town	ラビット	ルシフォンを倒してもず
 DATA_MAT1_MAT23_A.PAC_3.79.0	town	パウエル	カケル殿、拙者の爆弾が火を\nふくでござるぞ。	Kakeru-dono, my bombs shall breathe fire, I assure thee.	
 DATA_MAT1_MAT23_A.PAC_3.79.1	town	カケル	うん、あと少しで闘いも終る\nはずだよ……がんばろうね、\nパウエル。	Yeah, the fighting should be over soon... Let's give it our all, Powell.	Yeah, the fighting should be over soon... Let's give it our all, Powell.
 DATA_MAT1_MAT23_A.PAC_3.79.2	town	パウエル	これでやっと、タスタに戻れる\nでござる。	At long last, I shall be able to return to Tasta.	At long last, I shall be able to return to Tasta.
-DATA_MAT1_MAT23_A.PAC_3.79.3	town	パウエル	はるばる海をわたって、ブレイズ\nに渡ったからこそ、カケル殿と\n知り合えたでござるな。	'Twas only because I crossed the sea all the way to Blaze that I came to know you, Kakeru-dono.	'Twas only because I crossed the sea all the way to Blaze that I came to know you, Master Kakeru.
-DATA_MAT1_MAT23_A.PAC_3.79.4	town	パウエル	ちとさびしいでござるな。\n……カケル殿と別れるのは。	'Tis a touch lonesome, good sir. ...Parting from you, Kakeru-dono.	
-DATA_MAT1_MAT23_A.PAC_3.80.0	town	パウエル	カケル殿は、お父上にも負けない\n剣士でござる……拙者がほしょう\nするでござるぞ。	Kakeru-dono, thou art a swordsman second not even to thy father... This I do vouch.	
-DATA_MAT1_MAT23_A.PAC_3.80.1	town	パウエル	そして拙者は、カケル殿の次に\n強いでござる。	And I am the strongest after you, Kakeru-dono.	
+DATA_MAT1_MAT23_A.PAC_3.79.3	town	パウエル	はるばる海をわたって、ブレイズ\nに渡ったからこそ、カケル殿と\n知り合えたでござるな。	'Twas only because I crossed the sea all the way to Blaze that I came to know thee, Kakeru-dono.	'Twas only because I crossed the sea all the way to Blaze that I came to know you, Master Kakeru.
+DATA_MAT1_MAT23_A.PAC_3.79.4	town	パウエル	ちとさびしいでござるな。\n……カケル殿と別れるのは。	'Tis a touch lonesome, good sir. ...Parting from thee, Kakeru-dono.	
+DATA_MAT1_MAT23_A.PAC_3.80.0	town	パウエル	カケル殿は、お父上にも負けない\n剣士でござる……拙者がほしょう\nするでござるぞ。	Kakeru-dono, thou art a swordsman every bit the equal of thy father... This I do vouch.	
+DATA_MAT1_MAT23_A.PAC_3.80.1	town	パウエル	そして拙者は、カケル殿の次に\n強いでござる。	And second only to thee in strength am I, Kakeru-dono.	
 DATA_MAT1_MAT23_A.PAC_3.80.4	town	パウエル	カケル殿とエト殿の次に強いで\nござる。\n……これならいいでござるか？	I am the strongest after Kakeru-dono and Eto-dono. ...Will that suffice, good sir?	
 DATA_MAT1_MAT23_A.PAC_3.81.0	town	パウエル	……拙者、命に代えても\nルシフォンを倒すでござるよ。	...I shall defeat Lushifon, even should it cost me my life.	...I shall defeat Lushifon, even should it cost me my life.
 DATA_MAT1_MAT23_A.PAC_3.82.0	town	カケル	ターニャンは、ルシフォンを\n倒したらどこに戻るの？	Tanyan, where will you go back to after we defeat Lushifon?	Tanyan, where will you go back to after we defeat Lushifon?
@@ -309,7 +309,7 @@ DATA_MAT1_MAT23_A.PAC_3.86.0	town	ロイドン	……やあ、カケル君……
 DATA_MAT1_MAT23_A.PAC_3.86.2	town	ロイドン	僕の小説も、もう少しで書き上がる。	My novel's almost finished, too.	
 DATA_MAT1_MAT23_A.PAC_3.86.3	town	ロイドン	……カケル君、もちろん協力して\nくれるんだろ？	...Kakeru-kun, you'll help me out, of course?	
 DATA_MAT1_MAT23_A.PAC_3.86.4	town	カケル	ロイドン……気にしてないの？	Roydon... doesn't it bother you?	
-DATA_MAT1_MAT23_A.PAC_3.86.5	town	ロイドン	……いいんだよ、もう……。	...It's fine, really...	
+DATA_MAT1_MAT23_A.PAC_3.86.5	town	ロイドン	……いいんだよ、もう……。	...It doesn't matter now...	
 DATA_MAT1_MAT23_A.PAC_3.86.6	town	ロイドン	それより協力してくれよ……さあ、何色の\nノートがいいんだい？	More importantly, help me out here... Now, which color notebook would you like?	
 DATA_MAT1_MAT23_A.PAC_3.87.0	town	ロイドン	……カケル君、また僕に話を\nしてくれないか？	...Kakeru-kun, will you tell me another story?	
 DATA_MAT1_MAT23_A.PAC_3.88.0	town	トルル	黒い霧が迫ってくるよ。\n……どうしてここでのんびり\nしてるんだい？	The Black Mist is closing in. ...Why are you all lazing around here?	
@@ -357,7 +357,7 @@ DATA_MAT1_MAT23_A.PAC_3.98.4	town	サイレス	こら人間……お前に教え
 DATA_MAT1_MAT23_A.PAC_3.99.0	town	サイレス	ふう……ホワイトドラゴン以外は、\nドラゴンではない。	Phew... No dragon but the White Dragon is a real dragon.	Phew... No dragon but the White Dragon is a real dragon.
 DATA_MAT1_MAT23_A.PAC_3.100.1	town	カケル	やだなあ……\n何をおちゃめな事をしてんだろ。	Come on... What kind of silly thing am I doing?	
 DATA_MAT1_MAT23_A.PAC_3.101.0	town	カケル	東に行けば、ライムリン王国が\nあるんだ……戻ることはないじゃ\nないか。	The Kingdom of Limerin is to the east... There's no need to go back.	The Kingdom of Limerin is to the east... There's no need to go back.
-DATA_MAT1_MAT23_A.PAC_3.103.3	town	エト	よーし、みんな聞いてくれ‼\n……この街を出て東にけば、\nお待ちかねのライムリン王国だ‼	All right, everyone, listen up!! ...Leave this town and head east, and you'll reach the Kingdom of Limerin you've all been waiting for!!	
+DATA_MAT1_MAT23_A.PAC_3.103.3	town	エト	よーし、みんな聞いてくれ‼\n……この街を出て東にけば、\nお待ちかねのライムリン王国だ‼	All right, everyone, listen up!! ...Head east out of this town, and you'll reach the Kingdom of Limerin you've all been waiting for!!	
 DATA_MAT1_MAT23_A.PAC_3.103.4	town	エト	たぶん、いや絶対にルシフォン軍\nは総攻撃をかけてくるだろう。	Lushifon's army will probably... no, will definitely launch an all-out attack.	
 DATA_MAT1_MAT23_A.PAC_3.104.0	town	エト	だめだぞ、カケル……\nもう少しこの街で休むんだ。	No, Kakeru... We rest in this town a little longer.	No, Kakeru... We rest in this town a little longer.
 DATA_MAT1_MAT23_A.PAC_3.105.0	town	エト	まだだめだ……みんなの疲れが\n取れるまで待つんだ。	Not yet... We wait until everyone has recovered.	Not yet... We wait until everyone has recovered.
@@ -404,7 +404,7 @@ DATA_MAT1_MAT23_A.PAC_3.122.4	town	ビアンカ	……でも……。	...But...
 DATA_MAT1_MAT23_A.PAC_3.122.5	town	カケル	でも？	But?	
 DATA_MAT1_MAT23_A.PAC_3.122.6	town	ビアンカ	エトさんは……あなた以上に私に\n大きなものをくれたんです。	Eto-san... gave me something even greater than you did.	
 DATA_MAT1_MAT23_A.PAC_3.122.8	town	ビアンカ	やはり私は……エトさんじゃないと\nだめみたいです。	It seems that... it has to be Eto-san for me after all.	
-DATA_MAT1_MAT23_A.PAC_3.122.9	town	ビアンカ	私はあの人がほしい……の。	I want him... that man.	
+DATA_MAT1_MAT23_A.PAC_3.122.9	town	ビアンカ	私はあの人がほしい……の。	He's the one I want...	
 DATA_MAT1_MAT23_A.PAC_3.122.11	town	ビアンカ	……ごめんなさい、カケルさん。	...I'm sorry, Kakeru-san.	
 DATA_MAT1_MAT23_A.PAC_3.123.0	town	カケル	ねえ、クラリス、\n最近エトとはうまくいってるの？	Hey, Clarice, are things going well with Eto lately?	
 DATA_MAT1_MAT23_A.PAC_3.123.1	town	クラリス	いや……特に何も……。	No... nothing in particular...	
@@ -509,7 +509,7 @@ DATA_MAT1_MAT23_A.PAC_3.137.3	town	カケル	なぜ？	Why?
 DATA_MAT1_MAT23_A.PAC_3.137.4	town	サラ	人間として育てるか、\n魔族として育てるか……。	Whether to raise me as a human, or as a demon...	
 DATA_MAT1_MAT23_A.PAC_3.137.5	town	サラ	いつもその事でケンカしてたのよ。\nアタシはどっちでもよかった‼	That's what they always fought about. I didn't care either way!!	
 DATA_MAT1_MAT23_A.PAC_3.137.6	town	サラ	二人が仲良く……仲の良い家庭で\nいたかった‼……ただそれだけなのに。	I just wanted the two of them to get along... to be a happy family!! ...That's all I wanted.	
-DATA_MAT1_MAT23_A.PAC_3.137.7	town	サラ	ご、ごめん……今日はもう帰るわ。\n一人になりたいの。	S-sorry... I'm going home for today. I want to be alone.	
+DATA_MAT1_MAT23_A.PAC_3.137.7	town	サラ	ご、ごめん……今日はもう帰るわ。\n一人になりたいの。	S-sorry... I'm going back now. I want to be alone.	
 DATA_MAT1_MAT23_A.PAC_3.137.8	town	カケル	サラ……嫌な事を思い出させてしまったね。	Sara... I made you remember something awful.	
 DATA_MAT1_MAT23_A.PAC_3.138.0	town	カケル	小さいサラが見えた……\n僕より小さいサラ……。	I saw a little Sara... A Sara even smaller than me...	
 DATA_MAT1_MAT23_A.PAC_3.138.1	town	サラ	子供の時の……アタシ……？	Me... as a child...?	
@@ -530,7 +530,7 @@ DATA_MAT1_MAT23_A.PAC_3.139.7	town	サラ	父……さん……。	Fa... ther...
 DATA_MAT1_MAT23_A.PAC_3.139.8	town	カケル	僕……何故自分で泣いてるのか\n分からないんだ。	I... don't even know why I'm crying.	
 DATA_MAT1_MAT23_A.PAC_3.139.9	town	カケル	何でかな……？	Why is that...?	
 DATA_MAT1_MAT23_A.PAC_3.139.10	town	サラ	カケルさんが優しい心を持っているからだわ。	It's because you have a kind heart, Kakeru-san.	
-DATA_MAT1_MAT23_A.PAC_3.139.11	town	サラ	今までずっとにくんできたわ……\n父も、魔族も、必要以上ににくんできた。\nでも……違うのかしら？	All this time I've hated them... my father, and demons. I hated them more than I needed to. But... maybe I was wrong?	
+DATA_MAT1_MAT23_A.PAC_3.139.11	town	サラ	今までずっとにくんできたわ……\n父も、魔族も、必要以上ににくんできた。\nでも……違うのかしら？	All this time I've hated them... my father, and demons. I hated them far more than they deserved. But... was I wrong?	
 DATA_MAT1_MAT23_A.PAC_3.139.12	town	サラ	カケルさんのその話で……\n何だかあたたかいものに\n触れた気がするわ。	What you just told me, Kakeru-san... It feels like I've touched something warm.	
 DATA_MAT1_MAT23_A.PAC_3.139.13	town	サラ	カケルさんについて来てよかった……って\n今、そう思えるの。	Right now, I can honestly say I'm glad I came along with you, Kakeru-san.	
 DATA_MAT1_MAT23_A.PAC_3.140.0	town	カケル	セイラ……なんだか落ち込んでるね。	Sayla... you seem kinda down.	
@@ -638,7 +638,7 @@ DATA_MAT1_MAT23_A.PAC_3.154.7	town	ネプチューン	もう……知らない�
 DATA_MAT1_MAT23_A.PAC_3.154.8	town	カケル	待ってよネプチューン‼\nひどいよ‼僕はわけがわかんないのに。	Wait, Neptune!! That's not fair!! I don't get what's going on.	
 DATA_MAT1_MAT23_A.PAC_3.154.9	town	カケル	ちゃんと説明してくれなきゃ……ね？\n一体どうしちゃったの？	You've gotta explain it to me properly... okay? What's wrong with you?	
 DATA_MAT1_MAT23_A.PAC_3.154.10	town	ネプチューン	……私はカケルが……カケルの事が……	...Kakeru, I... I think I...	
-DATA_MAT1_MAT23_A.PAC_3.154.12	town	ネプチューン	す、す……すっごくエッチだと思うっ‼	I l-lo... I think you're a l-lowdown lecher!!	
+DATA_MAT1_MAT23_A.PAC_3.154.12	town	ネプチューン	す、す……すっごくエッチだと思うっ‼	I l-lo... I think you're a l-lousy perv!!	
 DATA_MAT1_MAT23_A.PAC_3.154.13	town	カケル	な、なんだって？？？	Wh-what did you say???	
 DATA_MAT1_MAT23_A.PAC_3.155.0	town	カケル	レア……大丈夫？	Rhea... are you okay?	
 DATA_MAT1_MAT23_A.PAC_3.155.1	town	レア	何がですか？	About what?	

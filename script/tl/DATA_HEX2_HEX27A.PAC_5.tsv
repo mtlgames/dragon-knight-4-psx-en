@@ -7,8 +7,8 @@ DATA_HEX2_HEX27A.PAC_5.5.0	battle	サラ	ふん、あんな男……最低だわ
 DATA_HEX2_HEX27A.PAC_5.6.0	battle	ラビット	いやな事があったんだにょ。	Something nasty happened, nyo.	
 DATA_HEX2_HEX27A.PAC_5.7.0	battle	マサトール	ハーディス様自らが\n御出陣されずとも……。	There's no need for you to take the field yourself, Hardis-sama...	
 DATA_HEX2_HEX27A.PAC_5.8.0	battle	リオ	そうです、\n私達だけで十分ですわ。	Indeed, we alone will be more than enough.	
-DATA_HEX2_HEX27A.PAC_5.9.0	battle	ハーディス	ふふ……私とてメンツが\nあるのでな。ここまで\nバカにされた以上……	Heh... I have my own face to save. After being mocked this much...	
-DATA_HEX2_HEX27A.PAC_5.9.1	battle	ハーディス	売られたケンカは\n買わねばならんだろう‼	I must accept the fight they've picked!!	
+DATA_HEX2_HEX27A.PAC_5.9.0	battle	ハーディス	ふふ……私とてメンツが\nあるのでな。ここまで\nバカにされた以上……	Heh... I have my pride, too. After being mocked this much...	
+DATA_HEX2_HEX27A.PAC_5.9.1	battle	ハーディス	売られたケンカは\n買わねばならんだろう‼	A fight picked with me is a fight I must take!!	
 DATA_HEX2_HEX27A.PAC_5.10.0	battle	エト	みんな、気を付けるんだ‼\n今度の敵は手強いぞ‼	Everyone, be careful!! This enemy is tough!!	
 DATA_HEX2_HEX27A.PAC_5.11.0	battle	ハーディス	さあ……\n私の本当の力を見せてやる‼	Now... I'll show you my true power!!	
 DATA_HEX2_HEX27A.PAC_5.18.0	battle	カルタス	やったあ‼ポーの港街を\n奪い返したぞ‼	We did it!! We took back Poe!!	
@@ -25,7 +25,7 @@ DATA_HEX2_HEX27A.PAC_5.48.0	battle	ネプチューン	ルシフォン軍なん�
 DATA_HEX2_HEX27A.PAC_5.49.0	battle	ゴロンゴン	このあたりには、バナナの木が\nないようだな。	There don't seem to be any banana trees around here.	
 DATA_HEX2_HEX27A.PAC_5.50.0	battle	パンドラ	さあ、かかってらっしゃい‼	Come on, bring it!!	
 DATA_HEX2_HEX27A.PAC_5.52.0	battle	パウエル	拙者はパウエルでござる。\nいざ、勝負でござる。	I am Powell, good sir. Have at thee!	
-DATA_HEX2_HEX27A.PAC_5.53.0	battle	ターニャン	にゃんっ、やつらの武器を\n盗んでやるにゃん。	Nyan, I'll steal their weapons, nya.	
+DATA_HEX2_HEX27A.PAC_5.53.0	battle	ターニャン	にゃんっ、やつらの武器を\n盗んでやるにゃん。	Nya! I'll steal their weapons, nya.	
 DATA_HEX2_HEX27A.PAC_5.54.0	battle	トルル	やっほー‼突撃だあ‼	Yahoo!! Chaaarge!!	
 DATA_HEX2_HEX27A.PAC_5.70.0	battle	エリオン	私は不死身なのだ‼\nそう簡単にはやられない‼	I am immortal!! I won't go down so easily!!	
 DATA_HEX2_HEX27A.PAC_5.134.0	battle	マサトール	ああ……。	Ahh...	Yeah...
@@ -53,7 +53,7 @@ DATA_HEX2_HEX27A.PAC_5.153.0	battle	ハーディス	なっ……リディア⁉	
 DATA_HEX2_HEX27A.PAC_5.154.0	battle	ハーディス	リ、リディア⁉	L-Lydia?!	
 DATA_HEX2_HEX27A.PAC_5.154.1	battle	リディア	『……なぜ⁉なぜ読めたのだ、私の動きが⁉\n人間には見切れるはずが……』	'...How?! How did you read my movements?! No human should be able to see through them...'	
 DATA_HEX2_HEX27A.PAC_5.154.2	battle	エト	おまえの身体を借りているルシフォンに\n伝えておけ。	Give this message to Lushifon, who is borrowing your body.	
-DATA_HEX2_HEX27A.PAC_5.154.3	battle	エト	たとえわずかなじゅ命しか持たぬ、はかない\n運命の人間であっても……いつまでも貴様の\n手のひらで踊ってはいないとな！	Even humans, with our brief lives and fragile fates... will not dance in the palm of your hand forever!	
+DATA_HEX2_HEX27A.PAC_5.154.3	battle	エト	たとえわずかなじゅ命しか持たぬ、はかない\n運命の人間であっても……いつまでも貴様の\n手のひらで踊ってはいないとな！	Even humans, with our brief lives and fragile fates... will not dance to your tune forever!	
 DATA_HEX2_HEX27A.PAC_5.154.4	battle	リディア	『……そこまで見抜いているのか……\n何者だ、貴様⁉』	'...You see through even that... Who are you?!'	
 DATA_HEX2_HEX27A.PAC_5.154.5	battle	ハーディス	そ、その声……ルシフォンっ⁉	Th-that voice... Lushifon?!	
 DATA_HEX2_HEX27A.PAC_5.154.6	battle	リディア	『……どうやら、いささか分が悪いようだな。	'...It seems the odds are somewhat against me.	

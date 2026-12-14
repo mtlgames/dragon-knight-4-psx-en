@@ -70,19 +70,19 @@ DATA_MAT2_MAT22_A2.PAC_4.16.9	town	マルレーネ	も、もうやめてくだ�
 DATA_MAT2_MAT22_A2.PAC_4.16.10	town	エト	マルレーネ、どうして私達に引き返せと\n言うんだ？	Marlene, why do you tell us to turn back?	
 DATA_MAT2_MAT22_A2.PAC_4.16.11	town	エト	……ルシフォンを愛しているなら、\n我々の命などどうでもよかろう。	...If you love Lushifon, our lives should mean nothing to you.	
 DATA_MAT2_MAT22_A2.PAC_4.16.12	town	マルレーネ	し、知りません。	I-I don't know.	I-I don't know.
-DATA_MAT2_MAT22_A2.PAC_4.16.13	town	エト	なぜ、私とナターシャのことを気に\nするんだ？	Why do you care about Natasha and me?	Why do you care about Natasha and me?
-DATA_MAT2_MAT22_A2.PAC_4.16.14	town	エト	……ルシフォンを愛しているなら、私と\nナターシャのことなどどうでもいいはずだ。	...If you love Lushifon, Natasha and I shouldn't matter to you.	...If you love Lushifon, Natasha and I shouldn't matter to you.
+DATA_MAT2_MAT22_A2.PAC_4.16.13	town	エト	なぜ、私とナターシャのことを気に\nするんだ？	Why do you care so much about Natasha and me?	Why do you care about Natasha and me?
+DATA_MAT2_MAT22_A2.PAC_4.16.14	town	エト	……ルシフォンを愛しているなら、私と\nナターシャのことなどどうでもいいはずだ。	...If you love Lushifon, what's between Natasha and me shouldn't matter to you.	...If you love Lushifon, Natasha and I shouldn't matter to you.
 DATA_MAT2_MAT22_A2.PAC_4.16.15	town	マルレーネ	き、気になんかしてません‼	I-I don't care about that at all!!	
 DATA_MAT2_MAT22_A2.PAC_4.16.16	town	エト	私とナターシャのことを誤解した君は、\nカケルとあんなことをするほど取り乱した。	When you misunderstood things between Natasha and me, you were so shaken that you did that with Kakeru.	
 DATA_MAT2_MAT22_A2.PAC_4.16.17	town	エト	……つまり私とナターシャの仲を\n嫉妬したということだろう？	...In other words, you were jealous of Natasha and me, weren't you?	
 DATA_MAT2_MAT22_A2.PAC_4.16.18	town	マルレーネ	も、もうやめてっ‼	S-stop it!!	
-DATA_MAT2_MAT22_A2.PAC_4.16.19	town	エト	私がカケルだった時、その時の君の言葉を\n覚えている……。	When I was Kakeru, I remember what you said to me back then...	
+DATA_MAT2_MAT22_A2.PAC_4.16.19	town	エト	私がカケルだった時、その時の君の言葉を\n覚えている……。	I remember what you said to me then... back when I was Kakeru...	
 DATA_MAT2_MAT22_A2.PAC_4.16.20	town	エト	嫉妬していないのなら、どうして全てを\n忘れる必要があるんだ？	If you were not jealous, why would you need to forget everything?	
 DATA_MAT2_MAT22_A2.PAC_4.16.21	town	マルレーネ	いやっ‼もう何も聞きたくない‼	No!! I don't want to hear any more!!	
 DATA_MAT2_MAT22_A2.PAC_4.16.22	town	マルレーネ	……私が何をしようが、どう思おうが\n勝手じゃないですか‼	...Whatever I do, whatever I feel, that's my own business!!	
-DATA_MAT2_MAT22_A2.PAC_4.16.24	town	マルレーネ	ううっ……ううう。	Uuh... uuuh.	Uuh... uuuh.
+DATA_MAT2_MAT22_A2.PAC_4.16.24	town	マルレーネ	ううっ……ううう。	*sob*... *sob sob*.	Uuh... uuuh.
 DATA_MAT2_MAT22_A2.PAC_4.16.25	town	エト	マルレーネ、ひどいことを言って\nすまなかった……もう何も言うまい。	Marlene, forgive me for saying such cruel things... I will say no more.	
-DATA_MAT2_MAT22_A2.PAC_4.16.26	town	マルレーネ	ううっ……う。	Uuh... uh.	
+DATA_MAT2_MAT22_A2.PAC_4.16.26	town	マルレーネ	ううっ……う。	*sob*... *sniff*.	
 DATA_MAT2_MAT22_A2.PAC_4.16.27	town	エト	そう、君の言うとおりだ……君が何を\nしようが、君自身の自由なのだから。	Yes, you are right... whatever you do is your own choice.	
 DATA_MAT2_MAT22_A2.PAC_4.16.28	town	マルレーネ	うっうっ……エト……さん。	*sob*... Eto... -san.	*sob*... Eto...
 DATA_MAT2_MAT22_A2.PAC_4.16.29	town	エト	マルレーネ……たとえ同じことが\n繰り返されようとも、	Marlene... even if the same thing happens all over again,	
@@ -145,7 +145,7 @@ DATA_MAT2_MAT22_A2.PAC_4.27.1	town	エト	邪魔をして悪かったな、カ�
 DATA_MAT2_MAT22_A2.PAC_4.28.0	town	カルタス	なあ、マルレーネっていつも一人\nでいるな。\n俺達のことが嫌いなのか？	Hey, Marlene's always off by herself. Does she hate us or something?	
 DATA_MAT2_MAT22_A2.PAC_4.28.1	town	エト	嫌いじゃないだろう……\n仲間なんだから。	I doubt she hates us... we're comrades, after all.	I doubt she hates us... we're comrades, after all.
 DATA_MAT2_MAT22_A2.PAC_4.28.2	town	カルタス	そうかな……だったらもっと、\n俺達と話をすればいいのに。	You think? ...Then she oughta talk with us more.	
-DATA_MAT2_MAT22_A2.PAC_4.29.0	town	カロン	エト殿……我々の軍隊の強さには、\nきっとルシフォンだって\n驚いてるぞ。	Eto-dono... I bet even Lushifon is amazed at how strong our army is.	Master Eto... I bet even Lushifon is amazed at how strong our army is.
+DATA_MAT2_MAT22_A2.PAC_4.29.0	town	カロン	エト殿……我々の軍隊の強さには、\nきっとルシフォンだって\n驚いてるぞ。	Eto-dono... surely even Lushifon is amazed at the strength of our army.	Master Eto... I bet even Lushifon is amazed at how strong our army is.
 DATA_MAT2_MAT22_A2.PAC_4.29.1	town	エト	ああ……そうだといいな。	Yes... I hope so.	Yes... I hope so.
 DATA_MAT2_MAT22_A2.PAC_4.29.2	town	カロン	なんだ……エト殿は\nそう思わないのか？	What's this... You don't think so, Eto-dono?	What's this... You don't think so, Master Eto?
 DATA_MAT2_MAT22_A2.PAC_4.29.3	town	エト	ルシフォンが、私達の軍隊の強さ\nに驚いてたら、必死になって\n攻撃してくると思わないか？	If Lushifon were amazed at our army's strength, don't you think he'd throw everything he has at us?	
@@ -161,7 +161,7 @@ DATA_MAT2_MAT22_A2.PAC_4.31.0	town	カロン	エト殿、早くライムリン�
 DATA_MAT2_MAT22_A2.PAC_4.32.0	town	ネプチューン	エト、聞いてよ……カケルったら\nひどいことを言うのよ。	Eto, listen to this... Kakeru said something really mean to me.	Eto, listen to this... Kakeru said something really mean to me.
 DATA_MAT2_MAT22_A2.PAC_4.32.1	town	エト	なんて言われたんだ？	What did he say?	What did he say?
 DATA_MAT2_MAT22_A2.PAC_4.32.2	town	ネプチューン	私が怒っても、顔が真っ赤に\nならないって……そんなに\n私って色黒かしら。	He said even when I'm mad, my face doesn't turn red... Is my skin really that dark?	He said even when I'm mad, my face doesn't turn red... Is my skin really that dark?
-DATA_MAT2_MAT22_A2.PAC_4.32.3	town	エト	何を言ってるんだ、そこが\nネプチューンのチャームポイント\nじゃないか。	What are you talking about? That's your charm point, Neptune.	
+DATA_MAT2_MAT22_A2.PAC_4.32.3	town	エト	何を言ってるんだ、そこが\nネプチューンのチャームポイント\nじゃないか。	What are you talking about? That's part of your charm, Neptune.	
 DATA_MAT2_MAT22_A2.PAC_4.32.4	town	エト	……そのエキゾチックな雰囲気は、\nどんな男でも心をくすぐられるぞ。	...That exotic air of yours could tug at any man's heart.	
 DATA_MAT2_MAT22_A2.PAC_4.32.5	town	ネプチューン	うれしいわ……エトに\n誉められちゃった。	How nice... Eto gave me a compliment.	How nice... Eto gave me a compliment.
 DATA_MAT2_MAT22_A2.PAC_4.33.0	town	ネプチューン	ルシフォンを倒したら、多少は\nおしとやかにしないとね。	Once we beat Lushifon, I'll have to act at least a little more ladylike.	
@@ -286,7 +286,7 @@ DATA_MAT2_MAT22_A2.PAC_4.74.8	town	サラ	人間であっても、神の血を\n
 DATA_MAT2_MAT22_A2.PAC_4.74.9	town	サラ	悩み、苦しみ、人を愛することが\nできるなら、その魂を支え、\n救うことこそ神官たるアタシの\n使命だったのよ……。	If they can worry, suffer and love someone, then supporting and saving that soul was my mission as a priestess all along...	
 DATA_MAT2_MAT22_A2.PAC_4.74.10	town	エト	そうか……ありがとう、サラ。	I see... Thank you, Sara.	
 DATA_MAT2_MAT22_A2.PAC_4.74.11	town	サラ	お礼なんて言わないで。\n言いたいのはこっちの\nほうなんだから……。	Don't thank me. I'm the one who should be saying it...	
-DATA_MAT2_MAT22_A2.PAC_4.75.0	town	サラ	エト……ありがとうね。	Eto... thanks, okay?	
+DATA_MAT2_MAT22_A2.PAC_4.75.0	town	サラ	エト……ありがとうね。	Eto... thank you.	
 DATA_MAT2_MAT22_A2.PAC_4.76.0	town	エト	……ベイリット。	...Bayrit.	
 DATA_MAT2_MAT22_A2.PAC_4.76.1	town	ベイリット	エト……あたしはどうすれば\nいいの？	Eto... what am I supposed to do?	
 DATA_MAT2_MAT22_A2.PAC_4.76.2	town	エト	……泣いていたのか？	...Were you crying?	
@@ -306,7 +306,7 @@ DATA_MAT2_MAT22_A2.PAC_4.79.8	town	ロイドンのノート	たとえ彼女が�
 DATA_MAT2_MAT22_A2.PAC_4.79.9	town	ロイドンのノート	僕の仲間はみんなすばらしい人達ばかりだ。\nみんなが彼女を受け入れてくれることを、\n僕は信じて疑わない。	My comrades are all wonderful people. I have no doubt at all that everyone will accept her.	
 DATA_MAT2_MAT22_A2.PAC_4.79.10	town	ベイリット	ロイドン……ロイドン……\nロイドン……‼	Roydon... Roydon... Roydon...!!	
 DATA_MAT2_MAT22_A2.PAC_4.79.11	town	ベイリット	信じてくれたのに……あなたは\nあたしを信じてくれたのに……\nあたしはあなたを守れなかった\nなんて！	You believed in me... you believed in me, and I couldn't even protect you!	
-DATA_MAT2_MAT22_A2.PAC_4.79.12	town	ベイリット	うっ……ううう……。	Uuh... uuuh...	
+DATA_MAT2_MAT22_A2.PAC_4.79.12	town	ベイリット	うっ……ううう……。	*sob*... *sob sob*...	
 DATA_MAT2_MAT22_A2.PAC_4.80.2	town	ベイリット	もう迷わない。あたしは……\nあの人のかたきをきっと取る！	No more doubts. I... will avenge him, I swear it!	
 DATA_MAT2_MAT22_A2.PAC_4.80.3	town	ベイリット	たとえ……\nその相手がルシフォンでも！	Even if... the one I have to face is Lushifon!	
 DATA_MAT2_MAT22_A2.PAC_4.81.0	town	ロイドン	やあエト……ちょっとベイリット\nの様子を見てきてくれないか？	Hey, Eto... could you go check on Bayrit for me?	
@@ -323,7 +323,7 @@ DATA_MAT2_MAT22_A2.PAC_4.82.9	town	ベイリット	あ……め、メガネが�
 DATA_MAT2_MAT22_A2.PAC_4.82.10	town	ロイドン	ああ、僕は平気だ……\n君は、けがをしてないかい？	Yes, I'm fine... Are you hurt at all?	
 DATA_MAT2_MAT22_A2.PAC_4.82.11	town	ベイリット	あたしはそんなにやわじゃないわ。	I'm not that delicate.	
 DATA_MAT2_MAT22_A2.PAC_4.82.12	town	ベイリット	でも……メガネを壊しちゃって\n……ごめんなさい……。	But... I broke your glasses... I'm sorry...	
-DATA_MAT2_MAT22_A2.PAC_4.82.13	town	ロイドン	いいんだ、形あるものは\nいつかは壊れるんだからね。	It's all right. All things break someday, after all.	
+DATA_MAT2_MAT22_A2.PAC_4.82.13	town	ロイドン	いいんだ、形あるものは\nいつかは壊れるんだからね。	It's all right. Everything breaks someday, after all.	
 DATA_MAT2_MAT22_A2.PAC_4.82.14	town	ベイリット	……ロイドン。	...Roydon.	
 DATA_MAT2_MAT22_A2.PAC_4.82.15	town	ロイドン	僕達人間も同じだよ。	It's the same for us humans.	
 DATA_MAT2_MAT22_A2.PAC_4.82.16	town	ロイドン	身体はいつかくちはてる。\n命はいずれ終わる。	Our bodies will wither away someday. Every life comes to an end eventually.	
@@ -331,11 +331,11 @@ DATA_MAT2_MAT22_A2.PAC_4.82.18	town	ロイドン	だから、ぼくは小説の�
 DATA_MAT2_MAT22_A2.PAC_4.82.19	town	ロイドン	せめて、自分と言う人間が、文章の世界で\n何十年、何百年と生き続けて行くように、ね。	So that at least the person I am can live on in the world of words for decades, even centuries, you see.	
 DATA_MAT2_MAT22_A2.PAC_4.82.21	town	ロイドン	それに……ね。そろそろこのメガネも、\n度があわなくなってきていたし。	Besides... these glasses were getting too weak for my eyes anyway.	
 DATA_MAT2_MAT22_A2.PAC_4.82.22	town	ロイドン	ははは、視力ってどんどん落ちて\nいくものなんだよ。	Hahaha, your eyesight just keeps getting worse and worse, you know.	
-DATA_MAT2_MAT22_A2.PAC_4.82.23	town	ベイリット	……ロイドン……あなたが死ぬ\nなんて、そんなのイヤっ‼	...Roydon... You dying... I won't have it!!	
+DATA_MAT2_MAT22_A2.PAC_4.82.23	town	ベイリット	……ロイドン……あなたが死ぬ\nなんて、そんなのイヤっ‼	...Roydon... You, dying... I can't bear it!!	
 DATA_MAT2_MAT22_A2.PAC_4.82.25	town	ベイリット	あたしは……\nあなたを死なせたりしない……\n絶対に！	I... will never let you die... Never!	
 DATA_MAT2_MAT22_A2.PAC_4.84.0	town	エト	ロイドン……大丈夫か？	Roydon... are you all right?	Roydon... are you all right?
 DATA_MAT2_MAT22_A2.PAC_4.84.1	town	ロイドン	や、やあエト君……戦闘があんなに激しい\nものだなんて、想像もしてなかったよ。	H-hey, Eto-kun... I never imagined combat could be that fierce.	
-DATA_MAT2_MAT22_A2.PAC_4.84.2	town	ロイドン	見るのと、実際に闘うのとじゃあ\n100倍は違うね。	Watching it and actually fighting are a hundred times different.	
+DATA_MAT2_MAT22_A2.PAC_4.84.2	town	ロイドン	見るのと、実際に闘うのとじゃあ\n100倍は違うね。	There's a hundredfold difference between watching and actually fighting.	
 DATA_MAT2_MAT22_A2.PAC_4.84.4	town	エト	まあ……そのうちに慣れるだろう。	Well... you'll get used to it eventually.	Well... you'll get used to it eventually.
 DATA_MAT2_MAT22_A2.PAC_4.84.5	town	ロイドン	慣れる前に、ライムリン王国に着いてしまう\n可能性が高そうだね……あはははは。	We'll likely reach the Kingdom of Limerin before I get used to it... ahahahaha.	We'll likely reach the Kingdom of Limerin before I get used to it... ahahahaha.
 DATA_MAT2_MAT22_A2.PAC_4.84.7	town	ロイドン	……エト君、闘った感覚を忘れないうちに\n話をしてくれないか？\n……さあ、今日は何色のノートがいい？	...Eto-kun, would you tell me about it before the feel of battle fades? ...Now, which color notebook would you like today?	
@@ -361,7 +361,7 @@ DATA_MAT2_MAT22_A2.PAC_4.95.7	town	エト	そのとおりだ……みんな‼\n
 DATA_MAT2_MAT22_A2.PAC_4.96.0	town	セイル	はあはあはあ……。\nやっと出発するんだね？	Huff, huff, huff... We're finally setting out?	
 DATA_MAT2_MAT22_A2.PAC_4.96.1	town	エト	黒い霧が西の空から追ってきて\nいる……早くこの村を出なければ\nならない。	The Black Mist is coming after us from the western sky... We must leave this village quickly.	
 DATA_MAT2_MAT22_A2.PAC_4.96.2	town	セイル	僕も見たよ……エトの言うとおり、\n西の空は真っ黒だった。	I saw it too... Just like you said, Eto, the western sky was pitch black.	
-DATA_MAT2_MAT22_A2.PAC_4.97.0	town	エト	東にはリーゼンの街がある‼\nそこに向かって出発だあ‼	To the east lies Riesen!! We set out for it!!	
+DATA_MAT2_MAT22_A2.PAC_4.97.0	town	エト	東にはリーゼンの街がある‼\nそこに向かって出発だあ‼	To the east lies Riesen!! Let's move out!!	
 DATA_MAT2_MAT22_A2.PAC_4.98.0	town	エト	西から黒い霧が迫ってきているが、\n……もう少し休んでから\n出発しよう。	The Black Mist is closing in from the west, but... let's rest a little longer before we set out.	
 DATA_MAT2_MAT22_A2.PAC_4.99.0	town	エト	リーゼンの街でマルレーネは\nいなくなるんだ……このまま\nこの村を出ていいのか？	Marlene disappears in Riesen... Is it all right to leave this village as things are?	
 DATA_MAT2_MAT22_A2.PAC_4.101.0	town		エトは力の種を9個見つけた‼	Eto found Seed of Power x9!!	
@@ -414,7 +414,7 @@ DATA_MAT2_MAT22_A2.PAC_4.112.13	town	マルレーネ	迷い……？	Doubt...?
 DATA_MAT2_MAT22_A2.PAC_4.112.14	town	エト	ルシフォンの所に行けと言っても\n行こうとはしない……	I tell you to go to Lushifon, yet you will not go...	
 DATA_MAT2_MAT22_A2.PAC_4.112.15	town	エト	じゃあ一体マルレーネはなぜここにいる？	Then why on earth are you here, Marlene?	
 DATA_MAT2_MAT22_A2.PAC_4.112.16	town	マルレーネ	あなたが……あなたがいるから‼	Because you... because you're here!!	
-DATA_MAT2_MAT22_A2.PAC_4.112.17	town	エト	頼む……それ以上は何も言わないでくれ……\n私は誰にも愛される事を許されない男だ。	Please... say no more... I am a man who has no right to be loved by anyone.	
+DATA_MAT2_MAT22_A2.PAC_4.112.17	town	エト	頼む……それ以上は何も言わないでくれ……\n私は誰にも愛される事を許されない男だ。	Please... say no more... I am a man with no right to be loved by anyone.	
 DATA_MAT2_MAT22_A2.PAC_4.112.18	town	マルレーネ	エトさん……私はあなたが……。	Eto-san... you're the one I...	
 DATA_MAT2_MAT22_A2.PAC_4.112.19	town	エト	マルレーネ、君を不幸にしたくない。\n私も君が……いや、言うまい。	Marlene, I don't want to make you unhappy. I too... No, I will not say it.	
 DATA_MAT2_MAT22_A2.PAC_4.112.20	town	マルレーネ	エトさんは……ひどい人です。	Eto-san... you're a cruel man.	
@@ -528,7 +528,7 @@ DATA_MAT2_MAT22_A2.PAC_4.124.4	town	エト	私は真面目だ‼セイラ……\
 DATA_MAT2_MAT22_A2.PAC_4.124.5	town	セイラ	エトもナターシャとつき合ったら？	Why don't you go out with Natasha too, Eto?	
 DATA_MAT2_MAT22_A2.PAC_4.124.6	town	エト	な、なぜナターシャなんだ⁉\nナターシャはカケルの事が好きなんだぞ⁉	Wh-why Natasha?! Natasha likes Kakeru, you know?!	
 DATA_MAT2_MAT22_A2.PAC_4.124.7	town	セイラ	あらあ、でも人の彼女とるのもまた\nおもしろいのよね……	Oh my, but stealing someone else's girlfriend can be fun too...	
-DATA_MAT2_MAT22_A2.PAC_4.124.8	town	セイラ	もちろん取られるほうは必死だけど……\nまあ、取れもしないのにもがいてる人も\nいるしね……ほほほほほほ……。	Of course the one getting robbed gets desperate... Well, then again, some people keep struggling even though they can't steal anyone... Oh ho ho ho ho ho...	
+DATA_MAT2_MAT22_A2.PAC_4.124.8	town	セイラ	もちろん取られるほうは必死だけど……\nまあ、取れもしないのにもがいてる人も\nいるしね……ほほほほほほ……。	Of course, the one being robbed gets desperate... Then again, some people flail around without ever managing to steal anybody... Oh ho ho ho ho ho...	
 DATA_MAT2_MAT22_A2.PAC_4.124.9	town	エト	（セ、セイラ……こわいぞっ‼）	(S-Sayla... you're scary!!)	
 DATA_MAT2_MAT22_A2.PAC_4.125.0	town	エト	お似合いのカップルだな。	You make a fine couple.	
 DATA_MAT2_MAT22_A2.PAC_4.125.1	town	セイラ	ありがと、エト。	Thanks, Eto.	
@@ -614,7 +614,7 @@ DATA_MAT2_MAT22_A2.PAC_4.133.0	town	エト	うーむ……ネレイドは来な�
 DATA_MAT2_MAT22_A2.PAC_4.133.1	town	エト	今回はあきらめるしかない様だな。\nふむ、またの機会にするか。	Looks like I'll have to give up this time. Well, another time, then.	
 DATA_MAT2_MAT22_A2.PAC_4.134.0	town	エト	この闘いが終わったら……	When this fight is over...	
 DATA_MAT2_MAT22_A2.PAC_4.134.1	town	ネプチューン	……終わったら？	...When it's over?	
-DATA_MAT2_MAT22_A2.PAC_4.134.2	town	エト	もう少しゆっくり話をしたいものだな……。	I'd like to sit and talk with you at a slower pace...	
+DATA_MAT2_MAT22_A2.PAC_4.134.2	town	エト	もう少しゆっくり話をしたいものだな……。	I'd like to take our time and talk a little longer...	
 DATA_MAT2_MAT22_A2.PAC_4.134.3	town	ネプチューン	……二人っきりで？	...Just the two of us?	
 DATA_MAT2_MAT22_A2.PAC_4.134.4	town	エト	ああ、海でも見ながら……な。	Yes, maybe while looking out at the sea.	
 DATA_MAT2_MAT22_A2.PAC_4.134.5	town	ネプチューン	……ええ……ほんとにそうね……\nそうしたいな。	...Yes... that really would be nice... I'd like that.	

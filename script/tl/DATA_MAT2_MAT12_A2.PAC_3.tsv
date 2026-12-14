@@ -7,7 +7,7 @@ DATA_MAT2_MAT12_A2.PAC_3.0.4	town	エト	事実、ここまではほとんど前
 DATA_MAT2_MAT12_A2.PAC_3.0.5	town	エト	いや待て……あきらめるな、エト。\n船の中でのできごとは変えること\nができたじゃないか。	No, wait... don't give up, Eto. You managed to change what happened on the ship, didn't you?	
 DATA_MAT2_MAT12_A2.PAC_3.0.6	town	エト	まだ時間はある……私があきらめ\nたら全ては終わりだ。だから断じ\nてあきらめてはならない。	There's still time... If I give up, it's all over. So I must never, ever give up.	There's still time... If I give up, it's all over. So I must never, ever give up.
 DATA_MAT2_MAT12_A2.PAC_3.0.7	town	エト	……船は、まだこないな……。	...The ship's still not here...	
-DATA_MAT2_MAT12_A2.PAC_3.1.0	town	カケル	エト、船の姿は見える？	Eto, can you see the ship?	Eto, can you see the ship?
+DATA_MAT2_MAT12_A2.PAC_3.1.0	town	カケル	エト、船の姿は見える？	Eto, can you see a ship?	Eto, can you see the ship?
 DATA_MAT2_MAT12_A2.PAC_3.1.1	town	エト	いや……見えるのは、\n海、海、海、だけだな。	No... All I can see is sea, sea, and more sea.	
 DATA_MAT2_MAT12_A2.PAC_3.1.10	town	エト	そうだ、ちょうどよかった……\nカケル、見張りを交替して\nくれないか？	Oh, good timing... Kakeru, would you take over the watch for me?	Oh, good timing... Kakeru, would you take over the watch for me?
 DATA_MAT2_MAT12_A2.PAC_3.1.11	town	カケル	さてと、僕はみんなと話でもして\nくるよ……じゃあね、エト。	Well then, I'm gonna go chat with everyone... See ya, Eto.	
@@ -15,14 +15,14 @@ DATA_MAT2_MAT12_A2.PAC_3.2.1	town	エト	なんだよあいつ……代わって
 DATA_MAT2_MAT12_A2.PAC_3.2.3	town	エト	ははは、思い出したよ……私が\n同じことをエトに言った時、\nエトは苦虫をかみつぶしたような\n顔をしてたよな。	Hahaha, now I remember... When I said the same thing to Eto, Eto made a face like he'd bitten into something bitter.	
 DATA_MAT2_MAT12_A2.PAC_3.2.4	town	エト	……なんだか……\n話がややこしいよな。	...Somehow... this is getting complicated.	
 DATA_MAT2_MAT12_A2.PAC_3.2.6	town	エト	退屈だな……私は一ヶ所にじっと\nしてるのが苦手なのだ。	This is boring... I'm no good at staying put in one place.	
-DATA_MAT2_MAT12_A2.PAC_3.3.0	town	カケル	はあはあはあ……エト、船の姿は\n見える？	Huff huff huff... Eto, can you see the ship?	Huff huff huff... Eto, can you see the ship?
+DATA_MAT2_MAT12_A2.PAC_3.3.0	town	カケル	はあはあはあ……エト、船の姿は\n見える？	Huff huff huff... Eto, can you see a ship?	Huff huff huff... Eto, can you see the ship?
 DATA_MAT2_MAT12_A2.PAC_3.3.1	town	エト	カケル、そんなに気になるなら\nここで見張ってればいいじゃ\nないか。	Kakeru, if you're that worried about it, why don't you keep watch here yourself?	Kakeru, if you're that worried about it, why don't you keep watch here yourself?
 DATA_MAT2_MAT12_A2.PAC_3.3.3	town	カケル	そうか……ここで見張ってれば、\nいちいちエトに聞きにくることも\nないんだ。	Oh, right... If I keep watch here, I won't have to keep coming to ask you, Eto.	Oh, right... If I keep watch here, I won't have to keep coming to ask you, Eto.
 DATA_MAT2_MAT12_A2.PAC_3.3.4	town	エト	よーし、俺はみんなの仕事ぶりを\n見に行くとするか……\nあとは頼んだぜ、カケル。	Alll right, I'll go see how everyone's working... I'll leave the rest to you, Kakeru.	Alll right, I'll go see how everyone's working... I'll leave the rest to you, Kakeru.
 DATA_MAT2_MAT12_A2.PAC_3.4.1	town	エト	なんだいセイル、ため息なんか\nついちゃって。	What's up, Seil? Sighing like that.	
 DATA_MAT2_MAT12_A2.PAC_3.4.2	town	セイル	エト……船はこないよね。	Eto... the ship isn't coming, is it?	Eto... the ship isn't coming, is it?
 DATA_MAT2_MAT12_A2.PAC_3.4.3	town	エト	……安心しろセイル……俺達には\n幸運の神様がついてるからな。	...Don't worry, Seil... We've got the god of luck on our side.	
-DATA_MAT2_MAT12_A2.PAC_3.4.4	town	セイル	幸運の神様がついていたら、船は\n沈没しないんじゃないの？	If the god of luck was on our side, wouldn't the ship not have sunk?	If the god of luck was on our side, wouldn't the ship not have sunk?
+DATA_MAT2_MAT12_A2.PAC_3.4.4	town	セイル	幸運の神様がついていたら、船は\n沈没しないんじゃないの？	If the god of luck was on our side, how come our ship sank?	If the god of luck was on our side, wouldn't the ship not have sunk?
 DATA_MAT2_MAT12_A2.PAC_3.4.5	town	エト	ははは、たぶん気まぐれな神様\nなんだろう……でも最後には俺達\nに幸運をもたらせてくれるはずさ。	Hahaha, he's probably just a fickle god... But in the end, he's sure to bring us luck.	
 DATA_MAT2_MAT12_A2.PAC_3.4.7	town	セイル	エトって楽天家だよなあ……。	You're such an optimist, Eto...	You're such an optimist, Eto...
 DATA_MAT2_MAT12_A2.PAC_3.5.1	town	エト	ああ、きっと幸運の神様が\n止めててくれるんだろう。	Yeah, I bet the god of luck is holding it off for us.	
@@ -271,14 +271,14 @@ DATA_MAT2_MAT12_A2.PAC_3.62.1	town	エト	ずいぶんとうれしそうだな�
 DATA_MAT2_MAT12_A2.PAC_3.62.2	town	ロザリンド	よくわかるわね、そうなの、\nさっきセイルと話をしちゃったの。\n……とっても意気投合しちゃった。	How'd you know? That's right, I just talked with Seil. ...We really hit it off.	
 DATA_MAT2_MAT12_A2.PAC_3.62.3	town	エト	そうか……おめでとう、\nロザリンド。	I see... Congratulations, Rosalind.	I see... Congratulations, Rosalind.
 DATA_MAT2_MAT12_A2.PAC_3.62.4	town	ロザリンド	セイルはね、私のことが嫌いじゃ\nないんですって……\nつまり好きってことよね。	Seil said he doesn't dislike me... So that means he likes me, right?	Seil said he doesn't dislike me... So that means he likes me, right?
-DATA_MAT2_MAT12_A2.PAC_3.62.5	town	エト	ロザリンド、セイルみたいなやつ\nは押しの一手に弱いんだ。	Rosalind, guys like Seil are weak against a hard push.	
-DATA_MAT2_MAT12_A2.PAC_3.62.6	town	エト	……もっとせっきょく的に\nいった方がいいぞ。	...You'd better be more aggressive.	
+DATA_MAT2_MAT12_A2.PAC_3.62.5	town	エト	ロザリンド、セイルみたいなやつ\nは押しの一手に弱いんだ。	Rosalind, guys like Seil can't hold out against a girl who keeps pushing.	
+DATA_MAT2_MAT12_A2.PAC_3.62.6	town	エト	……もっとせっきょく的に\nいった方がいいぞ。	...You should be bolder about it.	
 DATA_MAT2_MAT12_A2.PAC_3.62.7	town	ロザリンド	うれしいっ‼エトも私達の仲を\n応援してくれるのね‼	Yay!! You're rooting for us too, Eto!!	
 DATA_MAT2_MAT12_A2.PAC_3.62.8	town	ロザリンド	……私もエトとナターシャのこと\nを応援しちゃうから‼	...Then I'll root for you and Natasha too, Eto!!	
 DATA_MAT2_MAT12_A2.PAC_3.62.9	town	エト	おいおい、ナターシャが好きなの\nはカケルだ……私ではない。	Whoa, whoa, the one Natasha likes is Kakeru... not me.	
 DATA_MAT2_MAT12_A2.PAC_3.62.10	town	ロザリンド	えーっ‼うっそー‼	Whaaat?! No way!!	
 DATA_MAT2_MAT12_A2.PAC_3.62.11	town	ロザリンド	……どう見ても、ナターシャと\nエトさんって恋人同士に見えるし、\nセイルだってそう言ってたもの。	...Any way you look at it, Natasha and Eto-san look like lovers, and Seil said so too.	
-DATA_MAT2_MAT12_A2.PAC_3.62.12	town	エト	セイルめ……変なうわさを流す\nから、誤解を生むんだ。	Damn that Seil... He spreads weird rumors, and this is the misunderstanding it causes.	
+DATA_MAT2_MAT12_A2.PAC_3.62.12	town	エト	セイルめ……変なうわさを流す\nから、誤解を生むんだ。	Damn that Seil... No wonder people get the wrong idea, with him spreading weird rumors.	
 DATA_MAT2_MAT12_A2.PAC_3.63.1	town	ロザリンド	特にマルレーネは要注意ね……\nあの人って、男にもてそうだもの。	I especially have to watch out for Marlene... She looks like she's popular with guys.	
 DATA_MAT2_MAT12_A2.PAC_3.65.0	town	ピエール	ようエト……黒い霧はまだ\n止まってるようだな。	Hey, Eto... looks like the Black Mist is still stopped.	
 DATA_MAT2_MAT12_A2.PAC_3.65.1	town	ピエール	早くこの島から脱出した方が\nいいぜ……明日にでも、黒い霧が\n動き出すかもしれない。	We'd better escape this island soon... The Black Mist might start moving tomorrow.	We'd better escape this island soon... The Black Mist might start moving tomorrow.
@@ -299,18 +299,18 @@ DATA_MAT2_MAT12_A2.PAC_3.68.9	town	ジーナ	す、すっごーい‼エトさ�
 DATA_MAT2_MAT12_A2.PAC_3.68.10	town	エト	何を言ってるんだ……私はジーナ\nがそうやって作ってるのを見て\n覚えたんじゃないか。	What are you talking about... I learned it by watching you make it that way, Gina.	
 DATA_MAT2_MAT12_A2.PAC_3.68.12	town	エト	い、いや、なんでもない……\nこっちの話だ。	N-no, never mind... I was just talking to myself.	N-no, never mind... I was just talking to myself.
 DATA_MAT2_MAT12_A2.PAC_3.69.0	town	ジーナ	エトさん、どうもありがとう。\n……さっそくためしてみますね。	Thank you so much, Eto-san. ...I'll try it right away.	
-DATA_MAT2_MAT12_A2.PAC_3.70.1	town	エト	ラビット、足の裏の皮じゃ\n釣れないだろ？	Rabbit, you won't catch anything with foot-sole skin, will you?	Rabbit, you won't catch anything with foot-sole skin, will you?
+DATA_MAT2_MAT12_A2.PAC_3.70.1	town	エト	ラビット、足の裏の皮じゃ\n釣れないだろ？	Rabbit, you won't catch anything with the skin off your feet, will you?	Rabbit, you won't catch anything with foot-sole skin, will you?
 DATA_MAT2_MAT12_A2.PAC_3.70.2	town	ラビット	あれれ……どうして知ってる\nにょ？	Huh?... How did you know, nyo?	Huh?... How did you know, nyo?
 DATA_MAT2_MAT12_A2.PAC_3.70.3	town	エト	……匂いがしたのだ。	...I smelled it.	
 DATA_MAT2_MAT12_A2.PAC_3.71.1	town	エト	ラビット、えさは何を使ってる\nんだ？	Rabbit, what are you using for bait?	
 DATA_MAT2_MAT12_A2.PAC_3.71.3	town	エト	あ、足の裏の皮で釣れるのか？	Y-you can catch fish with the skin off the soles of your feet?	Y-you can catch fish with the skin off the soles of your feet?
 DATA_MAT2_MAT12_A2.PAC_3.71.4	town	ラビット	僕の足の裏の皮はうまいにょ……\n魚だってきっと喜ぶにょ。	The skin off my soles is tasty, nyo... I bet the fish will love it too, nyo.	The skin off my soles is tasty, nyo... I bet the fish will love it too, nyo.
-DATA_MAT2_MAT12_A2.PAC_3.72.1	town	エト	ラビット……足の裏の皮の次は、\nへそのゴマをえさにするつもり\nだろ？	Rabbit... after foot-sole skin, you're planning to use your belly-button lint as bait next, right?	
+DATA_MAT2_MAT12_A2.PAC_3.72.1	town	エト	ラビット……足の裏の皮の次は、\nへそのゴマをえさにするつもり\nだろ？	Rabbit... after the skin off your feet, you're planning to use your belly-button lint as bait next, right?	
 DATA_MAT2_MAT12_A2.PAC_3.72.2	town	ラビット	ど、どして知ってるにょ？\n……気味が悪いにょ。	H-how do you know, nyo? ...That's creepy, nyo.	
 DATA_MAT2_MAT12_A2.PAC_3.73.0	town	ラビット	わかってるにょ……ちゃんとした\nえさをつけるにょ。	I get it, nyo... I'll use proper bait, nyo.	
 DATA_MAT2_MAT12_A2.PAC_3.74.0	town	パウエル	エト殿、魚がちっとも釣れないで\nござる。	Eto-dono, the fish will not bite at all, good sir.	Master Eto, the fish will not bite at all, good sir.
 DATA_MAT2_MAT12_A2.PAC_3.74.1	town	エト	パウエル、そんなにさおを\n動かしてたらだめだ……\nもっとじっとしてないと。	Powell, you can't keep moving the rod around like that... You've got to keep still.	
-DATA_MAT2_MAT12_A2.PAC_3.74.2	town	パウエル	カケル殿にも同じことを言われた\nでござる……でも拙者、じっと\nしてることが一番の苦手でござる。	Kakeru-dono told me the same, good sir... But keeping still is the thing I am worst at, good sir.	
+DATA_MAT2_MAT12_A2.PAC_3.74.2	town	パウエル	カケル殿にも同じことを言われた\nでござる……でも拙者、じっと\nしてることが一番の苦手でござる。	Kakeru-dono told me the same, good sir... But alas, keeping still is the thing I am worst at.	
 DATA_MAT2_MAT12_A2.PAC_3.75.0	town	パウエル	さっきさおを振り回してたら、\n魚が突き刺ったでござる……	Just now, as I swung my rod about, a fish was skewered upon it, good sir...	
 DATA_MAT2_MAT12_A2.PAC_3.75.1	town	パウエル	新しい魚のとり方を発見したで\nござる。	I have discovered a new way of catching fish, good sir.	
 DATA_MAT2_MAT12_A2.PAC_3.76.0	town	パウエル	これからはさおで突き刺して、\n魚をとるでござる。	Henceforth I shall catch fish by skewering them with my rod, good sir.	
@@ -397,7 +397,7 @@ DATA_MAT2_MAT12_A2.PAC_3.92.8	town	エト	私が何かしたか？\n一体どう
 DATA_MAT2_MAT12_A2.PAC_3.92.9	town	マルレーネ	……エトさんには分かりません……\n私の気持ちなんて……。	...You wouldn't understand, Eto-san... how I feel...	
 DATA_MAT2_MAT12_A2.PAC_3.92.10	town	エト	いいかげんにしないか‼	That's enough!!	
 DATA_MAT2_MAT12_A2.PAC_3.92.11	town	エト	そうやってすぐ自分のからに\n閉じこもってしまう……\nマルレーネの悪いクセだぞ。	Shutting yourself up in your shell right away like that... It's a bad habit of yours, Marlene.	
-DATA_MAT2_MAT12_A2.PAC_3.92.12	town	エト	あ……大声を出してすまなかった……\n私は女の人の扱いは不器用なもので……。	Ah... sorry for shouting... I'm clumsy when it comes to handling women...	
+DATA_MAT2_MAT12_A2.PAC_3.92.12	town	エト	あ……大声を出してすまなかった……\n私は女の人の扱いは不器用なもので……。	Ah... sorry for shouting... I've never been any good with women...	
 DATA_MAT2_MAT12_A2.PAC_3.92.14	town	エト	……おかしいか？	...Is that funny?	
 DATA_MAT2_MAT12_A2.PAC_3.92.15	town	マルレーネ	ふ……あははは……私はやっぱり\nエトさんが好きです。	Heh... ahahaha... I really do like you after all, Eto-san.	
 DATA_MAT2_MAT12_A2.PAC_3.93.0	town	エト	……ビアンカは……来ない。	...Bianca... isn't coming.	

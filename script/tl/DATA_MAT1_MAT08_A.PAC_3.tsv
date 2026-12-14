@@ -32,9 +32,9 @@ DATA_MAT1_MAT08_A.PAC_3.4.4	town	カケル	（聞こえないや……\nつま�
 DATA_MAT1_MAT08_A.PAC_3.6.0	town		マルレーネに話しかけますか？	Talk to Marlene?	Talk to Marlene?
 DATA_MAT1_MAT08_A.PAC_3.7.0	town	カケル	やあ、エト……。	Hey, Eto...	Hey, Eto...
 DATA_MAT1_MAT08_A.PAC_3.8.0	town	カケル	マルレーネ、こんにちわ。	Hi, Marlene.	
-DATA_MAT1_MAT08_A.PAC_3.9.0	town	エト	なんだ、カケルか……\n身体をちゃんと休めておけよ。	Oh, it's you, Kakeru... Make sure you rest your body properly.	
-DATA_MAT1_MAT08_A.PAC_3.9.1	town	カケル	エトだって、身体をちゃんと\n休めないと……。	You need to rest properly too, Eto...	
-DATA_MAT1_MAT08_A.PAC_3.9.2	town	エト	大丈夫。ちゃんと休んでいるさ。	I'm fine. I'm resting properly.	I'm fine. I'm resting properly.
+DATA_MAT1_MAT08_A.PAC_3.9.0	town	エト	なんだ、カケルか……\n身体をちゃんと休めておけよ。	Oh, it's you, Kakeru... Make sure you get proper rest.	
+DATA_MAT1_MAT08_A.PAC_3.9.1	town	カケル	エトだって、身体をちゃんと\n休めないと……。	You need proper rest too, Eto...	
+DATA_MAT1_MAT08_A.PAC_3.9.2	town	エト	大丈夫。ちゃんと休んでいるさ。	I'm fine. I'm getting plenty.	I'm fine. I'm resting properly.
 DATA_MAT1_MAT08_A.PAC_3.9.3	town	カケル	あやしいなあ。この前だって……	I dunno about that. Just the other day...	
 DATA_MAT1_MAT08_A.PAC_3.9.4	town	マルレーネ	エトさんが、\nどうかしたんですか？	Is something the matter with Eto-san?	Is something the matter with Eto?
 DATA_MAT1_MAT08_A.PAC_3.9.5	town	エト	カケル、いいかげんにしろ。\n……私達は話があるんだ。	Kakeru, that's enough. ...We have things to discuss.	
@@ -96,7 +96,7 @@ DATA_MAT1_MAT08_A.PAC_3.14.17	town	カケル	すっごい考え方だな……�
 DATA_MAT1_MAT08_A.PAC_3.14.18	town	ネレイド	ナターシャさんやマルレーネさんと、\nきっと違う所があるんです。	I'm sure there's something different about me compared to Natasha-san or Marlene-san.	
 DATA_MAT1_MAT08_A.PAC_3.14.19	town	ネレイド	……自分ではわかりませんけど。	...I just can't tell what it is myself.	
 DATA_MAT1_MAT08_A.PAC_3.14.20	town	カケル	だからあ、考えすぎだってば。	Like I said, you're overthinking it.	
-DATA_MAT1_MAT08_A.PAC_3.14.21	town	ネレイド	ああ……どこなのかしら。	Oh... where could it be?	
+DATA_MAT1_MAT08_A.PAC_3.14.21	town	ネレイド	ああ……どこなのかしら。	Oh... what part of me is it?	
 DATA_MAT1_MAT08_A.PAC_3.14.23	town	ネレイド	カケルさんは……何か感じません？	Kakeru-san... don't you sense anything?	
 DATA_MAT1_MAT08_A.PAC_3.14.24	town	カケル	な、何が？	L-like what?	
 DATA_MAT1_MAT08_A.PAC_3.14.25	town	ネレイド	だから……私って変だと思いませんか？	I mean... don't you think I'm weird?	
@@ -211,9 +211,9 @@ DATA_MAT1_MAT08_A.PAC_3.43.0	town	サントス	ロンボニの王様は……今
 DATA_MAT1_MAT08_A.PAC_3.43.2	town	サントス	落ち込むのはやめだ……俺が\nこうやって闘ってることが、\nロンボニ王国を救うことになる\nかもしれないんだ。	No more moping... Me fighting like this might just end up saving the Kingdom of Romboni.	
 DATA_MAT1_MAT08_A.PAC_3.44.0	town	サントス	しかしさ、カケルって強いんだな。\n……初めてお前が闘う姿を見て、\n思わず見とれちまったよ。	Man, Kakeru, you're strong. ...The first time I saw you fight, I couldn't take my eyes off you.	
 DATA_MAT1_MAT08_A.PAC_3.45.0	town	ガリバン	我が故郷である街が……こんなに\nなってるとは驚いたぞい。	I'm amazed to see my own hometown come to this, I tell ye.	
-DATA_MAT1_MAT08_A.PAC_3.45.1	town	ガリバン	しかし、この街を抜け出して\n正解だったぞい……。	But getting out of this town was the right call, I tell ye...	
+DATA_MAT1_MAT08_A.PAC_3.45.1	town	ガリバン	しかし、この街を抜け出して\n正解だったぞい……。	But I was right to get out of this town when I did...	
 DATA_MAT1_MAT08_A.PAC_3.45.2	town	ガリバン	この街に留まっておったら、私も\nルシフォンの軍隊に入れられてた\nぞい。	If I'd stayed in this town, they'd have stuck me in Lushifon's army too, I tell ye.	
-DATA_MAT1_MAT08_A.PAC_3.45.3	town	ガリバン	どうせ命を落とすなら、やつらと\n闘って死にたいぞい。	If I'm gonna lose my life anyway, I'd rather die fighting them, I tell ye.	
+DATA_MAT1_MAT08_A.PAC_3.45.3	town	ガリバン	どうせ命を落とすなら、やつらと\n闘って死にたいぞい。	If I'm to lose my life anyway, I'd sooner die fighting them.	
 DATA_MAT1_MAT08_A.PAC_3.45.4	town	ガリバン	……お前達と闘うことに\nならなくて、本当によかったぞい。	...I'm mighty glad I didn't end up fighting you folks, I tell ye.	
 DATA_MAT1_MAT08_A.PAC_3.46.0	town	ガリバン	平和な世の中が戻ってくると\n信じてるから、私は闘い続ける\nぞい。	I believe peace will come back to this world, so I'll keep on fighting, I tell ye.	
 DATA_MAT1_MAT08_A.PAC_3.46.1	town	ガリバン	……この大砲が正義の炎を\nふくんだぞい。	...This cannon's breathing the flames of justice, I tell ye.	
@@ -322,7 +322,7 @@ DATA_MAT1_MAT08_A.PAC_3.68.3	town	カケル	なんだ、ナターシャのこと
 DATA_MAT1_MAT08_A.PAC_3.68.4	town	ライナス	な、名前ぐらい知ってるよ。\n……あれ？	I-I know her name, at least. ...Huh?	
 DATA_MAT1_MAT08_A.PAC_3.68.6	town	ライナス	おい、\nなんでお前がここにいるんだ⁉	Hey, what are you doing here?!	
 DATA_MAT1_MAT08_A.PAC_3.68.7	town	ライナス	……まるで友達のように\n話しかけやがって‼	...Talking to me like we're buddies!!	
-DATA_MAT1_MAT08_A.PAC_3.68.8	town	カケル	それは僕のセリフだよ。\n……ライナスって悪運が\n強いんだね。	That's my line. ...You sure have the devil's own luck, Linus.	
+DATA_MAT1_MAT08_A.PAC_3.68.8	town	カケル	それは僕のセリフだよ。\n……ライナスって悪運が\n強いんだね。	That's my line. ...You sure have a lot of dumb luck, Linus.	
 DATA_MAT1_MAT08_A.PAC_3.68.9	town	ライナス	どうしてだよっ‼	How's that?!	
 DATA_MAT1_MAT08_A.PAC_3.68.10	town	カケル	だってさ、みんなルシフォンの\n軍隊に捕らわれてるのに……\nライナスはいつも無事なんだもの。	Well, everybody's getting captured by Lushifon's army... but you always come out fine, Linus.	
 DATA_MAT1_MAT08_A.PAC_3.68.11	town	ライナス	けっけっけっ、俺には悪運の神様\nがついてるのさっ‼\n……じゃあな、あばよっ‼	Heh heh heh, I've got the god of dumb luck on my side!! ...Well, see ya, later!!	
@@ -415,8 +415,8 @@ DATA_MAT1_MAT08_A.PAC_3.105.10	town	マルレーネ	冗談を言わないでく�
 DATA_MAT1_MAT08_A.PAC_3.105.11	town	カケル	ほめられたの……かな？	Was that... a compliment?	
 DATA_MAT1_MAT08_A.PAC_3.106.0	town	カケル	ビアンカってロンボニのお姫様なんだよね。	Bianca, you're the Princess of Romboni, right?	
 DATA_MAT1_MAT08_A.PAC_3.106.1	town	ビアンカ	え、ええ、そうですよ。	Y-yes, that's right.	
-DATA_MAT1_MAT08_A.PAC_3.106.2	town	カケル	あこがれちゃうなあ。	I really look up to that.	
-DATA_MAT1_MAT08_A.PAC_3.106.3	town	ビアンカ	あこがれる？	Look up to it?	
+DATA_MAT1_MAT08_A.PAC_3.106.2	town	カケル	あこがれちゃうなあ。	I really admire you.	
+DATA_MAT1_MAT08_A.PAC_3.106.3	town	ビアンカ	あこがれる？	You admire me?	
 DATA_MAT1_MAT08_A.PAC_3.106.4	town	カケル	だってそうじゃないか。お姫様で、騎士で、\nおまけに美人ときているんだからさ。	Well, sure. You're a princess, a knight, and on top of that, you're beautiful.	
 DATA_MAT1_MAT08_A.PAC_3.106.5	town	ビアンカ	……やだ、からかわないでください。\n確かに私は騎士としての誇りは持っています。	...Oh, stop, please don't tease me. It's true I take pride in being a knight.	
 DATA_MAT1_MAT08_A.PAC_3.106.6	town	ビアンカ	しかし、お姫様である事をじまんしたい\nとか思った事はありませんよ。	But I have never once wanted to boast about being a princess.	

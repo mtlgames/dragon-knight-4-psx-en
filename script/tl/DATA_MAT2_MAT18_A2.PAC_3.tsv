@@ -20,8 +20,8 @@ DATA_MAT2_MAT18_A2.PAC_3.7.3	town	エト	……そのうちに疲れて寝るだ
 DATA_MAT2_MAT18_A2.PAC_3.7.4	town	カケル	わかったよ、エト。\nじゃあ……おやすみ。	Okay, Eto. Well then... good night.	
 DATA_MAT2_MAT18_A2.PAC_3.7.5	town	エト	ああ……おやすみ、カケル。	Yes... good night, Kakeru.	Yes... good night, Kakeru.
 DATA_MAT2_MAT18_A2.PAC_3.8.0	town	ナターシャ	すうすうすう……\nうーん、カケルぅ。	Zzz... mmm, Kakeruuu.	Zzz... mmm, Kakeruuu.
-DATA_MAT2_MAT18_A2.PAC_3.8.1	town	エト	……なんか……寂しい気持ちに\nなってしまったぞ。	...Somehow... I've ended up feeling lonely.	
-DATA_MAT2_MAT18_A2.PAC_3.10.1	town	エト	……マルレーネ……君の瞳の色が、\nあの時の瞳の色にどんどん\n近づいているような気がする。	...Marlene... I feel as if the color of your eyes is drawing closer and closer to the color they were back then.	
+DATA_MAT2_MAT18_A2.PAC_3.8.1	town	エト	……なんか……寂しい気持ちに\nなってしまったぞ。	...For some reason... I've started feeling lonely.	
+DATA_MAT2_MAT18_A2.PAC_3.10.1	town	エト	……マルレーネ……君の瞳の色が、\nあの時の瞳の色にどんどん\n近づいているような気がする。	...Marlene... I feel as if your eyes are growing closer and closer to the color they were back then.	
 DATA_MAT2_MAT18_A2.PAC_3.10.4	town	エト	君に何か変化があったのだろうか\n……それとも、君に対する\n私の感情が変わり始めているの\nだろうか？	Has something changed in you...? Or have my feelings toward you begun to change?	
 DATA_MAT2_MAT18_A2.PAC_3.10.6	town	エト	わからないな……いくら考えても\nわかりそうにない。	I don't know... No matter how much I think about it, I don't seem to find an answer.	
 DATA_MAT2_MAT18_A2.PAC_3.19.0	town	メイフェア	すうすうすう……\nうーん、クラリスぅ。	Zzz... mmm, Clariiice.	Zzz... mmm, Clariiice.
@@ -72,7 +72,7 @@ DATA_MAT2_MAT18_A2.PAC_3.48.1	town	サラ	……すやすや……エト……\n
 DATA_MAT2_MAT18_A2.PAC_3.48.2	town	エト	……人を勝手に夢の中で\n倒さないでほしいぞ。	...I'd rather she didn't go defeating me in her dreams without asking.	
 DATA_MAT2_MAT18_A2.PAC_3.49.0	town	ベイリット	……すうすう。\n……ルシフォンさまぁ……。	...Zzz. ...Lushifon-samaaa...	
 DATA_MAT2_MAT18_A2.PAC_3.49.1	town	ベイリット	……あ、そんな、いけませんわぁ。\n……すうすう……。	...Ah, no, we mustn't, not like thaaat... zzz...	
-DATA_MAT2_MAT18_A2.PAC_3.49.2	town	エト	……なんとゆー夢をみてるんだ、\nこいつは……。	...What kind of dream is she having...?	
+DATA_MAT2_MAT18_A2.PAC_3.49.2	town	エト	……なんとゆー夢をみてるんだ、\nこいつは……。	...What on earth is she dreaming about...?	
 DATA_MAT2_MAT18_A2.PAC_3.50.0	town	ロイドン	やあエト君、まだ寝ないのかい？	Hey, Eto-kun, not asleep yet?	Hey, Eto, not asleep yet?
 DATA_MAT2_MAT18_A2.PAC_3.50.1	town	エト	ロイドンこそ……\nまだ起きてるのか？	I could say the same to you, Roydon... You're still up?	I could say the same to you, Roydon... You're still up?
 DATA_MAT2_MAT18_A2.PAC_3.50.3	town	エト	こんな岩場で、よく文章が\n書けるな。	I'm impressed you can write out here on these rocks.	
@@ -123,7 +123,7 @@ DATA_MAT2_MAT18_A2.PAC_3.71.2	town	カルタス	ゆうべ考えたんだが…�
 DATA_MAT2_MAT18_A2.PAC_3.71.3	town	カルタス	……ほかのみんなとくらべると、\n力に差がありすぎるんだ。	...Next to everyone else, I'm just too far behind.	
 DATA_MAT2_MAT18_A2.PAC_3.71.4	town	カルタス	だから、この砦の近くで、\n少し腕をみがいていこうと\n思うんだ。	So I figure I'll stick around this fortress and sharpen my skills a bit.	
 DATA_MAT2_MAT18_A2.PAC_3.71.5	town	カルタス	ここなら訓練する場所には\nこまらないし、何よりここなら\nルシフォンの軍隊が\n近づきっこない。	There's plenty of room to train here, and best of all, there's no way Lushifon's army will come near this place.	
-DATA_MAT2_MAT18_A2.PAC_3.71.6	town	カルタス	十分に訓練をつんで、戦力に\nなってみんなの役に立ちたいんだ。\n……頼む、エト。	I wanna train hard, get strong enough to pull my weight, and be some use to everyone. ...I'm counting on you, Eto.	
+DATA_MAT2_MAT18_A2.PAC_3.71.6	town	カルタス	十分に訓練をつんで、戦力に\nなってみんなの役に立ちたいんだ。\n……頼む、エト。	I wanna train hard, get strong enough to pull my weight, and be some use to everyone. ...Please, Eto.	
 DATA_MAT2_MAT18_A2.PAC_3.71.7	town	エト	……わかったよ、カルタス。	...All right, Cartas.	
 DATA_MAT2_MAT18_A2.PAC_3.72.0	town		ほかに、ここで修業していきたい\nという者はいるか？	Does anyone else want to stay here and train?	
 DATA_MAT2_MAT18_A2.PAC_3.74.0	town		最大三人まで、修業させることが\nできます。（あと二人）	Up to three people can stay to train. (Two more)	
@@ -176,7 +176,7 @@ DATA_MAT2_MAT18_A2.PAC_3.87.2	town	パンドラ	え、ええ……まあね。�
 DATA_MAT2_MAT18_A2.PAC_3.87.3	town	エト	そうか……すまないな。	I see... sorry about that.	
 DATA_MAT2_MAT18_A2.PAC_3.87.4	town	パンドラ	あ……もしかして、\nカケルちゃんみたいに一人では寝れない……	Oh... maybe you can't sleep on your own, like Kakeru-chan...	
 DATA_MAT2_MAT18_A2.PAC_3.87.5	town	パンドラ	なんて言うんじゃないでしようね？	...you're not going to tell me that, are you?	
-DATA_MAT2_MAT18_A2.PAC_3.87.6	town	エト	だ、誰が‼	Wh-who would?!	
+DATA_MAT2_MAT18_A2.PAC_3.87.6	town	エト	だ、誰が‼	Wh-who'd say a thing like that?!	
 DATA_MAT2_MAT18_A2.PAC_3.87.7	town	パンドラ	あはははは‼ふ、ふわぁ～。	Ahahahaha!! Y-yaaawn~.	
 DATA_MAT2_MAT18_A2.PAC_3.87.8	town	エト	……もう帰るか。	...I'd better head back.	
 DATA_MAT2_MAT18_A2.PAC_3.87.9	town	パンドラ	……一緒に寝る？	...Want to sleep together?	

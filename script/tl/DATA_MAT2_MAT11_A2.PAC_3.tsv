@@ -70,7 +70,7 @@ DATA_MAT2_MAT11_A2.PAC_3.11.0	town	ナターシャ	うう……。	Ugh...
 DATA_MAT2_MAT11_A2.PAC_3.11.1	town	カケル	ナターシャ、海水を吐けば\n楽になるよ。	Natasha, you'll feel better if you cough up the seawater.	
 DATA_MAT2_MAT11_A2.PAC_3.11.2	town	ナターシャ	んっ……んん。	Nn... nnn.	
 DATA_MAT2_MAT11_A2.PAC_3.11.3	town	エト	カケル、背中をさすってやれよ。	Kakeru, rub her back for her.	
-DATA_MAT2_MAT11_A2.PAC_3.11.5	town	エト	だからね、そこは胸だって……\nだいたい背中をさするのに、\n手をニギニギしないだろ？	Like I said, that's her chest... Besides, you don't go squeeze-squeezing your hand when you rub someone's back, do you?	
+DATA_MAT2_MAT11_A2.PAC_3.11.5	town	エト	だからね、そこは胸だって……\nだいたい背中をさするのに、\n手をニギニギしないだろ？	Like I said, that's her chest... Besides, you don't go squeezing and squeezing like that when you rub someone's back, do you?	
 DATA_MAT2_MAT11_A2.PAC_3.12.0	town	ナターシャ	ううっ……んん。	Nngh... mmm.	Nngh... mmm.
 DATA_MAT2_MAT11_A2.PAC_3.15.1	town	エト	マルレーネ……平気か？	Marlene... are you all right?	Marlene... are you all right?
 DATA_MAT2_MAT11_A2.PAC_3.15.2	town	マルレーネ	へ、平気です……エトさんは\n大丈夫ですか？	I-I'm fine... Are you all right, Eto-san?	
@@ -128,14 +128,14 @@ DATA_MAT2_MAT11_A2.PAC_3.33.2	town	クラリス	エト……げほげほっ。	E
 DATA_MAT2_MAT11_A2.PAC_3.33.3	town	エト	クラリス、私が背中をさすって\nあげよう。	Clarice, let me rub your back for you.	Clarice, let me rub your back for you.
 DATA_MAT2_MAT11_A2.PAC_3.33.4	town	クラリス	へ、平気だよ……それより、他の\nみんなは？	I-I'm fine... More importantly, what about everyone else?	
 DATA_MAT2_MAT11_A2.PAC_3.33.5	town	エト	大丈夫だ、みんな海水を飲んで\nいるが命に別状はない。	They're all right. Everyone swallowed some seawater, but their lives aren't in danger.	They're all right. Everyone swallowed some seawater, but their lives aren't in danger.
-DATA_MAT2_MAT11_A2.PAC_3.33.6	town	クラリス	それを聞いて安心したぜ……\nげほげほげほっ。	That's a relief to hear... *Cough cough cough*.	
+DATA_MAT2_MAT11_A2.PAC_3.33.6	town	クラリス	それを聞いて安心したぜ……\nげほげほげほっ。	Glad to hear it... *Cough cough cough*.	
 DATA_MAT2_MAT11_A2.PAC_3.35.1	town	エト	サントス……。	Santos...	
 DATA_MAT2_MAT11_A2.PAC_3.35.3	town	エト	サントス……大丈夫か？	Santos... are you all right?	Santos... are you all right?
 DATA_MAT2_MAT11_A2.PAC_3.35.4	town	サントス	エ、エト……俺はどうしちまった\nんだ⁉	E-Eto... What happened to me?!	
 DATA_MAT2_MAT11_A2.PAC_3.35.5	town	エト	船が沈没したんだ……\nドラゴンナイトのせいでな。	The ship sank... thanks to the Dragon Knight.	
 DATA_MAT2_MAT11_A2.PAC_3.35.9	town	サントス	そうか……船が沈没して、ここに\n流れ着いたんだな。	I see... The ship sank, and we washed up here.	
 DATA_MAT2_MAT11_A2.PAC_3.35.10	town	エト	うん……そうみたいだ。	Yes... it seems so.	
-DATA_MAT2_MAT11_A2.PAC_3.35.11	town	サントス	ほ、他のみんなはどうした⁉\n……まさか、俺とエトだけか⁉	Wh-what about everyone else?! ...Don't tell me it's just me and Eto?!	
+DATA_MAT2_MAT11_A2.PAC_3.35.11	town	サントス	ほ、他のみんなはどうした⁉\n……まさか、俺とエトだけか⁉	Wh-what about everyone else?! ...Don't tell me it's just you and me, Eto?!	
 DATA_MAT2_MAT11_A2.PAC_3.35.12	town	エト	いいや、みんな無事だ……\nまだ身体が動かないみたい\nだけどな。	No, everyone's safe... though it looks like they can't move yet.	
 DATA_MAT2_MAT11_A2.PAC_3.35.14	town	エト	少し休んでいた方がいいな……\n私はみんなの様子を見てくる。	You'd better rest a while... I'll go check on everyone.	
 DATA_MAT2_MAT11_A2.PAC_3.35.16	town	エト	ピンピンしてるのは私だけでは\nない……カケルもだぞ。	I'm not the only one who's perfectly fine... So is Kakeru.	
@@ -167,7 +167,7 @@ DATA_MAT2_MAT11_A2.PAC_3.43.2	town	セイラ	エ、エト……ここは一体�
 DATA_MAT2_MAT11_A2.PAC_3.43.3	town	エト	ここは名前も知らない孤島だ……\n船が沈んで、我々はこの島に\n流されたんだ。	This is an island whose name I don't know... The ship sank, and we washed up here.	This is an island whose name I don't know... The ship sank, and we washed up here.
 DATA_MAT2_MAT11_A2.PAC_3.43.4	town	セイラ	ああ……なんてことなの。	Oh... how terrible.	Oh... how terrible.
 DATA_MAT2_MAT11_A2.PAC_3.43.5	town	セイラ	私、海に投げ出されて……\nすらりと伸びた脚で一生けん命\n泳いで、知的なはなで\n一生けん命呼吸して。	I was thrown into the sea... I swam with all my might on my long, slender legs, and breathed with all my might through my intelligent nose.	
-DATA_MAT2_MAT11_A2.PAC_3.43.7	town	セイラ	ロイドンはどうなっちゃった\nのかしら？……もしかして、\nこの島にたどり着いたのは私と\nエトだけとか⁉	What happened to Roydon? ...Don't tell me the only ones who made it to this island are me and Eto?!	
+DATA_MAT2_MAT11_A2.PAC_3.43.7	town	セイラ	ロイドンはどうなっちゃった\nのかしら？……もしかして、\nこの島にたどり着いたのは私と\nエトだけとか⁉	What happened to Roydon? ...Don't tell me you and I are the only ones who made it to this island, Eto?!	
 DATA_MAT2_MAT11_A2.PAC_3.44.0	town	エト	まだ見つけてないが……\nたぶん無事だろう。	I haven't found him yet... but he's probably safe.	I haven't found him yet... but he's probably fine.
 DATA_MAT2_MAT11_A2.PAC_3.44.1	town	セイラ	エト……お願い、ロイドンが\n無事かどうか確認してきて。	Eto... please, go and make sure Roydon is safe.	Eto... please, go and make sure Roydon is safe.
 DATA_MAT2_MAT11_A2.PAC_3.45.0	town	エト	ロイドンは無事だった……まだ\n起き上がれないみたいだけどな。	Roydon was safe... Though it seems he still can't get up.	Roydon was safe... Though it seems he still can't get up.
@@ -210,10 +210,10 @@ DATA_MAT2_MAT11_A2.PAC_3.62.6	town	エト	……サラ、目を覚まさない�
 DATA_MAT2_MAT11_A2.PAC_3.62.7	town	サラ	……こ、この変質者あああぁっ‼	...Y-you PERVERRRRT!!	
 DATA_MAT2_MAT11_A2.PAC_3.62.8	town	エト	ぐわあっ‼	Gwaaah!!	
 DATA_MAT2_MAT11_A2.PAC_3.62.12	town	エト	おや？じゃないだろうがまったく\n……大丈夫か？[000A]サラ。	Don't "oh my" me either, honestly... Are you all right,[000A] Sara?	
-DATA_MAT2_MAT11_A2.PAC_3.62.14	town	エト	……お前な……前回とパターンが\n一緒じゃないか‼	...Come on... this is the same pattern as last time!!	
+DATA_MAT2_MAT11_A2.PAC_3.62.14	town	エト	……お前な……前回とパターンが\n一緒じゃないか‼	...Seriously... you did exactly the same thing last time!!	
 DATA_MAT2_MAT11_A2.PAC_3.62.15	town	サラ	？……前回って何よ。	? ...What do you mean, last time?	
 DATA_MAT2_MAT11_A2.PAC_3.62.16	town	エト	……気にするな	...Never mind.	
-DATA_MAT2_MAT11_A2.PAC_3.62.17	town	サラ	気にするなと言われても\n気になる……はっ。	Even if you tell me never mind, now I can't help minding... Oh!	
+DATA_MAT2_MAT11_A2.PAC_3.62.17	town	サラ	気にするなと言われても\n気になる……はっ。	You say never mind, but now I can't help wondering... Oh!	
 DATA_MAT2_MAT11_A2.PAC_3.62.19	town	サラ	エトさん……セイルさんは？	Eto-san... what about Seil-san?	
 DATA_MAT2_MAT11_A2.PAC_3.64.0	town	エト	平気だ。少し海水を飲んだ\nくらいだ。	He's fine. He just swallowed a little seawater.	
 DATA_MAT2_MAT11_A2.PAC_3.64.1	town	サラ	セイルさんは無事なのね……\nよかった。	So Seil-san is safe... Thank goodness.	

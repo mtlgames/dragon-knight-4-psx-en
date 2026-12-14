@@ -2,9 +2,9 @@ id	box	speaker	jp	en	snes
 DATA_HEX1_HEX04A.PAC_5.0.0	battle	ハーディス	……絶対殺せ。\n絶対に殺すんだっ‼	...Kill them, no matter what. Kill them all!!	
 DATA_HEX1_HEX04A.PAC_5.1.0	battle	ファンベル	相当お怒りの様ですね。	He seems quite furious.	
 DATA_HEX1_HEX04A.PAC_5.2.0	battle	シャラク	くそっ、またあいつらが\n来やがった。\n今度こそ絶対やってやる‼	Damn, those guys are here again. This time I'll get them for sure!!	
-DATA_HEX1_HEX04A.PAC_5.3.0	battle	ディノス	この前のくつじょく……\nはらしてやるっ‼	The humiliation of last time... I'll pay it back!!	
+DATA_HEX1_HEX04A.PAC_5.3.0	battle	ディノス	この前のくつじょく……\nはらしてやるっ‼	You humiliated me last time... Now I'll pay you back!!	
 DATA_HEX1_HEX04A.PAC_5.4.0	battle	ハーディス	ぬかるなよ‼	Don't slip up!!	
-DATA_HEX1_HEX04A.PAC_5.5.0	battle	サヤ	おーっほっほっほっ‼\nよゆうすぎて笑いが出ますわ‼	Ohohohoho!! This is so easy it makes me laugh!!	
+DATA_HEX1_HEX04A.PAC_5.5.0	battle	サヤ	おーっほっほっほっ‼\nよゆうすぎて笑いが出ますわ‼	Oh ho ho ho!! This is so easy it makes me laugh!!	
 DATA_HEX1_HEX04A.PAC_5.6.0	battle	ハーディス	……まあよい。あやつら\nをしまつさえすれば……な。\n皆の者、行けっ‼	...Very well. So long as those fools are dealt with... All of you, go!!	
 DATA_HEX1_HEX04A.PAC_5.7.0	battle	エト	メイフェア、\n弓の準備はいいか⁉	Mayfair, is your bow ready?!	
 DATA_HEX1_HEX04A.PAC_5.8.0	battle	メイフェア	は、はい、大丈夫です。	Y-yes, I'm ready.	
@@ -21,10 +21,10 @@ DATA_HEX1_HEX04A.PAC_5.24.0	battle	ネプチューン	やったわ、ロンボ�
 DATA_HEX1_HEX04A.PAC_5.25.0	battle	ゴロンゴン	やったあ、ロンボニ王国を\n解放したぞ‼	Hooray, we've liberated the Kingdom of Romboni!!	
 DATA_HEX1_HEX04A.PAC_5.27.0	battle	パンドラ	やったわ、ロンボニ王国を\n奪い返したわよ‼	We did it, we won back the Kingdom of Romboni!!	
 DATA_HEX1_HEX04A.PAC_5.28.0	battle	メイフェア	やりました‼\nルシフォン軍が逃げていきます‼	We did it!! Lushifon's army is running away!!	
-DATA_HEX1_HEX04A.PAC_5.29.0	battle	クラリス	やったぜ‼\nルシフォン軍の馬鹿野郎っ‼	Alright!! Take that, you idiots of Lushifon's army!!	
+DATA_HEX1_HEX04A.PAC_5.29.0	battle	クラリス	やったぜ‼\nルシフォン軍の馬鹿野郎っ‼	Alright!! Take that, you morons of Lushifon's army!!	
 DATA_HEX1_HEX04A.PAC_5.30.0	battle	カルタス	マルレーネさん、\n俺のそばにいれば安全だぜ。	Marlene-san, stick by me and you'll be safe.	
 DATA_HEX1_HEX04A.PAC_5.31.0	battle	メイフェア	私の弓で、ルシフォン軍なんか\nやっつけてあげます‼	With my bow, I'll beat Lushifon's army!!	
-DATA_HEX1_HEX04A.PAC_5.32.0	battle	クラリス	ルシフォン軍の馬鹿野郎どもっ‼\n私の矢を受けてみろっ‼	You idiots of Lushifon's army!! Have a taste of my arrows!!	
+DATA_HEX1_HEX04A.PAC_5.32.0	battle	クラリス	ルシフォン軍の馬鹿野郎どもっ‼\n私の矢を受けてみろっ‼	You morons of Lushifon's army!! Have a taste of my arrows!!	
 DATA_HEX1_HEX04A.PAC_5.33.0	battle	ネレイド	エトさんはどこにいるの？	Where is Eto-san?	
 DATA_HEX1_HEX04A.PAC_5.34.0	battle	シン	ふふふ……ふるえているのか？	Heh heh heh... Are you trembling?	
 DATA_HEX1_HEX04A.PAC_5.35.0	battle	シン	し、真の武士道を\nみせてやろう‼	I-I shall show you the true way of the warrior!!	
@@ -50,7 +50,7 @@ DATA_HEX1_HEX04A.PAC_5.73.0	battle	マウルヤ	こんな所で死んでたま�
 DATA_HEX1_HEX04A.PAC_5.74.0	battle	シン	そう簡単に私はやれぬぞ。	I will not be taken down so easily.	
 DATA_HEX1_HEX04A.PAC_5.75.0	battle	シン	まだ死にはせぬ‼	I shall not die yet!!	
 DATA_HEX1_HEX04A.PAC_5.76.0	battle	シン	ただでは死なぬ、\nお前らも道連れだ‼	I won't die for nothing. I'm taking you with me!!	
-DATA_HEX1_HEX04A.PAC_5.92.0	battle	サヤ	おーっほっほっほっ‼\n私は倒せなくてよ‼	Ohohohoho!! You cannot defeat me!!	
+DATA_HEX1_HEX04A.PAC_5.92.0	battle	サヤ	おーっほっほっほっ‼\n私は倒せなくてよ‼	Oh ho ho ho!! You cannot defeat me!!	
 DATA_HEX1_HEX04A.PAC_5.93.0	battle	サヤ	あら……ちょっとやばいかも。	Oh my... This might be a bit bad.	
 DATA_HEX1_HEX04A.PAC_5.94.0	battle	サヤ	に、逃げようかしら……。	M-maybe I should run...	
 DATA_HEX1_HEX04A.PAC_5.95.0	battle	リコウ	笑わせるなっ‼	Don't make me laugh!!	

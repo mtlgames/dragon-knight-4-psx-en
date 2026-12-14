@@ -12,13 +12,13 @@ DATA_MAT1_MAT10_A.PAC_3.1.8	town	サラ	今度はいきなりそこからかい�
 DATA_MAT1_MAT10_A.PAC_3.1.10	town	セイル	そ、それで……サラは一体どうして戻って\nきたの……？	S-so... why did you come back, Sara...?	
 DATA_MAT1_MAT10_A.PAC_3.1.11	town	サラ	あら、アタシがバーン様の命をうけて、	Oh my, after receiving Bahn-sama's orders,	
 DATA_MAT1_MAT10_A.PAC_3.1.12	town	サラ	それを途中で投げだしたりすると思ってるん\nですか？	do you really think I'd just abandon them halfway?	
-DATA_MAT1_MAT10_A.PAC_3.1.13	town	セイル	えええええええええええぇぇっ⁉	Eeeeeeeeeeeeeeeh?!	
+DATA_MAT1_MAT10_A.PAC_3.1.13	town	セイル	えええええええええええぇぇっ⁉	Whaaaaaaaaaaaat?!	
 DATA_MAT1_MAT10_A.PAC_3.1.14	town	サラ	アタシはセイルさんのお目付役ですからね。	I'm Seil-san's chaperone, after all.	
 DATA_MAT1_MAT10_A.PAC_3.1.15	town	サラ	そのセイルさんがルシフォン軍と闘って\nいるのに、見捨てていくわけないでしょう。	Seil-san is fighting Lushifon's army. You think I'd abandon him and leave?	
 DATA_MAT1_MAT10_A.PAC_3.1.16	town	セイル	……見捨ててくれていいのに。	...You could've abandoned me just fine.	
 DATA_MAT1_MAT10_A.PAC_3.1.17	town	カケル	サラ、調べものはすんだの？	Sara, did you finish your research?	
 DATA_MAT1_MAT10_A.PAC_3.1.18	town	サラ	……終わったとは言えないけど……\n一応一通りは、ね。	...I can't say it's finished... but I've covered the basics, at least.	
-DATA_MAT1_MAT10_A.PAC_3.1.19	town	サラ	その結果からいっても、アタシはセイルさん\nから離れない方がいいって結論になったのよ。	And judging from the results, I've concluded I'd better not leave Seil-san's side.	
+DATA_MAT1_MAT10_A.PAC_3.1.19	town	サラ	その結果からいっても、アタシはセイルさん\nから離れない方がいいって結論になったのよ。	And judging from those results, I've decided I'd better stay right by Seil-san's side.	
 DATA_MAT1_MAT10_A.PAC_3.1.20	town	セイル	……ずっと調べてくれてれば\nよかったのに……。	...I wish you'd just kept on researching...	
 DATA_MAT1_MAT10_A.PAC_3.1.21	town	サラ	……いちいちうるさいわね。それより、\nカケルさん。	...You never stop griping, do you? More importantly, Kakeru-san.	
 DATA_MAT1_MAT10_A.PAC_3.1.22	town	カケル	なに？	What?	What?
@@ -124,7 +124,7 @@ DATA_MAT1_MAT10_A.PAC_3.25.2	town	ネレイド	この港街にいるアンガス
 DATA_MAT1_MAT10_A.PAC_3.26.0	town	ネレイド	私、見ちゃいました……\nエトさんがマルレーネさんと\n一緒にいるのを。	I saw it... Eto-san was together with Marlene-san.	I saw it... Eto was together with Marlene.
 DATA_MAT1_MAT10_A.PAC_3.26.1	town	ネレイド	ナターシャさんとは別れて……\n今度はマルレーネさんとつき合い\n始めたのかしら？	Did he break up with Natasha-san... and start going out with Marlene-san now?	
 DATA_MAT1_MAT10_A.PAC_3.26.2	town	カケル	僕は知らないよ……エトが誰を\n好きかなんて。	Don't ask me... I don't know who Eto likes.	
-DATA_MAT1_MAT10_A.PAC_3.26.3	town	ネレイド	私、信じてます。\n……ナターシャさんの後は、\nきっと私の番だって。	I just know it. ...After Natasha-san, it's sure to be my turn.	
+DATA_MAT1_MAT10_A.PAC_3.26.3	town	ネレイド	私、信じてます。\n……ナターシャさんの後は、\nきっと私の番だって。	I have faith. ...After Natasha-san, it's sure to be my turn.	
 DATA_MAT1_MAT10_A.PAC_3.26.4	town	カケル	なんか……すごい考え方だなあ。	That's... quite a way of looking at it.	
 DATA_MAT1_MAT10_A.PAC_3.27.0	town	ネレイド	エトさん……まだマルレーネさん\nと話してました？	Was Eto-san... still talking with Marlene-san?	
 DATA_MAT1_MAT10_A.PAC_3.28.0	town	カルタス	ようカケル……黒い霧の動きが\n止まったんだってな。	Hey, Kakeru... I hear the Black Mist has stopped moving.	
@@ -150,7 +150,7 @@ DATA_MAT1_MAT10_A.PAC_3.32.1	town	カケル	あははははっ。\n……ひげ�
 DATA_MAT1_MAT10_A.PAC_3.32.3	town	カケル	あれれ……。	Uh-oh...	
 DATA_MAT1_MAT10_A.PAC_3.32.4	town	カロン	うっ……うっ……。	Sniff... sniff...	
 DATA_MAT1_MAT10_A.PAC_3.32.5	town	カケル	な、泣いてるの⁉	Y-you're crying?!	
-DATA_MAT1_MAT10_A.PAC_3.32.6	town	カロン	だって……せっかく私が\nかわいい魚って言ったのに……。\nカケル殿が……。	But... I went to the trouble of saying a cute fish... and Kakeru-dono...	
+DATA_MAT1_MAT10_A.PAC_3.32.6	town	カロン	だって……せっかく私が\nかわいい魚って言ったのに……。\nカケル殿が……。	But... I said I felt like a cute fish and all... and then Kakeru-dono...	
 DATA_MAT1_MAT10_A.PAC_3.32.7	town	カケル	そ、そうだね……カロンが魚に\nなったら、きっとかわいい魚に\nなると思うよ。	R-right... If you turned into a fish, Charon, I bet you'd be a really cute one.	
 DATA_MAT1_MAT10_A.PAC_3.32.8	town	カロン	ほ、本当にそう思うのか？	D-do you truly think so?	
 DATA_MAT1_MAT10_A.PAC_3.32.9	town	カケル	うん、思うよ。	Yeah, I do.	
@@ -218,7 +218,7 @@ DATA_MAT1_MAT10_A.PAC_3.51.4	town	サントス	ルシフォンの顔って、こ
 DATA_MAT1_MAT10_A.PAC_3.51.5	town	カケル	うわあ。\n……これじゃモンスターだよ。	Whoa. ...That's a monster.	
 DATA_MAT1_MAT10_A.PAC_3.51.6	town	サントス	悪いやつの顔なんて、限りなく\nモンスター顔に決まってるさ。\n……かきかきかき。	A bad guy's face is bound to look as monstrous as can be. ...Scribble scribble scribble.	
 DATA_MAT1_MAT10_A.PAC_3.52.0	town	サントス	はなが二つに口が……三つと。	Two noses, and mouths... make it three.	
-DATA_MAT1_MAT10_A.PAC_3.52.1	town	カケル	あはははははっ‼\nひどいや、こいつ。	Ahahahahaha!! That's awful, this guy.	
+DATA_MAT1_MAT10_A.PAC_3.52.1	town	カケル	あはははははっ‼\nひどいや、こいつ。	Ahahahahaha!! This guy looks terrible.	
 DATA_MAT1_MAT10_A.PAC_3.52.2	town	サントス	わははははははっ‼\nあー、おかしいっ‼	Wahahahahaha!! Oh man, that's hilarious!!	
 DATA_MAT1_MAT10_A.PAC_3.53.0	town	サントス	しかしさ……ルシフォンが\nこんな顔してたら、逆に\nおっかないな。	But y'know... if Lushifon really did have a face like this, that'd actually be pretty scary.	
 DATA_MAT1_MAT10_A.PAC_3.53.1	town	カケル	うん……あんまり近くに寄りたく\nないね。	Yeah... I wouldn't want to get too close to him.	
@@ -231,7 +231,7 @@ DATA_MAT1_MAT10_A.PAC_3.55.0	town	ガリバン	東にはドラゴニア大陸が
 DATA_MAT1_MAT10_A.PAC_3.55.1	town	ガリバン	うわさでは変な街ばかり\nあるそうだぞい。	Rumor has it there's nothing but strange towns there, I tell ye.	
 DATA_MAT1_MAT10_A.PAC_3.55.2	town	カケル	誰に聞いたの？	Who told you that?	
 DATA_MAT1_MAT10_A.PAC_3.55.3	town	ガリバン	エトに聞いたぞい……彼は\nドラゴニア大陸に行ったことが\nあると言ってたぞい。	Heard it from Eto... He said he's been to the Dragonia continent before, I tell ye.	
-DATA_MAT1_MAT10_A.PAC_3.56.0	town	ガリバン	カケル殿、いつになったら\n出航するんだぞい？	Kakeru-dono, when are we setting sail, I tell ye?	Master Kakeru, when are we setting sail, I tell ye?
+DATA_MAT1_MAT10_A.PAC_3.56.0	town	ガリバン	カケル殿、いつになったら\n出航するんだぞい？	Kakeru-dono, just when are we setting sail, eh?	Master Kakeru, when are we setting sail, I tell ye?
 DATA_MAT1_MAT10_A.PAC_3.57.1	town	カケル	ビアンカは寝てるな……。	Bianca's asleep...	
 DATA_MAT1_MAT10_A.PAC_3.57.2	town	ビアンカ	すうすう……アンナ、今日は\nどの指輪をしようかしら？\n……すうすうすう。	Zzz... Anna, which ring shall I wear today? ...Zzz zzz.	
 DATA_MAT1_MAT10_A.PAC_3.57.3	town	カケル	お姫様になった夢でも見てるの\nかな？	Maybe she's dreaming she's a princess?	
@@ -389,7 +389,7 @@ DATA_MAT1_MAT10_A.PAC_3.109.5	town	ヘレネ	うっうっ……恐かったあ�
 DATA_MAT1_MAT10_A.PAC_3.109.6	town	カケル	……あれ？	...Huh?	...Huh?
 DATA_MAT1_MAT10_A.PAC_3.109.7	town	カケル	……おや？	...Oh?	...Huh?
 DATA_MAT1_MAT10_A.PAC_3.109.8	town	エト	おやじゃないぜ……まったく。	Don't "oh" me... honestly.	Don't "huh" me... honestly.
-DATA_MAT1_MAT10_A.PAC_3.109.10	town	エト	お前、あの商人から変な薬を\n買っただろ。	You bought some weird medicine from that merchant, didn't you?	
+DATA_MAT1_MAT10_A.PAC_3.109.10	town	エト	お前、あの商人から変な薬を\n買っただろ。	You bought some strange potion from that merchant, didn't you?	
 DATA_MAT1_MAT10_A.PAC_3.109.11	town	カケル	ヘレネ……何やってるの？	Helene... what are you doing?	
 DATA_MAT1_MAT10_A.PAC_3.109.12	town	ヘレネ	知らないっ‼	Leave me alone!!	
 DATA_MAT1_MAT10_A.PAC_3.109.13	town	エト	ヘレネ、もう安心していいぞ。\n……いつものカケルに戻った\nみたいだ。	Helene, you can relax now. ...Looks like Kakeru's back to his usual self.	
@@ -441,7 +441,7 @@ DATA_MAT1_MAT10_A.PAC_3.122.2	town	アンガス	ま、待て……わかった�
 DATA_MAT1_MAT10_A.PAC_3.122.3	town	アンガス	マルレーネでもナターシャでもなくても\nいいぞ……他の女でもいい。	It doesn't have to be Marlene or Natasha... Any other woman is fine.	
 DATA_MAT1_MAT10_A.PAC_3.122.5	town	アンガス	い、いや、ちょっと待て……一応女の形を\nしてれば、誰でもいいぞ。	N-no, wait a moment... Anyone at all, as long as they're at least shaped like a woman.	
 DATA_MAT1_MAT10_A.PAC_3.122.7	town	アンガス	わ、わかった……女の形をしてなくても\nいいぞ。	A-all right... Forget the figure, then!	
-DATA_MAT1_MAT10_A.PAC_3.122.9	town	アンガス	わ、わ、わかった……女に見えればいいって。	A-a-all right... Just someone who LOOKS like a woman!!	
+DATA_MAT1_MAT10_A.PAC_3.122.9	town	アンガス	わ、わ、わかった……女に見えればいいって。	A-a-all right... Just someone who LOOKS like a woman will do!!	
 DATA_MAT1_MAT10_A.PAC_3.122.11	town	アンガス	わ、わかった……女はいらん……船も貸す。\n……これでどうだ？	A-all right... I don't need a woman... and I'll lend you the ship. ...How's that?	
 DATA_MAT1_MAT10_A.PAC_3.122.14	town	アンガス	お前……剣士をやめて、商人になった方が\nいいぞ。	You... you'd do better to quit being a swordsman and become a merchant.	
 DATA_MAT1_MAT10_A.PAC_3.123.0	town	アンガス	船は貸すが……私も一緒に乗るぞ。	I'll lend you the ship... but I'm coming aboard too.	
@@ -474,11 +474,11 @@ DATA_MAT1_MAT10_A.PAC_3.131.0	town	ラビット	僕を連れてってくれる�
 DATA_MAT1_MAT10_A.PAC_3.131.1	town	ラビット	うれしいにょ……君たちみたいな\n強い軍隊に入れるなんて、\n僕はラッキーだにょ。	I'm so happy, nyo... I'm lucky to get to join a strong army like yours, nyo.	
 DATA_MAT1_MAT10_A.PAC_3.132.0	town	ラビット	いつ出航するんだにょ？	When are we setting sail, nyo?	When are we setting sail-nyo?
 DATA_MAT1_MAT10_A.PAC_3.133.0	town	パウエル	拙者、ミシエルの街の\n出身でござる。	I hail from the town of Michiel, good sir.	I hail from the town of Michiel, I do.
-DATA_MAT1_MAT10_A.PAC_3.133.1	town	パウエル	他の軍隊に所ぞくしておりました\nが、その軍隊は拙者を残して\n全滅したでござる。	I was once attached to another army, but alas, that army perished to the last man, leaving none but myself.	
+DATA_MAT1_MAT10_A.PAC_3.133.1	town	パウエル	他の軍隊に所ぞくしておりました\nが、その軍隊は拙者を残して\n全滅したでござる。	I was once attached to another army, but alas, it was wiped out, leaving none but myself.	
 DATA_MAT1_MAT10_A.PAC_3.133.2	town	パウエル	拙者は仲間のかたきを討ちたいで\nござる……よろしく頼むでござる。	I wish to avenge my comrades... I humbly beg your favor, good sir.	
 DATA_MAT1_MAT10_A.PAC_3.134.0	town	パウエル	いつ出航するでござるか？	When shall we set sail, pray tell?	When shall we set sail, pray tell?
 DATA_MAT1_MAT10_A.PAC_3.135.1	town	カケル	違うってば……僕達は船に\n乗ってドラゴニア大陸に\n行くんだ。	No, I told you... We're taking a ship to the Dragonia continent.	
-DATA_MAT1_MAT10_A.PAC_3.136.1	town	カケル	西に行っても、ルシフォン軍は\nいないよ。	There's no Lushifon's army if you go west.	
+DATA_MAT1_MAT10_A.PAC_3.136.1	town	カケル	西に行っても、ルシフォン軍は\nいないよ。	You won't find Lushifon's army out west.	
 DATA_MAT1_MAT10_A.PAC_3.137.0	town	カケル	『アンガス、風呂に入った時の\n肖像』……。	'Portrait of Angus in the Bath'...	
 DATA_MAT1_MAT10_A.PAC_3.137.1	town	カケル	……へたな絵だな。	...What a lousy painting.	
 DATA_MAT1_MAT10_A.PAC_3.138.0	town	カケル	『アンガス、食事をしてる時の\n肖像』……。	'Portrait of Angus at Dinner'...	
@@ -531,7 +531,7 @@ DATA_MAT1_MAT10_A.PAC_3.154.17	town	ベイリット	あたしにおまかせ下�
 DATA_MAT1_MAT10_A.PAC_3.154.18	town	ハーディス	ベイリット……貴様あっ‼	Bayrit... you!!	
 DATA_MAT1_MAT10_A.PAC_3.154.19	town	ベイリット	まあまあ。ここはあたしに任せて、あんたは\nまくらを抱えてフテ寝でもしてらっしゃいな。	Now, now. Leave this to me, and you can go hug your pillow and sulk in bed.	
 DATA_MAT1_MAT10_A.PAC_3.154.20	town	ベイリット	あ、それとも……ルシフォン様の命令に\n逆らうつもりでもあるのかしらねぇ……？\nあはははははっ‼	Oh, or maybe... you're thinking of defying Lushifon-sama's orders...? Ahahahahaha!!	
-DATA_MAT1_MAT10_A.PAC_3.154.21	town	ハーディス	お、おのれ……そこまで私をなぶるか！	Wh-why you... You would humiliate me this far?!	Wh-why you... You would humiliate me this far?!
+DATA_MAT1_MAT10_A.PAC_3.154.21	town	ハーディス	お、おのれ……そこまで私をなぶるか！	Wh-why you... How far will you go to toy with me?!	Wh-why you... You would humiliate me this far?!
 DATA_MAT1_MAT10_A.PAC_3.154.22	town	ルシフォン	待てハーディス、どこへ行く。	Wait, Hardis. Where are you going?	
 DATA_MAT1_MAT10_A.PAC_3.154.23	town	ハーディス	……軍が敗れたとはいえ、\n私が敗れたわけではない！	...My army may have been defeated, but I have not been!	
 DATA_MAT1_MAT10_A.PAC_3.154.24	town	ハーディス	今度こそ止めてごらんにいれる。\nそれでいいのでしょう‼	This time I will stop them, I swear it. That is what you want, is it not?!	
@@ -553,7 +553,7 @@ DATA_MAT1_MAT10_A.PAC_3.155.10	town	マルレーネ	女の子って、男の子�
 DATA_MAT1_MAT10_A.PAC_3.155.12	town	マルレーネ	本当は自分のいい所をいっぱい\n見てもらいたいのに、	She really wants him to see all her good points, and yet,	
 DATA_MAT1_MAT10_A.PAC_3.155.13	town	マルレーネ	……その人の前にいると、ついつい\nにくまれ口を言ってしまう。	...whenever she's in front of him, she ends up saying spiteful things.	
 DATA_MAT1_MAT10_A.PAC_3.155.15	town	マルレーネ	他の人なら気にならない言葉でも……	And words she wouldn't mind from anyone else...	
-DATA_MAT1_MAT10_A.PAC_3.155.16	town	マルレーネ	好きな人が言うと、すごくかびんに反応して\nしまうとか。	...she overreacts terribly when they come from the one she loves.	
+DATA_MAT1_MAT10_A.PAC_3.155.16	town	マルレーネ	好きな人が言うと、すごくかびんに反応して\nしまうとか。	...she takes them terribly to heart when they come from the one she loves.	
 DATA_MAT1_MAT10_A.PAC_3.155.17	town	カケル	ナターシャが……そうだって言うの？	You mean... Natasha's like that?	You mean... Natasha's like that?
 DATA_MAT1_MAT10_A.PAC_3.155.18	town	マルレーネ	ふふふ……どうなんでしょうね。	Hee hee... Who knows?	Hee hee... Who knows?
 DATA_MAT1_MAT10_A.PAC_3.155.19	town	カケル	ナターシャは僕のことが好きじゃないよ。\n……ナターシャが好きなのはエトなんだ。	Natasha doesn't like me. ...The one Natasha likes is Eto.	
@@ -732,7 +732,7 @@ DATA_MAT1_MAT10_A.PAC_3.174.7	town	カケル	ええっ⁉い……いいの⁉	W
 DATA_MAT1_MAT10_A.PAC_3.174.8	town	ネプチューン	あははははっ‼冗談よ‼	Ahahahaha!! Just kidding!!	
 DATA_MAT1_MAT10_A.PAC_3.174.9	town	カケル	（逆に遊ばれてしまった……。）	(She turned it right back on me...)	
 DATA_MAT1_MAT10_A.PAC_3.175.1	town	カケル	やだなあ……ネプチューンのは\n元からじゃないか。	Aw, c'mon... you were like that to begin with, Neptune.	
-DATA_MAT1_MAT10_A.PAC_3.175.2	town	ネプチューン	こら‼人が気にしてる事を……‼	Hey!! That's something I'm self-conscious about...!!	
+DATA_MAT1_MAT10_A.PAC_3.175.2	town	ネプチューン	こら‼人が気にしてる事を……‼	Hey!! That's a sore spot for me...!!	
 DATA_MAT1_MAT10_A.PAC_3.175.3	town	カケル	あれれ……もしかして気にしてたの？	Huh... you mean you actually cared about that?	
 DATA_MAT1_MAT10_A.PAC_3.175.4	town	ネプチューン	もしかしてじゃないわよっ‼\nこれでも一応女の子なんだから‼	Of course I do!! I'm still a girl, you know!!	
 DATA_MAT1_MAT10_A.PAC_3.175.5	town	カケル	傷つけちゃった……。	I hurt her feelings...	

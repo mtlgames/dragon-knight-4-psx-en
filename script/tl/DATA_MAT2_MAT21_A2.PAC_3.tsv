@@ -6,7 +6,7 @@ DATA_MAT2_MAT21_A2.PAC_3.1.3	town	エト	まだルシフォン軍と闘うのが
 DATA_MAT2_MAT21_A2.PAC_3.1.4	town	セイル	ううん、恐くないと言えばウソに\nなるけど……最近、ドラゴンの\n背中に乗ってるのが楽しいんだ。	Nuh-uh... I'd be lying if I said I wasn't scared... but lately, riding on a dragon's back is fun.	
 DATA_MAT2_MAT21_A2.PAC_3.1.5	town	エト	さすがドラゴンナイトの子孫だ。	Spoken like a true descendant of the Dragon Knight.	
 DATA_MAT2_MAT21_A2.PAC_3.1.6	town	セイル	えっへん。	Ahem!	
-DATA_MAT2_MAT21_A2.PAC_3.2.0	town	エト	セイルも、最近は大人っぽく\nなったな。	Seil, you've grown quite grown-up lately.	Seil, you've grown quite grown-up lately.
+DATA_MAT2_MAT21_A2.PAC_3.2.0	town	エト	セイルも、最近は大人っぽく\nなったな。	You've become quite grown-up lately, Seil.	Seil, you've grown quite grown-up lately.
 DATA_MAT2_MAT21_A2.PAC_3.2.1	town	セイル	……エトってさあ……女の子と\nキスしたことあるよね？	...Hey, Eto... you've kissed a girl before, right?	
 DATA_MAT2_MAT21_A2.PAC_3.2.2	town	エト	わっはっはっ‼もちろんだぞ。	Wahahaha!! Of course I have.	
 DATA_MAT2_MAT21_A2.PAC_3.2.3	town	セイル	最初からうまくいった？	Did it go well from the start?	Did it go well from the start?
@@ -45,13 +45,13 @@ DATA_MAT2_MAT21_A2.PAC_3.11.1	town	カケル	（……これでよかったの\n
 DATA_MAT2_MAT21_A2.PAC_3.12.1	town	エト	どうしたんだナターシャ、元気が\nないな……。	What's wrong, Natasha? You seem down...	
 DATA_MAT2_MAT21_A2.PAC_3.12.2	town	ナターシャ	やっぱりカケルは誤解してるわ。	Kakeru really does have the wrong idea.	
 DATA_MAT2_MAT21_A2.PAC_3.12.3	town	ナターシャ	……私が何か話をしようとすると、\n必ずエトと話してればって\n言うんですもの。	...Whenever I try to talk to him, he always says I should go talk to Eto instead.	
-DATA_MAT2_MAT21_A2.PAC_3.12.5	town	ナターシャ	このままだと今のカケルも……\nマルレーネさんが好きになって\nしまうのかしら？	If this goes on, will the Kakeru of now... fall in love with Marlene-san too?	If this goes on, will the Kakeru of now... fall in love with Marlene too?
-DATA_MAT2_MAT21_A2.PAC_3.12.7	town	エト	それは、今のカケルにしか\nわからない。	Only the Kakeru of now can know that.	Only the Kakeru of now can know that.
+DATA_MAT2_MAT21_A2.PAC_3.12.5	town	ナターシャ	このままだと今のカケルも……\nマルレーネさんが好きになって\nしまうのかしら？	If this goes on, will the Kakeru here now... fall in love with Marlene-san too?	If this goes on, will the Kakeru of now... fall in love with Marlene too?
+DATA_MAT2_MAT21_A2.PAC_3.12.7	town	エト	それは、今のカケルにしか\nわからない。	Only the Kakeru here now can know that.	Only the Kakeru of now can know that.
 DATA_MAT2_MAT21_A2.PAC_3.12.8	town	ナターシャ	ウソつき……あなたを信じれば\n平気だって言ったじゃない。	Liar... You said if I trusted you, everything would be fine.	
 DATA_MAT2_MAT21_A2.PAC_3.12.10	town	ナターシャ	私……どうしたらいいの？	What... should I do?	
 DATA_MAT2_MAT21_A2.PAC_3.12.11	town	ナターシャ	なんだかカケルをだましてる\nみたいで……私、いや。	It feels like I'm deceiving Kakeru... I hate it.	
 DATA_MAT2_MAT21_A2.PAC_3.12.12	town	エト	ナターシャ……がまんしてくれ。	Natasha... please bear with it.	
-DATA_MAT2_MAT21_A2.PAC_3.12.13	town	ナターシャ	いやいやっ……カケルが私を\n誤解してるなんて、絶対にいや‼\n[A8FF][A30F][A036][B3E6][B2E3]［エト］\nナターシャ……落ち着くんだ‼	No, no... I can't stand Kakeru getting the wrong idea about me, I just can't!!\n[A8FF][A30F][A036][B3E6][B2E3]［Eto］\nNatasha... calm down!!	
+DATA_MAT2_MAT21_A2.PAC_3.12.13	town	ナターシャ	いやいやっ……カケルが私を\n誤解してるなんて、絶対にいや‼\n[A8FF][A30F][A036][B3E6][B2E3]［エト］\nナターシャ……落ち着くんだ‼	No, no... I can't stand Kakeru misunderstanding me, I just can't!!\n[A8FF][A30F][A036][B3E6][B2E3]［Eto］\nNatasha... calm down!!	
 DATA_MAT2_MAT21_A2.PAC_3.12.14	town	ナターシャ	エト、手を離して‼	Eto, let go of my hand!!	
 DATA_MAT2_MAT21_A2.PAC_3.12.15	town	エト	だめだ……私の言うことを聞け‼	No... listen to what I'm saying!!	
 DATA_MAT2_MAT21_A2.PAC_3.12.16	town	ナターシャ	エトって勝手なのね。	You're so selfish, Eto.	
@@ -68,8 +68,8 @@ DATA_MAT2_MAT21_A2.PAC_3.12.30	town	ナターシャ	ルシフォンは……ど�
 DATA_MAT2_MAT21_A2.PAC_3.12.31	town	エト	あいつにとって私達を殺すことは、\n虫を殺すよりも簡単なんだ。	For him, killing us is easier than killing a bug.	
 DATA_MAT2_MAT21_A2.PAC_3.12.32	town	エト	……やつには強力な魔力がある。	...He has tremendous magic power.	
 DATA_MAT2_MAT21_A2.PAC_3.12.33	town	ナターシャ	じ、じゃあ……。	Th-then...	Th-then...
-DATA_MAT2_MAT21_A2.PAC_3.12.34	town	エト	そう、またそうなることがわかっているのに、	Yes, even though I know it will happen again,	
-DATA_MAT2_MAT21_A2.PAC_3.12.35	town	エト	……どうしてライムリン大陸にきたのかと\n聞きたいんだろ？	...you want to ask why I came to the Limerin continent, right?	
+DATA_MAT2_MAT21_A2.PAC_3.12.34	town	エト	そう、またそうなることがわかっているのに、	Yes... knowing full well it will all happen again,	
+DATA_MAT2_MAT21_A2.PAC_3.12.35	town	エト	……どうしてライムリン大陸にきたのかと\n聞きたいんだろ？	...why did I come to the Limerin continent? That's what you want to ask, isn't it?	
 DATA_MAT2_MAT21_A2.PAC_3.12.37	town	エト	みんなが石像に変えられた時に、その場に\nいない人物がいた。	When everyone was turned into stone statues, there was one person who wasn't there.	
 DATA_MAT2_MAT21_A2.PAC_3.12.38	town	エト	……その人物がいれば、未来は変わるかも\n知れないのだ。	...If that person were there, the future might change.	
 DATA_MAT2_MAT21_A2.PAC_3.12.39	town	ナターシャ	もしかして……それがマルレーネさん？	Could it be... that's Marlene-san?	Could it be... that's Marlene?
@@ -89,7 +89,7 @@ DATA_MAT2_MAT21_A2.PAC_3.13.0	town	ナターシャ	マルレーネさんがい�
 DATA_MAT2_MAT21_A2.PAC_3.13.1	town	エト	しかし彼女がいなくなったと\nいって、そこから引き返すわけ\nにもいかないんだ……。	But even if she leaves, we can't just turn back from there...	
 DATA_MAT2_MAT21_A2.PAC_3.13.2	town	エト	石になるよりは、わずかな可能性\nにかけてでも、ライムリン城に\n乗り込んだ方がいい。	Rather than be turned to stone, it's better to storm Limerin Castle, even if we're betting on the slimmest chance.	
 DATA_MAT2_MAT21_A2.PAC_3.13.3	town	ナターシャ	あなたで……エトは何人目なの\nかしら？	I wonder... how many Etos have there been, counting you?	
-DATA_MAT2_MAT21_A2.PAC_3.13.4	town	エト	……わからない……私が知って\nいるのは、今のカケルと私自身の\n存在だけだ。	...I don't know... All I know of is the Kakeru of now and my own existence.	
+DATA_MAT2_MAT21_A2.PAC_3.13.4	town	エト	……わからない……私が知って\nいるのは、今のカケルと私自身の\n存在だけだ。	...I don't know... All I know is that there's the Kakeru here now, and there's me.	
 DATA_MAT2_MAT21_A2.PAC_3.14.0	town	ナターシャ	どうしてあなたが悲しい目を\nしているのか……その理由が\nやっとわかったわ。	I finally understand... why you have such sad eyes.	I finally understand... why you have such sad eyes.
 DATA_MAT2_MAT21_A2.PAC_3.15.1	town	エト	マルレーネ……海を見てるのか？	Marlene... watching the sea?	Marlene... watching the sea?
 DATA_MAT2_MAT21_A2.PAC_3.15.3	town	エト	口をきいてくれないんだな……。	So you won't talk to me...	So you won't talk to me...
@@ -130,7 +130,7 @@ DATA_MAT2_MAT21_A2.PAC_3.16.12	town	マルレーネ	……あなたは神の血�
 DATA_MAT2_MAT21_A2.PAC_3.17.0	town	マルレーネ	エトさん、これ以上何を話せと\nいうのですか？	Eto-san, what more do you want me to say?	
 DATA_MAT2_MAT21_A2.PAC_3.17.1	town	マルレーネ	……嫉妬深い魔族の娘と\n話していると、あなたの神の血が\n汚れますよ。	...If you keep talking with a jealous demon girl, your divine blood will be tainted.	
 DATA_MAT2_MAT21_A2.PAC_3.17.2	town	エト	汚れる？\n……どうして汚れるんだ？	Tainted? ...Why would it be tainted?	
-DATA_MAT2_MAT21_A2.PAC_3.17.3	town	マルレーネ	私が魔界の王の娘だからです。\n……神の血を引く方とは、\n水と油の存在です。	Because I am the daughter of the king of the Demon World. ...With one who carries divine blood, I am like oil to water.	
+DATA_MAT2_MAT21_A2.PAC_3.17.3	town	マルレーネ	私が魔界の王の娘だからです。\n……神の血を引く方とは、\n水と油の存在です。	Because I am the daughter of the King of the Demon World. ...With one who carries the blood of the gods, I am like oil and water.	
 DATA_MAT2_MAT21_A2.PAC_3.17.4	town	エト	君が魔族だろうが、悪魔だろうが\n関係ないな……	Demon or devil, it makes no difference to me...	
 DATA_MAT2_MAT21_A2.PAC_3.17.5	town	エト	信じるということは、相手の姿や\n立場で変わるものではない。	Trusting someone doesn't change with how they look or where they stand.	Believing in someone doesn't change with how they look or where they stand.
 DATA_MAT2_MAT21_A2.PAC_3.17.6	town	マルレーネ	……もうやめてください。\n……エトさん。	...Please, stop it. ...Eto-san.	
@@ -175,7 +175,7 @@ DATA_MAT2_MAT21_A2.PAC_3.35.1	town	パンドラ	残念でした……私はそ�
 DATA_MAT2_MAT21_A2.PAC_3.36.0	town		そりゃあ……とにかく神経の\nふといやつだろうな。	Well... someone really thick-skinned, I'd say.	
 DATA_MAT2_MAT21_A2.PAC_3.36.1	town	パンドラ	……どういう意味よ……わたしが、\nデリカシー皆無だとでも言うの？	...What's that supposed to mean...? Are you saying I have zero tact?	
 DATA_MAT2_MAT21_A2.PAC_3.37.0	town	パンドラ	私が彼氏にしたいタイプは……\nカケルがもう少し大人になった\nような感じの人かしら。	The type I'd want for a boyfriend... is someone like Kakeru, but a bit more grown up.	
-DATA_MAT2_MAT21_A2.PAC_3.37.1	town	エト	うれしいぞ、パンドラ。	I'm flattered, Pandora.	
+DATA_MAT2_MAT21_A2.PAC_3.37.1	town	エト	うれしいぞ、パンドラ。	Why, thank you, Pandora.	
 DATA_MAT2_MAT21_A2.PAC_3.37.3	town	パンドラ	あなたにお礼を言われるような\nことを言ったかしら？	Did I say anything you should be thanking me for?	
 DATA_MAT2_MAT21_A2.PAC_3.38.0	town	パンドラ	彼氏の話は、ルシフォンを倒した\n後にしましょうよ。	Let's save the boyfriend talk for after we defeat Lushifon.	
 DATA_MAT2_MAT21_A2.PAC_3.38.1	town	パンドラ	……そうじゃないと、なんとなく\n現実味がないわ。	...Otherwise, it somehow doesn't feel real.	
@@ -240,7 +240,7 @@ DATA_MAT2_MAT21_A2.PAC_3.73.5	town	エト	か、悲しすぎる……。	Th-that
 DATA_MAT2_MAT21_A2.PAC_3.74.0	town	バルカン	さっき冗談でな、マルレーネに\n言ってやったんだ。	A little while ago, I said something to Marlene as a joke.	
 DATA_MAT2_MAT21_A2.PAC_3.74.2	town	バルカン	マルレーネ……一晩一緒に\nいてくれってな。	"Marlene... spend one night with me," I said.	
 DATA_MAT2_MAT21_A2.PAC_3.74.3	town	エト	すごいことを言うな。	That's quite a thing to say.	
-DATA_MAT2_MAT21_A2.PAC_3.74.4	town	バルカン	そうしたら無視されるどころか、\n凍り付くような目でにらまれて\nしまった……ざまーみろ。	And then, instead of ignoring me, she glared at me with ice-cold eyes... So there.	
+DATA_MAT2_MAT21_A2.PAC_3.74.4	town	バルカン	そうしたら無視されるどころか、\n凍り付くような目でにらまれて\nしまった……ざまーみろ。	And then, instead of ignoring me, she glared at me with ice-cold eyes... Ha! Take that!	
 DATA_MAT2_MAT21_A2.PAC_3.75.0	town	バルカン	こうなったらやけだ……\nマルレーネに思いっきり\n嫌われてやる。	Fine, I'll go all out... I'll make Marlene hate me as much as she possibly can.	Fine, I'll go all out... I'll make Marlene hate me as much as she possibly can.
 DATA_MAT2_MAT21_A2.PAC_3.76.0	town	トルル	エト……ライムリン王国って\nどこにあるの？	Eto... where's the Kingdom of Limerin?	Eto... where's the Kingdom of Limerin?
 DATA_MAT2_MAT21_A2.PAC_3.76.1	town	エト	だぶん、大陸の東端だろう。	Probably at the eastern tip of the continent.	
@@ -288,7 +288,7 @@ DATA_MAT2_MAT21_A2.PAC_3.88.3	town	ベイリット	……あ⁉	...Ah?!
 DATA_MAT2_MAT21_A2.PAC_3.88.4	town	ロイドン	誰が魔族なんだい？	Who's a demon?	
 DATA_MAT2_MAT21_A2.PAC_3.88.5	town	サラ	あ……それは……。	Ah... well, that's...	
 DATA_MAT2_MAT21_A2.PAC_3.88.6	town	ベイリット	や……やめ……！	D... don't...!	
-DATA_MAT2_MAT21_A2.PAC_3.88.7	town	サラ	フンっ、このベイリットよ！	Hmph! Bayrit here, that's who!	
+DATA_MAT2_MAT21_A2.PAC_3.88.7	town	サラ	フンっ、このベイリットよ！	Hmph! It's this Bayrit right here!	
 DATA_MAT2_MAT21_A2.PAC_3.89.0	town	エト	よせ！やめないかサラ！	Enough! Stop it, Sara!	
 DATA_MAT2_MAT21_A2.PAC_3.89.1	town	サラ	くっ……。	Ngh...	
 DATA_MAT2_MAT21_A2.PAC_3.90.2	town	エト	ロ、ロイドン……実はな……。	R-Roydon... the truth is...	
@@ -305,13 +305,13 @@ DATA_MAT2_MAT21_A2.PAC_3.90.14	town	ロイドン	なんだい？ベイリット�
 DATA_MAT2_MAT21_A2.PAC_3.90.15	town	ベイリット	あの……あたしのこと……\n怖くない……の？	Um... you're not... scared of me...?	
 DATA_MAT2_MAT21_A2.PAC_3.90.16	town	ロイドン	怖い？……どうして？	Scared? ...Why?	
 DATA_MAT2_MAT21_A2.PAC_3.90.17	town	ベイリット	どうして……って……あたしは\n魔族なのよ！	Why...? Because... I'm a demon!	
-DATA_MAT2_MAT21_A2.PAC_3.90.18	town	ベイリット	それも、あなた達の敵、\nルシフォンの配下で、あなた達の\n心を乱すために仲間のふりをして\nもぐりこんでいたのよ！	And not just that, I serve your enemy Lushifon! I pretended to be your comrade and snuck in to throw your hearts into turmoil!	
+DATA_MAT2_MAT21_A2.PAC_3.90.18	town	ベイリット	それも、あなた達の敵、\nルシフォンの配下で、あなた達の\n心を乱すために仲間のふりをして\nもぐりこんでいたのよ！	And not just that, I serve your enemy Lushifon! I pretended to be one of you and snuck in to unsettle your hearts!	
 DATA_MAT2_MAT21_A2.PAC_3.90.19	town	ベイリット	そんな女……。	A woman like that...	
 DATA_MAT2_MAT21_A2.PAC_3.90.20	town	ロイドン	でも、今は違うんだろう？	But that's not who you are now, right?	
 DATA_MAT2_MAT21_A2.PAC_3.90.21	town	ロイドン	今の君は、僕達の仲間だ。\nそうなんだろう、エト君？	Right now, you're one of our comrades. Isn't that so, Eto-kun?	
 DATA_MAT2_MAT21_A2.PAC_3.90.22	town	エト	ああ……ロイドンの言う\nとおりだとも。	Yes... Roydon's absolutely right.	
 DATA_MAT2_MAT21_A2.PAC_3.90.23	town	ベイリット	あたしを……嫌いにならないの？	You don't... hate me?	
-DATA_MAT2_MAT21_A2.PAC_3.90.24	town	ロイドン	嫌う理由なんかないさ。君は僕達\nの大切な仲間なんだから。	There's no reason to hate you. You're a precious comrade to us.	
+DATA_MAT2_MAT21_A2.PAC_3.90.24	town	ロイドン	嫌う理由なんかないさ。君は僕達\nの大切な仲間なんだから。	There's no reason for me to hate you. You're a dear friend to all of us.	
 DATA_MAT2_MAT21_A2.PAC_3.90.26	town	ロイドン	じゃあ、僕はノートの整理を\nしなくちゃならないから。\nエト、また後で話にきてくれよ。	Well, I need to go sort out my notebooks. Eto, come by and talk again later.	
 DATA_MAT2_MAT21_A2.PAC_3.90.27	town	エト	ああ、わかった。	Yes, I will.	
 DATA_MAT2_MAT21_A2.PAC_3.91.0	town	ベイリット	ロイドン……あなたって人は……。	Roydon... you really are...	
@@ -387,7 +387,7 @@ DATA_MAT2_MAT21_A2.PAC_3.128.8	town	エト	いや……そんな気はない。\
 DATA_MAT2_MAT21_A2.PAC_3.128.10	town	エト	私達はルシフォンを倒すために集まった。	We gathered together to defeat Lushifon.	
 DATA_MAT2_MAT21_A2.PAC_3.128.11	town	エト	だから、目的を果たせば、\nみんな去っていく……。	So once that goal is achieved, everyone will go their own way...	
 DATA_MAT2_MAT21_A2.PAC_3.128.12	town	マルレーネ	エトさん……私……。	Eto-san... I...	
-DATA_MAT2_MAT21_A2.PAC_3.128.13	town	エト	そう、マルレーネ……君とも別れることに\nなるのだろうね……きっと。	Yes, Marlene... I suppose I'll part ways with you too... surely.	
+DATA_MAT2_MAT21_A2.PAC_3.128.13	town	エト	そう、マルレーネ……君とも別れることに\nなるのだろうね……きっと。	Yes, Marlene... I suppose you and I will have to part as well... no doubt.	
 DATA_MAT2_MAT21_A2.PAC_3.128.15	town	エト	もし、ルシフォンを倒せなかったら……\nいや、よそう。	If we can't defeat Lushifon... no, never mind.	
 DATA_MAT2_MAT21_A2.PAC_3.128.16	town	エト	こんな事は言うべきではなかった。	I shouldn't have said that.	
 DATA_MAT2_MAT21_A2.PAC_3.128.17	town	マルレーネ	‼エトさん……‼	!! Eto-san...!!	
@@ -480,7 +480,7 @@ DATA_MAT2_MAT21_A2.PAC_3.137.22	town	サラ	い、いやねえ……。\n照れ�
 DATA_MAT2_MAT21_A2.PAC_3.138.0	town	エト	（あ、そうか……サラのお父さんは……。）	(Ah, that's right... Sara's father...)	
 DATA_MAT2_MAT21_A2.PAC_3.138.1	town	サラ	私の父はね……ばかな人だったわ……。	My father, you see... was a foolish man...	
 DATA_MAT2_MAT21_A2.PAC_3.138.2	town	サラ	世界にあるといわれる7つの宝玉を\n手に入れるため、旅にでたのよ。	He set out on a journey to obtain the seven Orbs said to exist in the world.	
-DATA_MAT2_MAT21_A2.PAC_3.138.13	town	エト	（だから必要以上に\n魔族をにくむのか……。）	(So that's why she hates demons more than she needs to...)	
+DATA_MAT2_MAT21_A2.PAC_3.138.13	town	エト	（だから必要以上に\n魔族をにくむのか……。）	(So that's why she hates demons so fiercely...)	
 DATA_MAT2_MAT21_A2.PAC_3.139.0	town	エト	最近ロイドンとはどうなんだ？	How are things with Roydon lately?	
 DATA_MAT2_MAT21_A2.PAC_3.139.1	town	セイラ	なんだか忙しいみたい……\nずっとつくえに向かって書いてるわ。	He seems kind of busy... He's always at his desk, writing.	
 DATA_MAT2_MAT21_A2.PAC_3.139.2	town	エト	そうか……ところでセイラは\nロイドンの本を読んだ事があるかい？	I see... By the way, Sayla, have you ever read any of Roydon's books?	
@@ -593,8 +593,8 @@ DATA_MAT2_MAT21_A2.PAC_3.148.7	town	ネレイド	え？あ……そうなんで�
 DATA_MAT2_MAT21_A2.PAC_3.148.8	town	エト	……そうか。	...I see.	...I see.
 DATA_MAT2_MAT21_A2.PAC_3.148.9	town	ネレイド	……帰ります。	...I'm going back.	
 DATA_MAT2_MAT21_A2.PAC_3.148.10	town	エト	もう帰るのか？	Leaving already?	
-DATA_MAT2_MAT21_A2.PAC_3.148.11	town	ネレイド	それって……\nいい意味に取ってもいいんですか？	Is it... all right if I take that the good way?	
-DATA_MAT2_MAT21_A2.PAC_3.148.12	town	エト	いい意味……というと？	The good way... meaning?	
+DATA_MAT2_MAT21_A2.PAC_3.148.11	town	ネレイド	それって……\nいい意味に取ってもいいんですか？	Is it... all right if I take that as a good sign?	
+DATA_MAT2_MAT21_A2.PAC_3.148.12	town	エト	いい意味……というと？	A good sign... of what?	
 DATA_MAT2_MAT21_A2.PAC_3.148.13	town	ネレイド	や、やだあ、エトさんってば。	O-oh, stop it, Eto-san.	
 DATA_MAT2_MAT21_A2.PAC_3.148.14	town	ネレイド	女の子の口から言うなんて\n恥ずかしいじゃないですか。	It's embarrassing to make a girl say it herself.	
 DATA_MAT2_MAT21_A2.PAC_3.148.15	town	エト	（……ネ、ネレイドって複雑な子だ……。）	(...N-Nereid is a complicated girl...)	

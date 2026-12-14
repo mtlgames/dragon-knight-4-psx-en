@@ -10,7 +10,7 @@ DATA_MAT2_MAT07_A2.PAC_4.0.9	town	ヘレネ	ええ、姉は、このロンボニ
 DATA_MAT2_MAT07_A2.PAC_4.0.10	town	ヘレネ	きっと姉の腕を利用しようとして、\n連れ去ったにちがいありません。	I'm sure they took her to make use of her skill.	I'm sure they took her to make use of her skill.
 DATA_MAT2_MAT07_A2.PAC_4.0.11	town	エト	ロンボニ王国一番の弓使いか……\n敵にしたくない女だな。	The finest archer in the Kingdom of Romboni... Not a woman I'd want as an enemy.	
 DATA_MAT2_MAT07_A2.PAC_4.0.16	town	エト	今すぐ東に向けて出発することはできるが\n……疲れ切った身体では、私達が全滅する\n恐れだってあるんだ。	We could set out east right now... but worn out as we are, we'd risk being wiped out.	
-DATA_MAT2_MAT07_A2.PAC_4.1.1	town	エト	カケル、一時の感情に流されるな。\n……私達が決めることは、みんな\nの命にかかわることなんだぞ。	Kakeru, don't get carried away by a passing emotion. ...What we decide affects everyone's lives.	
+DATA_MAT2_MAT07_A2.PAC_4.1.1	town	エト	カケル、一時の感情に流されるな。\n……私達が決めることは、みんな\nの命にかかわることなんだぞ。	Kakeru, don't get swept up in the heat of the moment. ...Everyone's lives depend on the decisions we make.	
 DATA_MAT2_MAT07_A2.PAC_4.1.3	town	エト	わかったら身体を休めるんだ……\nいいな？	If you understand, go rest... Got it?	
 DATA_MAT2_MAT07_A2.PAC_4.2.0	town	セイル	エト、マルレーネさんがね……\n寂しそうに立ってるんだ。	Eto, Marlene-san is... standing there looking lonely.	
 DATA_MAT2_MAT07_A2.PAC_4.2.2	town	セイル	一人で遠くを見つめて……\nとっても寂しそうな目を\nしてたよ。	Staring off into the distance all alone... Her eyes looked so lonely.	
@@ -61,7 +61,7 @@ DATA_MAT2_MAT07_A2.PAC_4.13.11	town	エト	あ、危ない‼	W-watch out!!
 DATA_MAT2_MAT07_A2.PAC_4.13.13	town	エト	おいおい、気をつけて歩かないと。	Hey now, you've gotta watch where you're walking.	Hey now, you've gotta watch where you're walking.
 DATA_MAT2_MAT07_A2.PAC_4.13.14	town	ナターシャ	ふふっ、私ってそそっかしい\nでしょ？	Hehe, I'm such a klutz, aren't I?	
 DATA_MAT2_MAT07_A2.PAC_4.13.15	town	ナターシャ	……エトが身体をささえて\nくれなかったら、ころんで\nいたわね。	...If you hadn't caught me, Eto, I'd have fallen flat.	
-DATA_MAT2_MAT07_A2.PAC_4.13.16	town	エト	（ナ、ナターシャの笑顔……\nなんてかわいいんだ）\n[A8FF][A30F][A00C][B3E6][B23E]［エト］\n（彼女がこの世からいなくなるなんて……\n絶対にそんなことはさせない）	(N-Natasha's smile... she's so cute.)\n[A8FF][A30F][A00C][B3E6][B23E]［Eto］\n(Her vanishing from this world... I'll never let that happen.)	
+DATA_MAT2_MAT07_A2.PAC_4.13.16	town	エト	（ナ、ナターシャの笑顔……\nなんてかわいいんだ）\n[A8FF][A30F][A00C][B3E6][B23E]［エト］\n（彼女がこの世からいなくなるなんて……\n絶対にそんなことはさせない）	(N-Natasha's smile... she's so cute.)\n[A8FF][A30F][A00C][B3E6][B23E]［Eto］\n(Her gone from this world... I'll never let that happen.)	
 DATA_MAT2_MAT07_A2.PAC_4.13.19	town	ナターシャ	いやだ……。	Oh, my...	
 DATA_MAT2_MAT07_A2.PAC_4.13.21	town	ナターシャ	なんか……こうしてると変な気分。	Somehow... this feels strange.	
 DATA_MAT2_MAT07_A2.PAC_4.13.22	town	エト	そ、そうだな……こんな所を誰かに\n見られたら、誤解されちまうぜ。	Y-yeah... If anyone saw us like this, they'd get the wrong idea.	
@@ -194,7 +194,7 @@ DATA_MAT2_MAT07_A2.PAC_4.37.10	town	メイフェア	うれしい……エトさ�
 DATA_MAT2_MAT07_A2.PAC_4.38.0	town	メイフェア	エトさん……私、何か聞いて\nましたよね？	Eto-san... I was asking you something, wasn't I?	
 DATA_MAT2_MAT07_A2.PAC_4.38.1	town	エト	メイフェア、過去にこだわって\nちゃだめだ……	Mayfair, you mustn't dwell on the past...	
 DATA_MAT2_MAT07_A2.PAC_4.38.2	town	エト	お互いの明るい未来だけを\n見つめようではないか。	Let us look only toward a bright future for us both.	
-DATA_MAT2_MAT07_A2.PAC_4.38.4	town	メイフェア	ぽっ……それは二人の未来って\nことですよね？	*blush*... You mean the future of the two of us, right?	
+DATA_MAT2_MAT07_A2.PAC_4.38.4	town	メイフェア	ぽっ……それは二人の未来って\nことですよね？	*blush*... You mean our future together, right?	
 DATA_MAT2_MAT07_A2.PAC_4.38.5	town	エト	あ、ああ……そうとも言うな。	Y-yes... you could put it that way.	Y-yes... you could put it that way.
 DATA_MAT2_MAT07_A2.PAC_4.38.6	town	メイフェア	ああ……なんか心臓がドキドキ\nしてきました。	Oh... my heart's started pounding.	Oh... my heart's started pounding.
 DATA_MAT2_MAT07_A2.PAC_4.39.0	town	メイフェア	私、エトさんのためでしたら……\n何をしても平気です。	For you, Eto-san... I'd do anything at all.	
@@ -209,7 +209,7 @@ DATA_MAT2_MAT07_A2.PAC_4.40.7	town	クラリス	エトも……そう思って�
 DATA_MAT2_MAT07_A2.PAC_4.40.10	town	クラリス	まいったなあ……心臓がドキドキ\nしてきたぜ。	Jeez... my heart's pounding now.	Jeez... my heart's pounding now.
 DATA_MAT2_MAT07_A2.PAC_4.41.0	town	クラリス	なあ……エトと知り合って、\nどのくらいたつかな？	Hey... how long has it been since I met you, Eto?	
 DATA_MAT2_MAT07_A2.PAC_4.41.1	town	エト	クラリスと知り合ってからは……\nまだそんなにたってないと思うが。	Since I met you, Clarice... I don't think it's been that long.	Since I met you, Clarice... I don't think it's been that long.
-DATA_MAT2_MAT07_A2.PAC_4.41.3	town	クラリス	そうかあ……こういう気持ちって、\n時間の長さとは関係ないんだな。	I see... So feelings like this have nothing to do with how much time has passed.	I see... So feelings like this have nothing to do with how much time has passed.
+DATA_MAT2_MAT07_A2.PAC_4.41.3	town	クラリス	そうかあ……こういう気持ちって、\n時間の長さとは関係ないんだな。	Huh... Guess feelings like this don't care how long you've known someone.	I see... So feelings like this have nothing to do with how much time has passed.
 DATA_MAT2_MAT07_A2.PAC_4.42.0	town	クラリス	エト……一緒に闘えてよかったよ。	Eto... I'm glad I got to fight alongside you.	
 DATA_MAT2_MAT07_A2.PAC_4.43.0	town	サントス	よう……みごとな闘いぶり\nだったぜ。	Hey... that was some splendid fighting.	
 DATA_MAT2_MAT07_A2.PAC_4.43.1	town	サントス	待ち伏せしていたルシフォン軍を\n負かすとは、さすがの俺も\nびっくりしたよ……いやあ、\nまいったまいった。	Beating Lushifon's army when they were lying in ambush... even I was amazed. Wow, you really got me.	
@@ -307,13 +307,13 @@ DATA_MAT2_MAT07_A2.PAC_4.83.0	town	カケル	はあはあはあ……エト、�
 DATA_MAT2_MAT07_A2.PAC_4.83.1	town	エト	東にはミシエルという街がある\nそうだ……その街は、砲術の\n盛んな街らしい。	I hear there's a town called Michiel to the east... Seems gunnery thrives there.	I hear there's a town called Michiel to the east... Seems gunnery thrives there.
 DATA_MAT2_MAT07_A2.PAC_4.83.2	town	エト	ルシフォンの軍隊に、ミシエルの\n街の大砲隊が奪われると\nやっかいなことになる……	If Lushifon's army seizes the Cannon Squad of Michiel, we'll be in trouble...	
 DATA_MAT2_MAT07_A2.PAC_4.83.3	town	エト	そうなる前に、ミシエルの街から\nやつらを追い出すんだ‼	Before that happens, we drive them out of the town of Michiel!!	
-DATA_MAT2_MAT07_A2.PAC_4.83.4	town	カケル	わくわくわく……がんばるよ、\nエト。	So excited... I'll do my best, Eto.	
+DATA_MAT2_MAT07_A2.PAC_4.83.4	town	カケル	わくわくわく……がんばるよ、\nエト。	I can't wait, I can't wait... I'll give it my all, Eto!	
 DATA_MAT2_MAT07_A2.PAC_4.83.6	town	エト	俺達の手で、ミシエルの街を\n取り返すんだ‼\n行くぞ、仲間達よ‼	We'll take back the town of Michiel with our own hands!! Let's go, comrades!!	
 DATA_MAT2_MAT07_A2.PAC_4.84.1	town	エト	確か東には……ミシエルの街が\nあるんだよな。	If I remember right, to the east... is the town of Michiel.	
 DATA_MAT2_MAT07_A2.PAC_4.85.0	town	エト	ふう……ライムリン大陸は、\nまだまだ先だぞ。	Whew... The Limerin continent is still a long way off.	
 DATA_MAT2_MAT07_A2.PAC_4.86.0	town	エト	『ドラゴンナイトの歴史』\n『ストロベリーフィールズは\n本当にあったのか？』	'A History of the Dragon Knight'\n'Did Strawberry Fields Really Exist?'	
 DATA_MAT2_MAT07_A2.PAC_4.86.1	town	エト	『ルナ、魔導師としての実力』\n……。	'Luna: Her Skill as a Sorceress'...	
-DATA_MAT2_MAT07_A2.PAC_4.86.2	town	エト	ルナお母さんとも……ずいぶん\n会ってないな。	It's been ages since I've seen my mother Luna, too...	
+DATA_MAT2_MAT07_A2.PAC_4.86.2	town	エト	ルナお母さんとも……ずいぶん\n会ってないな。	It's been ages since I've seen my mom Luna, too...	
 DATA_MAT2_MAT07_A2.PAC_4.87.0	town	エト	『ロンボニ王国の歴史』\n『ヤマト・タケル外伝』	'A History of the Kingdom of Romboni'\n'Yamato Takeru: Side Stories'	
 DATA_MAT2_MAT07_A2.PAC_4.87.1	town	エト	『ドラゴンナイトシリーズは、\nどこまで続くのか⁉』……。	'How Far Will the Dragon Knight Series Go?!'...	
 DATA_MAT2_MAT07_A2.PAC_4.87.3	town	エト	さあね……エルフ一族次第じゃ\nないか？	Who knows... That's up to the elves, isn't it?	
@@ -370,7 +370,7 @@ DATA_MAT2_MAT07_A2.PAC_4.107.3	town	エト	できる事なら、少しゆっく�
 DATA_MAT2_MAT07_A2.PAC_4.107.4	town	クラリス	そう……だな……。\nエト、心配してくれてるのか？	Yeah... I guess... Eto, are you worried about me?	
 DATA_MAT2_MAT07_A2.PAC_4.107.6	town	クラリス	ほ、本当か？	R-really?	
 DATA_MAT2_MAT07_A2.PAC_4.107.7	town	エト	ああ……仲間だからな。	Yes... You're my comrade, after all.	
-DATA_MAT2_MAT07_A2.PAC_4.107.8	town	クラリス	そうだよな……。	Yeah, right...	
+DATA_MAT2_MAT07_A2.PAC_4.107.8	town	クラリス	そうだよな……。	Yeah... figures...	
 DATA_MAT2_MAT07_A2.PAC_4.107.9	town	エト	どうしたんだ？	What's wrong?	What's wrong?
 DATA_MAT2_MAT07_A2.PAC_4.107.10	town	クラリス	いや……いいんだ。\nうん、べつにいいんだ。	Nah... never mind. Yeah, it's nothing.	
 DATA_MAT2_MAT07_A2.PAC_4.107.11	town	エト	おかしなクラリスだな。\n言いたい事ははっきり言ったらどうだ？	You're acting funny, Clarice. Why not just say what's on your mind?	
@@ -382,7 +382,7 @@ DATA_MAT2_MAT07_A2.PAC_4.108.4	town	メイフェア	そうですね……。\n�
 DATA_MAT2_MAT07_A2.PAC_4.108.8	town	メイフェア	やっぱりそうですよね……。	Of course, that's how it is...	
 DATA_MAT2_MAT07_A2.PAC_4.108.10	town	メイフェア	いや……いいんです。\nべつにいいんです。	No... never mind. It's nothing, really.	
 DATA_MAT2_MAT07_A2.PAC_4.108.11	town	エト	おかしなメイフェアだな。\n言いたい事ははっきり言ったらどうだ？	You're acting funny, Mayfair. Why not just say what's on your mind?	
-DATA_MAT2_MAT07_A2.PAC_4.108.14	town	メイフェア	い、いいんですっ‼	I-I said I'm fine!!	
+DATA_MAT2_MAT07_A2.PAC_4.108.14	town	メイフェア	い、いいんですっ‼	I-it's fine, really!!	
 DATA_MAT2_MAT07_A2.PAC_4.109.0	town	エト	パンドラと話しがしたくてな。\n……じゃまだったかな？	I wanted to talk with you, Pandora. ...Am I interrupting?	
 DATA_MAT2_MAT07_A2.PAC_4.109.2	town	エト	そう言えばパンドラのその服。\n確か闘いの時もその服だったよな。	Come to think of it, Pandora, those clothes... You wore those in battle too, didn't you?	
 DATA_MAT2_MAT07_A2.PAC_4.109.4	town	パンドラ	……あ、でも汚くはないわよ‼\nちゃんと洗濯しているんだから‼	...Oh, but they're not dirty!! I wash them properly, you know!!	
@@ -426,7 +426,7 @@ DATA_MAT2_MAT07_A2.PAC_4.112.6	town	エト	とっても気になっていると�
 DATA_MAT2_MAT07_A2.PAC_4.112.8	town	エト	ああ。だが、相手に自分がどう思われるかを\n怖がってばかりいては……	Yes. But if you're always afraid of what the other person thinks of you...	
 DATA_MAT2_MAT07_A2.PAC_4.112.9	town	エト	とにかく話してみないと、\nカケルにナターシャの気持ちは\n永久に伝わらないではないか。	Unless you just try talking to him, Kakeru will never know how you feel, Natasha, will he?	
 DATA_MAT2_MAT07_A2.PAC_4.112.10	town	エト	まずはちゃんと落ち着いて\n自分の気持ちを伝えるんだ。\n決してあせってはだめだぞ。	First, calm down and tell him how you feel. Whatever you do, don't rush it.	
-DATA_MAT2_MAT07_A2.PAC_4.112.11	town	ナターシャ	そうね、そう考えると……私、今までなぜ\nちゃんとカケルと話せなかったのか……	You're right. When I think of it that way... why I could never talk properly with Kakeru until now...	
+DATA_MAT2_MAT07_A2.PAC_4.112.11	town	ナターシャ	そうね、そう考えると……私、今までなぜ\nちゃんとカケルと話せなかったのか……	You're right. When I think of it that way... why could I never talk properly with Kakeru until now?	
 DATA_MAT2_MAT07_A2.PAC_4.112.12	town	ナターシャ	とっても不思議だわ。	It's so strange.	
 DATA_MAT2_MAT07_A2.PAC_4.112.13	town	エト	落ち着いたか？	Feeling calmer?	
 DATA_MAT2_MAT07_A2.PAC_4.112.14	town	ナターシャ	ええ、ありがとうエト。\n今度カケルに会ったらがんばってみるわ‼	Yes, thank you, Eto. Next time I see Kakeru, I'll give it my best!!	

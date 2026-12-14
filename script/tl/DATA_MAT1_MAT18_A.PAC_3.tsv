@@ -86,7 +86,7 @@ DATA_MAT1_MAT18_A.PAC_3.39.1	town	ラスィ	そう、においは確かにお前
 DATA_MAT1_MAT18_A.PAC_3.39.2	town	レア	まさか……。\nでも、ひょっとして……。	It can't be... But maybe...	
 DATA_MAT1_MAT18_A.PAC_3.39.3	town	レア	そ、それで、どんなやつだった⁉	S-so, what did they look like?!	
 DATA_MAT1_MAT18_A.PAC_3.39.4	town	ラスィ	俺達に人間の見分けがつくと\n思うか？	You think we can tell humans apart?	
-DATA_MAT1_MAT18_A.PAC_3.39.6	town	ラスィ	まあ、体は俺様よりは\n小さかったな。	Well, the body was smaller than my mighty self.	
+DATA_MAT1_MAT18_A.PAC_3.39.6	town	ラスィ	まあ、体は俺様よりは\n小さかったな。	Well, they were smaller than my mighty self.	
 DATA_MAT1_MAT18_A.PAC_3.39.7	town	レア	……他には……？	...Anything else...?	
 DATA_MAT1_MAT18_A.PAC_3.39.8	town	ラスィ	俺様のように立派なつばさも\nなかったぞ。	Didn't have splendid wings like mine, either.	
 DATA_MAT1_MAT18_A.PAC_3.39.9	town	レア	……はぁ……。	...Sigh...	
@@ -127,7 +127,7 @@ DATA_MAT1_MAT18_A.PAC_3.58.6	town	レア	私はこれから一人で、タスタ
 DATA_MAT1_MAT18_A.PAC_3.58.7	town	カケル	東って……それじゃあ\nデスバレーを通るって\n事じゃないか‼	East... but that means going through Death Valley!!	
 DATA_MAT1_MAT18_A.PAC_3.58.8	town	カケル	それなら、みんなで\n迎えに行かなきゃ‼	Then we've all gotta go get her!!	
 DATA_MAT1_MAT18_A.PAC_3.58.9	town	エト	待て、カケル！今の私達には\n東へ引き返す時間も、	Wait, Kakeru! Right now we have neither the time to turn back east,	
-DATA_MAT1_MAT18_A.PAC_3.58.10	town	エト	デスバレーで戦力を失う余力も\nないんだぞ‼	nor the strength to spare losing troops in Death Valley!!	
+DATA_MAT1_MAT18_A.PAC_3.58.10	town	エト	デスバレーで戦力を失う余力も\nないんだぞ‼	nor any troops to spare for losses in Death Valley!!	
 DATA_MAT1_MAT18_A.PAC_3.58.11	town	レア	あの……なぜ、そんな\n大げさな話に？	Um... why is this turning into such a big deal?	Um... why is this turning into such a big deal?
 DATA_MAT1_MAT18_A.PAC_3.58.12	town	レア	タスタまでならそんなに\n遠くないし、\n私一人で何とかなると\n思いますけど……？	Tasta isn't that far, and I think I can manage it on my own...?	
 DATA_MAT1_MAT18_A.PAC_3.58.13	town	カケル	今のデスバレーはそんなに\n甘くないよ！	Death Valley isn't that easy right now!	
@@ -190,7 +190,7 @@ DATA_MAT1_MAT18_A.PAC_3.69.0	town	クラリス	あ、エトじゃないか……
 DATA_MAT1_MAT18_A.PAC_3.70.0	town	パンドラ	ん……だあれ……私を呼ぶのは……\nあら……こんな夜に私をさそうなんて……。	Mm... who is it... calling for me...? My... inviting me out on a night like this...	
 DATA_MAT1_MAT18_A.PAC_3.71.0	town	ビアンカ	……ふああ……眠いですわ。\nなんですの？こんな夜ふけに。	...*yawn*... I'm so sleepy. What is it? At this hour of the night?	
 DATA_MAT1_MAT18_A.PAC_3.72.0	town	セイラ	こんな夜中ではお肌があれるわ……\n手身近にしてよ。	Staying up this late will ruin my skin... Make it quick.	
-DATA_MAT1_MAT18_A.PAC_3.73.0	town	ロザリンド	……むにゃ、誰？\nこんな時間に呼び出すのは……。	...Mmnya, who is it? Calling me out at this hour...	
+DATA_MAT1_MAT18_A.PAC_3.73.0	town	ロザリンド	……むにゃ、誰？\nこんな時間に呼び出すのは……。	...Mmm... who is it? Calling me out at this hour...	
 DATA_MAT1_MAT18_A.PAC_3.75.0	town	ターニャン	にゃにゃ……にゃん？\n夜に呼び出すとは……エッチにゃんっ‼	Nya nya... nya? Calling me out at night... You perv, nya!!	
 DATA_MAT1_MAT18_A.PAC_3.76.0	town	ベイリット	何よ……こんな夜更けに……。\nあー……眠いったら……。	What is it... this late at night... Ugh... I'm so sleepy...	
 DATA_MAT1_MAT18_A.PAC_3.77.0	town	マルレーネ	こんな夜おそくに会えるなんて……\nなんだかロマンチックですね。	Meeting like this so late at night... It's rather romantic, isn't it?	
@@ -246,11 +246,11 @@ DATA_MAT1_MAT18_A.PAC_3.82.12	town	ビアンカ	……私……本当は……�
 DATA_MAT1_MAT18_A.PAC_3.82.13	town	カケル	どうしたの……ビアンカ。	What's wrong... Bianca?	
 DATA_MAT1_MAT18_A.PAC_3.82.14	town	ビアンカ	カケルさ……ん……んが……。	Kakeru-sa... n... nnngh...	
 DATA_MAT1_MAT18_A.PAC_3.82.15	town	カケル	んが……？	Nnngh...?	
-DATA_MAT1_MAT18_A.PAC_3.82.16	town	ビアンカ	がーーーーーっ。	Ghhhhhhhh.	
-DATA_MAT1_MAT18_A.PAC_3.82.17	town	カケル	がーって……\nね、寝てる⁉……しかも……いびき⁉	"Ghhh"...? Sh-she's asleep?! ...And snoring?!	
-DATA_MAT1_MAT18_A.PAC_3.82.18	town	ビアンカ	んごーーーーーっ。	Nngghhhhhhh.	
+DATA_MAT1_MAT18_A.PAC_3.82.16	town	ビアンカ	がーーーーーっ。	Grrrrrronk.	
+DATA_MAT1_MAT18_A.PAC_3.82.17	town	カケル	がーって……\nね、寝てる⁉……しかも……いびき⁉	"Grronk"...? Sh-she's asleep?! ...And snoring?!	
+DATA_MAT1_MAT18_A.PAC_3.82.18	town	ビアンカ	んごーーーーーっ。	Snnnnoooork.	
 DATA_MAT1_MAT18_A.PAC_3.82.19	town	カケル	このまま寝かせちゃおうっと……。	I'll just let her sleep...	
-DATA_MAT1_MAT18_A.PAC_3.82.20	town	ビアンカ	くかーーーーーっ。	Khhhhhhh.	
+DATA_MAT1_MAT18_A.PAC_3.82.20	town	ビアンカ	くかーーーーーっ。	Khrrrrrooo.	
 DATA_MAT1_MAT18_A.PAC_3.82.21	town	カケル	今日の事は早く忘れよう……\nうん、それがいいや。それがいい……。	Better forget tonight ever happened... Yeah, that's best. That's best...	
 DATA_MAT1_MAT18_A.PAC_3.83.0	town	クラリス	なんだよ……こんな夜中に……。	What is it... in the middle of the night...	
 DATA_MAT1_MAT18_A.PAC_3.83.1	town	カケル	ごめんね、寝ている所呼んだりして……。	Sorry for calling you while you were asleep...	

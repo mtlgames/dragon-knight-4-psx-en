@@ -1,5 +1,5 @@
 id	box	speaker	jp	en	snes
-DATA_MAT2_MAT08_A2.PAC_3.0.1	town	エト	……みんな、闘いの疲れ\nをいやすんだ‼	...Everyone, heal the fatigue of battle!!	
+DATA_MAT2_MAT08_A2.PAC_3.0.1	town	エト	……みんな、闘いの疲れ\nをいやすんだ‼	...Everyone, rest up after that battle!!	
 DATA_MAT2_MAT08_A2.PAC_3.1.0	town	セイル	エト、カケルったらひどいんだよ。	Eto, Kakeru is so mean.	Eto, Kakeru is so mean.
 DATA_MAT2_MAT08_A2.PAC_3.1.1	town	セイル	僕が真剣に相談しようとしたのに、\nカケルったら少年の純情な心を\nふみにじるようなことばかり\n言うんだ。	I tried to ask him for advice, all serious, but Kakeru just kept saying stuff that trampled all over a boy's pure, innocent heart.	
 DATA_MAT2_MAT08_A2.PAC_3.1.2	town	エト	わっはっはっはっ‼あの時は\nすまなかったな。	Wahahahaha!! I'm sorry about what I said back then.	
@@ -32,7 +32,7 @@ DATA_MAT2_MAT08_A2.PAC_3.5.1	town	カケル	ああ、あったあった……首
 DATA_MAT2_MAT08_A2.PAC_3.5.2	town	ナターシャ	い、いや……不潔っ‼	Ew, no... gross!!	
 DATA_MAT2_MAT08_A2.PAC_3.5.3	town	カケル	なんだよう、ナターシャが見せて\nって言ったんじゃないか……\nはい、手に取ってよ。	What? You're the one who said "show me," Natasha... Here, take it.	
 DATA_MAT2_MAT08_A2.PAC_3.5.4	town	ナターシャ	いやよ。	No way.	
-DATA_MAT2_MAT08_A2.PAC_3.5.6	town	ナターシャ	だって、カケルの……中に入って\nたんでしょ？	'Cause it was in your... Kakeru, it was in there, wasn't it?	
+DATA_MAT2_MAT08_A2.PAC_3.5.6	town	ナターシャ	だって、カケルの……中に入って\nたんでしょ？	'Cause it was inside your... you know, Kakeru, wasn't it?	
 DATA_MAT2_MAT08_A2.PAC_3.5.7	town	カケル	え？……聞こえないよ？	Huh? ...I can't hear you.	
 DATA_MAT2_MAT08_A2.PAC_3.5.8	town	ナターシャ	とにかくいや……見せてもらっ\nたから、もういいわ。	Gross, anyway... I've seen it, so that's enough.	
 DATA_MAT2_MAT08_A2.PAC_3.5.11	town	ナターシャ	もう……カケルって、昔から\nそうなんだから。	Honestly... You've always been like this, Kakeru.	
@@ -77,7 +77,7 @@ DATA_MAT2_MAT08_A2.PAC_3.12.7	town	ロザリンド	ロザリンドが仲間に�
 DATA_MAT2_MAT08_A2.PAC_3.13.0	town	カケル	ありゃりゃ……走って\n行っちゃったよ。	Whoa... she just ran off.	Whoa... she just ran off.
 DATA_MAT2_MAT08_A2.PAC_3.14.0	town	カケル	エト……僕ね、またナターシャと\nケンカしちゃった。	Eto... I got in a fight with Natasha again.	
 DATA_MAT2_MAT08_A2.PAC_3.14.1	town	エト	お互いに意地を張るからだ……\nカケル、もう少し素直になったら\nどうだ？	That's because you're both so stubborn... Kakeru, why not try being a little more honest?	
-DATA_MAT2_MAT08_A2.PAC_3.14.2	town	カケル	僕が素直でも、ナターシャが\nひねくれているからだよ。	I can be honest all I want, Natasha's still contrary.	
+DATA_MAT2_MAT08_A2.PAC_3.14.2	town	カケル	僕が素直でも、ナターシャが\nひねくれているからだよ。	I can be as honest as I want, Natasha's always gotta be difficult!	
 DATA_MAT2_MAT08_A2.PAC_3.14.3	town	エト	ほら、そういう言い方が\nいけないんだ。	See, talking like that is exactly the problem.	See, talking like that is exactly the problem.
 DATA_MAT2_MAT08_A2.PAC_3.14.4	town	カケル	だってさ……どうしても、\nそうなっちゃうんだもの。	But... it always just ends up that way.	
 DATA_MAT2_MAT08_A2.PAC_3.14.5	town	エト	カケルは、ナターシャが\n嫌いなのか？	Kakeru, do you dislike Natasha?	Kakeru, do you dislike Natasha?
@@ -95,7 +95,7 @@ DATA_MAT2_MAT08_A2.PAC_3.16.12	town	エト	そのお守りを大事に持って�
 DATA_MAT2_MAT08_A2.PAC_3.16.14	town	ナターシャ	エト……一つ質問して\nいいかしら？	Eto... may I ask you one thing?	
 DATA_MAT2_MAT08_A2.PAC_3.16.15	town	エト	なんだい、ナターシャ？	What is it, Natasha?	
 DATA_MAT2_MAT08_A2.PAC_3.16.16	town	ナターシャ	どうして私があげた物が……\nお守りだって知ってるの？	How do you know... that what I gave him was a charm?	How do you know... that what I gave him was a charm?
-DATA_MAT2_MAT08_A2.PAC_3.16.17	town	エト	（ぎ、ぎくうっ⁉）	(Uh-oh?!)	
+DATA_MAT2_MAT08_A2.PAC_3.16.17	town	エト	（ぎ、ぎくうっ⁉）	(Y-yikes?!)	
 DATA_MAT2_MAT08_A2.PAC_3.16.18	town	ナターシャ	ねえ……どうして？	Well... how come?	Well... how come?
 DATA_MAT2_MAT08_A2.PAC_3.16.20	town	エト	話を聞いていた\n今日はいい天気だ\nカケルから聞いた	I overheard you\nNice weather today\nKakeru told me	
 DATA_MAT2_MAT08_A2.PAC_3.17.0	town		君達が話してるのを聞いてたんだ。\n……うん。	I heard you two talking. ...Yes.	
@@ -155,7 +155,7 @@ DATA_MAT2_MAT08_A2.PAC_3.31.4	town	カルタス	ルシフォンめ……絶対�
 DATA_MAT2_MAT08_A2.PAC_3.32.0	town	カルタス	エトよう、早く東に行こうぜ……	Hey, Eto, let's hurry up and head east...	
 DATA_MAT2_MAT08_A2.PAC_3.32.1	town	カルタス	俺はよ、ルシフォンにパンチの\n一発もお見舞してやらねーと、\n気が済まないんだよ。	Me, I won't be satisfied till I've landed at least one punch on Lushifon.	
 DATA_MAT2_MAT08_A2.PAC_3.33.0	town	カロン	エト殿、この街の長老は\nルシフォン軍に殺されてしまった\nそうだ。	Eto-dono, I hear the elder of this town was killed by Lushifon's army.	
-DATA_MAT2_MAT08_A2.PAC_3.33.1	town	エト	そうか……ひどいことをするな、\nルシフォン軍は。	I see... Lushifon's army does such awful things.	
+DATA_MAT2_MAT08_A2.PAC_3.33.1	town	エト	そうか……ひどいことをするな、\nルシフォン軍は。	I see... Lushifon's army is ruthless.	
 DATA_MAT2_MAT08_A2.PAC_3.33.2	town	カロン	我々が期待していた大砲隊も、\n全てルシフォン軍が連れ去った\nみたいだしな……	And it seems Lushifon's army carried off the whole Cannon Squad we were counting on...	
 DATA_MAT2_MAT08_A2.PAC_3.33.3	town	カロン	これからの闘いは、さらに厳しい\nものとなるだろう。	The battles ahead will surely be even harder.	
 DATA_MAT2_MAT08_A2.PAC_3.33.4	town	エト	安心しろ、カロン……お前が\nいればルシフォン軍には\n負けないさ。	Don't worry, Charon... with you around, we won't lose to Lushifon's army.	Don't worry, Charon... with you around, we won't lose to Lushifon's army.
@@ -195,13 +195,13 @@ DATA_MAT2_MAT08_A2.PAC_3.46.3	town	エト	そう、君のその美しさはご�
 DATA_MAT2_MAT08_A2.PAC_3.46.4	town	メイフェア	い、いやだわ……そんなに\nほめないで。	Oh, stop it... don't flatter me so much.	
 DATA_MAT2_MAT08_A2.PAC_3.46.5	town	エト	メイフェアの美しい姿を見ている\nと、ほめずにはいられないんだ。	When I see how beautiful you are, Mayfair, I can't help but praise you.	
 DATA_MAT2_MAT08_A2.PAC_3.46.7	town	メイフェア	うれしいです、エトさん……\nそんなことを言われたの、私、\n初めてです。	I'm so happy, Eto-san... No one has ever said anything like that to me before.	I'm so happy, Eto... No one has ever said anything like that to me before.
-DATA_MAT2_MAT08_A2.PAC_3.47.0	town	メイフェア	エトさん……またほめて\nくださいね。	Eto-san... please praise me again sometime.	
+DATA_MAT2_MAT08_A2.PAC_3.47.0	town	メイフェア	エトさん……またほめて\nくださいね。	Eto-san... please compliment me like that again sometime.	
 DATA_MAT2_MAT08_A2.PAC_3.48.0	town	メイフェア	エトさんにほめられると、元気が\n出てきます……ぽっ。	When you praise me, Eto-san, I feel so much livelier... *blush*.	
 DATA_MAT2_MAT08_A2.PAC_3.49.0	town	クラリス	エトよう……マルレーネは、\nトリアノンの村の出身なのか？	Hey, Eto... is Marlene from Trianon?	Hey, Eto... is Marlene from the village of Trianon?
 DATA_MAT2_MAT08_A2.PAC_3.49.1	town	エト	クラリス、はな毛が伸びてるぞ。	Clarice, your nose hair is sticking out.	
 DATA_MAT2_MAT08_A2.PAC_3.49.2	town	クラリス	え⁉ほ、ほんと⁉	Huh?! R-really?!	
 DATA_MAT2_MAT08_A2.PAC_3.49.3	town	エト	わっはっはっ‼\nウソだよ、クラリス。	Wahahaha!! Just kidding, Clarice.	
-DATA_MAT2_MAT08_A2.PAC_3.49.5	town	クラリス	エト……次の闘いで、敵は\nルシフォン軍だけだと\n思わない方がいいぜ。	Eto... in the next fight, you'd better not think Lushifon's army is the only enemy.	
+DATA_MAT2_MAT08_A2.PAC_3.49.5	town	クラリス	エト……次の闘いで、敵は\nルシフォン軍だけだと\n思わない方がいいぜ。	Eto... in the next fight, don't think Lushifon's army is your only enemy.	
 DATA_MAT2_MAT08_A2.PAC_3.50.0	town	クラリス	エト……早くライムリン大陸に\n行けるといいな。	Eto... I hope we can get to the Limerin continent soon.	
 DATA_MAT2_MAT08_A2.PAC_3.51.0	town	サントス	なあエト、カケルにも聞いたん\nだがあそこにいる女の子……\nナターシャっていうんだろ？	Hey, Eto, I asked Kakeru too, but that girl over there... her name's Natasha, right?	Hey, Eto, I asked Kakeru too, but that girl over there... her name's Natasha, right?
 DATA_MAT2_MAT08_A2.PAC_3.51.1	town	サントス	かわいいなあ……マルレーネとは、\nまた違った魅力を感じるなぁ。	She's cute... She's got a different kind of charm than Marlene.	
@@ -339,7 +339,7 @@ DATA_MAT2_MAT08_A2.PAC_3.121.16	town	エト	私がいる。	You have me.
 DATA_MAT2_MAT08_A2.PAC_3.121.17	town	エト	他にもカケルやセイルや……\nナターシャだって、\nみんな同じ目的をもって闘う仲間ではないか。	And there's Kakeru, and Seil... and Natasha too. Aren't we all comrades fighting for the same goal?	
 DATA_MAT2_MAT08_A2.PAC_3.121.18	town	マルレーネ	……仲間。\nエトさんと私……。	...Comrades. Eto-san and I...	
 DATA_MAT2_MAT08_A2.PAC_3.122.1	town	ビアンカ	エトさん。何かご用ですか。	Eto-san. Is there something you need?	
-DATA_MAT2_MAT08_A2.PAC_3.123.0	town	エト	いや、用というほどのものではない。	No, nothing that you could call a need.	
+DATA_MAT2_MAT08_A2.PAC_3.123.0	town	エト	いや、用というほどのものではない。	No, nothing in particular.	
 DATA_MAT2_MAT08_A2.PAC_3.123.1	town	エト	実際にルシフォン軍と戦ってみた感想でも\n聞きたいと思ったものだからな。	I just wanted to hear what you thought after actually fighting Lushifon's army.	
 DATA_MAT2_MAT08_A2.PAC_3.123.2	town	ビアンカ	ほほほほほっ、全然弱くてお話になりませぬ。	Oh ho ho ho ho! They were so frightfully weak, they are not worth speaking of, forsooth.	
 DATA_MAT2_MAT08_A2.PAC_3.123.3	town	エト	な、なんかしゃべり方がおかしくないか？	Wh-whoa, isn't there something weird about the way you're talking?	
@@ -434,7 +434,7 @@ DATA_MAT2_MAT08_A2.PAC_3.135.2	town	エト	なかなかうまくいかない様�
 DATA_MAT2_MAT08_A2.PAC_3.135.3	town	ナターシャ	どうして私、素直になれないのかしら……？	Why can't I just be honest...?	
 DATA_MAT2_MAT08_A2.PAC_3.135.4	town	エト	その理由はナターシャ自身が\nよくわかってるんじゃないのか？	Don't you already know the reason yourself, Natasha?	
 DATA_MAT2_MAT08_A2.PAC_3.135.5	town	ナターシャ	そうなんだけど……。	I do, but...	
-DATA_MAT2_MAT08_A2.PAC_3.135.6	town	エト	つまらない意地など張らずに\nもっと気楽に会話したらどうだ？	Why not drop the silly stubbornness and just talk to him more easily?	
+DATA_MAT2_MAT08_A2.PAC_3.135.6	town	エト	つまらない意地など張らずに\nもっと気楽に会話したらどうだ？	Why don't you stop being so stubborn and just relax when you talk to him?	
 DATA_MAT2_MAT08_A2.PAC_3.135.7	town	ナターシャ	い、意地なんか張ってないわ‼	I-I'm not being stubborn!!	
 DATA_MAT2_MAT08_A2.PAC_3.135.8	town	エト	それが意地っ張りって言うんだぜ。	That's exactly what being stubborn is.	
 DATA_MAT2_MAT08_A2.PAC_3.135.9	town	ナターシャ	何よ……エトまでカケルの味方なの⁉\nひどいわっ‼	What... Are you on Kakeru's side too, Eto?! That's so mean!!	
@@ -442,12 +442,12 @@ DATA_MAT2_MAT08_A2.PAC_3.135.10	town	エト	そういう問題じゃないだろ
 DATA_MAT2_MAT08_A2.PAC_3.135.11	town	エト	自分でも思い当たるから腹が立つんだろ？	You're angry because you know it's true, aren't you?	
 DATA_MAT2_MAT08_A2.PAC_3.135.13	town	エト	お、おい……ナターシャ……。\n（言い過ぎたかな……。）	H-hey... Natasha... (Did I say too much...?)	
 DATA_MAT2_MAT08_A2.PAC_3.135.14	town	ナターシャ	自分でもどうしようもないの‼	I can't help it!!	
-DATA_MAT2_MAT08_A2.PAC_3.135.15	town	ナターシャ	カケルの事を好きになればなるほど……\nどうしようもないのよ‼\n私……どうしたら……‼	The more I love Kakeru... the harder it is to stop myself!! What... what am I supposed to do...?!	
+DATA_MAT2_MAT08_A2.PAC_3.135.15	town	ナターシャ	カケルの事を好きになればなるほど……\nどうしようもないのよ‼\n私……どうしたら……‼	The more I love Kakeru... the less I can help it!! I... what am I supposed to do...?!	
 DATA_MAT2_MAT08_A2.PAC_3.135.17	town	ナターシャ	ご、ごめんなさい……ヘンね私……\nこんなに弱くなかったのに……。	I-I'm sorry... I'm being strange... I never used to be this weak...	
 DATA_MAT2_MAT08_A2.PAC_3.135.18	town	エト	……かわいいな。	...You're cute.	
 DATA_MAT2_MAT08_A2.PAC_3.135.19	town	ナターシャ	えっ⁉今……なんて？	Huh?! What... did you just say?	
 DATA_MAT2_MAT08_A2.PAC_3.135.20	town	エト	い、いや……わ、わっはっはっ‼\nこっちの話だっ‼	N-nothing... W-wahahaha!! Just talking to myself!!	
-DATA_MAT2_MAT08_A2.PAC_3.136.0	town	エト	どうだ？だいぶ疲れも\nたまってきてるんじゃないか？	How are you doing? Isn't the fatigue starting to pile up?	
+DATA_MAT2_MAT08_A2.PAC_3.136.0	town	エト	どうだ？だいぶ疲れも\nたまってきてるんじゃないか？	How are you holding up? You must be getting pretty tired by now.	
 DATA_MAT2_MAT08_A2.PAC_3.136.1	town	ネレイド	そんな事……ありません。\n大丈夫です。	No... not at all. I'm fine.	
 DATA_MAT2_MAT08_A2.PAC_3.136.6	town	ネレイド	え……なんでもないです。	Oh... it's nothing.	
 DATA_MAT2_MAT08_A2.PAC_3.136.7	town	エト	ヘンなネレイド……。	Nereid's acting weird...	

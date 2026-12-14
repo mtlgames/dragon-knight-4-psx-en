@@ -1,5 +1,5 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_MAT14_A.PAC_3.0.1	town	カケル	うーん……ナターシャの……\n馬鹿野郎。	Mmm... Natasha... you idiot.	Mmm... Natasha... you idiot.
+DATA_MAT1_MAT14_A.PAC_3.0.1	town	カケル	うーん……ナターシャの……\n馬鹿野郎。	Mmm... Natasha... you stupid jerk.	Mmm... Natasha... you idiot.
 DATA_MAT1_MAT14_A.PAC_3.0.3	town	カケル	……ん⁉	...Hm?!	
 DATA_MAT1_MAT14_A.PAC_3.0.5	town	カケル	もう朝か……\nあまり寝られなかったな。	Morning already...? I barely slept.	Morning already...? I barely slept.
 DATA_MAT1_MAT14_A.PAC_3.1.0	town		\n[000A][000A][000A][000A][000A]それから数日たったある日……	\n[000A][000A][000A][000A][000A]Then, one day, several days later...	
@@ -123,7 +123,7 @@ DATA_MAT1_MAT14_A.PAC_3.18.17	town	エト	さあな……私にはわからな�
 DATA_MAT1_MAT14_A.PAC_3.18.18	town	カケル	でも、それならそれでいいんだ。	But if that's how it is, that's fine.	
 DATA_MAT1_MAT14_A.PAC_3.18.19	town	カケル	……ルシフォンの望むとおり、僕達は\nライムリンに行ってやる。	...Just like Lushifon wants, we'll go to Limerin.	
 DATA_MAT1_MAT14_A.PAC_3.18.21	town	エト	カケル……なんだか大人になったな。	Kakeru... You've grown up somehow.	Kakeru... You've grown up somehow.
-DATA_MAT1_MAT14_A.PAC_3.18.23	town	カケル	僕がいくら大人になっても……\nきっとエトにはかなわないよ。	No matter how grown-up I get... I'll never beat you, Eto.	No matter how grown-up I get... I'll never beat you, Eto.
+DATA_MAT1_MAT14_A.PAC_3.18.23	town	カケル	僕がいくら大人になっても……\nきっとエトにはかなわないよ。	No matter how grown-up I get... I'll never measure up to you, Eto.	No matter how grown-up I get... I'll never beat you, Eto.
 DATA_MAT1_MAT14_A.PAC_3.18.24	town	エト	どうしてだ？	Why's that?	Why's that?
 DATA_MAT1_MAT14_A.PAC_3.18.26	town	カケル	ナターシャは……エトが好きだもの。	'Cause... Natasha's in love with you, Eto.	
 DATA_MAT1_MAT14_A.PAC_3.18.28	town	カケル	さてと、明日の朝にはドラゴニア大陸に\n着くんだよね……エト、僕はもう寝るよ。	So, we reach the Dragonia continent tomorrow morning, right...? Eto, I'm off to bed.	So, we reach the Dragonia continent tomorrow morning... Eto, I'm off to bed.
@@ -240,7 +240,7 @@ DATA_MAT1_MAT14_A.PAC_3.45.5	town	カケル	やめなよ、エトとそんなこ
 DATA_MAT1_MAT14_A.PAC_3.45.6	town	メイフェア	ど、どうしてですか？	Wh-why is that?	Wh-why is that?
 DATA_MAT1_MAT14_A.PAC_3.45.8	town	カケル	なんでもない。\n……気にしないでくれ。	It's nothing. ...Don't worry about it.	
 DATA_MAT1_MAT14_A.PAC_3.46.0	town	メイフェア	一人で食事をするのって、\n……つまらないですね。	Eating all by yourself... is no fun, is it?	
-DATA_MAT1_MAT14_A.PAC_3.46.1	town	カケル	僕は平気……これからもずっと\n一人で強く生きるんだ。	I'm fine... From now on I'm gonna live strong, all on my own.	
+DATA_MAT1_MAT14_A.PAC_3.46.1	town	カケル	僕は平気……これからもずっと\n一人で強く生きるんだ。	I'm fine... From now on, I'm gonna be strong and make it on my own.	
 DATA_MAT1_MAT14_A.PAC_3.46.3	town	メイフェア	なんか変ですよ……カケルさん。	You're acting kind of strange... Kakeru-san.	
 DATA_MAT1_MAT14_A.PAC_3.47.0	town	メイフェア	元気がないですね……何か\nひろって食べたんですか？	You seem down... Did you pick something up off the ground and eat it?	
 DATA_MAT1_MAT14_A.PAC_3.48.0	town	クラリス	おはよう、カケル。	Morning, Kakeru.	
@@ -253,7 +253,7 @@ DATA_MAT1_MAT14_A.PAC_3.48.7	town	カケル	やめなよ、そんなこと……
 DATA_MAT1_MAT14_A.PAC_3.48.8	town	クラリス	ど、どうして私が傷つくんだよ。	Wh-why would I get hurt?	Wh-why would I get hurt?
 DATA_MAT1_MAT14_A.PAC_3.48.10	town	カケル	ごめん……なんでもない。	Sorry... it's nothing.	Sorry... it's nothing.
 DATA_MAT1_MAT14_A.PAC_3.49.0	town	クラリス	一人で食事をするのって、\n……寂しいよな。	Eating all by yourself... is lonely, huh.	
-DATA_MAT1_MAT14_A.PAC_3.49.1	town	カケル	そう？……僕は一人で強く\n生きるんだ。	Is it? ...I'm gonna live strong, all on my own.	
+DATA_MAT1_MAT14_A.PAC_3.49.1	town	カケル	そう？……僕は一人で強く\n生きるんだ。	Is it? ...I'm gonna be strong and make it on my own.	
 DATA_MAT1_MAT14_A.PAC_3.49.3	town	クラリス	おい……誰もそんなことは言って\nないぞ。	Hey... nobody said anything about that.	
 DATA_MAT1_MAT14_A.PAC_3.50.0	town	クラリス	カケル、元気がないな。\n……ヒトデでも食べたんじゃ\nないか？	Kakeru, you seem down. ...Did you eat a starfish or something?	
 DATA_MAT1_MAT14_A.PAC_3.51.0	town	サントス	ようカケル……ポカポカしてて\n気持ちがいいな。	Hey, Kakeru... Nice and warm out, feels great, huh.	
@@ -323,7 +323,7 @@ DATA_MAT1_MAT14_A.PAC_3.68.1	town	カケル	黒いこなだね……\nもしか�
 DATA_MAT1_MAT14_A.PAC_3.68.2	town	ジーナ	火をつけてないからまだ\nわからないけど、\n……きっとうまくいくわよ。	I haven't lit it yet, so I don't know for sure, but... I bet it'll work.	
 DATA_MAT1_MAT14_A.PAC_3.68.3	town	カケル	すごいなあ、一体どうやって\n作ったんだい？	Wow, how on earth did you make it?	
 DATA_MAT1_MAT14_A.PAC_3.68.4	town	ジーナ	エトに教えてもらったの。\n……あの人、色々な事を\n知ってるんだから。	Eto taught me. ...That man knows all sorts of things.	
-DATA_MAT1_MAT14_A.PAC_3.68.5	town	カケル	そうだね。\n……エトにはかなわないよ。	Yeah. ...I can't beat Eto.	
+DATA_MAT1_MAT14_A.PAC_3.68.5	town	カケル	そうだね。\n……エトにはかなわないよ。	Yeah. ...I just can't measure up to Eto.	
 DATA_MAT1_MAT14_A.PAC_3.68.7	town	ジーナ	変な言い方……カケルらしくない。	That's a weird way to put it... Not like you, Kakeru.	That's a weird way to put it... Not like you, Kakeru.
 DATA_MAT1_MAT14_A.PAC_3.69.0	town	ジーナ	わくわく。\n……火をつけてみようかな。	So exciting. ...Maybe I'll try lighting it.	
 DATA_MAT1_MAT14_A.PAC_3.69.1	town	カケル	ジーナ、ここでやるのはやめた方\nがいいよ。	Gina, you'd better not do it here.	
@@ -488,8 +488,8 @@ DATA_MAT1_MAT14_A.PAC_3.93.8	town	パンドラ	のどかでいいけど……\n�
 DATA_MAT1_MAT14_A.PAC_3.93.9	town	カケル	大切な事……。	Something important...	
 DATA_MAT1_MAT14_A.PAC_3.93.10	town	パンドラ	……早くライムリンに行きたいものね。	...I do wish we could get to Limerin soon.	
 DATA_MAT1_MAT14_A.PAC_3.93.11	town	カケル	うん……僕達はルシフォンを\n倒さなきゃいけないんだ……。	Yeah... We've gotta defeat Lushifon...	
-DATA_MAT1_MAT14_A.PAC_3.93.12	town	パンドラ	……なんだか今日のカケル……	...Somehow, today, you, Kakeru...	
-DATA_MAT1_MAT14_A.PAC_3.93.13	town	パンドラ	カケルちゃんって呼べるような感じじゃ\nなくなってるわね。	don't really feel like someone I can call "Kakeru-chan" anymore.	
+DATA_MAT1_MAT14_A.PAC_3.93.12	town	パンドラ	……なんだか今日のカケル……	...There's something different about you today, Kakeru...	
+DATA_MAT1_MAT14_A.PAC_3.93.13	town	パンドラ	カケルちゃんって呼べるような感じじゃ\nなくなってるわね。	I don't feel like I can call you "Kakeru-chan" anymore.	
 DATA_MAT1_MAT14_A.PAC_3.93.14	town	カケル	カ、カケルちゃん……。	K-Kakeru-chan...	
 DATA_MAT1_MAT14_A.PAC_3.93.15	town	パンドラ	いつまでも子供だと思っていたのに、	I always thought you were just a kid,	
 DATA_MAT1_MAT14_A.PAC_3.93.16	town	パンドラ	いつの間にそんな雰囲気を\n身につけたのかしら……？	so when did you pick up an air like that...?	
@@ -566,7 +566,7 @@ DATA_MAT1_MAT14_A.PAC_3.99.7	town	ネレイド	なんだかつまんないっ‼
 DATA_MAT1_MAT14_A.PAC_3.99.8	town	ネレイド	今度はちゃんと料理を作ってあげようと\n思ったのに……\nカケルさんたらうじうじして……。	And here I was going to make you a proper meal this time... but you're just moping around, Kakeru-san...	
 DATA_MAT1_MAT14_A.PAC_3.99.10	town	ネレイド	私……帰りますっ‼	I'm... going back!!	
 DATA_MAT1_MAT14_A.PAC_3.99.11	town	カケル	（僕……どうしちゃったんだろ……）	(What's... wrong with me...?)	
-DATA_MAT1_MAT14_A.PAC_3.100.0	town	カケル	ネプチューンって\n元は漁師の娘だったんでしょ。	Neptune, you used to be a fisherman's daughter, right?	
+DATA_MAT1_MAT14_A.PAC_3.100.0	town	カケル	ネプチューンって\n元は漁師の娘だったんでしょ。	Neptune, you grew up a fisherman's daughter, right?	
 DATA_MAT1_MAT14_A.PAC_3.100.1	town	ネプチューン	そうよ。どうして？	That's right. Why?	
 DATA_MAT1_MAT14_A.PAC_3.100.2	town	カケル	それなら剣は誰に教わったの？\n漁師なら剣なんて使わないでしょ？	Then who taught you to use a sword? Fishermen don't use swords, do they?	
 DATA_MAT1_MAT14_A.PAC_3.100.3	town	ネプチューン	昔の……恋人よ。	An old... lover of mine.	

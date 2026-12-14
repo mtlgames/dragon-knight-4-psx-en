@@ -43,7 +43,7 @@ DATA_ETC_OPEN.DAT.2.11	opening	ミナクス	……ルシフォンよ、\nお前�
 DATA_ETC_OPEN.DAT.2.12	opening	ミナクス	……このつぐないはしてもらう。	...You shall atone for this.	
 DATA_ETC_OPEN.DAT.2.13	opening	マノ	い、いや……。	N-no...	N-no...
 DATA_ETC_OPEN.DAT.2.14	opening	ミナクス	お前を次元の狭間に送り込んでやる……	I shall cast you into the rift between dimensions...	I shall cast you into the rift between dimensions...
-DATA_ETC_OPEN.DAT.2.15	opening	ミナクス	次元の狭間で、私が許すまで\nじっとしておるのだ‼	There in the rift between dimensions you shall stay, still, until I grant you pardon!!	
+DATA_ETC_OPEN.DAT.2.15	opening	ミナクス	次元の狭間で、私が許すまで\nじっとしておるのだ‼	There in the rift between dimensions you shall remain motionless until I grant you pardon!!	
 DATA_ETC_OPEN.DAT.2.16	opening	マノ	お父様っ‼私も一緒に……\nルシフォンと一緒に行かせて‼	Father!! Let me go too... let me go with Lushifon!!	
 DATA_ETC_OPEN.DAT.2.17	opening	ミナクス	マノよ、私にこのことを告げたイノを\n恨むでないぞ……	Mano, bear no grudge against Ino for telling me of this...	
 DATA_ETC_OPEN.DAT.2.18	opening	ミナクス	お前の妹は、姉であるお前を思えばこそ\nそうしたのだ。	Your sister did it precisely because she cares for you, her elder sister.	
@@ -51,16 +51,16 @@ DATA_ETC_OPEN.DAT.2.20	opening	マノ	ルシフォンと離れるくらいなら
 DATA_ETC_OPEN.DAT.2.21	opening	ミナクス	ええい、いいかげんにするのだ‼\nルシフォンよ、次元の狭間におちよっ‼	Enough, I say!! Lushifon, fall into the rift between dimensions!!	
 DATA_ETC_OPEN.DAT.2.22	opening	マノ	や、やめてえっ‼お父様っ‼	N-noooo!! Father!!	
 DATA_ETC_OPEN.DAT.2.24	opening	ルナ	まあ‼またケンカしてきたのね‼	Oh my!! You've been fighting again!!	
-DATA_ETC_OPEN.DAT.2.25	opening	カケル	へっへっへっ……完勝だい‼	Heh heh heh... A total win!	
+DATA_ETC_OPEN.DAT.2.25	opening	カケル	へっへっへっ……完勝だい‼	Heh heh heh... I won hands down!!	
 DATA_ETC_OPEN.DAT.2.26	opening	ルナ	今度は誰なの⁉……隣のマノクスちゃん？\nそれとも……ロバーツちゃん⁉	Who was it this time?!... Manox-chan next door? Or... Roberts-chan?!	
 DATA_ETC_OPEN.DAT.2.27	opening	タケル	カケル、またケンカしたのか？	Kakeru, you got in a fight again?	
 DATA_ETC_OPEN.DAT.2.28	opening	カケル	うん、お父さん……今日も勝ったよ。	Yeah, Dad... and I won again today.	Yeah, Dad... and I won again today.
-DATA_ETC_OPEN.DAT.2.29	opening	タケル	そうか、そうか、わっはっはっ‼	Is that so, is that so! Wahahaha!!	
+DATA_ETC_OPEN.DAT.2.29	opening	タケル	そうか、そうか、わっはっはっ‼	Well, well! Wahahaha!!	
 DATA_ETC_OPEN.DAT.2.30	opening	タケル	カケル、ケンカをする時は勝つことが\n一番大事だぞ。	Kakeru, when you fight, winning is what matters most.	
 DATA_ETC_OPEN.DAT.2.31	opening	カケル	わかってるよ、お父さん。	I know, Dad.	I know, Dad.
 DATA_ETC_OPEN.DAT.2.32	opening	タケル	でもな、ケンカにはルールがあるんだ……\n相手が降参したら、もうなぐっちゃだめだ。	But listen... fights have rules. Once the other guy gives up, no more punching.	
-DATA_ETC_OPEN.DAT.2.33	opening	カケル	うん、僕はなぐらなかったよ。	Yeah, I didn't punch him.	
-DATA_ETC_OPEN.DAT.2.34	opening	タケル	そうか、そうか。カケルはえらいな。	Is that so, is that so. Good boy, Kakeru.	
+DATA_ETC_OPEN.DAT.2.33	opening	カケル	うん、僕はなぐらなかったよ。	Yeah, I didn't punch him once he gave up.	
+DATA_ETC_OPEN.DAT.2.34	opening	タケル	そうか、そうか。カケルはえらいな。	Well, well. Good boy, Kakeru.	
 DATA_ETC_OPEN.DAT.2.35	opening	ルナ	あなたあっ‼後で文句を言われる\n私の身にもなってください‼	Dear!! Think about me, I'm the one who gets the complaints afterward!!	
 DATA_ETC_OPEN.DAT.2.36	opening	ルナ	ルシフォン……	Lushifon...	
 DATA_ETC_OPEN.DAT.2.38	opening	ルナ	ルシフォン……。	Lushifon...	Lushifon...
@@ -75,14 +75,14 @@ DATA_ETC_OPEN.DAT.3.7	opening	ミナクス	地上に住んでいた人間がい�
 DATA_ETC_OPEN.DAT.3.8	opening	ルシフォン	知っております。神の血を受け継いだ人間と\n言えば、人間界の歴史の中でもただ一人……	I know of him. A human who inherited the blood of the gods... In all the history of the human world, there is but one...	
 DATA_ETC_OPEN.DAT.3.9	opening	ルシフォン	闇界の王・ディードを倒した伝説の剣士、\nヤマト・タケルのみです。	The legendary swordsman who defeated Deed, King of the Dark Realm... Yamato Takeru.	The legendary swordsman who defeated Deed, King of the Dark Realm... Yamato Takeru.
 DATA_ETC_OPEN.DAT.3.10	opening	ミナクス	タケルの命がつきたあとも、人間達は\nやつの示した方向に導かれ続けた……	Even after Takeru's life ran out, the humans went on being guided along the path he showed them...	
-DATA_ETC_OPEN.DAT.3.11	opening	ミナクス	つまり、逆にタケルさえいなければ、\n今の人間どもに天界の入り込むすき間など\nなくなっていたであろう。	In other words, had there been no Takeru, the Heavens would have no gap through which to slip in among the humans of today.	
+DATA_ETC_OPEN.DAT.3.11	opening	ミナクス	つまり、逆にタケルさえいなければ、\n今の人間どもに天界の入り込むすき間など\nなくなっていたであろう。	In other words, had there been no Takeru, the Heavens would have no foothold among the humans of today.	
 DATA_ETC_OPEN.DAT.3.12	opening	ルシフォン	次元を超えタケルを殺せば、人間界は魔界に\n近い存在となる……。その役目をこの私に？	If I cross the dimensions and kill Takeru, the human world will draw closer to the Demon World... And you give that task to me?	If I cross the dimensions and kill Takeru, the human world will draw closer to the Demon World... And you give that task to me?
 DATA_ETC_OPEN.DAT.3.13	opening	ミナクス	そうだ。よいか、ルシフォンよ……\n私はもちろんのこと、我々高位魔族は、	Indeed. Mark me, Lushifon... not only I myself, but all of us high demons	
 DATA_ETC_OPEN.DAT.3.14	opening	ミナクス	常に天界の神に監視されている。\n天界の住人に我々がやろうとすることを\n気づかれるわけにはいかぬ。	are ever watched by the gods of the Heavens. The dwellers of the Heavens must not learn of what we intend to do.	
 DATA_ETC_OPEN.DAT.3.15	opening	ミナクス	しかしお前は三千年もの間、\n次元の狭間にとじ込められていた。	But you have been imprisoned in the rift between dimensions for three thousand years.	
 DATA_ETC_OPEN.DAT.3.16	opening	ミナクス	……天界のやつらも、\nお前の存在は見落としている。	...Even those of the Heavens have overlooked your existence.	
 DATA_ETC_OPEN.DAT.3.18	opening	ミナクス	相手はディードを倒したタケルだ……	Your opponent is Takeru, the one who defeated Deed...	Your opponent is Takeru, the one who defeated Deed...
-DATA_ETC_OPEN.DAT.3.19	opening	ミナクス	誇り高きお前にとっても、\n不足のある相手ではなかろう。	Even for one as proud as you, he should be no unworthy foe.	Even for one as proud as you, he should be no unworthy foe.
+DATA_ETC_OPEN.DAT.3.19	opening	ミナクス	誇り高きお前にとっても、\n不足のある相手ではなかろう。	Even for one as proud as you, he should be a worthy opponent.	Even for one as proud as you, he should be no unworthy foe.
 DATA_ETC_OPEN.DAT.3.20	opening	ルシフォン	はい……遊ぶ相手としては\nちょうどいいかもしれません。	Yes... He may be just right as a plaything.	Yes... He may be just right as a plaything.
 DATA_ETC_OPEN.DAT.5.0	opening	ミナクス	くっくっくっ……ルシフォンよ、\n手を開くがよい。	Heh heh heh... Lushifon, open your hand.	
 DATA_ETC_OPEN.DAT.6.0	opening	ミナクス	それが……何だかわかるか？	Do you know... what that is?	
@@ -93,7 +93,7 @@ DATA_ETC_OPEN.DAT.6.4	opening	ミナクス	次元を超える石は魔族の女�
 DATA_ETC_OPEN.DAT.6.5	opening	ルシフォン	知っております。	I know.	
 DATA_ETC_OPEN.DAT.6.6	opening	ミナクス	そして今、お前が握っているその石は……\n我が娘マノの子宮から取り出した物だ。	And the stones you are holding now... were taken from the womb of my daughter, Mano.	And the stone you are holding now... was taken from the womb of my daughter, Mano.
 DATA_ETC_OPEN.DAT.6.8	opening	ミナクス	マノは自分から願い出たのだぞ。	Mano offered herself of her own will.	
-DATA_ETC_OPEN.DAT.6.9	opening	ミナクス	お前を助けるために……そして自分達の事を\n認めてもらうために、だ。	To save you... and to win my approval for the two of you.	
+DATA_ETC_OPEN.DAT.6.9	opening	ミナクス	お前を助けるために……そして自分達の事を\n認めてもらうために、だ。	To save you... and to win my blessing for the two of you.	
 DATA_ETC_OPEN.DAT.6.10	opening	ルシフォン	な、なんということを……。	Wh-what has she done...	Wh-what has she done...
 DATA_ETC_OPEN.DAT.6.11	opening	ミナクス	その石に込められた願いを解放しなければ、\nマノの傷は永遠にいえることはない。	Unless the wish sealed within those stones is released, Mano's wound will never heal.	
 DATA_ETC_OPEN.DAT.6.12	opening	ミナクス	そしてその石に込められたマノの願いとは、\n神の血を人間界から消し去ることだ。	And the wish of Mano's sealed within those stones is to wipe the blood of the gods from the human world.	
@@ -182,7 +182,7 @@ DATA_ETC_OPEN.DAT.8.21	opening	ルシフォン	みな、そろっているよう
 DATA_ETC_OPEN.DAT.8.22	opening	ハーディス	はっ‼ハーディス、すでに参っております。	Sir!! Hardis is already here.	
 DATA_ETC_OPEN.DAT.8.23	opening	ベイリット	はいっ！ベイリット、お召しを受け\n参上いたしました、ルシフォン様‼	Yes! Bayrit, here at your summons, Lushifon-sama!!	
 DATA_ETC_OPEN.DAT.8.24	opening	リディア	はっ、リディア、おそばに……。	Yes. Lydia, at your side...	
-DATA_ETC_OPEN.DAT.8.25	opening	ルシフォン	……うむ。わが信頼する三魔将よ、\nよく集まってくれた。	...Good. You have done well to gather, you whom I trust: the Three Demon Generals.	
+DATA_ETC_OPEN.DAT.8.25	opening	ルシフォン	……うむ。わが信頼する三魔将よ、\nよく集まってくれた。	...Good. My trusted Three Demon Generals, you have done well to gather.	
 DATA_ETC_OPEN.DAT.8.26	opening	ルシフォン	知っての通り、私はミナクス様から大任を\nおおせつかった。そこで諸将の力を借りたい。	As you know, Minax-sama has entrusted me with a grave mission. And so I would borrow the strength of you, my generals.	
 DATA_ETC_OPEN.DAT.8.27	opening	ルシフォン	これより再び、私のために……\nそしてマノのために我が力となるのだ。\nよいな？	From this moment, once again, you shall lend me your strength... for my sake, and for Mano's. Is that understood?	
 DATA_ETC_OPEN.DAT.8.28	opening	ベイリット	当然でございます……。	But of course...	
@@ -212,8 +212,8 @@ DATA_ETC_OPEN.DAT.8.52	opening	ルシフォン	これはあくまで小手調べ
 DATA_ETC_OPEN.DAT.8.53	opening	ベイリット	は……はい……。	Y... yes...	
 DATA_ETC_OPEN.DAT.8.54	opening	ルシフォン	その程度の相手にはばまれて\nロンボニ大陸にさえたどりつけぬとあらば、	If he is stopped by foes of that caliber and cannot even reach the Romboni continent,	
 DATA_ETC_OPEN.DAT.8.55	opening	ルシフォン	私が遊んでやるにも値しない相手よ……。	then he is not even worth my time to play with...	
-DATA_ETC_OPEN.DAT.8.56	opening	ハーディス	……ならば、やつがそのザコどもを\n切り抜けたあとしまつは、	...Then, once he has cut his way through that rabble, the cleanup afterward...	
-DATA_ETC_OPEN.DAT.8.57	opening	ハーディス	このハーディスにお任せください。	I, Hardis, ask that you leave that to me.	
+DATA_ETC_OPEN.DAT.8.56	opening	ハーディス	……ならば、やつがそのザコどもを\n切り抜けたあとしまつは、	...Then, once he has cut his way through that rabble, the mopping-up...	
+DATA_ETC_OPEN.DAT.8.57	opening	ハーディス	このハーディスにお任せください。	...I, Hardis, beg you to leave that to me.	
 DATA_ETC_OPEN.DAT.8.58	opening	ベイリット	ちょ、ちょっとまちなさいよハーディス‼	H-hold on a second, Hardis!!	
 DATA_ETC_OPEN.DAT.8.59	opening	ベイリット	これはあたしがルシフォン様から\nおおせつかった任務よ！\n横からちょっかい出さないで‼	This is the mission Lushifon-sama gave to ME! Don't you go butting in!!	
 DATA_ETC_OPEN.DAT.8.60	opening	ルシフォン	フ……まあよい。では、やつがベイリットの\n部隊を退けたら、後はハーディスに任せる。	Heh... very well. Then, should he repel Bayrit's unit, the rest is left to Hardis.	

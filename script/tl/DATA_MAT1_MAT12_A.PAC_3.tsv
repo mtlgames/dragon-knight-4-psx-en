@@ -10,7 +10,7 @@ DATA_MAT1_MAT12_A.PAC_3.3.1	town	カケル	あはははははっ。	Ahahahahaha.
 DATA_MAT1_MAT12_A.PAC_3.4.0	town	エト	カケル……今日も見えるのは、\n海、海、海、だな。	Kakeru... once again, all we can see is sea, sea, and more sea.	
 DATA_MAT1_MAT12_A.PAC_3.4.1	town	エト	船も見えないが、ついでに黒い霧\nも見えないぞ。	No ships in sight, but no sign of the Black Mist either.	
 DATA_MAT1_MAT12_A.PAC_3.4.2	town	カケル	ドラゴンナイトは？	What about the Dragon Knight?	
-DATA_MAT1_MAT12_A.PAC_3.4.3	town	エト	前に何度か見かけたことはあった\nが……最近は見なくなったな。	I spotted them a few times before, but... lately they've stopped showing up.	
+DATA_MAT1_MAT12_A.PAC_3.4.3	town	エト	前に何度か見かけたことはあった\nが……最近は見なくなったな。	I spotted him a few times before, but... I haven't seen him lately.	
 DATA_MAT1_MAT12_A.PAC_3.4.4	town	カケル	この島にいると、闘ってた日々が\nウソみたいだね。	Being on this island, all those days of fighting feel like a lie.	
 DATA_MAT1_MAT12_A.PAC_3.4.5	town	エト	うーん……このままここに\nいるのも、いいかも知れないな。	Hmm... Maybe just staying here like this wouldn't be so bad.	
 DATA_MAT1_MAT12_A.PAC_3.4.6	town	カケル	だめだよ、エト……ちゃんと\n見張っててよ。	No way, Eto... keep a proper lookout.	No way, Eto... keep a proper lookout.
@@ -283,7 +283,7 @@ DATA_MAT1_MAT12_A.PAC_3.73.0	town	パウエル	これからはさおで突き刺
 DATA_MAT1_MAT12_A.PAC_3.74.1	town	カケル	レア……。	Rhea...	Rhea...
 DATA_MAT1_MAT12_A.PAC_3.74.3	town	カケル	大丈夫だよ。\n……ヘレネはきっと無事さ。	It'll be okay. ...I'm sure Helene's safe.	
 DATA_MAT1_MAT12_A.PAC_3.74.4	town	レア	カケルさん、気休めを言わないで\n下さい。	Kakeru-san, please don't try to comfort me with empty words.	
-DATA_MAT1_MAT12_A.PAC_3.75.0	town	カケル	レア……何か食べないと身体に\n悪いよ。	Rhea... if you don't eat something, it's bad for your health.	
+DATA_MAT1_MAT12_A.PAC_3.75.0	town	カケル	レア……何か食べないと身体に\n悪いよ。	Rhea... you've gotta eat something, or you'll make yourself sick.	
 DATA_MAT1_MAT12_A.PAC_3.75.1	town	レア	ほっといて下さい……食べたい時\nに食べます。	Please leave me alone... I'll eat when I want to eat.	
 DATA_MAT1_MAT12_A.PAC_3.77.0	town	カケル	サラ、ずいぶん難しい顔してるね。	Sara, that's a pretty serious face you've got.	
 DATA_MAT1_MAT12_A.PAC_3.77.1	town	サラ	……なんだ、カケルさんか。	...Oh, it's just you, Kakeru-san.	
@@ -323,9 +323,9 @@ DATA_MAT1_MAT12_A.PAC_3.80.4	town	ベイリット	あの人を得るためなら
 DATA_MAT1_MAT12_A.PAC_3.81.0	town	ベイリット	……あたしは……あの人に……。	...I... for him...	
 DATA_MAT1_MAT12_A.PAC_3.82.0	town	ロイドン	やあ、カケル君。	Hello, Kakeru-kun.	
 DATA_MAT1_MAT12_A.PAC_3.82.1	town	カケル	おにーさん、ノートは\nなくしちゃったんでしょう？	Mister, you lost your notebooks, didn't you?	
-DATA_MAT1_MAT12_A.PAC_3.82.2	town	ロイドン	ははは、これを見てくれ……木を\n削って、自作のノートを\n作ったんだ。	Hahaha, take a look at this... I carved some wood and made my own notebook.	Hahaha, take a look at this... I carved some wood and made my own notebook.
+DATA_MAT1_MAT12_A.PAC_3.82.2	town	ロイドン	ははは、これを見てくれ……木を\n削って、自作のノートを\n作ったんだ。	Hahaha, take a look at these... I carved some wood and made my own notebooks.	Hahaha, take a look at this... I carved some wood and made my own notebook.
 DATA_MAT1_MAT12_A.PAC_3.82.3	town	ロイドン	しかも果実をしぼって色まで\nつけたんだよ。\n……ほら、前と同じように\nちゃんと3色あるだろ？	And I even squeezed fruit to color them. ...See? Three colors, just like before.	
-DATA_MAT1_MAT12_A.PAC_3.82.4	town	カケル	本当だ……すごいや。	Wow, it does... That's amazing.	Wow, it does... That's amazing.
+DATA_MAT1_MAT12_A.PAC_3.82.4	town	カケル	本当だ……すごいや。	Wow, they really do... That's amazing.	Wow, it does... That's amazing.
 DATA_MAT1_MAT12_A.PAC_3.82.5	town	ロイドン	さあ、今まで書いた分を\n書き直さないと。\n……覚悟はいいかい、カケル君？	Now, I have to rewrite everything I've written so far. ...Are you ready, Kakeru-kun?	
 DATA_MAT1_MAT12_A.PAC_3.83.0	town	ロイドン	やあ、カケル君。\nまた話をしてくれるのかい？	Hello, Kakeru-kun. Going to tell me more stories?	
 DATA_MAT1_MAT12_A.PAC_3.83.1	town	ロイドン	さてと、今度は何色のノートに\n書くかなあ。\n……カケル君、何色がいい？	Now then, what color notebook should I write in this time... Kakeru-kun, which color do you want?	

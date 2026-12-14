@@ -15,7 +15,7 @@ DATA_MAT1_MAT01_A.PAC_4.3.5	town	カケル	すでに黒い霧につつまれて�
 DATA_MAT1_MAT01_A.PAC_4.3.6	town	セイル	じ、じゃあパパは……⁉	Th-then what about Papa...?!	
 DATA_MAT1_MAT01_A.PAC_4.3.7	town	カケル	平気、きっと元気だよ。	Don't worry, I bet he's fine.	
 DATA_MAT1_MAT01_A.PAC_4.3.8	town	セイル	だってだって……あの霧に\nつつまれると石になっちゃうって\nみんな言ってるよ。	But, but... everyone says if that mist covers you, you turn to stone.	
-DATA_MAT1_MAT01_A.PAC_4.3.9	town	カケル	わくわくするなあ……\n石になると、目だまも\n動かないのかな？	How exciting... When you turn to stone, I wonder if your eyeballs can't move either?	
+DATA_MAT1_MAT01_A.PAC_4.3.9	town	カケル	わくわくするなあ……\n石になると、目だまも\n動かないのかな？	This is so exciting... When you turn to stone, do even your eyeballs stop moving?	
 DATA_MAT1_MAT01_A.PAC_4.3.10	town	セイル	くだらない事を言わないでよっ‼	Don't say such stupid things!!	
 DATA_MAT1_MAT01_A.PAC_4.4.0	town	レイモンド王国兵士A	ひゃああっ‼く、黒い霧が迫ってきたぞお‼	Eeek!! Th-the Black Mist is closing in!!	
 DATA_MAT1_MAT01_A.PAC_4.4.1	town	街の住人A	ひゃああっ‼\nく、黒い霧に……つつまれるう‼	Eeek!! Th-the Black Mist... it's gonna swallow us!!	
@@ -204,7 +204,7 @@ DATA_MAT1_MAT01_A.PAC_4.30.0	town	ミカドウ	ど、どうすればいいんだ
 DATA_MAT1_MAT01_A.PAC_4.30.1	town	ミカドウ	俺は逃げるっ‼\n……どっちに行っていいか\nわからんが、とにかく\n逃げるぞっ‼	I'm running!! ...I don't know which way to go, but I'm running!!	
 DATA_MAT1_MAT01_A.PAC_4.31.0	town	ディード	ほっほっほっ……\n今夜のご飯は闇ナベぢゃよ。	Ho ho ho... Tonight's supper is a dark hotpot, it is.	
 DATA_MAT1_MAT01_A.PAC_4.31.1	town	ディード	みんなワシの名前を聞くと、\n大人達はいやな顔を\nするんぢゃ……	Whenever folks hear my name, the grown-ups all make a sour face...	
-DATA_MAT1_MAT01_A.PAC_4.31.2	town	ディード	もう闇の王・ディードは\nおらんというのにのう。	Even though Deed, the King of Darkness, is long gone, eh.	
+DATA_MAT1_MAT01_A.PAC_4.31.2	town	ディード	もう闇の王・ディードは\nおらんというのにのう。	Even though Deed, King of the Dark Realm, is long gone, eh.	
 DATA_MAT1_MAT01_A.PAC_4.32.0	town	ディード	ほっほっほっ……\n自分ではこの名前を\n気に入っとるわい。	Ho ho ho... Myself, I'm rather fond of this name.	
 DATA_MAT1_MAT01_A.PAC_4.33.0	town	ディード	あの黒い霧は、闇の世界が復活\nしたのかの？	The Black Mist... has the Dark Realm come back, I wonder?	
 DATA_MAT1_MAT01_A.PAC_4.33.1	town	ディード	この歳になるとなにが起きても\n恐くはないわい。	At my age, nothing that happens scares me anymore.	
@@ -285,7 +285,7 @@ DATA_MAT1_MAT01_A.PAC_4.63.1	town	バカラン	うーん、西の空がやけに
 DATA_MAT1_MAT01_A.PAC_4.63.2	town	バカラン	ひえぇぇ……\n登ったはいいけど、\n降りれなくなってしまった。	Yikes... I climbed up all right, but now I can't get down.	
 DATA_MAT1_MAT01_A.PAC_4.64.0	town	バカラン	そうだ、飛び降りてしまえば\nいいんだ……	I know, I'll just jump down...	
 DATA_MAT1_MAT01_A.PAC_4.64.1	town	バカラン	どうしてこんなカンタンな事に\n気づかなかったんだろ？	Why didn't I think of something so simple?	
-DATA_MAT1_MAT01_A.PAC_4.65.0	town	バカラン	ううっ、飛び降りるためだけに\n存在してた俺って……\nとってもかわいそう……	Ugh, me, who only existed to jump down... I'm so pitiful...	
+DATA_MAT1_MAT01_A.PAC_4.65.0	town	バカラン	ううっ、飛び降りるためだけに\n存在してた俺って……\nとってもかわいそう……	Ugh... So I only existed to jump down... Poor, poor me...	
 DATA_MAT1_MAT01_A.PAC_4.65.1	town	バカラン	がくっ‼	*slump*!!	
 DATA_MAT1_MAT01_A.PAC_4.66.1	town	バカラン	西の空の様子がよーく見えるぞ。	I can see the western sky really well from up here.	
 DATA_MAT1_MAT01_A.PAC_4.66.2	town	バカラン	す、すごい……く、黒い霧が\nどんどん迫ってくるぞお‼\n逃げないと、石になるぞお！	Wh-whoa... Th-the Black Mist is closing in fast!! If we don't run, we'll turn to stone!	
@@ -397,7 +397,7 @@ DATA_MAT1_MAT01_A.PAC_4.91.49	town	レイモンド王	まだわくわくする�
 DATA_MAT1_MAT01_A.PAC_4.91.50	town	レイモンド王	西の大陸に住んでおるお前の父タケルも\nすでに黒い霧につつまれ、	Your father Takeru, who lives on the western continent, may already be covered by the Black Mist...	
 DATA_MAT1_MAT01_A.PAC_4.91.51	town	レイモンド王	石になっとるかも知れんのだぞ‼\n……どうだ、まいったか、わっはっはっ‼	...and turned to stone!! ...How's that, give up yet? Wahahaha!!	
 DATA_MAT1_MAT01_A.PAC_4.91.52	town	カケル	お父さんは平気だよ……\n石になっても、きっと元気だよ。	Dad'll be fine... Even if he turns to stone, I bet he'll be fine.	Dad'll be fine... Even if he turns to stone, I bet he'll be full of energy.
-DATA_MAT1_MAT01_A.PAC_4.91.53	town	レイモンド王	はあはあはあ……まったくお前は、\nどーゆう性格をしとるんじゃっ⁉	Huff huff huff... Just what kind of personality do you HAVE?!	
+DATA_MAT1_MAT01_A.PAC_4.91.53	town	レイモンド王	はあはあはあ……まったくお前は、\nどーゆう性格をしとるんじゃっ⁉	Huff huff huff... Honestly, just what is WITH you?!	
 DATA_MAT1_MAT01_A.PAC_4.91.54	town	カケル	お父さんがね、いつも言うんだ。\n「男はつねに前向きに明るく生きろ」って。	See, my dad always says, "A man should always live looking forward and keep his chin up."	
 DATA_MAT1_MAT01_A.PAC_4.91.55	town	レイモンド王	ぜいぜいぜい……もうヤケクソじゃわい。	Wheeze wheeze wheeze... I give up. To blazes with it all.	
 DATA_MAT1_MAT01_A.PAC_4.92.0	town	衛兵リルガ	おーさまー‼大変だあ、\nとうとう黒い霧が、我が国に\n迫って来ましたあ‼	Your Majestyyy!! Disaster!! The Black Mist is finally closing in on our kingdom!!	
@@ -406,7 +406,7 @@ DATA_MAT1_MAT01_A.PAC_4.92.2	town	カケル	ねえねえ、黒い霧ってどん
 DATA_MAT1_MAT01_A.PAC_4.92.3	town	レイモンド王	アホか、おのれは‼\nクロじゃよ、クロ‼	Are you an idiot?! It's black, BLACK!!	
 DATA_MAT1_MAT01_A.PAC_4.92.4	town	レイモンド王	ええい、こうなったらお前らの\n血筋にかけるしかないわいっ‼	Bah, at this point, all I can do is bet on your bloodlines!!	
 DATA_MAT1_MAT01_A.PAC_4.92.5	town	レイモンド王	……我が軍隊を引き連れ、\n見事ルシフォンの先ぽう隊を\nうち負かしてみい‼	...Take my army with you, and go defeat Lushifon's vanguard in fine style!!	
-DATA_MAT1_MAT01_A.PAC_4.92.6	town	カケル	え⁉僕でいいの⁉	Huh?! You mean me?!	
+DATA_MAT1_MAT01_A.PAC_4.92.6	town	カケル	え⁉僕でいいの⁉	Huh?! So I'll do?!	
 DATA_MAT1_MAT01_A.PAC_4.92.7	town	レイモンド王	選択の余地など、もうないわい‼	There's no other choice left!!	
 DATA_MAT1_MAT01_A.PAC_4.92.8	town	レイモンド王	……どうせワシは\n石になる身じゃ、\nあとはもう勝手にせい‼	...I'll be turned to stone anyway, so do as you please!!	
 DATA_MAT1_MAT01_A.PAC_4.92.9	town	衛兵リルガ	ひえーっ‼い、石になんか\nなりたくなーいっ‼\n……に、逃げようっ‼	Eeek!! I-I don't wanna turn to stone!! ...R-run for it!!	

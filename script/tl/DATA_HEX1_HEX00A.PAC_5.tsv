@@ -62,7 +62,7 @@ DATA_HEX1_HEX00A.PAC_5.59.0	battle	ネクラマンサー	ぶつぶつぶつ、�
 DATA_HEX1_HEX00A.PAC_5.60.0	battle	ジーナ	みんな、\n火薬をぬらさないようにして\n傷をいやしてね。	Everyone, heal your wounds, and don't get the gunpowder wet!	
 DATA_HEX1_HEX00A.PAC_5.61.0	battle	ピエール	よーし、傷ついた者は\nこの泉でいやしてくれ。	All right, the wounded, heal yourselves at this spring.	
 DATA_HEX1_HEX00A.PAC_5.62.0	battle	ラビット	みんな、この泉で傷ついた身体を\n治すにょ。	Everyone, heal your hurt bodies at this spring, nyo.	
-DATA_HEX1_HEX00A.PAC_5.63.0	battle	パウエル	皆のもの、この泉で傷ついた\n身体を治すでござる。	Good sirs, pray mend thy wounded bodies at this spring.	
+DATA_HEX1_HEX00A.PAC_5.63.0	battle	パウエル	皆のもの、この泉で傷ついた\n身体を治すでござる。	Good companions, pray mend your wounded bodies at this spring.	
 DATA_HEX1_HEX00A.PAC_5.64.0	battle	ターニャン	にゃんにゃん、\n傷ついた身体をいやすにゃん。	Nyan nyan, let's heal our hurt bodies, nya.	
 DATA_HEX1_HEX00A.PAC_5.65.0	battle	バルカン	よーし、ここで傷ついた身体を\nいやすのだ。	All right, heal your wounded bodies here.	
 DATA_HEX1_HEX00A.PAC_5.66.0	battle	レア	みなさん、ここで傷ついた身体を\nいやしてください。	Everyone, please heal your wounded bodies here.	
@@ -267,7 +267,7 @@ DATA_HEX1_HEX00A.PAC_5.266.1	battle	メイフェア	ク、クラリス……ご�
 DATA_HEX1_HEX00A.PAC_5.267.0	battle	クラリス	くそぉぉ……。\nメ、メイフェア……ごめん……。	Damn it... M-Mayfair... I'm sorry...	
 DATA_HEX1_HEX00A.PAC_5.268.0	battle	ビアンカ	ごめんなさい……お父様……。	I'm sorry... Father...	
 DATA_HEX1_HEX00A.PAC_5.269.0	battle	サントス	くっ……お、俺としたことがっ‼	Ngh... H-how could I let this happen?!	
-DATA_HEX1_HEX00A.PAC_5.270.0	battle	ガリバン	み、みんなすまんぞい……。	S-sorry, everyone, I tell ye...	
+DATA_HEX1_HEX00A.PAC_5.270.0	battle	ガリバン	み、みんなすまんぞい……。	S-sorry, all of ye...	
 DATA_HEX1_HEX00A.PAC_5.271.0	battle	ロザリンド	やられちゃったよぅ……。	They got me...	
 DATA_HEX1_HEX00A.PAC_5.272.0	battle	セイラ	このすらりとのびた脚の私が\nやられるなんて……。	To think that I, with these long, slender legs, could be beaten...	
 DATA_HEX1_HEX00A.PAC_5.273.0	battle	ネクラマンサー	……どうせ私なんかやられても\n誰も気にしてくれないんだ。	...Not that anyone would care if I got beaten anyway.	
@@ -379,7 +379,7 @@ DATA_HEX1_HEX00A.PAC_5.382.0	battle	ベイリット	あら、力の種だわ。	
 DATA_HEX1_HEX00A.PAC_5.383.0	battle	サラ	あら、力の種を見つけたわ。	Oh, I found a Seed of Power.	
 DATA_HEX1_HEX00A.PAC_5.384.0	battle	カケル	あ、守りの種を見つけたぞ。	Hey, I found a Seed of Defense!	
 DATA_HEX1_HEX00A.PAC_5.385.0	battle	セイル	あ、守りの種を見つけちゃった。	Oh, I found a Seed of Defense.	
-DATA_HEX1_HEX00A.PAC_5.386.0	battle	エト	私は運がいい、\n守りの種を見つけたぞ。	Fortune favours me. I have found a Seed of Defense.	
+DATA_HEX1_HEX00A.PAC_5.386.0	battle	エト	私は運がいい、\n守りの種を見つけたぞ。	Luck is with me. I've found a Seed of Defense.	
 DATA_HEX1_HEX00A.PAC_5.387.0	battle	ナターシャ	あ……守りの種を見つけたわ。	Oh... I found a Seed of Defense.	
 DATA_HEX1_HEX00A.PAC_5.388.0	battle	カロン	むむむ、守りの種を見つけたぞ。	Hmm! I have found a Seed of Defense.	
 DATA_HEX1_HEX00A.PAC_5.389.0	battle	ネレイド	あれ、守りの種を見つけちゃった。	Huh? I found a Seed of Defense.	
@@ -389,7 +389,7 @@ DATA_HEX1_HEX00A.PAC_5.392.0	battle	ゴロンゴン	むう、バナナの種じ�
 DATA_HEX1_HEX00A.PAC_5.393.0	battle	マルレーネ	カケルさん、\n守りの種を見つけました。	Kakeru-san, I have found a Seed of Defense.	
 DATA_HEX1_HEX00A.PAC_5.394.0	battle	パンドラ	守りの種を見つけたわ、\nお酒のつまみにでもしようかしら。	I found a Seed of Defense. Maybe I'll have it as a snack with my drinks.	
 DATA_HEX1_HEX00A.PAC_5.395.0	battle	メイフェア	あら、こんなにところに\n守りの種が落ちてます。	Oh my, there's a Seed of Defense lying in a place like this.	
-DATA_HEX1_HEX00A.PAC_5.396.0	battle	クラリス	おっ‼守りの種を見つけたぜ‼	Whoa!! Found me a Seed of Defense!!	
+DATA_HEX1_HEX00A.PAC_5.396.0	battle	クラリス	おっ‼守りの種を見つけたぜ‼	Oh!! I found a Seed of Defense!!	
 DATA_HEX1_HEX00A.PAC_5.397.0	battle	ビアンカ	あら、こんな所に\n守りの種がありますわ。	Oh my, there is a Seed of Defense in a place like this.	
 DATA_HEX1_HEX00A.PAC_5.398.0	battle	サントス	おっ、守りの種が落ちてるぞ‼	Oh, there's a Seed of Defense lying here!!	
 DATA_HEX1_HEX00A.PAC_5.399.0	battle	ガリバン	カケル殿、\n守りの種を見つけたぞい。	Kakeru-dono, I found a Seed of Defense, I tell ye.	

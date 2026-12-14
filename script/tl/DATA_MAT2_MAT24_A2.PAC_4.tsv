@@ -15,7 +15,7 @@ DATA_MAT2_MAT24_A2.PAC_4.27.0	town	サラ	へへっ……いよいよ敵の親�
 DATA_MAT2_MAT24_A2.PAC_4.28.0	town	ベイリット	ルシフォン……今私は……\nあなたを倒すことだけを考える。	Lushifon... Right now, all I think about... is defeating you.	
 DATA_MAT2_MAT24_A2.PAC_4.29.0	town	ハーディス	マノ……おまえをルシフォンに\nわたしはしないぞ……。	Mano... I won't let Lushifon have you...	Mano... I won't let Lushifon have you...
 DATA_MAT2_MAT24_A2.PAC_4.30.0	town	エト	よーしみんな、城の入口に集合だ‼	All right, everyone, gather at the castle entrance!!	
-DATA_MAT2_MAT24_A2.PAC_4.31.2	town	セイル	逃げたのかな……？	Did they run away...?	Did they run away...?
+DATA_MAT2_MAT24_A2.PAC_4.31.2	town	セイル	逃げたのかな……？	Did he run away...?	Did they run away...?
 DATA_MAT2_MAT24_A2.PAC_4.31.3	town	ナターシャ	ルシフォンが逃げるなんて\n考えられないわ。	I can't imagine Lushifon running away.	I can't imagine Lushifon running away.
 DATA_MAT2_MAT24_A2.PAC_4.33.0	town	カルタス	なあ、本当にここが\nライムリン王国なのか？	Hey, is this really the Kingdom of Limerin?	Hey, is this really the Kingdom of Limerin?
 DATA_MAT2_MAT24_A2.PAC_4.34.0	town	カロン	エト殿、早く城の中に\n入ろうではないか。	Eto-dono, shall we not enter the castle at once?	
@@ -31,12 +31,12 @@ DATA_MAT2_MAT24_A2.PAC_4.50.0	town	ターニャン	……初めてライムリ�
 DATA_MAT2_MAT24_A2.PAC_4.51.0	town	バルカン	マルレーネはどこにいったのだ？	Where did Marlene go?	Where did Marlene go?
 DATA_MAT2_MAT24_A2.PAC_4.52.0	town	レア	ヘレネ、私から離れないで……。	Helene, don't leave my side...	
 DATA_MAT2_MAT24_A2.PAC_4.53.0	town	レア	ヘレネ……カタキは討って\nあげるからね。	Helene... I'll avenge you, I promise.	
-DATA_MAT2_MAT24_A2.PAC_4.54.0	town	ロイドン	とうとう小説も最終章に\n入るわけだ。うーん。	So my novel's finally entering its final chapter. Hmmm.	So my novel's finally entering its final chapter. Hmmm.
+DATA_MAT2_MAT24_A2.PAC_4.54.0	town	ロイドン	とうとう小説も最終章に\n入るわけだ。うーん。	So my novel's entering its final chapter at last. Hmmm.	So my novel's finally entering its final chapter. Hmmm.
 DATA_MAT2_MAT24_A2.PAC_4.55.0	town	ヘレネ	やっぱり、ちょっと恐い……。	I'm a little scared after all...	
 DATA_MAT2_MAT24_A2.PAC_4.56.0	town	ヘレネ	恐いけど、レアのかたきを……。	I'm scared, but I have to avenge Rhea...	
 DATA_MAT2_MAT24_A2.PAC_4.57.0	town	サラ	これでルシフォンも終わりねっ！	This is the end of Lushifon!	
 DATA_MAT2_MAT24_A2.PAC_4.59.0	town	ハーディス	待っていろ、ルシフォン……‼	Just you wait, Lushifon...!!	
-DATA_MAT2_MAT24_A2.PAC_4.60.0	town	エト	みんな！気合いを入れて行くぞ‼	Everyone! Let's go in with all our spirit!!	
+DATA_MAT2_MAT24_A2.PAC_4.60.0	town	エト	みんな！気合いを入れて行くぞ‼	Everyone! Brace yourselves, we're going in!!	
 DATA_MAT2_MAT24_A2.PAC_4.63.0	town	カケル	エト……中に入るんだね。	Eto... we're going in, huh?	Eto... we're going in, huh?
 DATA_MAT2_MAT24_A2.PAC_4.64.0	town	エト	よーし……行くぞ‼	All right... let's go!!	
 DATA_MAT2_MAT24_A2.PAC_4.64.1	town	カケル	みんな‼城の中に入るって‼	Everyone!! We're going into the castle!!	
@@ -62,7 +62,7 @@ DATA_MAT2_MAT24_A2.PAC_4.79.0	town	パンドラ	ルシフォンを倒したら�
 DATA_MAT2_MAT24_A2.PAC_4.80.0	town	パンドラ	エト……ルシフォンを倒したら、\n一緒にお酒を飲みましょうね。	Eto... once we beat Lushifon, let's have a drink together.	
 DATA_MAT2_MAT24_A2.PAC_4.81.0	town	メイフェア	エトさん、私の弓でルシフォン\nの心臓を射ぬいてみせます。	Eto-san, I'll put an arrow from my bow right through Lushifon's heart.	
 DATA_MAT2_MAT24_A2.PAC_4.82.0	town	メイフェア	殺された仲間達の恨みを、やっと\nはらすことができそうです。	It seems I can finally avenge our comrades who were killed.	
-DATA_MAT2_MAT24_A2.PAC_4.84.0	town	クラリス	エト、早く城の中に入ろうぜ。	Eto, let's hurry into the castle.	
+DATA_MAT2_MAT24_A2.PAC_4.84.0	town	クラリス	エト、早く城の中に入ろうぜ。	C'mon, Eto, let's get inside the castle already.	
 DATA_MAT2_MAT24_A2.PAC_4.85.0	town	サントス	エトよう、ルシフォンを倒して\n軍隊を解散しても……俺のことを\n忘れるんじゃねーぞ。	Hey, Eto, even after we beat Lushifon and disband the army... don't forget about me.	Hey, Eto, even after we beat Lushifon and disband the army... don't forget about me.
 DATA_MAT2_MAT24_A2.PAC_4.87.0	town	ガリバン	エト殿、ここで待ってる場合\nではないぞい……早く城の中\nに入ろうではないかぞい。	Eto-dono, this ain't the time to be waitin' around... let's get inside the castle quick, I tell ye.	
 DATA_MAT2_MAT24_A2.PAC_4.89.0	town	ビアンカ	エトさん……がんばりましょう。	Eto-san... let's do our best.	Eto... let's do our best.
@@ -80,7 +80,7 @@ DATA_MAT2_MAT24_A2.PAC_4.103.0	town	パウエル	エト殿……拙者はがん�
 DATA_MAT2_MAT24_A2.PAC_4.104.0	town	パウエル	武者震いが止まらないでござる。\n……ぶるぶるぶる。	I cannot stop trembling with eagerness for battle, good sir. ...Quiver quiver quiver.	
 DATA_MAT2_MAT24_A2.PAC_4.107.0	town	バルカン	マルレーネ……私の活躍を\n見ててくれ。	Marlene... watch me in action.	
 DATA_MAT2_MAT24_A2.PAC_4.107.1	town	バルカン	ルシフォンのとどめを刺すのは\n私だ……その姿を見て、きっと\nマルレーネは俺にほれ込むだろう。	I shall be the one to finish off Lushifon... One look at that, and Marlene is sure to fall head over heels for me.	
-DATA_MAT2_MAT24_A2.PAC_4.107.3	town	バルカン	ちょっと待て……そのマルレーネ\nはどこにいるのだ？	Wait a moment... where is this Marlene, anyway?	
+DATA_MAT2_MAT24_A2.PAC_4.107.3	town	バルカン	ちょっと待て……そのマルレーネ\nはどこにいるのだ？	Wait a moment... where is Marlene, anyway?	
 DATA_MAT2_MAT24_A2.PAC_4.108.0	town	バルカン	みんなビビっているようだな。\n……ふふん。	Looks like everybody's scared stiff. ...Heh heh.	
 DATA_MAT2_MAT24_A2.PAC_4.109.0	town	ロイドン	やあエト君。\n……とうとう僕の小説も、\n最終章に近づいてきたよ。	Hi there, Eto-kun. ...My novel is finally nearing its last chapter.	
 DATA_MAT2_MAT24_A2.PAC_4.109.1	town	ロイドン	今度はどのノートに書くかな……\nエト君は何色が好きなんだい？	Which notebook should I write in this time... What color do you like, Eto-kun?	
@@ -135,7 +135,7 @@ DATA_MAT2_MAT24_A2.PAC_4.145.1	town	ルシフォン	それは私がお前に言�
 DATA_MAT2_MAT24_A2.PAC_4.145.4	town	カケル	強がりを言ってもだめだよ……お前は僕達が\nここにくることを止められなかっただけだ。	Acting tough won't work... You just couldn't stop us from getting here, that's all.	
 DATA_MAT2_MAT24_A2.PAC_4.145.8	town	ルシフォン	私の言っている意味がわかるかい？\n……こうやって君がここにくることも、\n私にとっては予定通りのことだ。	Do you understand what I mean? ...Even your coming here like this is going exactly as I planned.	
 DATA_MAT2_MAT24_A2.PAC_4.145.9	town	カケル	う、ウソをつけ。	L-liar.	
-DATA_MAT2_MAT24_A2.PAC_4.145.10	town	ルシフォン	もっとも、息子の君がくるとは\n意外だったがね。	Though I confess, I did not expect his son to be the one who came.	
+DATA_MAT2_MAT24_A2.PAC_4.145.10	town	ルシフォン	もっとも、息子の君がくるとは\n意外だったがね。	Though I confess, I did not expect that you, the son, would be the one to come.	
 DATA_MAT2_MAT24_A2.PAC_4.145.11	town	ルシフォン	……本当は、君の父親がここにくると\n思っていたのだが。	...In truth, I thought your father would be the one to come here.	
 DATA_MAT2_MAT24_A2.PAC_4.145.22	town	ルシフォン	フ……なるほど、ハーディスのことを\n言っているのか。	Heh... I see, you mean Hardis.	Heh... I see, you're talking about Hardis.
 DATA_MAT2_MAT24_A2.PAC_4.146.0	town		ははは、あれは仲間などという存在\nではない。	Hahaha, he is no such thing as a comrade.	
@@ -151,8 +151,8 @@ DATA_MAT2_MAT24_A2.PAC_4.147.7	town	ルシフォン	嫉妬と独占欲……子�
 DATA_MAT2_MAT24_A2.PAC_4.147.8	town	ハーディス	き……貴様、俺をなめるなああぁっ！	Y... you bastard... don't you dare look down on me!!	Y... you... don't you dare look down on meeeee!
 DATA_MAT2_MAT24_A2.PAC_4.147.9	town	ルシフォン	おろか者！	Fool!	
 DATA_MAT2_MAT24_A2.PAC_4.147.10	town	ハーディス	く……っ⁉か、身体が動かん！	Ngh...?! M-my body won't move!	
-DATA_MAT2_MAT24_A2.PAC_4.147.11	town	ルシフォン	貴様ごときが、魔界四天王たるこの私に\n勝る力をもつなどと、	That the likes of you could hold power surpassing mine, I who am one of the Four Heavenly Kings of the Demon World...	
-DATA_MAT2_MAT24_A2.PAC_4.147.12	town	ルシフォン	本気で信じていたのか？\nたわけたやつ……。	did you truly believe that? Foolish creature...	
+DATA_MAT2_MAT24_A2.PAC_4.147.11	town	ルシフォン	貴様ごときが、魔界四天王たるこの私に\n勝る力をもつなどと、	That the likes of you could possess power surpassing mine, one of the Four Heavenly Kings of the Demon World...	
+DATA_MAT2_MAT24_A2.PAC_4.147.12	town	ルシフォン	本気で信じていたのか？\nたわけたやつ……。	...did you truly believe it? Foolish creature...	
 DATA_MAT2_MAT24_A2.PAC_4.148.0	town	ベイリット	……ルシフォン‼	...Lushifon!!	
 DATA_MAT2_MAT24_A2.PAC_4.148.1	town	ルシフォン	ベイリット……ハーディスはともかく、\nお前までが裏切るつもりか⁉	Bayrit... Hardis aside, do you intend to betray me as well?!	
 DATA_MAT2_MAT24_A2.PAC_4.148.2	town	ベイリット	私は……私はコマや人形ではない‼\n自分の道は……自分で決める‼	I... I am no pawn and no doll!! I'll choose... my own path!!	
@@ -164,8 +164,8 @@ DATA_MAT2_MAT24_A2.PAC_4.148.7	town	ベイリット	お前の操り人形にな�
 DATA_MAT2_MAT24_A2.PAC_4.148.8	town	ルシフォン	フフッ……あまいぞベイリット……\nその程度で私は倒せんぞ？	Heh heh... how naive, Bayrit... That will not be enough to defeat me, hmm?	
 DATA_MAT2_MAT24_A2.PAC_4.148.9	town	ベイリット	くっ……‼\n（やっぱりだめ……なのか⁉）	Ngh...!! (So it's no use... after all?!)	
 DATA_MAT2_MAT24_A2.PAC_4.148.10	town	ルシフォン	フフ……まあよい。	Heh heh... very well.	
-DATA_MAT2_MAT24_A2.PAC_4.148.11	town	ルシフォン	ハーディスと違ってお前は、私の力を\nよく知っているはずだな？ベイリット。	Unlike Hardis, you should know my power very well, should you not? Bayrit.	
-DATA_MAT2_MAT24_A2.PAC_4.148.13	town	ルシフォン	お前を殺すことなど、赤子の手をひねるより\nたやすいことだ。	Killing you would be easier than taking candy from a baby.	
+DATA_MAT2_MAT24_A2.PAC_4.148.11	town	ルシフォン	ハーディスと違ってお前は、私の力を\nよく知っているはずだな？ベイリット。	Unlike Hardis, you should know my power very well, Bayrit, should you not?	
+DATA_MAT2_MAT24_A2.PAC_4.148.13	town	ルシフォン	お前を殺すことなど、赤子の手をひねるより\nたやすいことだ。	Killing you would be child's play.	
 DATA_MAT2_MAT24_A2.PAC_4.148.14	town	ルシフォン	……ベイリットよ。私の目を見られるか？	...Bayrit. Can you look me in the eye?	
 DATA_MAT2_MAT24_A2.PAC_4.148.15	town	ベイリット	あ……ああ……。	Ah... aah...	
 DATA_MAT2_MAT24_A2.PAC_4.148.16	town	ルシフォン	ふふ……よく見ろ……目をそらさずにな。\nどこまでたえられるかな？ははははは！	Heh heh... look closely... without turning away. How long can you endure it? Hahahahaha!	
@@ -183,7 +183,7 @@ DATA_MAT2_MAT24_A2.PAC_4.151.7	town	ルシフォン	仲間とやらである私�
 DATA_MAT2_MAT24_A2.PAC_4.151.9	town	ルシフォン	かつてリディアは、神界の中でも\n最高クラスの戦士の一人だったのだ。	Lydia was once among the very finest warriors of the divine realm.	
 DATA_MAT2_MAT24_A2.PAC_4.151.11	town	ルシフォン	ある時、私は幸運のおかげで彼女を捕らえる\nことにせいこうしてね。	Once, by a stroke of good fortune, I succeeded in capturing her.	
 DATA_MAT2_MAT24_A2.PAC_4.151.12	town	ルシフォン	せっかく手に入れた最上のえものだ。\nだから魂だけをつぶして、私の言うがままに\n動く人形にしたてた……というわけだ。	The finest prey I had ever taken. And so I crushed her soul alone, and fashioned her into a doll that moves only as I command... That is all there is to it.	
-DATA_MAT2_MAT24_A2.PAC_4.151.14	town	ルシフォン	カケル君……君も私にとっては最高のえもの\nの一つなのだよ。	Kakeru-kun... you too are one of my finest catches.	
+DATA_MAT2_MAT24_A2.PAC_4.151.14	town	ルシフォン	カケル君……君も私にとっては最高のえもの\nの一つなのだよ。	Kakeru-kun... you too are among my finest prey.	
 DATA_MAT2_MAT24_A2.PAC_4.151.15	town	カケル	うるさいっ‼もうお前と話すことはないっ‼	Shut up!! I've got nothing more to say to you!!	
 DATA_MAT2_MAT24_A2.PAC_4.151.16	town	カケル	みんなっ‼ルシフォンはここに\nいるよ‼	Everyone!! Lushifon is in here!!	
 DATA_MAT2_MAT24_A2.PAC_4.152.0	town	ルシフォン	そのクズどもが、カケル君の\n仲間なのかね？	So this trash is your band of friends, Kakeru-kun?	So this trash is your band of friends, Kakeru?
@@ -224,7 +224,7 @@ DATA_MAT2_MAT24_A2.PAC_4.191.11	town	エト	カ、ケル……実は、わ、わ
 DATA_MAT2_MAT24_A2.PAC_4.191.12	town	ルシフォン	めざわりだ。消えろ。	You're an eyesore. Vanish.	You're an eyesore. Vanish.
 DATA_MAT2_MAT24_A2.PAC_4.192.0	town	ベイリット	やめて……やめてええっ！殺さないでえっ！	Stop... stop iiit! Don't kill them!	
 DATA_MAT2_MAT24_A2.PAC_4.192.1	town	ルシフォン	ほほう？この私の部下だった貴様が、\nそこまで人間に肩入れするとはな。	Oho? That you, once my own subordinate, would take the humans' side this far.	
-DATA_MAT2_MAT24_A2.PAC_4.192.2	town	ベイリット	ルシフォン様……あたしならどのような\nばつも甘んじてお受けいたします。	Lushifon-sama... I will accept whatever punishment you see fit, without complaint.	
+DATA_MAT2_MAT24_A2.PAC_4.192.2	town	ベイリット	ルシフォン様……あたしならどのような\nばつも甘んじてお受けいたします。	Lushifon-sama... I will humbly accept whatever punishment you see fit.	
 DATA_MAT2_MAT24_A2.PAC_4.192.3	town	ベイリット	ですから……かつてのあたしをわずかでも\n愛していてくださったなら、この人達を\n殺さないで……お願いです、ルシフォン様‼	So... if you ever loved the old me even a little, please don't kill these people... I beg you, Lushifon-sama!!	
 DATA_MAT2_MAT24_A2.PAC_4.192.4	town	ルシフォン	フ……何を言いだすのかと思えば……\nかん違いもはなはだしい。	Heh... I wondered what you would say... You are sorely mistaken.	
 DATA_MAT2_MAT24_A2.PAC_4.192.5	town	ルシフォン	しょせんその程度だったのだな、貴様は。	So that is all you ever amounted to.	

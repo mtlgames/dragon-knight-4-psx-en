@@ -73,7 +73,7 @@ DATA_MAT1_MAT16_A.PAC_3.24.1	town	カケル	うん……どこに隠れてるん
 DATA_MAT1_MAT16_A.PAC_3.24.2	town	カロン	大丈夫だ。私とカケル殿が力を\n合わせればきっと見つかるぞ。	Fear not. If you and I join forces, Kakeru-dono, we are sure to find them.	
 DATA_MAT1_MAT16_A.PAC_3.25.0	town	カロン	カケル殿のためだ、\nがんばらないとな。	It's for Kakeru-dono's sake. I must do my best.	
 DATA_MAT1_MAT16_A.PAC_3.26.0	town	メイフェア	あ……カケルさん。このあたりに\n怪しい物はありません。	Ah... Kakeru-san. There's nothing suspicious around here.	
-DATA_MAT1_MAT16_A.PAC_3.26.1	town	カケル	こっちもさっぱりだ。あいつは\nどこにいるんだろうなあ。	No luck over here either. Where could they be?	
+DATA_MAT1_MAT16_A.PAC_3.26.1	town	カケル	こっちもさっぱりだ。あいつは\nどこにいるんだろうなあ。	No luck over here either. Where could she be?	
 DATA_MAT1_MAT16_A.PAC_3.26.2	town	メイフェア	私、もう少しこのあたりを\nさがしてみます。	I'll search around here a little more.	
 DATA_MAT1_MAT16_A.PAC_3.26.3	town	カケル	うん。頼むよメイフェア。	Okay. I'm counting on you, Mayfair.	
 DATA_MAT1_MAT16_A.PAC_3.27.0	town	メイフェア	もう少しこのあたりを\nさがしてみます。	I'll search around here a little more.	
@@ -83,7 +83,7 @@ DATA_MAT1_MAT16_A.PAC_3.29.0	town	クラリス	こんないんきな所に長く
 DATA_MAT1_MAT16_A.PAC_3.30.0	town	サントス	……何か嫌な予感がするぜ……。\nカケル、早くナターシャを\n助け出してこの村を出よう。	...I've got a bad feeling about this... Kakeru, let's hurry, rescue Natasha and get out of this village.	
 DATA_MAT1_MAT16_A.PAC_3.31.0	town	カケル	ガリバン、何かあった？	Galivan, find anything?	
 DATA_MAT1_MAT16_A.PAC_3.31.1	town	ガリバン	いいや、このあたりには\n何も無いぞい。	Nope, there's nothin' around here, I tell ye.	
-DATA_MAT1_MAT16_A.PAC_3.31.2	town	カケル	……どこにいるんだろうなあ。	...Where could they be?	
+DATA_MAT1_MAT16_A.PAC_3.31.2	town	カケル	……どこにいるんだろうなあ。	...Where could she be?	
 DATA_MAT1_MAT16_A.PAC_3.32.0	town	ガリバン	……まったく、人質とは……。\nルシフォン軍め、許さんぞい。	...Honestly, takin' hostages... I won't forgive Lushifon's army, I tell ye.	
 DATA_MAT1_MAT16_A.PAC_3.33.0	town	ビアンカ	……ふくざつな気分です。	...I have such mixed feelings.	
 DATA_MAT1_MAT16_A.PAC_3.33.1	town	カケル	どうしたの、ビアンカ？	What's wrong, Bianca?	What's wrong, Bianca?
@@ -133,7 +133,7 @@ DATA_MAT1_MAT16_A.PAC_3.40.11	town	カケル	ハーディスが、ナターシ�
 DATA_MAT1_MAT16_A.PAC_3.40.12	town	リディア	……ハーディスが何を言ったかは、私の知る\n所ではありませんが。	...What Hardis said is no concern of mine.	
 DATA_MAT1_MAT16_A.PAC_3.40.13	town	リディア	……どうやらあれは、私が布陣しているのを\n知って、あなたがたをこの村に誘導した\nようですね。	...It seems he knew I had deployed my forces here, and lured you all to this village.	
 DATA_MAT1_MAT16_A.PAC_3.40.14	town	カケル	そ、そんなっ⁉	N-no way?!	
-DATA_MAT1_MAT16_A.PAC_3.40.15	town	リディア	まあ、それは私にとってはどうでもいいこと。	Well, that matters nothing to me.	
+DATA_MAT1_MAT16_A.PAC_3.40.15	town	リディア	まあ、それは私にとってはどうでもいいこと。	Well, that is of no consequence to me.	
 DATA_MAT1_MAT16_A.PAC_3.40.16	town	リディア	……どうやら私の軍もとうちゃくした\nようですね。	...It seems my army has arrived as well.	
 DATA_MAT1_MAT16_A.PAC_3.40.17	town	リディア	……さあ、ここで私の部隊と絶望的な闘いを\nするか、それとも肉親や知人と殺しあうか。\n……お好きな方を選ばせてさしあげます……。	...Now, will you fight a hopeless battle against my troops here, or fight your own family and friends to the death? ...I shall let you choose whichever you prefer...	
 DATA_MAT1_MAT16_A.PAC_3.40.18	town	カケル	くっ……こ、こいつ……っ‼	Ngh... Wh-why you...!!	
@@ -151,7 +151,7 @@ DATA_MAT1_MAT16_A.PAC_3.43.1	town	ナターシャ	……も、もう1歩も動�
 DATA_MAT1_MAT16_A.PAC_3.43.2	town	エト	しっかりしろ、ナターシャ。	Pull yourself together, Natasha.	Pull yourself together, Natasha.
 DATA_MAT1_MAT16_A.PAC_3.43.3	town	マルレーネ	無理もないです。今回は激戦でしたから。	It's no wonder. That was a fierce battle.	
 DATA_MAT1_MAT16_A.PAC_3.43.4	town	セイル	……待って！う、上から何か来るっ‼	...Wait! S-something's coming from above!!	
-DATA_MAT1_MAT16_A.PAC_3.43.5	town	ナターシャ	きゃあああああぁっ‼	Kyaaaaaah!!	
+DATA_MAT1_MAT16_A.PAC_3.43.5	town	ナターシャ	きゃあああああぁっ‼	Aaaaaaah!!	
 DATA_MAT1_MAT16_A.PAC_3.43.7	town	ハーディス	ははははははっ！\nなかなかやるではないか、人間ども‼	Hahahahaha! Not bad at all, humans!!	
 DATA_MAT1_MAT16_A.PAC_3.43.8	town	カケル	な、なんだお前は！	Wh-who are you?!	Wh-who are you?!
 DATA_MAT1_MAT16_A.PAC_3.43.10	town	ハーディス	元気がいいな、小僧。さすが神の血を引く\n勇者の息子だけはある。	You've got spirit, brat. Just what I'd expect from the son of the hero with the blood of the gods.	
@@ -169,13 +169,13 @@ DATA_MAT1_MAT16_A.PAC_3.44.1	town	カケル	君……だあれ？	Who... are you
 DATA_MAT1_MAT16_A.PAC_3.44.2	town	見知らぬ女の子	何言ってるのよ、もう……あたしよ、あたし、\nわすれちゃったのお？	What are you saying, geez... It's me, me! Did you forget?	
 DATA_MAT1_MAT16_A.PAC_3.44.3	town	カケル	知らないよ、一体誰なの？\nどうして僕の事、知ってるの⁉	I don't know you. Who are you, anyway? How do you know who I am?!	
 DATA_MAT1_MAT16_A.PAC_3.44.4	town	見知らぬ女の子	えっ……？あれ……？	Huh...? Wait...?	
-DATA_MAT1_MAT16_A.PAC_3.44.7	town	見知らぬ女の子	あたしってばあ、\nうふふふっ……間違えちゃった‼	Silly me, ehehehe... I got mixed up!!	
+DATA_MAT1_MAT16_A.PAC_3.44.7	town	見知らぬ女の子	あたしってばあ、\nうふふふっ……間違えちゃった‼	Silly me, hee hee hee... I got mixed up!!	
 DATA_MAT1_MAT16_A.PAC_3.44.8	town	カケル	ずるっ‼\nで……君って何て言う名前なの？	*Faceplant*!! So... what's your name?	
 DATA_MAT1_MAT16_A.PAC_3.44.9	town	見知らぬ女の子	あたしはウェンディ。\n風の魔法をあやつる魔導士なのっ‼	I'm Wendy. A sorceress who controls wind magic!!	
 DATA_MAT1_MAT16_A.PAC_3.44.10	town	見知らぬ女の子	ほんと言うとね……\nカケルにはもう会ってるんだよ？	Truth is... I've already met you, Kakeru, y'know?	
 DATA_MAT1_MAT16_A.PAC_3.44.11	town	カケル	えーっ？いつ会ったっけ⁉	Whaaat? When did we meet?!	
 DATA_MAT1_MAT16_A.PAC_3.44.12	town	ウェンディ	うーんと……違う世界なのっ‼	Ummm... In a different world!!	
-DATA_MAT1_MAT16_A.PAC_3.44.13	town	カケル	……。\n（な、なんだかアブナイ……。）	...... (Sh-she seems kinda dangerous...)	
+DATA_MAT1_MAT16_A.PAC_3.44.13	town	カケル	……。\n（な、なんだかアブナイ……。）	...... (Sh-she seems kinda nuts...)	
 DATA_MAT1_MAT16_A.PAC_3.44.14	town	ウェンディ	で……マルレーネおねえ様はどこなの？	So... where's Marlene-onee-sama?	
 DATA_MAT1_MAT16_A.PAC_3.44.15	town	カケル	……今僕達とっても緊張している\nシーンなんだ。	...We're in a really tense scene right now.	
 DATA_MAT1_MAT16_A.PAC_3.44.16	town	ウェンディ	そ、そういえば……ぶるぶるするね……\nはっ、この気は……⁉	N-now that you mention it... it's kinda shivery... Ah, this aura...?!	

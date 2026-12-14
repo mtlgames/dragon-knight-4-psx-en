@@ -1,6 +1,6 @@
 id	box	speaker	jp	en	snes
 DATA_MAT1_MAT07_A.PAC_4.0.0	town	エト	よーし、ロンボニ王国を解放\nしたぞ‼	All right, we've liberated the Kingdom of Romboni!!	
-DATA_MAT1_MAT07_A.PAC_4.0.1	town	エト	……みんな、闘いで疲れた身体を\n休めてくれ‼	...Everyone, rest your battle-weary bodies!!	
+DATA_MAT1_MAT07_A.PAC_4.0.1	town	エト	……みんな、闘いで疲れた身体を\n休めてくれ‼	...Everyone, rest up after all that fighting!!	
 DATA_MAT1_MAT07_A.PAC_4.0.2	town	ヘレネ	あ、あの……。	U-um...	U-um...
 DATA_MAT1_MAT07_A.PAC_4.0.3	town	カケル	エト、かわいい女の子が話し\nかけてるよ。	Eto, a cute girl is talking to you.	Eto, a cute girl is talking to you.
 DATA_MAT1_MAT07_A.PAC_4.0.4	town	エト	な、なに⁉かわいい女の子だと⁉\n……どこだ⁉	Wh-what?! A cute girl, you say?! ...Where?!	
@@ -38,13 +38,13 @@ DATA_MAT1_MAT07_A.PAC_4.6.2	town	ナターシャ	ふふふ……\nね、私の�
 DATA_MAT1_MAT07_A.PAC_4.6.3	town	エト	確かにそうだな。	You certainly were right.	
 DATA_MAT1_MAT07_A.PAC_4.6.4	town	カケル	何のこと？	What're you talking about?	
 DATA_MAT1_MAT07_A.PAC_4.6.5	town	ナターシャ	カケル、私があげたお守り、\n今でも持ってる？	Kakeru, do you still have the charm I gave you?	Kakeru, do you still have the charm I gave you?
-DATA_MAT1_MAT07_A.PAC_4.6.6	town	カケル	持ってるけど……さ。	I do, but... so what.	
+DATA_MAT1_MAT07_A.PAC_4.6.6	town	カケル	持ってるけど……さ。	Yeah, I've still got it, but...	
 DATA_MAT1_MAT07_A.PAC_4.6.7	town	ナターシャ	ふーん……\nちゃんと持っててくれたんだ。	Hmm... So you really kept it.	
 DATA_MAT1_MAT07_A.PAC_4.6.8	town	カケル	別に捨てたって\nかまわないけど……\nたまたま持ってただけだよ。	I wouldn't care if I threw it out... I just happened to have it on me.	
 DATA_MAT1_MAT07_A.PAC_4.6.9	town	エト	いいや、カケル……\nお前は捨てないよ。	No, Kakeru... You won't throw it away.	
 DATA_MAT1_MAT07_A.PAC_4.6.10	town	カケル	どうしてエトにわかるんだよ。	How would you know, Eto?	
 DATA_MAT1_MAT07_A.PAC_4.6.11	town	エト	それは……\nカケルが優しい男だからさ。	Because... you're a kind-hearted man, Kakeru.	
-DATA_MAT1_MAT07_A.PAC_4.6.12	town	カケル	ちぇっ……僕はもう行くよ、\nなんだか気分が悪いんだ。	Tch... I'm going. I kinda feel sick.	
+DATA_MAT1_MAT07_A.PAC_4.6.12	town	カケル	ちぇっ……僕はもう行くよ、\nなんだか気分が悪いんだ。	Tch... I'm going. I just feel kinda lousy.	
 DATA_MAT1_MAT07_A.PAC_4.7.0	town	カケル	（なんか……話しかけづらいな）	(Somehow... it's hard to talk to them.)	(Somehow... it's hard to talk to them.)
 DATA_MAT1_MAT07_A.PAC_4.8.0	town	エト	カケル……私に何か用か？	Kakeru... Did you want something from me?	
 DATA_MAT1_MAT07_A.PAC_4.10.0	town	カケル	ナターシャ……何してんの？	Natasha... what're you doing?	
@@ -64,7 +64,7 @@ DATA_MAT1_MAT07_A.PAC_4.15.5	town	マルレーネ	何か見えてたのかも知
 DATA_MAT1_MAT07_A.PAC_4.15.6	town	カケル	難しいことを言うなあ……。	That's a tricky thing to say...	
 DATA_MAT1_MAT07_A.PAC_4.15.7	town	マルレーネ	私達、今は一緒ですけど……\nいつかは別れなければならない日\nがくるんでしょうか？	We're together now... but will the day come when we have to part?	
 DATA_MAT1_MAT07_A.PAC_4.15.8	town	カケル	闘いが終ったら……\nそうなるかもしれないね。	When the fighting's over... maybe it will.	When the fighting's over... maybe it will.
-DATA_MAT1_MAT07_A.PAC_4.15.9	town	マルレーネ	少し……寂しいですね。	That's... a little sad.	
+DATA_MAT1_MAT07_A.PAC_4.15.9	town	マルレーネ	少し……寂しいですね。	That would be... a little lonely.	
 DATA_MAT1_MAT07_A.PAC_4.15.11	town	マルレーネ	エトさん、がんばってライムリン\nの国まで行きましょうね。	Eto-san, let's do our best and make it all the way to Limerin.	
 DATA_MAT1_MAT07_A.PAC_4.15.12	town	カケル	いやだなあ……僕はエトじゃ\nないよ。	C'mon... I'm not Eto.	
 DATA_MAT1_MAT07_A.PAC_4.15.13	town	マルレーネ	あ……ごめんなさい。	Oh... I'm sorry.	
@@ -102,7 +102,7 @@ DATA_MAT1_MAT07_A.PAC_4.26.2	town	カケル	きっと忙しいんだよ、王様
 DATA_MAT1_MAT07_A.PAC_4.26.4	town	カロン	カケル殿がそう言うのなら、\n……納得しよう。	If Kakeru-dono says so... then I shall accept it.	
 DATA_MAT1_MAT07_A.PAC_4.27.0	town	カロン	カケル殿、いい天気だな。\n……一緒に散歩でもせんか？	Kakeru-dono, what fine weather. ...Will you not take a stroll with me?	
 DATA_MAT1_MAT07_A.PAC_4.27.1	town	カケル	でもね、僕も忙しいんだ。\n……色々と。	Thing is, I'm busy too. ...With stuff.	
-DATA_MAT1_MAT07_A.PAC_4.27.3	town	カロン	寂しい。	How lonely.	
+DATA_MAT1_MAT07_A.PAC_4.27.3	town	カロン	寂しい。	I'm lonely.	
 DATA_MAT1_MAT07_A.PAC_4.28.0	town	カロン	私の愛が受け入れられる時が……\nはたしてくるのだろうか？	Will the day when my love is accepted... ever truly come?	
 DATA_MAT1_MAT07_A.PAC_4.29.0	town	カケル	（ありゃりゃりゃりゃっ⁉）	(Whoa whoa whoa whoa?!)	
 DATA_MAT1_MAT07_A.PAC_4.29.1	town	ライナス	あーん、僕のパパとママは\nルシフォンの軍隊に殺されて\nちまったのでちゅ。	Waaah, my mommy and daddy got kiwwed by Lushifon's awmy.	Waaah, my mommy and daddy got kiwwed by Lushifon's awmy.
@@ -196,8 +196,8 @@ DATA_MAT1_MAT07_A.PAC_4.40.4	town	カケル	あはははっ……やっぱりク
 DATA_MAT1_MAT07_A.PAC_4.41.0	town	クラリス	私も弓をやめて、エトみたいな\n剣士になろうかな……。	Maybe I'll quit the bow and become a swordsman like Eto...	Maybe I'll quit the bow and become a swordsman like Eto...
 DATA_MAT1_MAT07_A.PAC_4.42.0	town	サントス	やあ、また会うことができたな。\n……それにしてもみごとな\n闘いぶりだったぜ。	Hey, we meet again. ...That was one heck of a fight you put up.	
 DATA_MAT1_MAT07_A.PAC_4.42.1	town	サントス	待ち伏せしてたルシフォン軍を\n負かすとは、さすがの俺も\nびっくりしたよ。\n……いやあ、まいったまいった。	Beating Lushifon's army when they were lying in ambush... even I was surprised. ...Man, you really got me.	
-DATA_MAT1_MAT07_A.PAC_4.42.2	town	サントス	お前達の闘いぶりは、平和ボケ\nしてた俺の頭にショックを与えて\nくれた。	The way you all fight gave my peace-dulled brain a real shock.	
-DATA_MAT1_MAT07_A.PAC_4.42.3	town	サントス	……とっても刺激的な\nショックをな。	...A real exciting shock.	
+DATA_MAT1_MAT07_A.PAC_4.42.2	town	サントス	お前達の闘いぶりは、平和ボケ\nしてた俺の頭にショックを与えて\nくれた。	Watching you guys fight gave a real jolt to a brain gone soft from all that peace.	
+DATA_MAT1_MAT07_A.PAC_4.42.3	town	サントス	……とっても刺激的な\nショックをな。	...A real thrilling jolt, too.	
 DATA_MAT1_MAT07_A.PAC_4.42.5	town	サントス	実は俺、王様に願いでて訓練所に\n登録させてもらったんだ。	Truth is, I asked the King and got myself registered at the training ground.	
 DATA_MAT1_MAT07_A.PAC_4.42.6	town	サントス	……お前達さえよければ、\n俺を仲間に加えて欲しいんだが。	...If it's all right with you guys, I'd like you to take me on.	
 DATA_MAT1_MAT07_A.PAC_4.42.7	town	カケル	エトは女の子の部隊が好きなんだ。\n……もちろん僕も。	Eto likes units of girls. ...And so do I, of course.	
@@ -244,7 +244,7 @@ DATA_MAT1_MAT07_A.PAC_4.50.14	town	ビアンカ	本当によろしいのか？�
 DATA_MAT1_MAT07_A.PAC_4.50.15	town	ビアンカ	ビアンカが仲間に加わった‼\n[AC96][A8FD][A3FF][A801][A907]［カケル］\nねえ、喋り方が変じゃなあい？	Bianca joined the party!!\n[AC96][A8FD][A3FF][A801][A907]［Kakeru］\nHey, isn't the way you talk kinda weird?	
 DATA_MAT1_MAT07_A.PAC_4.50.16	town	ビアンカ	そうでしょうかよう？	Is that so, pal?	
 DATA_MAT1_MAT07_A.PAC_4.50.17	town	カケル	うん、なんか変。	Yeah, kinda weird.	
-DATA_MAT1_MAT07_A.PAC_4.50.18	town	ビアンカ	おほほほ……\n気になさらないでくれよう。	Ohohoho... Pay it no mind, pal.	Ohohoho... Pay it no mind, pal.
+DATA_MAT1_MAT07_A.PAC_4.50.18	town	ビアンカ	おほほほ……\n気になさらないでくれよう。	Oh ho ho... Pay it no mind, pal.	Ohohoho... Pay it no mind, pal.
 DATA_MAT1_MAT07_A.PAC_4.50.19	town	カケル	僕はカケル……君は？	I'm Kakeru... and you?	I'm Kakeru... and you?
 DATA_MAT1_MAT07_A.PAC_4.50.20	town	ビアンカ	私の名前はビアンカ……だぜ。	My name is Bianca... see?	My name is Bianca... see?
 DATA_MAT1_MAT07_A.PAC_4.50.21	town	カケル	いい名前だね。それで武器は\n何が使えるの？	That's a nice name. So, what weapons can you use?	
@@ -450,14 +450,14 @@ DATA_MAT1_MAT07_A.PAC_4.108.20	town	ハーディス	し、しかし私とて、�
 DATA_MAT1_MAT07_A.PAC_4.109.0	town	ルシフォン	今……なんと言った⁉	What... did you just say?!	
 DATA_MAT1_MAT07_A.PAC_4.110.0	town	ハーディス	ぐ……はあっ‼	Gh... gahh!!	
 DATA_MAT1_MAT07_A.PAC_4.110.1	town	ルシフォン	マノ……マノだと？	Mano... "Mano," you say?	
-DATA_MAT1_MAT07_A.PAC_4.110.2	town	ルシフォン	魔界の王・ミナクス様のご息女にして、\nこの私の未来の妻を貴様ごときが\n呼び捨てにできると思っておるのか⁉	The daughter of Minax-sama, King of the Demon World, and my future wife... You think the likes of you may call her by her bare name?!	
+DATA_MAT1_MAT07_A.PAC_4.110.2	town	ルシフォン	魔界の王・ミナクス様のご息女にして、\nこの私の未来の妻を貴様ごときが\n呼び捨てにできると思っておるのか⁉	The daughter of Minax-sama, King of the Demon World, and my future wife... You think the likes of you may call her plain "Mano"?!	
 DATA_MAT1_MAT07_A.PAC_4.110.3	town	ハーディス	お許しを……ルシフォン様……。	Forgive me... Lushifon-sama...	
 DATA_MAT1_MAT07_A.PAC_4.110.4	town	ルシフォン	フ、身の程知らずのばつ、本来なら\nこの程度では済まぬのだがな。	Heh. By rights, the punishment for forgetting your place would not end at this.	
 DATA_MAT1_MAT07_A.PAC_4.110.5	town	ルシフォン	勇者と戦う大事な身、\nこれくらいにしておいてやろう。	But you are needed to fight the hero, so I shall leave it at that.	
 DATA_MAT1_MAT07_A.PAC_4.110.6	town	ハーディス	は、はっ……ご配慮ありがたく……	Y-yes, my lord... I am grateful for your consideration...	
 DATA_MAT1_MAT07_A.PAC_4.110.7	town	ルシフォン	分かったら失せろ、おろか者！	If you understand, then begone, fool!	
-DATA_MAT1_MAT07_A.PAC_4.110.8	town	ルシフォン	兵をまとめて今度こそ、カケル一行を\n皆殺しにしてくるのだ。\n二度目のじひはないものと心得るがよい‼	Gather your troops, and this time, slaughter Kakeru's party to the last. Know that there will be no second mercy!!	
-DATA_MAT1_MAT07_A.PAC_4.110.9	town	ハーディス	（おのれ……いつまでもその偉そうな顔が\nできると思うなよ……）	(Curse you... Don't think you can wear that arrogant face forever...)	
+DATA_MAT1_MAT07_A.PAC_4.110.8	town	ルシフォン	兵をまとめて今度こそ、カケル一行を\n皆殺しにしてくるのだ。\n二度目のじひはないものと心得るがよい‼	Gather your troops, and this time, slaughter Kakeru's party to the last. Know that I shall not show you mercy a second time!!	
+DATA_MAT1_MAT07_A.PAC_4.110.9	town	ハーディス	（おのれ……いつまでもその偉そうな顔が\nできると思うなよ……）	(Curse you... Don't think you can lord it over me forever...)	
 DATA_MAT1_MAT07_A.PAC_4.111.0	town	カケル	用がなくちゃ、話しかけちゃだめ？	Can't I talk to you unless I've got a reason?	
 DATA_MAT1_MAT07_A.PAC_4.111.1	town	マルレーネ	そんな事……ありませんけど。	It's not that... but...	
 DATA_MAT1_MAT07_A.PAC_4.111.2	town	カケル	僕はマルレーネが好きだから、\n一緒にいたいんだ。	I like you, Marlene, so I wanna be with you.	
@@ -482,7 +482,7 @@ DATA_MAT1_MAT07_A.PAC_4.113.11	town	マルレーネ	何でもないんです…�
 DATA_MAT1_MAT07_A.PAC_4.113.12	town	カケル	そんな事ないって‼自信持ってよ。\n僕が保証するっ‼	That's not true!! Have some confidence. I guarantee it!!	
 DATA_MAT1_MAT07_A.PAC_4.113.13	town	マルレーネ	……カケルさん、ありがとう。	...Thank you, Kakeru-san.	
 DATA_MAT1_MAT07_A.PAC_4.114.0	town	カケル	どこだなんて言えないよ。	I can't say what exactly.	
-DATA_MAT1_MAT07_A.PAC_4.114.1	town	カケル	マルレーネはマルレーネだから……\nだから好きなんだ。	Marlene is Marlene... That's why I like you.	
+DATA_MAT1_MAT07_A.PAC_4.114.1	town	カケル	マルレーネはマルレーネだから……\nだから好きなんだ。	Because you're you, Marlene... That's why I like you.	
 DATA_MAT1_MAT07_A.PAC_4.114.2	town	マルレーネ	どうして……そんな風に\n言ってくれるんですか？	Why... would you say something like that to me?	
 DATA_MAT1_MAT07_A.PAC_4.114.3	town	カケル	どうして……って？	What do you mean, why?	
 DATA_MAT1_MAT07_A.PAC_4.114.4	town	マルレーネ	私は……カケルさんとは会ったばかりじゃ\nありませんか。	We've only just met, haven't we, Kakeru-san?	
@@ -511,14 +511,14 @@ DATA_MAT1_MAT07_A.PAC_4.117.3	town	ビアンカ	私はどんな敵にも、エ�
 DATA_MAT1_MAT07_A.PAC_4.117.4	town	カケル	無理だと思うけどなあ。	I don't think you can beat Eto, though.	
 DATA_MAT1_MAT07_A.PAC_4.117.5	town	ビアンカ	ひどいわ……あんまりですわっ‼ってんだ。	How cruel... That is simply too much!! ...see.	
 DATA_MAT1_MAT07_A.PAC_4.117.6	town	カケル	傷つけちゃったんだけど、\nいまいち実感が……。	I hurt her feelings, but somehow it doesn't really feel like it...	
-DATA_MAT1_MAT07_A.PAC_4.118.0	town	ビアンカ	やはり分かります？どうしてもこの\n私の高貴さは、かくしきれ……	So you can tell? Indeed, my nobility simply cannot be hidden...	
+DATA_MAT1_MAT07_A.PAC_4.118.0	town	ビアンカ	やはり分かります？どうしてもこの\n私の高貴さは、かくしきれ……	So you can tell? Try as I might, my nobility is simply impossible to hi...	
 DATA_MAT1_MAT07_A.PAC_4.118.2	town	ビアンカ	かくし事なんてないぜってんだ。	I ain't hidin' nothin', see.	
 DATA_MAT1_MAT07_A.PAC_4.118.3	town	カケル	じいーーーーーーーっ。	Staaaaaare.	
 DATA_MAT1_MAT07_A.PAC_4.118.4	town	ビアンカ	ううっ……では失礼するぜ。	Ugh... I'll be goin' then, pal.	
 DATA_MAT1_MAT07_A.PAC_4.119.0	town	カケル	やあクラリス、\nさっきの闘いではありがとう。	Hey, Clarice, thanks for back there in the battle.	
 DATA_MAT1_MAT07_A.PAC_4.119.1	town	カケル	助かったよ。	You really saved me.	
 DATA_MAT1_MAT07_A.PAC_4.119.2	town	クラリス	私……役に立ってるか？	Am I... actually useful?	
-DATA_MAT1_MAT07_A.PAC_4.119.3	town	クラリス	A：うん、もちろんだよ。\nB：うん、まあまあかな。\nC：うん……。	A: Yeah, of course.\nB: Yeah, more or less.\nC: Yeah...	
+DATA_MAT1_MAT07_A.PAC_4.119.3	town	クラリス	A：うん、もちろんだよ。\nB：うん、まあまあかな。\nC：うん……。	A: Yeah, of course.\nB: Yeah, you're doing okay, I guess.\nC: Yeah...	
 DATA_MAT1_MAT07_A.PAC_4.120.0	town	カケル	うん。もちろんだよ。	Yeah. Of course.	
 DATA_MAT1_MAT07_A.PAC_4.120.1	town	クラリス	ありがとうよ。\nこれからも、がんばるからな。	Thanks. I'll keep giving it my all.	
 DATA_MAT1_MAT07_A.PAC_4.120.2	town	カケル	うん、たよりにしてるよ。	Yeah, I'm counting on you.	

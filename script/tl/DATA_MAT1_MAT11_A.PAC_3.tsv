@@ -44,7 +44,7 @@ DATA_MAT1_MAT11_A.PAC_3.11.3	town	カケル	ほとんどってことは……。
 DATA_MAT1_MAT11_A.PAC_3.11.4	town	エト	そうだ……残念だが、中には姿の\n見えないやつもいる。	That's right... I'm sorry to say some of them are nowhere to be seen.	
 DATA_MAT1_MAT11_A.PAC_3.11.6	town	エト	カケル、その後ろの女性は誰だ？	Kakeru, who is the woman behind you?	
 DATA_MAT1_MAT11_A.PAC_3.11.7	town	カケル	ああ、この人はベイリットさん。	Oh, this is Bayrit-san.	
-DATA_MAT1_MAT11_A.PAC_3.11.8	town	カケル	僕達よりちょっと前に難破して、\nこの島にいたんだって。\n僕を介抱してくれたんだ。	She got shipwrecked a little before us and was on this island. She nursed me back.	
+DATA_MAT1_MAT11_A.PAC_3.11.8	town	カケル	僕達よりちょっと前に難破して、\nこの島にいたんだって。\n僕を介抱してくれたんだ。	She got shipwrecked a little before us and was on this island. She took care of me.	
 DATA_MAT1_MAT11_A.PAC_3.11.9	town	エト	……そうか、ベイリットさんと\nいったね。\n仲間を助けてくれてありがとう。	...I see. Bayrit-san, was it? Thank you for helping our friend.	
 DATA_MAT1_MAT11_A.PAC_3.11.10	town	ベイリット	いえ、あたしは別に……。	Oh, no, I didn't really...	
 DATA_MAT1_MAT11_A.PAC_3.12.0	town	エト	ナターシャは平気みたいだ。\n……だいぶ海水を飲んでいるが。	Natasha seems to be all right. ...Though she swallowed a lot of seawater.	
@@ -93,7 +93,7 @@ DATA_MAT1_MAT11_A.PAC_3.15.30	town	ナターシャ	あなたみたいに命を�
 DATA_MAT1_MAT11_A.PAC_3.15.31	town	カケル	あれえ⁉……このお守りは不幸のお守りじゃ\nなかったの？	Huh?! ...Wasn't this a bad-luck charm?	
 DATA_MAT1_MAT11_A.PAC_3.15.32	town	ナターシャ	う、うるさいわねっ……\nなんでもいいから返しなさい‼	Sh-shut up... Whatever it is, just give it back!!	
 DATA_MAT1_MAT11_A.PAC_3.15.33	town	カケル	やだよ、一度もらったんだから僕の物だ。	No way! You gave it to me, so it's mine.	No way! You gave it to me, so it's mine.
-DATA_MAT1_MAT11_A.PAC_3.15.34	town	エト	カケル、いいかげんにしろ。\n……お前はそんなわがままな男なのか⁉	Kakeru, that's enough. ...Are you really such a selfish man?!	
+DATA_MAT1_MAT11_A.PAC_3.15.34	town	エト	カケル、いいかげんにしろ。\n……お前はそんなわがままな男なのか⁉	Kakeru, that's enough. ...Are you really that selfish?!	
 DATA_MAT1_MAT11_A.PAC_3.15.35	town	カケル	わがままじゃないっ‼……みんなが\n意気地無しなだけだい‼	I'm not selfish!! ...Everybody else is just chicken!!	
 DATA_MAT1_MAT11_A.PAC_3.15.36	town	エト	お前の剣の力はみんな知っている……\nだからお前のことをみんなは頼ってるんだ。	Everyone knows the power of your sword... That's why they all rely on you.	Everyone knows the power of your sword... That's why they all rely on you.
 DATA_MAT1_MAT11_A.PAC_3.15.38	town	エト	なにもお前がタケルの息子だからじゃないぞ。	And it's not because you're Takeru's son, either.	And it's not just because you're Takeru's son.
@@ -135,7 +135,7 @@ DATA_MAT1_MAT11_A.PAC_3.18.3	town	カケル	い、いきなり大きな声を出
 DATA_MAT1_MAT11_A.PAC_3.18.5	town	ナターシャ	そうよね、カケルが死ぬわけない\nわよね……余計な心配をして\nそんしちゃった。	Of course, there's no way Kakeru would die... I wasted all that worry for nothing.	
 DATA_MAT1_MAT11_A.PAC_3.18.6	town	カケル	あのねえ、倒れたままでぶつぶつ\n言わないでくれる？	Look, could you not grumble while you're lying there?	
 DATA_MAT1_MAT11_A.PAC_3.18.7	town	ナターシャ	……カケル、その後ろのきれいな\n女性は誰？	...Kakeru, who's that beautiful woman behind you?	
-DATA_MAT1_MAT11_A.PAC_3.18.9	town	カケル	僕達よりちょっと前に船が\n難破して、この島にいたんだって。\n僕を介抱してくれたんだ。	Her ship got wrecked a little before ours, and she was on this island. She nursed me back.	
+DATA_MAT1_MAT11_A.PAC_3.18.9	town	カケル	僕達よりちょっと前に船が\n難破して、この島にいたんだって。\n僕を介抱してくれたんだ。	Her ship got wrecked a little before ours, and she was on this island. She took care of me.	
 DATA_MAT1_MAT11_A.PAC_3.18.10	town	ナターシャ	……そう……ベイリットさん、\nカケルを助けてくれてありがとう\nございました。	...I see... Bayrit-san, thank you for helping Kakeru.	
 DATA_MAT1_MAT11_A.PAC_3.18.12	town	ナターシャ	カケル……私……もう少し横に\nなっていたい。	Kakeru... I... want to lie down a little longer.	
 DATA_MAT1_MAT11_A.PAC_3.19.0	town	ナターシャ	私……もう少し横になっていたい。	I... want to lie down a little longer.	I... want to lie down a little longer.
@@ -310,8 +310,8 @@ DATA_MAT1_MAT11_A.PAC_3.75.0	town	カケル	サラもそれだけ元気なら大
 DATA_MAT1_MAT11_A.PAC_3.75.1	town	サラ	大丈夫じゃないわよ……体がまだ\n動かないんだから。\n……あんたは平気なの？	I'm not fine... I still can't move my body. ...Are you all right?	
 DATA_MAT1_MAT11_A.PAC_3.75.2	town	カケル	うん、僕はこのとおりピンピン\nしてるよ。	Yup, I'm fit as a fiddle, see?	
 DATA_MAT1_MAT11_A.PAC_3.75.3	town	サラ	まったく……化け物ね、あんたは。\n……で、その後ろにいる方は？	Honestly... you're a monster. ...And who's that behind you?	
-DATA_MAT1_MAT11_A.PAC_3.75.4	town	カケル	あ、ベイリットさんっていうんだ。\n難破の先輩で、僕を介抱して\nくれたんだよ。	Oh, she's Bayrit-san. She's my shipwreck senior, and she nursed me back.	
-DATA_MAT1_MAT11_A.PAC_3.75.5	town	ベイリット	な、難破の先輩ぃ？何よそれ。	Sh-shipwreck seniooor? What's that supposed to mean?	
+DATA_MAT1_MAT11_A.PAC_3.75.4	town	カケル	あ、ベイリットさんっていうんだ。\n難破の先輩で、僕を介抱して\nくれたんだよ。	Oh, she's Bayrit-san. She's got seniority on me in shipwrecks, and she took care of me.	
+DATA_MAT1_MAT11_A.PAC_3.75.5	town	ベイリット	な、難破の先輩ぃ？何よそれ。	S-seniority in shipwreeecks? What's that supposed to mean?	
 DATA_MAT1_MAT11_A.PAC_3.75.6	town	カケル	だってそうとしか言いようがない\nじゃない。	Well, there's no other way to put it.	
 DATA_MAT1_MAT11_A.PAC_3.75.7	town	ベイリット	それにしたってもうちょっとこう\nなんか……。	Even so, you could put it a little more, like...	
 DATA_MAT1_MAT11_A.PAC_3.75.8	town	サラ	……ふーん。	...Hmmm.	

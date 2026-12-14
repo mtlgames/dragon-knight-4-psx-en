@@ -1,5 +1,5 @@
 id	box	speaker	jp	en	snes
-DATA_MAT1_MAT00_A.PAC_4.0.0	town	カケル	つ、着いたあ……\nここがソニアの街だ。	W-we're here... So this is the town of Sonia.	W-we're here... So this is the town of Sonia.
+DATA_MAT1_MAT00_A.PAC_4.0.0	town	カケル	つ、着いたあ……\nここがソニアの街だ。	I-I made it... So this is the town of Sonia.	W-we're here... So this is the town of Sonia.
 DATA_MAT1_MAT00_A.PAC_4.1.0	town	サンチュウ	ふっふっ、私は商人の\nサンチュウだ。	Heh heh, I am Sanchu the merchant.	
 DATA_MAT1_MAT00_A.PAC_4.1.1	town	サンチュウ	見てくれ、このベッドの山を……。\nすべて私が買い占めた物だぞ。	Look at this mountain of beds... I bought up every last one.	
 DATA_MAT1_MAT00_A.PAC_4.1.2	town	サンチュウ	しまった……ベッドを買い占めた\nのはいいが、中に入れなくなって\nしまった。	Oh no... buying up all the beds was fine, but now I can't get inside.	
@@ -69,7 +69,7 @@ DATA_MAT1_MAT00_A.PAC_4.29.5	town	ロイドン	何か起これば小説のネタ
 DATA_MAT1_MAT00_A.PAC_4.29.6	town	カケル	ふーん……。	Hmm...	Hmm...
 DATA_MAT1_MAT00_A.PAC_4.29.7	town	ロイドン	君は……どこからきたんだい？	And you... where are you from?	And you... where are you from?
 DATA_MAT1_MAT00_A.PAC_4.29.8	town	カケル	ここからずっと東にあるテレスの村だよ。	The village of Teres, way off to the east.	
-DATA_MAT1_MAT00_A.PAC_4.29.9	town	カケル	僕はお父さんにたのまれて、そのバーン\nおじさんに会いにきたんだ。	My dad asked me to come see this Uncle Bahn.	
+DATA_MAT1_MAT00_A.PAC_4.29.9	town	カケル	僕はお父さんにたのまれて、そのバーン\nおじさんに会いにきたんだ。	My dad asked me to come and see that same Uncle Bahn.	
 DATA_MAT1_MAT00_A.PAC_4.29.10	town	ロイドン	驚いたな、君はあのバーン様と知り合い\nなのかい？一体どういう……。	Wow, you know THE Bahn-sama? How on earth...	
 DATA_MAT1_MAT00_A.PAC_4.29.11	town	ロイドン	そういえば……君の顔、どこかで見た事が\nあるな。	Come to think of it... I've seen your face somewhere before.	
 DATA_MAT1_MAT00_A.PAC_4.29.12	town	ロイドン	確かこの街にあったタケル様と\nバーン様の肖像画……あれれ？	Yes, that portrait of Takeru-sama and Bahn-sama here in town... Huh?	
@@ -137,7 +137,7 @@ DATA_MAT1_MAT00_A.PAC_4.40.24	town	バーン	かりにも苦楽を共にした�
 DATA_MAT1_MAT00_A.PAC_4.40.25	town	カケル	うん……がんばるよ。	Yeah... I'll do my best.	
 DATA_MAT1_MAT00_A.PAC_4.40.26	town	バーン	はあ……なんてこったい。	Sigh... what a mess.	
 DATA_MAT1_MAT00_A.PAC_4.40.27	town	バーン	……またタケルと一緒に\n旅が出来ると思ったのに。	...And here I thought I'd get to travel with Takeru again.	
-DATA_MAT1_MAT00_A.PAC_4.40.28	town	カケル	大丈夫だよ、僕だってお父さんの子供なんだ。	It's okay! I'm Dad's kid too, y'know.	It's okay! I'm Dad's kid too, y'know.
+DATA_MAT1_MAT00_A.PAC_4.40.28	town	カケル	大丈夫だよ、僕だってお父さんの子供なんだ。	It's okay! I'm my dad's son, y'know.	It's okay! I'm Dad's kid too, y'know.
 DATA_MAT1_MAT00_A.PAC_4.40.30	town	カケル	どうしたの？	What's wrong?	What's wrong?
 DATA_MAT1_MAT00_A.PAC_4.40.31	town	バーン	ははあ……。	Aha...	
 DATA_MAT1_MAT00_A.PAC_4.40.32	town	バーン	そうか、わかったぞ……これは神がお導き\n下さったのだ。	I see, I get it now... This is God's guiding hand.	
@@ -349,7 +349,7 @@ DATA_MAT1_MAT00_A.PAC_4.65.3	town	ライナス	こらあっ‼\nどこさわっ�
 DATA_MAT1_MAT00_A.PAC_4.65.4	town	カケル	どこもさわってないじゃないか。	I'm not touching anything.	
 DATA_MAT1_MAT00_A.PAC_4.65.5	town	ライナス	離れろっ‼この俺様がやっとの思いで\n他の子供どもを追い出したんだぞおっ！	Get away from her!! I worked my butt off to chase all the other kids out!	
 DATA_MAT1_MAT00_A.PAC_4.65.6	town	ライナス	これからこのいたいけな女を独占して、\nたーっぷりねちねちじっくりと甘えてやろう\nと思ったのにぃ‼	Now I was gonna have this sweet helpless woman all to myself and cuddle up to her nice and long and slow and clingy!!	
-DATA_MAT1_MAT00_A.PAC_4.65.7	town	カケル	うーん……バーンおじさんの言う通り、\nこいつはとんでもないやつみたいだな。	Hmm... Just like Uncle Bahn said, this guy's really something else.	
+DATA_MAT1_MAT00_A.PAC_4.65.7	town	カケル	うーん……バーンおじさんの言う通り、\nこいつはとんでもないやつみたいだな。	Hmm... Just like Uncle Bahn said, this guy's a real piece of work.	
 DATA_MAT1_MAT00_A.PAC_4.65.8	town	ライナス	マリアンと何をしたんだっ‼\n言ってみろっ‼	What did you do with Marian?! Spit it out!!	
 DATA_MAT1_MAT00_A.PAC_4.65.9	town	カケル	見ての通りだよ、ただ話をしてるだけさ。	Just what it looks like. We're only talking.	
 DATA_MAT1_MAT00_A.PAC_4.65.10	town	マリアン	いいえ、違います。	No, that's not true.	
@@ -366,7 +366,7 @@ DATA_MAT1_MAT00_A.PAC_4.65.20	town	マリアン	……ライナスちゃんに�
 DATA_MAT1_MAT00_A.PAC_4.65.21	town	ライナス	ちっくしょうっっ‼\n仕返ししてやるうっっ‼	Dammit all!! I'll get you back for this!!	
 DATA_MAT1_MAT00_A.PAC_4.65.22	town	ライナス	せっかくとっておいたおかしを食べようと\n思って戸だなを開けたら、\n「あれ、ないや」……という気分を、	That feeling when you open the cupboard to eat the snack you saved, and it's "Huh, it's gone"...	
 DATA_MAT1_MAT00_A.PAC_4.65.23	town	ライナス	お前にもたっぷり味あわせてやるう‼	I'm gonna make you taste that feeling plenty!!	
-DATA_MAT1_MAT00_A.PAC_4.65.24	town	ライナス	つきまとってやるうっ‼\n一生お前につきまとって、お前に関係する\n女ども全てを奪いとってやるんだあぁぁっ‼	I'll follow you around!! I'll follow you for the rest of your life and steal every woman who has anything to do with you!!	
+DATA_MAT1_MAT00_A.PAC_4.65.24	town	ライナス	つきまとってやるうっ‼\n一生お前につきまとって、お前に関係する\n女ども全てを奪いとってやるんだあぁぁっ‼	I'll follow you around!! I'll follow you for the rest of my life and steal every woman who has anything to do with you!!	
 DATA_MAT1_MAT00_A.PAC_4.66.0	town	ライナス	ぁぁぁぁぁ……。	Waaaaaaaah......	Waaaaaaaah......
 DATA_MAT1_MAT00_A.PAC_4.67.0	town	カケル	あれれ……泣きながら\n走って行っちゃった。	Whoa... he ran off crying.	Whoa... he ran off crying.
 DATA_MAT1_MAT00_A.PAC_4.67.1	town	マリアン	おほほほほほっ……\nライナスちゃんは、どこに行って\nしまったんでしょう？	Ohohohoho... Wherever could Linus-chan have gone?	Ohohohoho... Wherever could Linus have gone?
@@ -377,4 +377,4 @@ DATA_MAT1_MAT00_A.PAC_4.68.0	town		［マリアン］[000A]\nおほほほっ、�
 DATA_MAT1_MAT00_A.PAC_4.69.0	town	カケル	色々な本があるなあ。	Wow, there's all kinds of books here.	
 DATA_MAT1_MAT00_A.PAC_4.69.1	town	カケル	『かわいい子供達の導き方』、\n『よい子、悪い子、ふつうの子』\n『子供のしかり方』、	'Guiding Your Darling Children,' 'Good Kids, Bad Kids, Normal Kids,' 'How to Scold a Child,'	
 DATA_MAT1_MAT00_A.PAC_4.69.2	town	カケル	『幼児のいたずらには幼児に\nいたずらが一番』。	'The Best Answer to a Toddler's Pranks Is a Prank on the Toddler.'	
-DATA_MAT1_MAT00_A.PAC_4.69.3	town	カケル	……。\nとにかく色々な本だな。	...... Anyway, it's all kinds of books.	
+DATA_MAT1_MAT00_A.PAC_4.69.3	town	カケル	……。\nとにかく色々な本だな。	...... Anyway, there's all kinds of books.	

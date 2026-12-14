@@ -36,7 +36,7 @@ DATA_MAT2_MAT04_A2.PAC_3.4.0	town	セイル	僕のせんぞって、あのドラ
 DATA_MAT2_MAT04_A2.PAC_3.4.1	town	エト	セイルだって……そのうちに大空\nをかけめぐるさ。	You too, Seil... someday you'll soar across the sky.	
 DATA_MAT2_MAT04_A2.PAC_3.5.0	town	セイル	エト……さっきの女の人、\nマルレーネさんっていうん\nでしょ？	Eto... that lady from earlier, her name's Marlene-san, right?	Eto... that lady from earlier, her name's Marlene, right?
 DATA_MAT2_MAT04_A2.PAC_3.5.1	town	エト	ああ、美人だな。	Yes, she's a beauty.	Yes, she's a beauty.
-DATA_MAT2_MAT04_A2.PAC_3.5.3	town	セイル	先に言わないでよ、僕がそう\n言おうと思ったのに。	Don't say it first, I was just about to say that.	
+DATA_MAT2_MAT04_A2.PAC_3.5.3	town	セイル	先に言わないでよ、僕がそう\n言おうと思ったのに。	Hey, don't say it first! I was just about to say that.	
 DATA_MAT2_MAT04_A2.PAC_3.5.4	town	サラ	セイルさんっ！こんなときに女性\nにうつつをぬかしてるんじゃ\nありませんっ！びしびしっ！	Seil-san! This is no time to be mooning over women! Smack smack!	
 DATA_MAT2_MAT04_A2.PAC_3.5.7	town	エト	（うーん……さすがに\nするどいな）	(Hmm... sharp as ever.)	
 DATA_MAT2_MAT04_A2.PAC_3.5.8	town	セイル	か、考えすぎだよ……あんな\nきれいな人なのに……。	Y-you're overthinking it... She's such a pretty lady...	
@@ -47,9 +47,9 @@ DATA_MAT2_MAT04_A2.PAC_3.6.2	town	セイル	わああっ！ご、ごめんなさ
 DATA_MAT2_MAT04_A2.PAC_3.7.0	town	エト	カケル、もう大丈夫だ……\n心配するな。	Kakeru, she'll be fine now... Don't worry.	Kakeru, she'll be fine now... Don't worry.
 DATA_MAT2_MAT04_A2.PAC_3.7.1	town	カケル	エトがこの人の側にいることが\n心配なんだ。	It's you being next to her that I'm worried about, Eto.	It's you being next to her that I'm worried about, Eto.
 DATA_MAT2_MAT04_A2.PAC_3.7.2	town	エト	わっはっはっ‼\nお前も言うようになったな‼	Wahaha!! You've gotten quite a mouth on you!!	
-DATA_MAT2_MAT04_A2.PAC_3.8.0	town	エト	ルシフォンの軍隊め、ひどいこと\nをしやがる……エルフ一族を\n皆殺しにするなんて。	Lushifon's troops are vicious... wiping out the entire elf clan like that.	
+DATA_MAT2_MAT04_A2.PAC_3.8.0	town	エト	ルシフォンの軍隊め、ひどいこと\nをしやがる……エルフ一族を\n皆殺しにするなんて。	Damn Lushifon's troops, doing something so vile... wiping out the entire elf clan like that.	
 DATA_MAT2_MAT04_A2.PAC_3.8.1	town	カケル	うん……許せないよ、僕。	Yeah... I won't forgive them.	Yeah... I won't forgive them.
-DATA_MAT2_MAT04_A2.PAC_3.8.2	town	エト	カケル、一緒にがんばろうな……\n闘い続ければ、きっとライムリン\nの国にたどり着くさ。	Kakeru, let's do our best together... If we keep fighting, we'll make it to the land of Limerin for sure.	
+DATA_MAT2_MAT04_A2.PAC_3.8.2	town	エト	カケル、一緒にがんばろうな……\n闘い続ければ、きっとライムリン\nの国にたどり着くさ。	Kakeru, let's keep at it together... If we keep fighting, we'll make it to the land of Limerin for sure.	
 DATA_MAT2_MAT04_A2.PAC_3.8.5	town	カケル	あのさ、ナターシャと……。	Um, about Natasha and...	Um, about Natasha and...
 DATA_MAT2_MAT04_A2.PAC_3.8.6	town	エト	ナターシャと？	Natasha and?	Natasha and?
 DATA_MAT2_MAT04_A2.PAC_3.8.7	town	カケル	ううん、何でもない……\n何でもないんだ。	No, it's nothing... nothing at all.	
@@ -62,7 +62,7 @@ DATA_MAT2_MAT04_A2.PAC_3.10.6	town	マルレーネ	私のママも、パパも�
 DATA_MAT2_MAT04_A2.PAC_3.10.8	town	マルレーネ	村の仲間達もいい人ばかりだった……\n優しくて、れいぎ正しくて。	The other villagers were all good people too... Kind, and so polite.	
 DATA_MAT2_MAT04_A2.PAC_3.10.14	town	エト	（あ……っ！）	(Ah...!)	(Ah...!)
 DATA_MAT2_MAT04_A2.PAC_3.11.0	town	マルレーネ	んんっ……カケルさんの唇って、\n柔らかいんですね。	Mmm... Kakeru-san, your lips are so soft.	Mmm... Kakeru, your lips are so soft.
-DATA_MAT2_MAT04_A2.PAC_3.11.1	town	エト	（く、くそう……）	(Wh-why, that...)	
+DATA_MAT2_MAT04_A2.PAC_3.11.1	town	エト	（く、くそう……）	(D-damn it...)	
 DATA_MAT2_MAT04_A2.PAC_3.11.2	town	エト	（カケルが自分自身だと\nわかっていても、なんとなく\n腹が立ってくるぞ）	(Even knowing Kakeru is me, somehow it still makes me mad.)	
 DATA_MAT2_MAT04_A2.PAC_3.11.3	town	エト	このまま見続ける\nもう見たくない	Keep watching\nI don't want to see any more	
 DATA_MAT2_MAT04_A2.PAC_3.12.0	town	マルレーネ	恥ずかしいです……。	This is embarrassing...	
@@ -110,7 +110,7 @@ DATA_MAT2_MAT04_A2.PAC_3.24.0	town	マルレーネ	エトさん、いつこの�
 DATA_MAT2_MAT04_A2.PAC_3.25.1	town	エト	ネレイド、怪我はしてないかい？	Nereid, you're not hurt, are you?	Nereid, you're not hurt, are you?
 DATA_MAT2_MAT04_A2.PAC_3.25.2	town	ネレイド	は、はい……全然してません。	N-no... not at all.	N-no... not at all.
 DATA_MAT2_MAT04_A2.PAC_3.25.4	town	ネレイド	あの……私のこと、心配して\nくれるんですか？	Um... you're worried about me?	Um... you're worried about me?
-DATA_MAT2_MAT04_A2.PAC_3.25.5	town	エト	もちろんだよ……ネレイドは\n大切な仲間じゃないか。	Of course... You're one of our precious comrades, Nereid.	
+DATA_MAT2_MAT04_A2.PAC_3.25.5	town	エト	もちろんだよ……ネレイドは\n大切な仲間じゃないか。	Of course... You're a dear comrade to us, Nereid.	
 DATA_MAT2_MAT04_A2.PAC_3.26.0	town	ネレイド	あの……さっき倒れてた女の人、\nきれいな人ですね。	Um... that woman who collapsed earlier, she's beautiful, isn't she?	
 DATA_MAT2_MAT04_A2.PAC_3.26.1	town	エト	そうだな。	She is.	
 DATA_MAT2_MAT04_A2.PAC_3.26.2	town	ネレイド	エトさんがベッドに運んだん\nでしょう？	You carried her to the bed, didn't you, Eto-san?	
@@ -127,7 +127,7 @@ DATA_MAT2_MAT04_A2.PAC_3.29.3	town	カルタス	要するに……ルシフォ�
 DATA_MAT2_MAT04_A2.PAC_3.30.0	town	カルタス	なあエト、ルシフォンを倒したら\n……俺達は英雄だぜ。	Say, Eto, once we beat Lushifon... we'll be heroes.	
 DATA_MAT2_MAT04_A2.PAC_3.31.0	town	カロン	エト殿、先ほどの闘いを見せて\nもらったぞ……いやあ、エト殿の\n剣さばきはすばらしいな。	Eto-dono, I watched you in that last battle... My, your swordsmanship is splendid, Eto-dono.	
 DATA_MAT2_MAT04_A2.PAC_3.31.1	town	エト	そりゃそうだ……これで二回目\nなんだから。	Of course it is... this is my second time, after all.	Of course it is... this is my second time, after all.
-DATA_MAT2_MAT04_A2.PAC_3.31.3	town	カロン	何が……二回目なのだ？	What... is your second time?	
+DATA_MAT2_MAT04_A2.PAC_3.31.3	town	カロン	何が……二回目なのだ？	Your second time... at what?	
 DATA_MAT2_MAT04_A2.PAC_3.32.0	town	カロン	エト殿、カケル殿も強い剣士に\nなるぞ……まだまだ荒削りだが、\nさすがタケル殿の息子だ。	Eto-dono, Kakeru-dono will become a strong swordsman too... He is still rough around the edges, but he is Takeru-dono's son, after all.	
 DATA_MAT2_MAT04_A2.PAC_3.32.1	town	エト	そりゃそうだ……以前の私\nなんだから。	Of course he is... he's my former self.	Of course he is... he's my former self.
 DATA_MAT2_MAT04_A2.PAC_3.32.3	town	カロン	以前の私とは……\nどういうことだ？	Your former self... what do you mean by that?	Your former self... what do you mean by that?
@@ -187,7 +187,7 @@ DATA_MAT2_MAT04_A2.PAC_3.59.0	town	エト	西の空は真っ黒だ……黒い�
 DATA_MAT2_MAT04_A2.PAC_3.61.0	town	エト	みんな‼出発するぞっ‼	Everyone!! We're moving out!!	
 DATA_MAT2_MAT04_A2.PAC_3.62.0	town	カケル	はあはあはあ……\nエト、みんな出発の準備は\nできてるよ‼	Huff, huff, huff... Eto, everyone's ready to go!!	
 DATA_MAT2_MAT04_A2.PAC_3.62.1	town	エト	よーし、東にはシーボーズという\n港街があるそうだ‼	All right, they say there's a port town called Seaboze to the east!!	
-DATA_MAT2_MAT04_A2.PAC_3.62.2	town	エト	私達の力で、ルシフォンの軍隊を\n海に突き落としてやろうぜっ‼	Let's use our strength to shove Lushifon's troops into the sea!!	
+DATA_MAT2_MAT04_A2.PAC_3.62.2	town	エト	私達の力で、ルシフォンの軍隊を\n海に突き落としてやろうぜっ‼	Let's show them what we're made of and shove Lushifon's troops into the sea!!	
 DATA_MAT2_MAT04_A2.PAC_3.63.1	town	エト	さすがの私でも、一人で行って\nルシフォン軍に勝てるとは\n思えないぞ。	Even I don't think I could beat Lushifon's army by going alone.	
 DATA_MAT2_MAT04_A2.PAC_3.64.1	town	エト	わっはっはっは‼\n……笑ってごまかしてやる。	Wahahaha!! ...I'll just laugh my way out of this.	
 DATA_MAT2_MAT04_A2.PAC_3.65.0	town	エト	『金ぞく嫌いは、\nこうすれば治る‼』\n『エルフ一族の歴史』	'Cure Your Aversion to Metal Like This!!'\n'A History of the Elves'	
@@ -220,11 +220,11 @@ DATA_MAT2_MAT04_A2.PAC_3.75.4	town	エト	だって当たり前の事じゃな�
 DATA_MAT2_MAT04_A2.PAC_3.75.5	town	ネレイド	ほ、本当ですか？	R-really?	
 DATA_MAT2_MAT04_A2.PAC_3.75.6	town	エト	ああ、本当だ。	Yes, really.	
 DATA_MAT2_MAT04_A2.PAC_3.75.7	town	ネレイド	エトさんにそう言ってもらえると……\nなんだかとっても自信出てきちゃいます‼	When you say that to me, Eto-san... I somehow feel so much more confident!!	
-DATA_MAT2_MAT04_A2.PAC_3.75.8	town	エト	あ、ああ……。\n（本当は心配だったりして……。）	Y-yes... (Truth is, I was a bit worried...)	
+DATA_MAT2_MAT04_A2.PAC_3.75.8	town	エト	あ、ああ……。\n（本当は心配だったりして……。）	Y-yes... (Truth is, I'm a bit worried...)	
 DATA_MAT2_MAT04_A2.PAC_3.76.1	town	エト	これからは敵も強くなるだろうし、\n一緒にがんばろう。	The enemies will probably get stronger from here on, so let's do our best together.	
 DATA_MAT2_MAT04_A2.PAC_3.76.2	town	ネレイド	私……これからもがんばります。	I... I'll keep doing my best.	
 DATA_MAT2_MAT04_A2.PAC_3.76.3	town	エト	ああ。まだ先は長いんだからな。	Yes. We still have a long way to go.	
-DATA_MAT2_MAT04_A2.PAC_3.76.5	town	エト	見捨てやしないさ。\nネレイドは大事な仲間だ。	I won't abandon you. You're a precious comrade, Nereid.	
+DATA_MAT2_MAT04_A2.PAC_3.76.5	town	エト	見捨てやしないさ。\nネレイドは大事な仲間だ。	I won't abandon you. You're a dear comrade, Nereid.	
 DATA_MAT2_MAT04_A2.PAC_3.77.0	town	エト	うん……敵もまだまだ強くなってくる\nだろうし、これからももっとがんばろう。	Yeah... The enemies will keep getting stronger, so let's work even harder from here on.	
 DATA_MAT2_MAT04_A2.PAC_3.77.1	town	ネレイド	そうですよね……。	You're right...	
 DATA_MAT2_MAT04_A2.PAC_3.77.4	town	エト	お、おい……そんなつもりで\n言ったんじゃ……。	H-hey... that's not what I meant...	
@@ -272,4 +272,4 @@ DATA_MAT2_MAT04_A2.PAC_3.80.14	town	エト	わ、わっはっはっ‼	W-wahahah
 DATA_MAT2_MAT04_A2.PAC_3.80.15	town	エト	セイルだって強くなるはず……\nという話だ‼	I mean Seil SHOULD get stronger... that's all!!	
 DATA_MAT2_MAT04_A2.PAC_3.80.16	town	サラ	……ま、そういう事に\nしときましょ。	...Well, let's leave it at that.	
 DATA_MAT2_MAT04_A2.PAC_3.80.18	town	サラ	さ、アタシはもう行くわ。\nエト、またね。	Well, I'm off. See you, Eto.	
-DATA_MAT2_MAT04_A2.PAC_3.80.19	town	エト	（な、何だかサラってカンがするどいな……\n気を付けねば。）	(S-somehow Sara's got sharp instincts... I'd better be careful.)	
+DATA_MAT2_MAT04_A2.PAC_3.80.19	town	エト	（な、何だかサラってカンがするどいな……\n気を付けねば。）	(S-Sara's got awfully keen instincts... I'd better watch myself.)	

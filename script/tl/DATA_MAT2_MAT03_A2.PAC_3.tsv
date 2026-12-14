@@ -3,7 +3,7 @@ DATA_MAT2_MAT03_A2.PAC_3.0.0	town	エト	よーし、ここで解散‼\n……�
 DATA_MAT2_MAT03_A2.PAC_3.1.0	town	エト	ふああぁぁぁ……\n気持ちのいい朝だな。	Fwaaahhh... What a pleasant morning.	Fwaaahhh... What a pleasant morning.
 DATA_MAT2_MAT03_A2.PAC_3.1.2	town	エト	よーし、そろそろ出発するか……\n東にはトリアノンの村、\nつまりマルレーネと出会った村が\nあるはずだ。	All right, time to set out... To the east should be Trianon, the village where I met Marlene.	
 DATA_MAT2_MAT03_A2.PAC_3.2.0	town	セイル	エト……僕、もういやだよ。	Eto... I don't want this anymore.	Eto... I don't want this anymore.
-DATA_MAT2_MAT03_A2.PAC_3.2.1	town	エト	何がだ？	Want what?	
+DATA_MAT2_MAT03_A2.PAC_3.2.1	town	エト	何がだ？	Don't want what?	
 DATA_MAT2_MAT03_A2.PAC_3.2.2	town	セイル	僕はカケルみたいに能天気じゃ\nないから、闘うことを楽しむ\nなんてことはできないんだ。	I'm not happy-go-lucky like Kakeru, so I can't enjoy fighting the way he does.	I'm not happy-go-lucky like Kakeru, so I can't enjoy fighting the way he does.
 DATA_MAT2_MAT03_A2.PAC_3.3.0	town	セイル	ねえエト……ナターシャって\nカケルのおさななじみ\nなんでしょ？	Hey, Eto... Natasha's Kakeru's childhood friend, right?	
 DATA_MAT2_MAT03_A2.PAC_3.3.1	town	エト	そうみたいだな。	So it seems.	
@@ -101,7 +101,7 @@ DATA_MAT2_MAT03_A2.PAC_3.32.7	town	ネプチューン	私の名前はネプチ�
 DATA_MAT2_MAT03_A2.PAC_3.32.8	town	エト	ラスプーチン？	Rasputin?	
 DATA_MAT2_MAT03_A2.PAC_3.32.9	town	ネプチューン	ネプチューン‼	Neptune!!	
 DATA_MAT2_MAT03_A2.PAC_3.32.10	town	エト	わっはっはっ、いい名前だな……\nそうかあ、ネプチューンか。	Wahahaha, what a fine name... I see, Neptune, is it.	
-DATA_MAT2_MAT03_A2.PAC_3.32.11	town	ネプチューン	ひたいにあせかいて、\n何を言ってるのよ。	What are you going on about, with sweat on your forehead?	
+DATA_MAT2_MAT03_A2.PAC_3.32.11	town	ネプチューン	ひたいにあせかいて、\n何を言ってるのよ。	What are you babbling about? You're sweating bullets.	
 DATA_MAT2_MAT03_A2.PAC_3.32.12	town	エト	わっはっはっ……は。	Wahahaha... ha.	Wahahaha... ha.
 DATA_MAT2_MAT03_A2.PAC_3.32.13	town	ネプチューン	あんた……何者なの？	Who... are you?	Who... are you?
 DATA_MAT2_MAT03_A2.PAC_3.32.14	town	ネプチューン	ネプチューンをどうやってごまかしますか？	How will you fool Neptune?	
@@ -160,7 +160,7 @@ DATA_MAT2_MAT03_A2.PAC_3.45.0	town	ゴロンゴン	ばななんばななん、�
 DATA_MAT2_MAT03_A2.PAC_3.46.0	town	ゴロンゴン	もぐもぐもぐ……よう、私を仲間\nに入れてくれたんだって？	Munch munch munch... Hey, I hear you're letting me join you?	
 DATA_MAT2_MAT03_A2.PAC_3.46.1	town	ゴロンゴン	まあ……もぐもぐもぐ……私が\n加われば、ルシフォンの軍隊に\n負けることはないさ。\n……もぐもぐもぐ。	Well... munch munch munch... with me on board, there's no way we'll lose to Lushifon's army. ...Munch munch munch.	
 DATA_MAT2_MAT03_A2.PAC_3.47.0	town	ゴロンゴン	もぐもぐもぐ……よう、俺を仲間\nに入れてくれたんだって？	Munch munch munch... Hey, I hear you're letting me join you?	Munch munch munch... Hey, I hear you're letting me join you?
-DATA_MAT2_MAT03_A2.PAC_3.47.1	town	ゴロンゴン	まあ……もぐもぐもぐ……俺様が\n加われば、ルシフォンの軍隊に\n負けることはないさ。\n……もぐもぐもぐ。	Well... munch munch munch... with the great me on board, there's no way we'll lose to Lushifon's army. ...Munch munch munch.	
+DATA_MAT2_MAT03_A2.PAC_3.47.1	town	ゴロンゴン	まあ……もぐもぐもぐ……俺様が\n加われば、ルシフォンの軍隊に\n負けることはないさ。\n……もぐもぐもぐ。	Well... munch munch munch... with yours truly on board, there's no way we'll lose to Lushifon's army. ...Munch munch munch.	
 DATA_MAT2_MAT03_A2.PAC_3.47.3	town	エト	いいとも……ゴロンゴンから\nバナナを取り上げる気はない。	Sure... I've no intention of taking your bananas away, Gorongon.	
 DATA_MAT2_MAT03_A2.PAC_3.47.5	town	ゴロンゴン	へえ、話のわかるやつだな……\n気に入ったぜ。	Heh, you're a guy who gets it... I like you.	
 DATA_MAT2_MAT03_A2.PAC_3.49.1	town	フォラガナ	ちと遅かった様じゃな……\n見ての通り残された住民は、\nごくわずかじゃよ。	Seems you're a bit too late... As you can see, only a handful of folk are left.	
@@ -287,7 +287,7 @@ DATA_MAT2_MAT03_A2.PAC_3.105.8	town	ナターシャ	ええ……エトと話し�
 DATA_MAT2_MAT03_A2.PAC_3.105.9	town	エト	私でよければ、\nいつでも相談にのるぞ。	If I'll do, you can come talk to me anytime.	If I'll do, you can come talk to me anytime.
 DATA_MAT2_MAT03_A2.PAC_3.105.10	town	ナターシャ	ありがとうエト……\nおやすみなさい。	Thank you, Eto... Good night.	Thank you, Eto... Good night.
 DATA_MAT2_MAT03_A2.PAC_3.105.11	town	エト	ああ、おやすみ……。	Yes, good night...	Yes, good night...
-DATA_MAT2_MAT03_A2.PAC_3.108.6	town	ハーディス	俺……いや、私は……マノ様を……。	Me, I... ahem, forgive me. I... my feelings for you, Mano-sama, are...	
+DATA_MAT2_MAT03_A2.PAC_3.108.6	town	ハーディス	俺……いや、私は……マノ様を……。	I... no, rather, I... Mano-sama, my feelings for you...	
 DATA_MAT2_MAT03_A2.PAC_3.108.9	town	ハーディス	み、身分が違いすぎるのは理解している\nつもりです！	I-I am well aware that our stations are far too different!	
 DATA_MAT2_MAT03_A2.PAC_3.109.18	town	マノ	……ペンダントあげたこと……\nルシフォンには内緒よ。	...That I gave you the pendant... keep it a secret from Lushifon.	
 DATA_MAT2_MAT03_A2.PAC_3.112.0	town	エト	やあ、ナターシャ。\n昨日はよく眠れたかい？	Hello, Natasha. Did you sleep well last night?	
@@ -295,7 +295,7 @@ DATA_MAT2_MAT03_A2.PAC_3.112.1	town	ナターシャ	ええ、とっても‼\n�
 DATA_MAT2_MAT03_A2.PAC_3.112.2	town	エト	ははは……私に話しをするだけで\nぐっすり眠れるなら、	Hahaha... If just talking to me helps you sleep that soundly,	
 DATA_MAT2_MAT03_A2.PAC_3.112.3	town	エト	いつでも相談にのるからな。	then I'll listen anytime.	
 DATA_MAT2_MAT03_A2.PAC_3.112.4	town	ナターシャ	ありがとう……\nでもどうしてそんなに親切なの？	Thank you... But why are you so kind to me?	
-DATA_MAT2_MAT03_A2.PAC_3.112.5	town	エト	さ、さあな……ただカケルとナターシャを\n見ていると、なんだかこう……	W-who knows... It's just, when I look at Kakeru and Natasha, somehow I...	
+DATA_MAT2_MAT03_A2.PAC_3.112.5	town	エト	さ、さあな……ただカケルとナターシャを\n見ていると、なんだかこう……	W-who knows... It's just, seeing you and Kakeru together, Natasha, somehow I...	
 DATA_MAT2_MAT03_A2.PAC_3.112.6	town	エト	相談してやりたくなるんだ、うん。	...feel like helping you out. Yes.	
 DATA_MAT2_MAT03_A2.PAC_3.112.7	town	ナターシャ	ふーん、そうなの……。\nエトってやさしいのね。	Hmm, is that so... You're sweet, Eto.	
 DATA_MAT2_MAT03_A2.PAC_3.112.8	town	エト	そうでもないさ、当然の事さ。	Not really. It's only natural.	

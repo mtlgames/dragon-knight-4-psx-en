@@ -2,14 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator - next (phase 7 passed 2026-12-14: `python -X utf8 tools/check_phase7.py`;
-  its review findings fixed the same day: Japanese ［name］ headers on punctuation-only pages, menu width limits,
-  a check that builds and reads back its own image, hook runs it).
+- **Phase:** 8. QA in the emulator - in progress. Check: `python -X utf8 tools/check_phase8.py` (smoke, textcover,
+  `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`).
+- **Phase 8 loop (2026-12-14):** `tools/tour.py --resume` (77 warp scenes -> `work/qa/tour/<scene>/`),
+  `tools/tour.py --jp --resume` (same on the original -> `work/qa/tour_jp/`), `tools/sweep.py` (string viewer, 5 banks,
+  textcover 49022/49022), `tools/tour.py --banks`, then `tools/review_tour.py claude` (qa_gate init + vqa.py with
+  EN|JP pairs + check). Extra sheets made by hand: `tour/credits/` (from `work/qa/credits`, warp ending +
+  `tools/debug/credits.lua` STAFF=true, 24000 frames), `tour/title/` (title copyright crop: English, verified).
+  sweep.lua fix: proof pages shot n+2..n+6, sweep.py keeps the inkiest (draw latency drifts 3-5 frames; the
+  bank01/bank02 "blank tile 1" issues were this).
+- **Gate now (build b1a80506):** smoke ok, textcover 49022/49022, qa_gate 177/178 ok; the one issue is
+  credits/sheet_6 (bug below). Fixed this round: ふふふ -> "Heh heh heh"/"Hee hee hee" (6 rows, glossary rule).
+  Triaged non-defects in `work/qa/verdicts/recheck_1.tsv`. check_phase8.py does not yet gate inkbox or stress
+  saves: add both before flipping `passes`.
+- **Next:** fix the credits bug, re-tour credits, review. Then the rest of the
+  done-when: inkbox on choice/centred boxes, stress saves (no save editor yet), every graphics row in a zoomed shot
+  (hex_select / unit strips: h-scene sheets; credits: see bug below), the open FMV ruling.
 - **Phase 8 must see:** menu fields never reached, limits taken from the widest Japanese line only
   (`docs/boxes.tsv` notes "FIELD NOT SEEN"): unit names, attack names, stat labels, item/placement prompts, save titles.
-- **Next:** first translate what was never extracted (EXE/overlay strings: menus, name entry, save/load, battle UI
-  labels; see "Not extracted yet") and survey them in-game, then tours + visual QA; set phase 8's `check`
-  (the template `$SKILL` in status.json is not a real variable).
   `docs/polish.md` has ~1000 unticked Minor items from the story pass (release gate, phase 9).
 - **Done:** phases 0-5 (RE notes `docs/re/`, debug tool `tools/debug/`, identity build, extraction, VWF + marker
   build + width gate). Phase 6 prep, 2026-12-14:
@@ -43,9 +53,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Limits:** EXE-path boxes max 39 tokens per line (incl. spaces); battle box 90 glyphs/page (cause not found,
   wrap.py pages around it). RAM load limits of grown PACs not measured (m00 works with SNES text).
 - **Not extracted yet:** EXE/overlay strings (menus, name entry, save/load, battle UI labels), graphics text.
-- **Not covered by the debug tool:** `END_LYM` ending, game over, save/load menus. No save editor.
-- **Open bugs:** none known.
-- **Waiting on the user:** GUI keyboard input in `tools/pcsx/` not checked by hand (unattended run).
+- **Not covered by the debug tool:** game over. No save editor. Credits: warp `ending` + `tools/debug/credits.lua`
+  (STAFF=true). Save menu: `tools/debug/book.lua` (header has the command).
+- **Open bugs:**
+  - Credits page "バンプレ企画" still Japanese (`work/qa/credits/f021900.png`). The `credits_banpre` redraw in
+    `ENDING.PAC.01.06` is in the build and in VRAM at f4300 (English), but the credit pages are 8bpp 128x168 images
+    composed in VRAM (x 320-900, `work/qa/credits_v/v21900.vram.bin`) whose source is not 01.06 and not raw in any
+    decompressed PAC leaf: find what builds/loads those pages (CD read log or a write watch on the page VRAM upload),
+    then redraw there.
+- **Waiting on the user:** Credits cast pages are the original's own Latin art ("Sail", "Burn", "Lucifon",
+  "Lloydon", "SUPERVISER"...), spelled unlike the glossary. Default: keep as the game's own (verdicts recheck_1).
+  Redrawing them needs the same page-image source as the バンプレ企画 bug.
+  GUI keyboard input in `tools/pcsx/` not checked by hand (unattended run).
   Prologue FMV (`DATA/ETC/LOGO.STR`): two Japanese captions are burned into the video. Subtitling them means
   re-encoding frames, so the patch would carry the game's own footage (the skill asks for your ruling first).
   Options: (a) re-encode only the caption frames (jPSXdec `-replaceframes`), (b) leave them Japanese, (c) draw an

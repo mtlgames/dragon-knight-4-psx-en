@@ -11,13 +11,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/debug/credits.lua` STAFF=true, 24000 frames), `tour/title/` (title copyright crop: English, verified).
   sweep.lua fix: proof pages shot n+2..n+6, sweep.py keeps the inkiest (draw latency drifts 3-5 frames; the
   bank01/bank02 "blank tile 1" issues were this).
-- **Gate now (build b1a80506):** smoke ok, textcover 49022/49022, qa_gate 177/178 ok; the one issue is
-  credits/sheet_6 (bug below). Fixed this round: ふふふ -> "Heh heh heh"/"Hee hee hee" (6 rows, glossary rule).
-  Triaged non-defects in `work/qa/verdicts/recheck_1.tsv`. check_phase8.py does not yet gate inkbox or stress
-  saves: add both before flipping `passes`.
-- **Next:** fix the credits bug, re-tour credits, review. Then the rest of the
-  done-when: inkbox on choice/centred boxes, stress saves (no save editor yet), every graphics row in a zoomed shot
-  (hex_select / unit strips: h-scene sheets; credits: see bug below), the open FMV ruling.
+- **Session 2026-12-14 (late):** credits bug fixed (pages stream from `BTLE7A/BTLEND*.DAT`, redraw
+  `credits_page_banpre`, docs/re/graphics.md); credits re-toured + reviewed ok (recheck_2: cast names = original art).
+  Engine: h09 battle system menu items re-centred on their English VWF width (`asm/sysmenu.asm`, insert.SYSMENU_*;
+  inkbox passes, now a check_phase8 step via `tools/routes/sysmenu_h09.txt`). YES/NO question lines (MWSET 466 467
+  469 470) re-centred the same way at build (insert.QUESTION_SITES) but **not yet shot**: no route reaches the box
+  (cursor-on-town + circle did nothing in h09; try the pre-battle placement flow or force it from Lua via the
+  selector byte 0x80073158 read at 0x800176a4). 44 other EXE sites write pen x (`sh rX,-0xd70(at)`): unit command
+  menu etc. unchecked for centring.
+- **Gate now (build after this session):** qa_gate: all verdicts ok but 172 sheets STALE (EXE + credit DATs
+  changed). Next session: `tools/tour.py --resume` (re-tour, or `qa_gate.py scope`), `tools/review_tour.py claude`.
+- **Next:** re-tour/review; YES/NO inkbox (route above) and add to check_phase8; stress saves (no save editor
+  yet, check_phase8 doesn't gate them); every graphics row in a zoomed shot (hex_select / unit strips: h-scene
+  sheets; credits: done, `work/qa/tour/credits/sheet_6.png`); FMV ruling still open.
 - **Phase 8 must see:** menu fields never reached, limits taken from the widest Japanese line only
   (`docs/boxes.tsv` notes "FIELD NOT SEEN"): unit names, attack names, stat labels, item/placement prompts, save titles.
   `docs/polish.md` has ~1000 unticked Minor items from the story pass (release gate, phase 9).
@@ -55,15 +61,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Not extracted yet:** EXE/overlay strings (menus, name entry, save/load, battle UI labels), graphics text.
 - **Not covered by the debug tool:** game over. No save editor. Credits: warp `ending` + `tools/debug/credits.lua`
   (STAFF=true). Save menu: `tools/debug/book.lua` (header has the command).
-- **Open bugs:**
-  - Credits page "バンプレ企画" still Japanese (`work/qa/credits/f021900.png`). The `credits_banpre` redraw in
-    `ENDING.PAC.01.06` is in the build and in VRAM at f4300 (English), but the credit pages are 8bpp 128x168 images
-    composed in VRAM (x 320-900, `work/qa/credits_v/v21900.vram.bin`) whose source is not 01.06 and not raw in any
-    decompressed PAC leaf: find what builds/loads those pages (CD read log or a write watch on the page VRAM upload),
-    then redraw there.
+- **Open bugs:** none known (credits バンプレ企画 fixed 2026-12-14).
 - **Waiting on the user:** Credits cast pages are the original's own Latin art ("Sail", "Burn", "Lucifon",
-  "Lloydon", "SUPERVISER"...), spelled unlike the glossary. Default: keep as the game's own (verdicts recheck_1).
-  Redrawing them needs the same page-image source as the バンプレ企画 bug.
+  "Lloydon", "SUPERVISER"...), spelled unlike the glossary. Default: keep as the game's own official English (D2;
+  verdicts recheck_1/2). Redrawable now via `gfx_make.py` jobs on `BTLEND*.DAT` pages if you want glossary spellings.
   GUI keyboard input in `tools/pcsx/` not checked by hand (unattended run).
   Prologue FMV (`DATA/ETC/LOGO.STR`): two Japanese captions are burned into the video. Subtitling them means
   re-encoding frames, so the patch would carry the game's own footage (the skill asks for your ruling first).

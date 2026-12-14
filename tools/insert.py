@@ -28,6 +28,7 @@ import attacks
 import compact
 import dk4tbl  # noqa: E402
 import enfont  # noqa: E402
+import entext  # noqa: E402
 import filetable  # noqa: E402
 import gfx  # noqa: E402
 import gfx_make  # noqa: E402
@@ -336,6 +337,19 @@ def card_titles():
             yield raw.ljust(64, b'\0')
 
 
+# Map-battle system menu items (MWSET 429 428 449 447 450), top to bottom; asm/sysmenu.asm centres them on x -78.
+SYSMENU_ITEMS = [('STATUS', 'ステータス'), ('SOUND', 'サウンド'), ('RETREAT', '撤[000A]退'), ('ANIM', 'バトルアニメ'),
+                 ('END', 'ターン終了')]
+SYSMENU_WORDS = {0x8001d104: 0x2410ff8f, 0x8001d138: 0x2402ff96, 0x8001d168: 0x2402ff9d, 0x8001d198: 0x2402ff88,
+                 0x8001d1c8: 0x340201c2, 0x8001d1d0: 0xa430f290, 0x8001d1d4: 0x3c018006}
+
+
+# YES/NO question lines (MWSET 466 467 470 469): `addiu v0, zero, x` with x = centre - 7 * (JP glyphs, 14 px each).
+# armips() keeps each JP centre and subtracts half the English VWF width (and the 2 px trailing-gap nudge).
+QUESTION_SITES = {0x80017680: ('撤退しますか？', -48), 0x800176ec: ('出撃しますか？', -48),
+                  0x80017758: ('よろしいですか？', -55), 0x800177d4: ('誰を呼びますか？', -44)}
+
+
 def armips(exe_path):
     widths = os.path.join(os.path.dirname(exe_path), 'widths.bin')
     with open(widths, 'wb') as f:
@@ -344,11 +358,33 @@ def armips(exe_path):
     if not exe:
         sys.exit('missing tools/armips/armips.exe (fetch_emu.py armips)')
     fwd = lambda p: os.path.abspath(p).replace('\\', '/')  # noqa: E731  armips parses \ as an escape
+    tl = load_english()[0]
+    sysx = []
+    for name, jp in SYSMENU_ITEMS:
+        en = re.sub(r'\[[0-9A-F]{4}\]', '', tl[jp])
+        # 80, not the original 78: the VWF advance counts a trailing gap and the left bearing (inkbox-measured)
+        sysx += ['-equ', 'SYSX_' + name, str(80 + entext.width(en) // 2)]
     r = subprocess.run([exe[0], 'main.asm', '-strequ', 'EXE', fwd(exe_path), '-strequ', 'WIDTHS',
-                        fwd(widths), '-equ', 'SPACE_W', str(enfont.SPACE_W), '-erroronwarning'], cwd=os.path.join(ROOT, 'asm'),
+                        fwd(widths), '-equ', 'SPACE_W', str(enfont.SPACE_W), *sysx, '-erroronwarning'], cwd=os.path.join(ROOT, 'asm'),
                        capture_output=True, text=True)
     if r.returncode:
         sys.exit('armips failed:\n' + r.stdout + r.stderr)
+
+
+def centre_patch(exe_path):
+    """Before armips: the words asm/sysmenu.asm overwrites are the original ones. Then the YES/NO lines' x."""
+    with open(exe_path, 'rb') as f:
+        code = f.read()
+    for addr, word in SYSMENU_WORDS.items():
+        assert struct.unpack_from('<I', code, addr - 0x8000f800)[0] == word, hex(addr)
+    tl = load_english()[0]
+    with open(exe_path, 'r+b') as f:
+        for addr, (jp, old) in QUESTION_SITES.items():
+            f.seek(addr - 0x8000f800)
+            assert struct.unpack('<I', f.read(4))[0] == 0x24020000 | old & 0xffff, hex(addr)
+            new = old + 7 * len(jp) - 2 - entext.width(re.sub(r'\[[0-9A-F]{4}\]', '', tl[jp])) // 2
+            f.seek(addr - 0x8000f800)
+            f.write(struct.pack('<I', 0x24020000 | new & 0xffff))
 
 
 def relocate(layout, sizes):
@@ -407,6 +443,9 @@ def check_load(rel, data):
     """Sector-rounded CD destinations and first live neighbouring buffers, docs/re/files.md."""
     if rel.endswith('.BIN'):
         return  # same-length overlay writes
+    if rel.startswith('DATA/BTLE7A/BTLEND'):
+        assert len(data) == len(open(os.path.join(PRISTINE, rel), 'rb').read()), rel
+        return  # credit pages: fixed 24-sector chunks, gfx.pac_edit keeps each one in place
     if rel.startswith('DATA/BTLP'):
         assert pac.entries(data)[-1][2] - 8 <= 0x4000
         return  # attacks.patch also verifies no additional sectors are read
@@ -454,6 +493,7 @@ def apply(tree, marker=True):
             f.write(data)
     exe_path = os.path.join(tree, EXE)
     shutil.copyfile(os.path.join(PRISTINE, EXE), exe_path)
+    centre_patch(exe_path)
     armips(exe_path)
     if not marker:
         with open(exe_path, 'r+b') as f:

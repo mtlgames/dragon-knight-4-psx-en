@@ -77,7 +77,20 @@ def palette(tim, row=0):
     return [c for x in v for c in ((x & 31) << 3, (x >> 5 & 31) << 3, (x >> 10 & 31) << 3)]
 
 
+# BTLE7A/BTLEND*.DAT (credit pages): fixed 24-sector chunks, each a PAC padded with zeros; path '@60.00'.
+CHUNK = 24 * 2048
+
+
+def _chunk(data, path):
+    n, _, rest = path[1:].partition('.')
+    n = int(n)
+    c = data[n * CHUNK:(n + 1) * CHUNK]
+    return n, c[:max(o + s for _, o, s in pac.entries(c))], '.' + rest
+
+
 def pac_get(data, path):
+    if path.startswith('@'):
+        _, data, path = _chunk(data, path)
     for part in path.strip('.').split('.'):
         kind, off, size = pac.entries(data)[int(part)]
         data = data[off:off + size]
@@ -88,6 +101,11 @@ def pac_get(data, path):
 
 def pac_edit(data, path, fn):
     """data with the entry at path ('.03.04') replaced by fn(entry bytes), LZSS and alignment kept."""
+    if path.startswith('@'):  # the game reads the whole chunk: the new PAC must fit it
+        n, c, rest = _chunk(data, path)
+        new = pac_edit(c, rest, fn)
+        assert len(new) <= CHUNK, '%s: chunk grew to %d bytes' % (path, len(new))
+        return data[:n * CHUNK] + new + bytes(CHUNK - len(new)) + data[(n + 1) * CHUNK:]
     parts = path.strip('.').split('.')
     ents = pac.entries(data)
     items = [(k, data[o:o + s]) for k, o, s in ents]

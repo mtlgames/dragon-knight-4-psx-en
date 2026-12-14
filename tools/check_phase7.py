@@ -107,6 +107,9 @@ def exe_writes(disc_o, disc_n):
         lo = addr - 0xf800
         assert struct.unpack_from('<I', orig, lo)[0] == inst
         spans.append((lo, lo + 4))
+    # asm/sysmenu.asm: four item x words and the End Turn block (insert.centre_patch checks the original words)
+    spans += [(a - 0x8000f800, a - 0x8000f7fc) for a in (0x8001d104, 0x8001d138, 0x8001d168, 0x8001d198)]
+    spans.append((0x8001d1c8 - 0x8000f800, 0x8001d1e4 - 0x8000f800))
     for i in range(0x800, len(orig), 4):
         if start <= i < end or 0x35fc <= i < 0x3750 or 0x9c9b0 <= i < 0x9cc3c:
             continue
@@ -129,6 +132,13 @@ def exe_writes(disc_o, disc_n):
     mask = {i for lo, hi in spans for i in range(lo, hi)}
     assert {i for i in range(len(orig)) if new[i] == ff[i]} == mask, 'unexpected armips write spans'
     writes = [(lo, orig[lo:hi], new[lo:hi]) for lo, hi in spans]
+    p.write_bytes(orig)
+    insert.centre_patch(str(p))  # YES/NO line x words, written outside armips
+    q = p.read_bytes()
+    for addr in insert.QUESTION_SITES:
+        lo = addr - 0x8000f800
+        assert q[lo:lo + 4] != orig[lo:lo + 4]
+        writes.append((lo, orig[lo:lo + 4], q[lo:lo + 4]))
     for j, title in enumerate(insert.card_titles()):
         i = insert.CARD + 64 * j
         writes.append((i, orig[i:i + 64], title))
@@ -236,6 +246,14 @@ def expected_files():
     for row in gfx.rows():
         by_leaf.setdefault((row[1], row[2]), []).append(row)
     for (rel, path), rows in by_leaf.items():
+        if path.startswith('@'):  # BTLEND*.DAT page chunk: the whole file, its chunk decoding to the pasted TIM
+            old = exp.get(rel, {}).get('') or pristine(rel)
+            tim = gfx_leaf(gfx.pac_get(old, path), rows)
+            new = gfx.pac_edit(old, path, lambda _: tim)
+            assert gfx.pac_get(new, path) == tim and len(new) == len(old), (rel, path)
+            exp.setdefault(rel, {})[''] = new
+            count['gfx'] += len(rows)
+            continue
         key = ''.join('.%02d' % int(n) for n in path.strip('.').split('.'))
         tim = exp.get(rel, {}).get(key) or leaves(pristine(rel))[key][1]
         exp.setdefault(rel, {})[key] = gfx_leaf(tim, rows)

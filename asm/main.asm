@@ -4,4 +4,5 @@
 .include "vwf.asm"
 .include "compact.asm"
 .include "attacks.asm"
+.include "sysmenu.asm"
 .close

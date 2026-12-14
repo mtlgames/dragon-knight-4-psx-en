@@ -14,7 +14,8 @@ small for sheet scale. Phase 8 tours must confirm each row on screen.
 | 1-51 (strips) | `BTLBG*.PAC.01` x 104 y 0-31, y 72 | the same unit-type strips in the side-view battle texture | keep for now: no side-view screen showing them found yet (phase 8 tour); redraw with `mini_strips` if one appears |
 | LOGO.STR | prologue FMV | captions `人類は新しい文明のありかたを見付け出していた`, `そんな時代…… 物語は` burned into the MDEC frames (blurred, not font text; not in any file's glyph codes) | keep for now: re-encoding the movie ships the game's footage in the patch (skill: owner ruling first); question in docs/status.md |
 | 512 | `ETC/TITLE.PAC.00` (16 bpp) | `©エルフ1994 ©バンプレ企画1996` | done: `title_copyright` (inpainted, "©elf 1994 ©Banpre Kikaku 1996"; in-game shot in phase 8) |
-| 911 | `MAT2/ENDING.PAC.01.06` | `バンプレ企画` logo line, Latin credit font | done: `credits_banpre` ("Banpre Kikaku"; in-game shot in phase 8) |
+| 911 | `MAT2/ENDING.PAC.01.06` | `バンプレ企画` logo line, Latin credit font | done: `credits_banpre` ("Banpre Kikaku"; not what the credit pages show, see next row) |
+| - | `BTLE7A/BTLEND.DAT` chunk 60 leaf 0, `BTLEND_A.DAT` chunk 58 leaf 0 | credit book page `バンプレ企画` (pages stream from these DATs: 24-sector chunks, each a 2-leaf LZSS PAC of 256x256 8bpp TIMs, read to 0x80110000 and decoded by 0x80011ba0 every ~292 frames; gfx path `@chunk.leaf`) | done: `credits_page_banpre` (DejaVu Serif Bold 11 blended to the page palette; in-game f21900 checked). All other pages are the original's own Latin art |
 | 478 | battle effect | `臨兵闘者皆陣列在前` (spell characters) | keep: ritual art (ruling to record if changed) |
 | 406 | `BTLP012` effect | a Sanskrit seed syllable | keep (not Japanese) |
 | 820, 853 | `MAT02_A` map tileset | small red shop sign in kana | keep for now: 5-px red kana on a wall poster (`MAT02_A`/`MAT08_A.PAC.01.00`, x 147-174, y 100-108), unreadable even zoomed; open question in docs/status.md |

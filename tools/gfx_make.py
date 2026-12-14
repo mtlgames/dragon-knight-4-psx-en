@@ -39,6 +39,11 @@ def text(s, grad, shadow=None, gap=1):
     return out
 
 
+# Serif lettering for the credit book pages (DejaVu, Bitstream Vera licence; matplotlib ships it): docs/fonts.md
+DEJAVU_SERIF_BOLD = os.path.join(os.path.dirname(__import__('matplotlib').__file__), 'mpl-data', 'fonts', 'ttf',
+                                 'DejaVuSerif-Bold.ttf')
+
+
 # One entry per redraw: name, source (file, pac path), clear rect (x, y, w, h) filled with `paper`,
 # lines [(text, x, y)] drawn at those pixel positions, ink gradient, shadow index.
 JOBS = [
@@ -47,6 +52,10 @@ JOBS = [
     # ending credits: the バンプレ企画 line between the elf logo and the BANPRESTO plate (white, index 1)
     dict(name='credits_banpre', src=('DATA/MAT2/ENDING.PAC', '.01.06'), rect=(0, 92, 84, 12), paper=0,
          lines=[('Banpre Kikaku', None, 0)], grad=[1] * 12, shadow=None),
+    # credit book page バンプレ企画 (both endings' page streams); paper copied from the plain rows 16 px above
+    dict(name='credits_page_banpre', src=('DATA/BTLE7A/BTLEND.DAT', '@60.00'), rect=(16, 70, 96, 15), paper_dy=-16,
+         lines=[('Banpre Kikaku', None, -1)], ttf=(DEJAVU_SERIF_BOLD, 11), ink=45,
+         places=[('DATA/BTLE7A/BTLEND.DAT', '@60.00'), ('DATA/BTLE7A/BTLEND_A.DAT', '@58.00')]),
     # title copyright line: the elf and Banpre Kikaku parts (BANPRESTO 1996 is already Latin)
     dict(name='title_copyright', src=('DATA/ETC/TITLE.PAC', '.00'), rect=(8, 204, 180, 26), rgb=True,
          white_min=150, lines=[('©elf 1994   ©Banpre Kikaku 1996', 3, 9)], ink=(248, 248, 248), shadow=(32, 32, 40)),
@@ -186,6 +195,27 @@ def make_rgb(job, tim, px):
     return tim, px, gfx.rgb15(a)
 
 
+def ttf_patch(job, tim, px, patch):
+    from PIL import ImageDraw, ImageFont
+    font = ImageFont.truetype(job['ttf'][0], job['ttf'][1])
+    h, w = patch.shape
+    pal = np.array(gfx.palette(tim), float).reshape(-1, 3)
+    ink = pal[job['ink']]
+    for s, dx, dy in job['lines']:
+        tw = int(font.getlength(s))
+        assert tw <= w, '%s: "%s" is %d px, room %d' % (job['name'], s, tw, w)
+        mask = Image.new('L', (w, h))
+        ImageDraw.Draw(mask).text(((w - tw) // 2 if dx is None else dx, dy), s, 255, font)
+        a = np.array(mask, float)[..., None] / 255
+        want = pal[patch] * (1 - a) + ink * a
+        near = ((want[:, :, None, :] - pal[None, None]) ** 2).sum(-1).argmin(-1)
+        patch = np.where(a[..., 0] > 0.08, near, patch)
+    img = Image.frombytes('P', (w, h), patch.astype('u1').tobytes())
+    img.putpalette(gfx.palette(tim))
+    img.save(os.path.join(ROOT, 'gfx', job['name'] + '.png'))
+    return tim, px, patch
+
+
 def make(job):
     data = open(os.path.join(gfx.PRISTINE, job['src'][0]), 'rb').read()
     tim = gfx.pac_get(data, job['src'][1])
@@ -197,8 +227,12 @@ def make(job):
         patch = mini_cells(px, x0, y0, w, h)
     elif job.get('strips'):
         patch = mini_strips(job['strips'], w)
+    elif job.get('paper_dy'):  # textured paper: copy a plain band of the same image
+        patch = px[y0 + job['paper_dy']:y0 + job['paper_dy'] + h, x0:x0 + w].astype(int)
     else:
         patch = np.full((h, w), job['paper'], int)
+    if job.get('ttf'):  # anti-aliased TTF lettering blended over the paper, each pixel snapped to the TIM's palette
+        return ttf_patch(job, tim, px, patch)
     for s, dx, dy in job.get('lines', []):
         t = text(s, job['grad'], job['shadow'])
         dx = (w - t.shape[1]) // 2 if dx is None else dx  # None = centred
@@ -235,8 +269,8 @@ def main(preview):
     where = places([tim for _, (tim, _, _) in made])
     rows = ['# png\tfile\tpac path\tx\ty  (tools/gfx_make.py writes this file)']
     for job, (tim, px, patch) in made:
-        assert where[tim], job['name'] + ': source TIM not found'
-        for rel, path in sorted(where[tim]):
+        assert job.get('places') or where[tim], job['name'] + ': source TIM not found'
+        for rel, path in job.get('places') or sorted(where[tim]):
             rows.append('%s.png\t%s\t%s\t%d\t%d' % (job['name'], rel, path, job['rect'][0], job['rect'][1]))
         print('%s: %d places' % (job['name'], len(where[tim])))
         if preview:

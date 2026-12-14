@@ -29,8 +29,13 @@ def main():
          '--frames', '6700', '--shots', '6600'),
         ('inkbox.py', 'work/qa/inkbox_sysmenu/f006600.png', '38,44,84,11', '34,61,92,14', '34,81,92,14',
          '34,101,92,14', '34,119,92,10', '--diff', '30'),
+        # YES/NO question line (insert.QUESTION_SITES): system menu -> Retreat -> "Retreat?"; the window is
+        # see-through, so match the white text instead of the background
+        ('emu.py', 'build/dk4_en.cue', '--out', 'work/qa/inkbox_retreat', '--script', 'tools/debug/warp.lua',
+         '--var', "SCENE='h09'", '--var', 'SETTLE=6000', '--route', 'tools/routes/retreat_h09.txt',
+         '--frames', '6870', '--shots', '6860'),
+        ('inkbox.py', 'work/qa/inkbox_retreat/f006860.png', '99,80,122,16', '--ink', '239,239,239', '--diff', '30'),
     ]
-    # Not gated yet (phase 8 done-when): YES/NO question boxes (insert.QUESTION_SITES, no route yet), stress saves.
     for step in steps:
         if gate(*step):
             sys.exit(f'phase 8 check failed at {step[0]}')

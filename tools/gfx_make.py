@@ -19,7 +19,6 @@ sys.path.insert(0, HERE)
 import enfont  # noqa: E402
 import gfx  # noqa: E402
 import pac  # noqa: E402
-from skill import SKILL  # noqa: E402
 
 
 def text(s, grad, shadow=None, gap=1):
@@ -56,9 +55,10 @@ JOBS = [
     dict(name='credits_page_banpre', src=('DATA/BTLE7A/BTLEND.DAT', '@60.00'), rect=(16, 70, 96, 15), paper_dy=-16,
          lines=[('Banpre Kikaku', None, -1)], ttf=(DEJAVU_SERIF_BOLD, 11), ink=45,
          places=[('DATA/BTLE7A/BTLEND.DAT', '@60.00'), ('DATA/BTLE7A/BTLEND_A.DAT', '@58.00')]),
-    # title copyright line: the elf and Banpre Kikaku parts (BANPRESTO 1996 is already Latin)
+    # title copyright line: the elf and Banpre Kikaku parts (BANPRESTO 1996 is already Latin). The second part
+    # ends where the old 1996 did (x 172), so its ink covers the dense 企画 strokes instead of a smeared fill
     dict(name='title_copyright', src=('DATA/ETC/TITLE.PAC', '.00'), rect=(8, 204, 180, 26), rgb=True,
-         white_min=150, lines=[('©elf 1994   ©Banpre Kikaku 1996', 3, 9)], ink=(248, 248, 248), shadow=(32, 32, 40)),
+         white_min=230, dark_max=80, lines=[('©elf 1994', 3, 9), ('©Banpre Kikaku 1996', 85, 9)], ink=(248, 248, 248), shadow=(32, 32, 40)),
     # map-battle unit box: the name mini-font (HEX.BIN draws names from these cells) and the unit-type strips
     dict(name='hex_minifont', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(104, 200, 128, 48), cells=True),
     dict(name='hex_units_a', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(104, 168, 152, 8),
@@ -168,14 +168,41 @@ def mini_strips(strips, w):
     return out
 
 
+def erase_lettering(rgb, rect, white_min, dark_max):
+    """Fill white glyphs and their dark outline inside rect by diffusing the art around them in. The mask is tight
+    (pure white + adjacent dark) and the whole image is context: typeset.inpaint's white_min mask took the light sky
+    too and wrapped at the crop edge, leaving blocky streaks (visual QA, title/sheet)."""
+    def grow(m):
+        g = m.copy()
+        g[1:] |= m[:-1]
+        g[:-1] |= m[1:]
+        g[:, 1:] |= m[:, :-1]
+        g[:, :-1] |= m[:, 1:]
+        return g
+    x0, y0, w, h = rect
+    a = rgb.astype(float)
+    reg = a[y0:y0 + h, x0:x0 + w]
+    white = reg.min(axis=2) >= white_min
+    mask = white | (grow(white) & (reg.max(axis=2) <= dark_max))
+    mask |= grow(mask) & ~(reg.min(axis=2) > 120)  # the outline's anti-aliased corners
+    known = np.ones(a.shape[:2], bool)
+    known[y0:y0 + h, x0:x0 + w] = ~mask
+    while not known.all():
+        acc, ws = np.zeros(a.shape), np.zeros(a.shape[:2])
+        for d in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            acc += np.roll(a * known[..., None], d, (0, 1))
+            ws += np.roll(known, d, (0, 1))
+        fill = ~known & (ws > 0)
+        a[fill] = acc[fill] / ws[fill][:, None]
+        known |= fill
+    return a[y0:y0 + h, x0:x0 + w].round().astype(int)
+
+
 def make_rgb(job, tim, px):
-    """16bpp art: the old lettering is inpainted (skill typeset.inpaint), then the English drawn in 15-bit colours."""
-    sys.path.insert(0, os.path.join(SKILL, 'scripts'))
-    import typeset
-    x0, y0, w, h = job['rect']
-    rgb = np.stack([(px & 31) << 3, (px >> 5 & 31) << 3, (px >> 10 & 31) << 3], -1).astype('u1')
-    img = typeset.inpaint(Image.fromarray(rgb[y0:y0 + h, x0:x0 + w]), (0, 0, w, h), white_min=job['white_min'])
-    a = np.array(img.convert('RGB')).astype(int)
+    """16bpp art: the old lettering is erased (erase_lettering), then the English drawn in 15-bit colours."""
+    rgb = np.stack([(px & 31) << 3, (px >> 5 & 31) << 3, (px >> 10 & 31) << 3], -1)
+    a = erase_lettering(rgb, job['rect'], job['white_min'], job['dark_max'])
+    w = job['rect'][2]
     for s, dx, dy in job['lines']:
         x = dx
         for c in s:

@@ -56,14 +56,52 @@ def scene(name, digest, resume, jp=False):
     verified.write_text(digest)
 
 
+# Runs that are not plain warps: name -> (emu args, {sheet name: zoom crop or None}).
+# stress_*: RAM-poke stand-ins for stress saves (no save editor). Unit plate: longest unit names (unit.lua,
+# docs/re/debug.md). Save book: save titles across the story. title/credits: graphics rows (docs/re/graphics.md).
+H09 = ('--script', 'tools/debug/warp.lua', '--var', "SCENE='h09'", '--var', 'SETTLE=3600',
+       '--script', 'tools/debug/unit.lua', '--frames', '6400', '--shots', '6390', '--var')
+EXTRA = {f'stress_unit{u}': ((*H09, f'UNIT={u}'), {'sheet': '8,38,112,96'}) for u in (152, 56)}
+EXTRA.update({f'stress_save{s}': (('--script', 'tools/debug/book.lua', '--var', f'STEP={s}', '--frames', '4900',
+                                    '--shots', '3600,4000,4400,4800'), {'sheet': '0,20,320,220'})
+              for s in (1, 15, 30, 42)})
+EXTRA['title'] = (('--route', 'tools/routes/title.txt', '--frames', '3000', '--shots', '2990'),
+                  {'sheet': '0,180,320,56'})
+EXTRA['credits'] = (('--script', 'tools/debug/warp.lua', '--var', "SCENE='ending'", '--var', 'SETTLE=20000',
+                     '--script', 'tools/debug/credits.lua', '--var', 'STAFF=true', '--frames', '23500',
+                     '--shots', ','.join(str(f) for f in range(300, 23401, 300))),
+                    {'sheet': None, 'banpre_sheet': None})
+
+
+def extra(name, digest):
+    args, sheets = EXTRA[name]
+    out = QA / 'extra' / name
+    run('emu.py', IMAGE.with_suffix('.cue'), '--out', out, *args)
+    (out / 'final.png').unlink(missing_ok=True)
+    for stem, rect in sheets.items():
+        if stem == 'banpre_sheet':  # the redrawn credit page (credits_page_banpre), zoomed on its own
+            src = out / 'banpre'
+            src.mkdir(exist_ok=True)
+            (src / 'f021900.png').write_bytes((out / 'f021900.png').read_bytes())
+            sheet(src, SHEETS / name / f'{stem}.png', '150,90,150,40')
+        else:
+            sheet(out, SHEETS / name / f'{stem}.png', rect)
+    (out / 'verified.sha1').write_text(digest)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--jobs', type=int, default=3)
     ap.add_argument('--resume', action='store_true')
     ap.add_argument('--banks', action='store_true', help='make sheets from completed sweep.py runs')
     ap.add_argument('--jp', action='store_true', help='reference tour of the original disc into work/qa/tour_jp')
+    ap.add_argument('--extra', action='store_true', help='stress cases, title and credits (EXTRA)')
     args = ap.parse_args()
     digest = build.sha1(JP_IMAGE if args.jp else IMAGE)
+    if args.extra:
+        with ThreadPoolExecutor(args.jobs) as pool:
+            list(pool.map(lambda name: extra(name, digest), EXTRA))
+        return
     if args.banks:
         for proof in sorted((QA / 'cover').glob('bank*/verified.sha1')):
             assert proof.read_text() == digest

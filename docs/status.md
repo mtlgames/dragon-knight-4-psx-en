@@ -6,26 +6,29 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`).
 - **Phase 8 loop (2026-12-14):** `tools/tour.py --resume` (77 warp scenes -> `work/qa/tour/<scene>/`),
   `tools/tour.py --jp --resume` (same on the original -> `work/qa/tour_jp/`), `tools/sweep.py` (string viewer, 5 banks,
-  textcover 49022/49022), `tools/tour.py --banks`, then `tools/review_tour.py claude` (qa_gate init + vqa.py with
-  EN|JP pairs + check). Extra sheets made by hand: `tour/credits/` (from `work/qa/credits`, warp ending +
-  `tools/debug/credits.lua` STAFF=true, 24000 frames), `tour/title/` (title copyright crop: English, verified).
+  textcover 49022/49022), `tools/tour.py --banks`, `tools/tour.py --extra` (EXTRA in tour.py: stress cases,
+  title copyright crop, credits + zoomed "Banpre Kikaku" page), then `tools/review_tour.py claude` (qa_gate init +
+  vqa.py with EN|JP pairs + check). After any build change, re-run all four sheet makers before review_tour.
   sweep.lua fix: proof pages shot n+2..n+6, sweep.py keeps the inkiest (draw latency drifts 3-5 frames; the
   bank01/bank02 "blank tile 1" issues were this).
 - **Session 2026-12-14 (late):** credits bug fixed (pages stream from `BTLE7A/BTLEND*.DAT`, redraw
   `credits_page_banpre`, docs/re/graphics.md); credits re-toured + reviewed ok (recheck_2: cast names = original art).
   Engine: h09 battle system menu items re-centred on their English VWF width (`asm/sysmenu.asm`, insert.SYSMENU_*;
   inkbox passes, now a check_phase8 step via `tools/routes/sysmenu_h09.txt`). YES/NO question lines (MWSET 466 467
-  469 470) re-centred the same way at build (insert.QUESTION_SITES) but **not yet shot**: no route reaches the box
-  (cursor-on-town + circle did nothing in h09; try the pre-battle placement flow or force it from Lua via the
-  selector byte 0x80073158 read at 0x800176a4). 44 other EXE sites write pen x (`sh rX,-0xd70(at)`): unit command
-  menu etc. unchecked for centring.
-- **Gate now (build after this session):** qa_gate: all verdicts ok but 172 sheets STALE (EXE + credit DATs
-  changed). Next session: `tools/tour.py --resume` (re-tour, or `qa_gate.py scope`), `tools/review_tour.py claude`.
-- **Next:** re-tour/review; YES/NO inkbox (route above) and add to check_phase8; stress saves (no save editor
-  yet, check_phase8 doesn't gate them); every graphics row in a zoomed shot (hex_select / unit strips: h-scene
-  sheets; credits: done, `work/qa/tour/credits/sheet_6.png`); FMV ruling still open.
-- **Phase 8 must see:** menu fields never reached, limits taken from the widest Japanese line only
-  (`docs/boxes.tsv` notes "FIELD NOT SEEN"): unit names, attack names, stat labels, item/placement prompts, save titles.
+  469 470) re-centred the same way at build (insert.QUESTION_SITES).
+- **Session 2026-12-14 (3):** re-tour (77), sweep, extras on build 3851a4f5; claude review: 10 issues, all
+  original Latin art (credits cast names, save-book labels: pixel-identical to the JP disc; `verdicts/recheck_3.tsv`)
+  except the title copyright inpaint (blocky streaks): fixed (`gfx_make.erase_lettering`: tight mask, whole-image
+  context; Banpre part right-aligned to the old 1996), title re-run + ok, rest waived (build diff = TITLE.PAC only,
+  `manifest.tsv.waive`). **check_phase8 exits 0** (186 sheets ok), but the done-when gaps below keep phase 8 open. "Retreat?" box reached (h09: triangle
+  opens the system menu, down x2, circle; `tools/routes/retreat_h09.txt`), inkbox 42/44 px, gated in check_phase8.
+  The other 3 question lines share that code path; their boxes (sortie / placement / call) still not reached.
+  Moving a unit ends its turn in h09 (no unit command menu seen). Stress cases in `tour.py --extra`: longest unit
+  names on the plate (Northallerton, Eagle Feather: fit), save book at steps 1/15/30/42 (titles are original Latin
+  art). Not covered: max numbers (stats/play time; addresses unknown: the roster is not plain AT/DF bytes in RAM).
+- **Phase 8 left:** (1) `hex_select` "Choose a unit." never seen in-game: the h09 placement grid shows "LAST 0"
+  (New Game party, nothing to place); need a scene or RAM poke with reserve units (find the LAST counter). (2) max
+  numbers stress case. (3) FMV captions (owner ruling, below). Then flip phase 8.
   `docs/polish.md` has ~1000 unticked Minor items from the story pass (release gate, phase 9).
 - **Done:** phases 0-5 (RE notes `docs/re/`, debug tool `tools/debug/`, identity build, extraction, VWF + marker
   build + width gate). Phase 6 prep, 2026-12-14:
@@ -66,7 +69,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   "Lloydon", "SUPERVISER"...), spelled unlike the glossary. Default: keep as the game's own official English (D2;
   verdicts recheck_1/2). Redrawable now via `gfx_make.py` jobs on `BTLEND*.DAT` pages if you want glossary spellings.
   GUI keyboard input in `tools/pcsx/` not checked by hand (unattended run).
-  Prologue FMV (`DATA/ETC/LOGO.STR`): two Japanese captions are burned into the video. Subtitling them means
+  Prologue FMV (`DATA/ETC/LOGO.STR`): three Japanese captions (incl. `遠い遠い未来の世界……`, on screen at boot) are burned into the video. Subtitling them means
   re-encoding frames, so the patch would carry the game's own footage (the skill asks for your ruling first).
   Options: (a) re-encode only the caption frames (jPSXdec `-replaceframes`), (b) leave them Japanese, (c) draw an
   English caption at runtime over the movie (needs RE of the STR player). Kept Japanese until you decide.

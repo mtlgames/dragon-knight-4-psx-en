@@ -2,11 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release - next. Phase 8 passed 2026-12-14 (`python -X utf8 tools/check_phase8.py` exit 0: smoke,
+- **Phase:** 9. Release - done 2026-12-14: `release/DragonKnight4_PSX_EN_v1.0.zip` (xdelta + README), built and
+  verified by `python -X utf8 tools/release.py --version 1.0 --force` (exit 0; patch re-applied to a clean dump,
+  patchaudit ok). Patched .bin SHA-1 `7c68bc0a2540a908b85cdfe414a713398e576a9c`. Not published (user's call).
+  Agent playtest of all 77 scenes ran on the previous candidate; its findings are fixed or ruled in `docs/bugs.md`,
+  then the full tour re-ran clean (189 sheets). Not covered by playtest: most town NPC talk, attack-command
+  messages, later-turn battle events. Phase 8 passed 2026-12-14 (`python -X utf8 tools/check_phase8.py` exit 0: smoke,
   textcover, `qa_gate.py check` 189 sheets ok on build f6ae9d4b (waived: TITLE.PAC + LOGO.STR delta), inkboxes).
-- **Phase 9 in progress:** polish pass done (1092 notes, D12), `tools/release.py` configured, README + `docs/zip/README.txt`
-  written, scene states regenerated on the release build. Then: visual re-tour, agent playtest (`work/play/report_*.md`,
-  brief `docs/playtester-brief.md`), `python -X utf8 tools/release.py --version 1.0`. The claude CLI sign-in ends
+- **Waiting on the user (not blocking):** publish or not; playtest the zip. The claude CLI sign-in ends
   2026-12-19..22 (renew with `claude auth login`).
 - **Session 2026-12-14 (4), phase 8 closed:** prologue FMV captions in English (D11, `tools/fmv.py`, built by
   `insert.apply`; needs Java + `tools/jpsxdec/jpsxdec_v2.1-beta/jpsxdec.jar`, copied from ../growlanser-en;

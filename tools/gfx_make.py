@@ -68,7 +68,7 @@ JOBS = [
     dict(name='hex_units_c', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(104, 184, 128, 8),
          strips=[('Rider', 0, 32), ('Sapper', 32, 40), ('M.Sword', 72, 56)]),
     dict(name='hex_units_d', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(104, 192, 120, 8),
-         strips=[('Axe', 0, 40), ('Cannon', 40, 40), ('Priest', 80, 40)]),
+         strips=[('Axe', 0, 32), ('Cannon', 32, 40), ('Priest', 72, 40)]),  # u,w from the table in HEX.BIN
     dict(name='hex_units_e', src=('DATA/HEX1/HEX00A.PAC', '.03.04'), rect=(0, 144, 168, 8),
          strips=[('Bow', 0, 32), ('Brawl', 32, 40), ('Ninja', 72, 48), ('Golem', 120, 48)]),
 ]

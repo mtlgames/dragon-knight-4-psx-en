@@ -22,6 +22,11 @@ class WrapTest(unittest.TestCase):
         for pg in wrap.paginate(en, 'battle'):
             self.assertLessEqual(sum(map(wrap.glyphs, pg)), 90)
 
+    def test_newline_follows_every_added_wait(self):
+        out = wrap.layout(' '.join(['word'] * 60), 'town')
+        self.assertIn('{p}', out)
+        self.assertEqual(out.count('{p}'), out.count('{p}\n'))
+
     def test_forced_break_and_commands(self):
         self.assertEqual(wrap.wrap_lines('[000A]One\\nTwo'), ['[000A]One', 'Two'])
         self.assertEqual(wrap.tokens('[000A]ab'), 3)

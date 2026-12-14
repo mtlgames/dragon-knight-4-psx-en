@@ -109,11 +109,12 @@ def segments(en):
 
 
 def layout(en, box='town'):
-    """The page as the engine gets it: lines joined by \\n, box pages by {p}, each speaker segment boxed alone."""
+    """The page as the engine gets it: lines joined by \\n, box pages by {p}, each speaker segment boxed alone.
+    A {p} is always followed by \\n, as in every Japanese script: the engine swallows the token after the wait."""
     out = []
     for hdr, txt in segments(en):
         txt = txt.replace('\\n', '\n').strip(' \n').replace('\n', '\\n')
-        body = '{p}'.join('\n'.join(p) for p in paginate(txt, box, hdr)) if txt else ''
+        body = '{p}\n'.join('\n'.join(p) for p in paginate(txt, box, hdr)) if txt else ''
         out.append(hdr + ('\n' + body if hdr and body else body))
     return '\n'.join(s for s in out if s)
 

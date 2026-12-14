@@ -67,6 +67,14 @@ EXTRA.update({f'stress_save{s}': (('--script', 'tools/debug/book.lua', '--var', 
               for s in (1, 15, 30, 42)})
 EXTRA['title'] = (('--route', 'tools/routes/title.txt', '--frames', '3000', '--shots', '2990'),
                   {'sheet': '0,180,320,56'})
+# prologue movie captions (tools/fmv.py), cold boot: caption 1 ~2520-2800, 2 ~2880-3240, 3 typed from ~3300
+EXTRA['prologue'] = (('--frames', '3700', '--shots', '2560,2640,2720,2800,2900,2980,3060,3140,3220,3320,3380,3440,'
+                      '3500,3560,3600,3630,3660,3690'), {'sheet': '0,95,320,115'})
+# hex_select "Choose a unit." (castle call list): no warp reaches it (New Game roster is empty), so the proof is the
+# texture the h09 battle loads, read back from VRAM (tools/vramshot.py) beside a battle shot
+EXTRA['hex_select'] = (('--script', 'tools/debug/warp.lua', '--var', "SCENE='h09'", '--var', 'SETTLE=3600',
+                        '--script', 'tools/debug/vram.lua', '--var', 'VRAM_AT=6000', '--frames', '6010',
+                        '--shots', '6000'), {'vram': None})
 EXTRA['credits'] = (('--script', 'tools/debug/warp.lua', '--var', "SCENE='ending'", '--var', 'SETTLE=20000',
                      '--script', 'tools/debug/credits.lua', '--var', 'STAFF=true', '--frames', '23500',
                      '--shots', ','.join(str(f) for f in range(300, 23401, 300))),
@@ -84,6 +92,12 @@ def extra(name, digest):
             src.mkdir(exist_ok=True)
             (src / 'f021900.png').write_bytes((out / 'f021900.png').read_bytes())
             sheet(src, SHEETS / name / f'{stem}.png', '150,90,150,40')
+        elif stem == 'vram':  # HEX09A's texture page and CLUT (docs/re/graphics.md): the prompt and its OK button
+            (SHEETS / name).mkdir(parents=True, exist_ok=True)
+            subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'tools/vramshot.py'), out / 'vram.vram.bin',
+                            SHEETS / name / 'vram_sheet.png', *map(str, (832, 256, 0, 70, 176, 20, 288, 480))],
+                           check=True)
+            sheet(out, SHEETS / name / 'sheet.png', None)
         else:
             sheet(out, SHEETS / name / f'{stem}.png', rect)
     (out / 'verified.sha1').write_text(digest)

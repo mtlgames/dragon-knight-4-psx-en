@@ -14,7 +14,7 @@ Reference: the finished SNES translation in `../dragon-knight-4` (glossary, scri
 - Clean:    `python -X utf8 tools/clean.py`
 
 ## Paths
-- Original disc: `rom/Dragon Knight 4 (Japan).bin/.cue` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: PCSX-Redux nightly in `tools/pcsx/` (gitignored; version and URL in `SOURCE.txt`), BIOS `tools/bios/scph5500.bin`; also `tools/mkpsxiso/` (2.30), `tools/armips/` (0.11.0), `tools/xdelta3/` (3.1.0), all via `fetch_emu.py`. Savestates: `work/states/`.
+- Original disc: `rom/Dragon Knight 4 (Japan).bin/.cue` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: PCSX-Redux nightly in `tools/pcsx/` (gitignored; version and URL in `SOURCE.txt`), BIOS `tools/bios/scph5500.bin`; also `tools/mkpsxiso/` (2.30), `tools/armips/` (0.11.0), `tools/xdelta3/` (3.1.0), all via `fetch_emu.py`; `tools/jpsxdec/jpsxdec_v2.1-beta/` (copied from ../growlanser-en; Java; `tools/fmv.py`, prologue captions). Savestates: `work/states/`.
 - Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings

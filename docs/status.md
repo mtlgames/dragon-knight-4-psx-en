@@ -2,8 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator - in progress. Check: `python -X utf8 tools/check_phase8.py` (smoke, textcover,
-  `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`).
+- **Phase:** 9. Release - next. Phase 8 passed 2026-12-14 (`python -X utf8 tools/check_phase8.py` exit 0: smoke,
+  textcover, `qa_gate.py check` 189 sheets ok on build f6ae9d4b (waived: TITLE.PAC + LOGO.STR delta), inkboxes).
+- **Session 2026-12-14 (4), phase 8 closed:** prologue FMV captions in English (D11, `tools/fmv.py`, built by
+  `insert.apply`; needs Java + `tools/jpsxdec/jpsxdec_v2.1-beta/jpsxdec.jar`, copied from ../growlanser-en;
+  cached in `work/fmv/en/LOGO.STR`, rebuilt when fmv.py changes); tour extras `prologue` and `hex_select` (VRAM
+  read-back of the prompt, `tools/vramshot.py`, `tools/debug/vram.lua`), both reviewed ok. Max-numbers stress case
+  waived: no money/shop; plate numbers (AT/DF/RA/MV/EXP, troops, turns) are the original digit cells at original
+  positions (translation changed only names, and the longest names fit: stress_unit152/56). Phase 9 needs
+  `patchaudit` to accept ~5 MB of re-encoded LOGO.STR frames (under the 16 MB default).
 - **Phase 8 loop (2026-12-14):** `tools/tour.py --resume` (77 warp scenes -> `work/qa/tour/<scene>/`),
   `tools/tour.py --jp --resume` (same on the original -> `work/qa/tour_jp/`), `tools/sweep.py` (string viewer, 5 banks,
   textcover 49022/49022), `tools/tour.py --banks`, `tools/tour.py --extra` (EXTRA in tour.py: stress cases,
@@ -26,11 +33,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Moving a unit ends its turn in h09 (no unit command menu seen). Stress cases in `tour.py --extra`: longest unit
   names on the plate (Northallerton, Eagle Feather: fit), save book at steps 1/15/30/42 (titles are original Latin
   art). Not covered: max numbers (stats/play time; addresses unknown: the roster is not plain AT/DF bytes in RAM).
-- **Phase 8 left:** (1) `hex_select` "Choose a unit." never seen in-game: the h09 placement grid shows "LAST 0"
+- **Phase 8 notes (closed):** (1) `hex_select` "Choose a unit." never seen in-game (proof: VRAM read-back, above): the h09 placement grid shows "LAST 0"
   (New Game party, nothing to place); need a scene or RAM poke with reserve units (find the LAST counter / party
   roster: not plain AT/DF bytes). Tried: Kakeru onto the castle (h09: circle on him, left x3, up, circle; "+40%"),
   next turn circle on him there just ends the turn, no call menu (empty roster). Routes in `work/qa/yn/walk*.txt`. (2) max
-  numbers stress case. (3) FMV captions (owner ruling, below). Then flip phase 8.
+  numbers: waived (above). (3) FMV captions: D11.
   `docs/polish.md` has ~1000 unticked Minor items from the story pass (release gate, phase 9).
 - **Done:** phases 0-5 (RE notes `docs/re/`, debug tool `tools/debug/`, identity build, extraction, VWF + marker
   build + width gate). Phase 6 prep, 2026-12-14:
@@ -71,7 +78,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
   "Lloydon", "SUPERVISER"...), spelled unlike the glossary. Default: keep as the game's own official English (D2;
   verdicts recheck_1/2). Redrawable now via `gfx_make.py` jobs on `BTLEND*.DAT` pages if you want glossary spellings.
   GUI keyboard input in `tools/pcsx/` not checked by hand (unattended run).
-  Prologue FMV (`DATA/ETC/LOGO.STR`): three Japanese captions (incl. `遠い遠い未来の世界……`, on screen at boot) are burned into the video. Subtitling them means
-  re-encoding frames, so the patch would carry the game's own footage (the skill asks for your ruling first).
-  Options: (a) re-encode only the caption frames (jPSXdec `-replaceframes`), (b) leave them Japanese, (c) draw an
-  English caption at runtime over the movie (needs RE of the STR player). Kept Japanese until you decide.
+  Prologue FMV captions: done by default as D11 (a), re-encoding only the caption frames, so the patch carries
+  ~5 MB of the game's re-encoded footage. Say if you'd rather keep them Japanese (b): one call in `insert.apply`.

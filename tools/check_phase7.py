@@ -35,6 +35,7 @@ import cardscan
 import dk4tbl  # noqa: E402
 import enfont  # noqa: E402
 import filetable  # noqa: E402
+import fmv  # noqa: E402
 import fontps1  # noqa: E402
 import gfx  # noqa: E402
 import gfx_make  # noqa: E402
@@ -47,6 +48,7 @@ from skill import SKILL  # noqa: E402
 
 WORK = Path(ROOT) / 'work' / 'check7'
 ROMDIFF = os.path.join(SKILL, 'scripts', 'romdiff.py')
+MOVIE = 'DATA/ETC/LOGO.STR'
 
 
 def run(*cmd):
@@ -309,6 +311,14 @@ def check_image(image):
                 bad += check_leaves(rel, isols.read(image, lba_n, size_n), want[rel])
             elif rel in direct:
                 bad += romdiff(rel, isols.read(insert.DISC, lba, size), isols.read(image, lba_n, size_n), direct[rel])
+            elif rel == MOVIE:  # tools/fmv.py captions: same place, each sector's subheader + data as fmv built it
+                fn.seek(lba_n * 2352)  # (mkpsxiso rewrites EDC/ECC, which jPSXdec leaves stale)
+                disc = fn.read(-(-size // 2048) * 2352)
+                built = (fmv.OUT / 'LOGO.STR').read_bytes()
+                got = b''.join(disc[i + 16:i + 16 + 2056] for i in range(0, len(disc), 2352))
+                built = b''.join(built[i:i + 2056] for i in range(0, len(built), 2336))
+                if (lba, size) != (lba_n, size_n) or got != built:
+                    bad.append(rel + ': differs from tools/fmv.py output')
             elif (lba, size) != (lba_n, size_n) or raw(fo, lba, size) != raw(fn, lba, size):
                 bad.append(rel + ': changed, but the build has no reason to write it')
     for b in bad:

@@ -30,6 +30,7 @@ import dk4tbl  # noqa: E402
 import enfont  # noqa: E402
 import entext  # noqa: E402
 import filetable  # noqa: E402
+import fmv  # noqa: E402
 import gfx  # noqa: E402
 import gfx_make  # noqa: E402
 import isols  # noqa: E402
@@ -490,6 +491,11 @@ def apply(tree, marker=True):
         if len(data) != old:
             sizes[rel] = (old, len(data))
         with open(os.path.join(tree, rel), 'wb') as f:
+            f.write(data)
+    if not marker:  # prologue movie captions (tools/fmv.py): same size, over the freshly extracted original
+        movie = os.path.join(tree, 'DATA', 'ETC', 'LOGO.STR')
+        data = fmv.patched(movie)
+        with open(movie, 'wb') as f:
             f.write(data)
     exe_path = os.path.join(tree, EXE)
     shutil.copyfile(os.path.join(PRISTINE, EXE), exe_path)

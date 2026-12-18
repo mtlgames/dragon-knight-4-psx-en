@@ -8,6 +8,15 @@ no game data you can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-prologue.png" alt="Prologue" width="49%">
+  <img src="docs/screenshots/02-system-menu.png" alt="System menu" width="49%">
+  <img src="docs/screenshots/03-battle.png" alt="Battle" width="49%">
+  <img src="docs/screenshots/04-unit-status.png" alt="Unit status" width="49%">
+</p>
+
 ## Translation status
 
 | Part | Status |

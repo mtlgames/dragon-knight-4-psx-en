@@ -471,7 +471,7 @@ DATA_MAT2_MAT12_A2.PAC_3.99.7	town	エト	ふむ……そういうものかな�
 DATA_MAT2_MAT12_A2.PAC_3.99.8	town	パンドラ	人の事より……エトはどうなの？	Never mind me... what about you, Eto?	
 DATA_MAT2_MAT12_A2.PAC_3.99.9	town	エト	私……か？	Me...?	
 DATA_MAT2_MAT12_A2.PAC_3.99.10	town	パンドラ	そうよ。相手にだけ話させるのは\nひきょうってものよ。	That's right. Making only the other person talk is cheating.	
-DATA_MAT2_MAT12_A2.PAC_3.99.12	town	エト	A：もちろんあるとも。\nB：いや、私にそんなヒマはない……。\nC：今してるさ……パンドラに。	A: Of course I have.\nB: No, I have no time for that...\nC: Right now... with you, Pandora.	
+DATA_MAT2_MAT12_A2.PAC_3.99.12	town	エト	A：もちろんあるとも。\nB：いや、私にそんなヒマはない……。\nC：今してるさ……パンドラに。	A: Of course I have.\nB: No, I have no time for that...\nC: Yes, right now... with you, Pandora.	
 DATA_MAT2_MAT12_A2.PAC_3.100.0	town	エト	もちろんあるとも。	Of course I have.	
 DATA_MAT2_MAT12_A2.PAC_3.100.1	town	パンドラ	そうでしょうね……エトってあっちでも\nこっちでも恋をしてるんでしょう？	I bet... You fall in love here, there and everywhere, don't you, Eto?	
 DATA_MAT2_MAT12_A2.PAC_3.100.2	town	エト	おいおい……人聞きの悪い事を。	Whoa, whoa... Don't make me sound so bad.	
@@ -525,7 +525,7 @@ DATA_MAT2_MAT12_A2.PAC_3.105.2	town	エト	そうだな……だが早くここ�
 DATA_MAT2_MAT12_A2.PAC_3.105.3	town	ナターシャ	ええ……そうね。	Yes... you're right.	
 DATA_MAT2_MAT12_A2.PAC_3.105.4	town	エト	……なんだかこの島を離れたくないって\n顔をしてるな。	...You look like you don't want to leave this island.	
 DATA_MAT2_MAT12_A2.PAC_3.105.5	town	ナターシャ	そ、そんな事ないわよ‼	Th-that's not true!!	
-DATA_MAT2_MAT12_A2.PAC_3.105.6	town	ナターシャ	A：私は一刻も早く島を脱出したいのだが。\nB：そういえばここ最近……幸せそうだな。\nC：やっぱり闘いがないからか？	A: I want off this island, and soon.\nB: Lately... you've seemed happy.\nC: Is it because there's no fighting?	
+DATA_MAT2_MAT12_A2.PAC_3.105.6	town	ナターシャ	A：私は一刻も早く島を脱出したいのだが。\nB：そういえばここ最近……幸せそうだな。\nC：やっぱり闘いがないからか？	A: I want off this island, and soon.\nB: Come to think of it, you seem happy.\nC: Is it because there's no fighting?	
 DATA_MAT2_MAT12_A2.PAC_3.106.0	town	エト	私は一刻も早く島を脱出したいのだが。	I want to escape this island as soon as possible.	
 DATA_MAT2_MAT12_A2.PAC_3.106.1	town	ナターシャ	そ、そうよね……	R-right...	
 DATA_MAT2_MAT12_A2.PAC_3.106.2	town	ナターシャ	私達、ルシフォンを倒すために\nライムリンに向かっている\n途中なんですもの……。	We're on our way to Limerin to defeat Lushifon, after all...	

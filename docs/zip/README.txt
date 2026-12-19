@@ -39,7 +39,14 @@ Known issues
 ------------
 Credit cast names and some save-screen labels are the original game's own English art.
 
+Changes
+-------
+1.1  Choice menus (love point events) showed only two of their three options when an option
+     ran past one line: 39 long options shortened so every option shows.
+1.0  First release.
+
 Credits
 -------
 Translation and hacking: minhnhattonthat, with extensive AI assistance (Claude by Anthropic).
+Bug reports: JangoFatt (choice menu options, 1.1).
 Dragon Knight 4 is (c) elf / Banpre Kikaku. Not affiliated with them.

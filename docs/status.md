@@ -4,8 +4,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **v1.1 (2026-12-19):** hotfix for GitHub #1 (choice options), `release/DragonKnight4_PSX_EN_v1.1.zip`, patched
   .bin SHA-1 `02dfeb0d03e31d1de45408174cae057db2e42a26`; published on the private repo. `release.py` passes every gate
-  but patchaudit (zip made with its `make_zip` by hand; D14). **Open:** patchaudit reports 1.3 MB of original data
-  carried verbatim (v1.0 too; LOGO.STR and moved PACs, xdelta -I/-P/-W don't help): find why xdelta stores them.
+  but patchaudit (zip made with its `make_zip` by hand; D14). The patchaudit FAIL (1.3 MB "verbatim", v1.0 too) is a
+  false positive: the skill's `carried_xdelta()` reads 16 MiB chunks, not a whole number of 2352-byte sectors, so its
+  per-sector counts drift (23 extra entries). With `CHUNK = (1<<24) // 2352 * 2352` the published v1.1 patch audits
+  `ok: no original data found in the patch`. Fix belongs in the skill's scripts/patchaudit.py (not done here).
+  In-game check: all 29 changed choice pages drawn with `tools/debug/view.lua` show A/B/C on 3 lines
+  (`work/qa/view_choice/sheet_*.png`); the old v1.0 text reproduces the bug (C missing).
 - **Phase:** 9. Release - done 2026-12-14: `release/DragonKnight4_PSX_EN_v1.0.zip` (xdelta + README), built and
   verified by `python -X utf8 tools/release.py --version 1.0 --force` (exit 0; patch re-applied to a clean dump,
   patchaudit ok). Patched .bin SHA-1 `7c68bc0a2540a908b85cdfe414a713398e576a9c`. Published 2026-12-15 as GitHub release v1.0 on the private repo (collaborators only; D13).

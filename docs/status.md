@@ -2,6 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **v1.1 (2026-12-19):** hotfix for GitHub #1 (choice options), `release/DragonKnight4_PSX_EN_v1.1.zip`, patched
+  .bin SHA-1 `02dfeb0d03e31d1de45408174cae057db2e42a26`; published on the private repo. `release.py` passes every gate
+  but patchaudit (zip made with its `make_zip` by hand; D14). **Open:** patchaudit reports 1.3 MB of original data
+  carried verbatim (v1.0 too; LOGO.STR and moved PACs, xdelta -I/-P/-W don't help): find why xdelta stores them.
 - **Phase:** 9. Release - done 2026-12-14: `release/DragonKnight4_PSX_EN_v1.0.zip` (xdelta + README), built and
   verified by `python -X utf8 tools/release.py --version 1.0 --force` (exit 0; patch re-applied to a clean dump,
   patchaudit ok). Patched .bin SHA-1 `7c68bc0a2540a908b85cdfe414a713398e576a9c`. Published 2026-12-15 as GitHub release v1.0 on the private repo (collaborators only; D13).

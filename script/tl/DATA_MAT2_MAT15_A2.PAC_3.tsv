@@ -635,7 +635,7 @@ DATA_MAT2_MAT15_A2.PAC_3.153.3	town	ジーナ	エトはカケルの事よく知�
 DATA_MAT2_MAT15_A2.PAC_3.153.4	town	エト	ああ、たいがいの事は\nわかると思うが……。	Yes, I'd say I know most things about him...	
 DATA_MAT2_MAT15_A2.PAC_3.153.5	town	ジーナ	じゃあ教えて。エトから見て、\nカケルってどんな人なの？	Then tell me. In your eyes, Eto, what kind of person is Kakeru?	
 DATA_MAT2_MAT15_A2.PAC_3.153.6	town	エト	そうだな、カケルは……。	Well, Kakeru is...	
-DATA_MAT2_MAT15_A2.PAC_3.153.7	town	エト	A：ただの子供さ。\nB：りっぱな剣士だよ。\nC：神の血を引く英雄の子だ。	A: Just a kid.\nB: A fine swordsman.\nC: A hero's son with the blood of the gods.	
+DATA_MAT2_MAT15_A2.PAC_3.153.7	town	エト	A：ただの子供さ。\nB：りっぱな剣士だよ。\nC：神の血を引く英雄の子だ。	A: Just a kid.\nB: A fine swordsman.\nC: A hero's son with divine blood.	
 DATA_MAT2_MAT15_A2.PAC_3.154.0	town	エト	ただの子供さ。	Just a kid.	
 DATA_MAT2_MAT15_A2.PAC_3.154.3	town	ジーナ	そう……エトがそう言うなら\n間違いないわよね……	Oh... If you say so, Eto, it must be true...	
 DATA_MAT2_MAT15_A2.PAC_3.154.4	town	ジーナ	なんかガッカリしちゃった。	That's kind of a letdown.	
@@ -720,7 +720,7 @@ DATA_MAT2_MAT15_A2.PAC_3.160.4	town	エト	おいおい、一体どうしたん�
 DATA_MAT2_MAT15_A2.PAC_3.160.5	town	ナターシャ	この前エトはああ言ってくれたけど……	You told me what you did the other day, Eto, but...	
 DATA_MAT2_MAT15_A2.PAC_3.160.6	town	ナターシャ	今のカケルを見ているとどうしても\n信じられないの。	when I look at Kakeru now, I just can't believe it.	
 DATA_MAT2_MAT15_A2.PAC_3.160.7	town	ナターシャ	カケルって本当に私の事が\n好きなのかしらって……。	I wonder if Kakeru really likes me...	
-DATA_MAT2_MAT15_A2.PAC_3.160.8	town	ナターシャ	A：私が言うのだから間違いないっ‼\nB：じゃあ私を見ていてどう思う？\nC：ナターシャ……信じてくれ。	A: I'm the one saying it, so it's true!!\nB: Then what do you think, looking at me?\nC: Natasha... trust me.	
+DATA_MAT2_MAT15_A2.PAC_3.160.8	town	ナターシャ	A：私が言うのだから間違いないっ‼\nB：じゃあ私を見ていてどう思う？\nC：ナターシャ……信じてくれ。	A: If I say so, it must be true!!\nB: Then what do you think of me?\nC: Natasha... trust me.	
 DATA_MAT2_MAT15_A2.PAC_3.161.0	town	エト	私が言うのだから間違いないっ‼	I'm the one saying it, so it's true!!	
 DATA_MAT2_MAT15_A2.PAC_3.161.1	town	ナターシャ	そ、そうよね。	Y-yes, of course.	
 DATA_MAT2_MAT15_A2.PAC_3.161.2	town	エト	ただカケルはとても照れ屋なのさ。	It's just that Kakeru is very shy.	

@@ -412,7 +412,7 @@ DATA_MAT2_MAT20_A2.PAC_3.109.4	town	エト	じゃあその腕前は遊びの中�
 DATA_MAT2_MAT20_A2.PAC_3.109.5	town	クラリス	……闘う事なんて、本当はない方が\nいいんだよな。でも闘わなくちゃならない。	...It'd really be better if there were no fighting at all. But we have to fight.	
 DATA_MAT2_MAT20_A2.PAC_3.109.6	town	エト	そうだな……悲しい事だか、\n今は闘うしかない……。	Yes... it's sad, but for now there's nothing to do but fight...	
 DATA_MAT2_MAT20_A2.PAC_3.109.7	town	クラリス	……エトはなぜ闘っているんだ？	...Eto, why are you fighting?	
-DATA_MAT2_MAT20_A2.PAC_3.109.8	town	クラリス	A：……。\nB：私の運命……かな。\nC：守りたい人を守る……それだけだ。	A: ......\nB: My destiny... I suppose.\nC: To protect the ones I want to protect... that's all.	
+DATA_MAT2_MAT20_A2.PAC_3.109.8	town	クラリス	A：……。\nB：私の運命……かな。\nC：守りたい人を守る……それだけだ。	A: ......\nB: My destiny... I suppose.\nC: To protect who I want. That's all.	
 DATA_MAT2_MAT20_A2.PAC_3.110.1	town	クラリス	あ……いけない事を聞いたか？	Oh... shouldn't I have asked that?	
 DATA_MAT2_MAT20_A2.PAC_3.110.2	town	エト	いや……いいさ。私が闘う理由か……\nま、いろいろだ。	No... it's fine. The reason I fight, huh... Well, there are many.	
 DATA_MAT2_MAT20_A2.PAC_3.110.3	town	クラリス	人それぞれ理由はあるさ……ごめんなエト、\nヘンな事聞いたりして……。	Everyone has their own reasons... Sorry, Eto, for asking something weird...	
@@ -580,7 +580,7 @@ DATA_MAT2_MAT20_A2.PAC_3.125.4	town	エト	……一人でいるのは、気楽�
 DATA_MAT2_MAT20_A2.PAC_3.125.5	town	ターニャン	そ……そうだにゃん。	Th... that's right, nya.	
 DATA_MAT2_MAT20_A2.PAC_3.125.6	town	ターニャン	私は一人が好きなんだにゃん。\n邪魔しないでほしいにゃん。	I like being alone, nya. Please don't bother me, nya.	
 DATA_MAT2_MAT20_A2.PAC_3.125.7	town	エト	ターニャン……	Tanyan...	
-DATA_MAT2_MAT20_A2.PAC_3.125.8	town	エト	A：寂しくはないのか？\nB：相手にされないと思っているのか？\nC：カケルの所へ行ってみるといい。	A: Aren't you lonely?\nB: Do you think no one will give you the time of day?\nC: Try going to see Kakeru.	
+DATA_MAT2_MAT20_A2.PAC_3.125.8	town	エト	A：寂しくはないのか？\nB：相手にされないと思っているのか？\nC：カケルの所へ行ってみるといい。	A: Aren't you lonely?\nB: You think no one will notice you?\nC: Try going to see Kakeru.	
 DATA_MAT2_MAT20_A2.PAC_3.126.0	town	エト	寂しくは……ないのか？	Aren't you... lonely?	
 DATA_MAT2_MAT20_A2.PAC_3.126.1	town	ターニャン	寂しくなんかないにゃん。\n私は生まれた時から天涯孤独だにゃん。	I'm not lonely at all, nya. I've been all alone in the world since I was born, nya.	
 DATA_MAT2_MAT20_A2.PAC_3.126.2	town	エト	ずっと一人だったのか？	You've always been alone?	
@@ -713,7 +713,7 @@ DATA_MAT2_MAT20_A2.PAC_3.135.12	town	エト	何を興奮しているのだ？\n�
 DATA_MAT2_MAT20_A2.PAC_3.136.0	town	エト	レアは王国の弓兵だったな。\nやはり剣より弓のほうが好きなのか？	Rhea, you were an archer for the kingdom, weren't you? Do you like the bow more than the sword after all?	
 DATA_MAT2_MAT20_A2.PAC_3.136.1	town	レア	とうぜんですよ。弓をにぎりしめると、\n思わず力がわいてきます。	Of course. When I grip a bow, I can feel the strength welling up in me.	
 DATA_MAT2_MAT20_A2.PAC_3.136.2	town	レア	……エトさんはどっちが好きなんです？	...Which do you like, Eto-san?	
-DATA_MAT2_MAT20_A2.PAC_3.136.3	town	レア	A：弓はいいな。\nB：剣にも弓にもそれぞれのよさがある。\nC：剣の方がいいぞ。	A: The bow is nice.\nB: Swords and bows each have their merits.\nC: The sword is better.	
+DATA_MAT2_MAT20_A2.PAC_3.136.3	town	レア	A：弓はいいな。\nB：剣にも弓にもそれぞれのよさがある。\nC：剣の方がいいぞ。	A: The bow is nice.\nB: Swords and bows both have merits.\nC: The sword is better.	
 DATA_MAT2_MAT20_A2.PAC_3.137.0	town	エト	ああ、弓はいいな。\n剣と違って遠くの敵も倒す事ができる。	Yes, the bow is nice. Unlike a sword, it can take down enemies far away.	
 DATA_MAT2_MAT20_A2.PAC_3.137.1	town	エト	空を飛ぶドラゴンにもダメージを与えられる。\n私みたいな剣士ではそうはいかない。	It can even damage dragons flying in the sky. A swordsman like me can't do that.	
 DATA_MAT2_MAT20_A2.PAC_3.137.2	town	エト	ドラゴンから見れば、私などは地面に\nはいつくばっている虫くらいにしか\n見えていないんじゃないかな？	To a dragon, someone like me probably looks like nothing more than a bug crawling on the ground, don't you think?	

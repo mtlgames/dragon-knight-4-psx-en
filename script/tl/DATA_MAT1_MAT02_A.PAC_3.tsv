@@ -344,7 +344,7 @@ DATA_MAT1_MAT02_A.PAC_3.89.1	town	カケル	な、なぜだか誰かと無性に
 DATA_MAT1_MAT02_A.PAC_3.90.0	town	カケル	もう……大丈夫なの？	Are you... okay now?	
 DATA_MAT1_MAT02_A.PAC_3.90.1	town	ナターシャ	ええ、もう平気。	Yes, I'm fine now.	
 DATA_MAT1_MAT02_A.PAC_3.90.2	town	ナターシャ	私、恐いわ。魔法だって少ししか\n出来ないし……うまく闘えるかしら？	I'm scared. I can only do a little magic... Will I be able to fight properly?	
-DATA_MAT1_MAT02_A.PAC_3.90.3	town	ナターシャ	A：そんなのわかんないや。\nB：ナターシャの闘う姿って想像出来ないや。\nC：ナターシャなら大丈夫だよ。	A: How should I know?\nB: I can't picture you fighting, Natasha.\nC: You'll be fine, Natasha.	
+DATA_MAT1_MAT02_A.PAC_3.90.3	town	ナターシャ	A：そんなのわかんないや。\nB：ナターシャの闘う姿って想像出来ないや。\nC：ナターシャなら大丈夫だよ。	A: How should I know?\nB: Can't picture you fighting, Natasha.\nC: You'll be fine, Natasha.	
 DATA_MAT1_MAT02_A.PAC_3.91.0	town	カケル	そんなのわかんないや。	How should I know?	
 DATA_MAT1_MAT02_A.PAC_3.91.1	town	ナターシャ	カケルっていつもいいかげんね‼\nはげましてくれてもいいでしょ⁉	You're always so careless, Kakeru!! You could at least cheer me up, couldn't you?!	
 DATA_MAT1_MAT02_A.PAC_3.91.2	town	カケル	どうして僕がナターシャを\nはげまさなきゃならないんだよ‼	Why should I have to cheer you up, Natasha?!	
@@ -372,7 +372,7 @@ DATA_MAT1_MAT02_A.PAC_3.93.9	town	カケル	？？？\nうれしいと、うた�
 DATA_MAT1_MAT02_A.PAC_3.94.0	town	カケル	僕はカケル、よろしくね。\nこれから一緒にがんばろうね。	I'm Kakeru, glad to have you with us. Let's do our best together from now on.	
 DATA_MAT1_MAT02_A.PAC_3.94.1	town	ネレイド	はい……。\nでも魔法の修業もまだまだですし……	Okay... But my magic training still has a long way to go...	
 DATA_MAT1_MAT02_A.PAC_3.94.2	town	ネレイド	私、やっていけるかどうか、ちょっと自信\nないんです……。	I'm not very confident I can keep up...	
-DATA_MAT1_MAT02_A.PAC_3.94.3	town	ネレイド	A：じゃあもっと修行したらいいのに。\nB：そんな事ないよ。頼りにしてるよ。\nC：本当に大丈夫？	A: Then you should train more.\nB: That's not true. I'm counting on you.\nC: Are you really gonna be okay?	
+DATA_MAT1_MAT02_A.PAC_3.94.3	town	ネレイド	A：じゃあもっと修行したらいいのに。\nB：そんな事ないよ。頼りにしてるよ。\nC：本当に大丈夫？	A: Then you should train more.\nB: Not true. I'm counting on you.\nC: Are you really gonna be okay?	
 DATA_MAT1_MAT02_A.PAC_3.95.0	town	カケル	じゃあもっと修行したらいいのに。	Then you should train more.	
 DATA_MAT1_MAT02_A.PAC_3.95.1	town	ネレイド	そ、そんな……これでも一生けん命\nがんばってるつもりなんです……。	B-but... I am trying as hard as I can...	
 DATA_MAT1_MAT02_A.PAC_3.95.2	town	ネレイド	そりゃあ私、魔導師の修業中でお役に\n立てないのかも知れませんけど……	Sure, I'm still a sorceress in training, so I might not be much use, but...	

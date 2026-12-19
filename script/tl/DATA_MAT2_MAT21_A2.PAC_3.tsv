@@ -493,7 +493,7 @@ DATA_MAT2_MAT21_A2.PAC_3.139.8	town	セイラ	……私には理解できない�
 DATA_MAT2_MAT21_A2.PAC_3.139.9	town	セイラ	とにかく難し過ぎるのよね、\n彼の書いた本って。	anyway, the books he writes are way too difficult.	
 DATA_MAT2_MAT21_A2.PAC_3.139.10	town	エト	でも彼は私達の冒険小説を\n書いているんだろ？	But he's writing an adventure novel about us, isn't he?	
 DATA_MAT2_MAT21_A2.PAC_3.139.11	town	セイラ	ええそうよ。でもロイドンは好きでも\nロイドンの書いた本は別ね。	Yes, he is. But loving Roydon is one thing, and the books Roydon writes are another.	
-DATA_MAT2_MAT21_A2.PAC_3.139.12	town	セイラ	A：ロイドンが泣くぞ。\nB：ロイドンが好きなら1さつぐらい……\nC：本までは理解出来ない様だな。	A: Roydon will cry.\nB: If you love Roydon, at least one book...\nC: Seems you can't understand his books.	
+DATA_MAT2_MAT21_A2.PAC_3.139.12	town	セイラ	A：ロイドンが泣くぞ。\nB：ロイドンが好きなら1さつぐらい……\nC：本までは理解出来ない様だな。	A: Roydon will cry.\nB: If you love Roydon, just one book...\nC: Seems his books are beyond you.	
 DATA_MAT2_MAT21_A2.PAC_3.140.0	town	エト	そんな事ではロイドンが泣くぞ。	Talk like that will make Roydon cry.	
 DATA_MAT2_MAT21_A2.PAC_3.140.1	town	セイラ	だって……本当に難しいのよ。	But... they really are hard.	
 DATA_MAT2_MAT21_A2.PAC_3.140.2	town	エト	しかしロイドンにとっては自分で書いた本は\nもう一人の自分だ……	But to Roydon, a book he's written is another version of himself...	
@@ -622,7 +622,7 @@ DATA_MAT2_MAT21_A2.PAC_3.150.21	town	ロザリンド	私、もう少し考えて
 DATA_MAT2_MAT21_A2.PAC_3.150.22	town	エト	はっはっはっ。いつでも相談にきたまえ。\n（たっ大変な事になってしまったあ‼）	Hahaha. Come to me for advice anytime. (Th-this has turned into a huge mess!!)	
 DATA_MAT2_MAT21_A2.PAC_3.151.0	town	エト	この闘いが終わったら、のんびり休みたい\nものだな。	Once this battle is over, I'd like to rest and take it easy.	
 DATA_MAT2_MAT21_A2.PAC_3.151.1	town	レア	そうね……エトさんとゆっくり話が\nしたいですね。	Yes... I'd like to have a nice long talk with you, Eto-san.	
-DATA_MAT2_MAT21_A2.PAC_3.151.2	town	レア	A：エッチな事でもするのか？\nB：ああ、つきあうとも。約束しよう。\nC：ああ……できたらいいな。	A: Gonna do something naughty?\nB: Sure, I'll keep you company. I promise.\nC: Yes... it'd be nice if we could.	
+DATA_MAT2_MAT21_A2.PAC_3.151.2	town	レア	A：エッチな事でもするのか？\nB：ああ、つきあうとも。約束しよう。\nC：ああ……できたらいいな。	A: Gonna do something naughty?\nB: I'll keep you company. I promise.\nC: Yes... it'd be nice if we could.	
 DATA_MAT2_MAT21_A2.PAC_3.152.1	town	レア	……エトさんっていつもそんな事を\n言っているんですか？	...Do you always say things like that, Eto-san?	
 DATA_MAT2_MAT21_A2.PAC_3.152.2	town	エト	ほ、ほんのかるい冗談だ。そんなに怒るな。	J-just a little joke. Don't get so angry.	
 DATA_MAT2_MAT21_A2.PAC_3.152.4	town	エト	そう怒るなって……なっ？	Come on, don't be mad... okay?	

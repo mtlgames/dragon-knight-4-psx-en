@@ -408,7 +408,7 @@ DATA_MAT2_MAT10_A2.PAC_3.131.9	town	エト	……恋……か。	...Love... huh.
 DATA_MAT2_MAT10_A2.PAC_3.131.10	town	サラ	あら……エトは今恋しているの？	Oh... Eto, are you in love right now?	
 DATA_MAT2_MAT10_A2.PAC_3.131.11	town	エト	している様な……していない様な……。\n自分でもよく分からないのだ。	Maybe I am... maybe I'm not... I don't really know myself.	
 DATA_MAT2_MAT10_A2.PAC_3.131.12	town	サラ	……そうなの。	...I see.	
-DATA_MAT2_MAT10_A2.PAC_3.131.13	town	サラ	A：サラには好きなヤツがいるのか？\nB：私と話していては退屈か？\nC：私よりカケルといた方がいいか？	A: Is there someone you like, Sara?\nB: Am I boring to talk to?\nC: Would you rather be with Kakeru than me?	
+DATA_MAT2_MAT10_A2.PAC_3.131.13	town	サラ	A：サラには好きなヤツがいるのか？\nB：私と話していては退屈か？\nC：私よりカケルといた方がいいか？	A: Is there someone you like, Sara?\nB: Am I boring to talk to?\nC: You'd rather be with Kakeru than me?	
 DATA_MAT2_MAT10_A2.PAC_3.132.0	town	エト	サラには好きなヤツがいるのか？	Is there someone you like, Sara?	
 DATA_MAT2_MAT10_A2.PAC_3.132.1	town	サラ	な、何よ、急に……。	Wh-what's this, all of a sudden...	
 DATA_MAT2_MAT10_A2.PAC_3.132.2	town	サラ	そうねえ……気にはなっている人はいるわ。	Let's see... There is someone I've got my eye on.	
@@ -531,7 +531,7 @@ DATA_MAT2_MAT10_A2.PAC_3.143.12	town	ネレイド	わかってるんですけど
 DATA_MAT2_MAT10_A2.PAC_3.143.13	town	エト	しまった……私とした事が\nきつく言い過ぎてしまったようだ……。	Damn... It seems I, of all people, was far too hard on her...	
 DATA_MAT2_MAT10_A2.PAC_3.144.0	town	エト	この闘いが終わったら、\nのんびり休みたいものだな。	When this fight is over, I'd like to take a nice long rest.	
 DATA_MAT2_MAT10_A2.PAC_3.144.1	town	ネプチューン	そうね……エトとゆっくり話がしたいな。	Me too... I'd like to have a nice long talk with you, Eto.	
-DATA_MAT2_MAT10_A2.PAC_3.144.2	town	ネプチューン	A：はっはっは。エッチな事でもするのか？\nB：ああ、つきあうとも。約束しよう。\nC：ああ……できたらいいな。	A: Hahaha. Something naughty, maybe?\nB: Yes, I'll keep you company. I promise.\nC: Yes... I hope we can.	
+DATA_MAT2_MAT10_A2.PAC_3.144.2	town	ネプチューン	A：はっはっは。エッチな事でもするのか？\nB：ああ、つきあうとも。約束しよう。\nC：ああ……できたらいいな。	A: Hahaha. Something naughty, maybe?\nB: I'll keep you company. I promise.\nC: Yes... I hope we can.	
 DATA_MAT2_MAT10_A2.PAC_3.145.0	town	エト	はっはっは。エッチな事でもするのか？	Hahaha. Something naughty, maybe?	
 DATA_MAT2_MAT10_A2.PAC_3.145.1	town	ネプチューン	……エト、はりたおすわよ。	...Eto, I'll slap you silly.	
 DATA_MAT2_MAT10_A2.PAC_3.145.2	town	エト	す、すまん……冗談だ。	S-sorry... It was a joke.	

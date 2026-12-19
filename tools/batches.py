@@ -151,6 +151,11 @@ def width_problems(entry, en):
         return [str(ex)]
     if n > MAX_PAGES:
         return [f"{n} box pages after wrapping (max {MAX_PAGES}): shorten"]
+    # A choice menu (A：/B：/C：) shows only its first page: one line per option (issue #1).
+    if "B：" in (entry.get("jp") or ""):
+        long = [o for o in en.replace(NEWLINE, "\n").split("\n") if not wrap.fits(o, entry.get("box") or "town")]
+        if long:
+            return [f"choice option wraps (max {wrap.LINE_TOKENS} tokens): {o!r}" for o in long]
     return []
 
 

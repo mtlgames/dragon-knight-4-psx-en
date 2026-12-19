@@ -242,7 +242,7 @@ DATA_MAT2_MAT02_A2.PAC_3.103.0	town	エト	おや……ハート？\n……な�
 DATA_MAT2_MAT02_A2.PAC_3.104.0	town	エト	ナターシャ……もういいのか？	Natasha... are you all right now?	
 DATA_MAT2_MAT02_A2.PAC_3.104.1	town	ナターシャ	ええ、もう大丈夫、出かけられるわ。\nで……なあに？	Yes, I'm fine now, I can set out. So... what is it?	
 DATA_MAT2_MAT02_A2.PAC_3.104.2	town	エト	いや……別にこれといって\n用はないのだが……。	Well... it's not as if I need anything in particular...	
-DATA_MAT2_MAT02_A2.PAC_3.104.4	town	ナターシャ	A：さあ……どうだろうな。\nB：ナターシャの闘う姿って想像できないな。\nC：ナターシャ……君なら大丈夫さ。	A: Well... who can say.\nB: I can't picture you fighting, Natasha.\nC: Natasha... you'll be fine.	
+DATA_MAT2_MAT02_A2.PAC_3.104.4	town	ナターシャ	A：さあ……どうだろうな。\nB：ナターシャの闘う姿って想像できないな。\nC：ナターシャ……君なら大丈夫さ。	A: Well... who can say.\nB: Can't picture you fighting, Natasha.\nC: Natasha... you'll be fine.	
 DATA_MAT2_MAT02_A2.PAC_3.105.0	town	エト	さあ……どうだろうな。	Well... who can say.	
 DATA_MAT2_MAT02_A2.PAC_3.105.1	town	ナターシャ	はげましてくれてもいいのに……。	You could at least encourage me...	
 DATA_MAT2_MAT02_A2.PAC_3.105.2	town	エト	ん？何か言ったか？	Hm? Did you say something?	
@@ -266,7 +266,7 @@ DATA_MAT2_MAT02_A2.PAC_3.107.3	town	ナターシャ	そうなの……でもど�
 DATA_MAT2_MAT02_A2.PAC_3.107.4	town	エト	……とにかく今はしっかり体を休めて\n次の闘いにはがんばってもらわないとな。	...Anyway, for now get plenty of rest. We'll need you at your best in the next battle.	
 DATA_MAT2_MAT02_A2.PAC_3.107.5	town	ナターシャ	ええ……エトさんっていい人ね。	Yes... You're a nice person, Eto-san.	
 DATA_MAT2_MAT02_A2.PAC_3.108.0	town	エト	私の名前はエト、よろしくたのむ。\nこれから一緒にがんばろう。	My name is Eto. Pleased to have you. Let's do our best together from now on.	
-DATA_MAT2_MAT02_A2.PAC_3.108.3	town	ネレイド	A：それでは修行したらいいのではないか？\nB：そんな事はないさ。頼りにしてるよ。\nC：本当に大丈夫なのか？	A: Then shouldn't you train more?\nB: That's not true. I'm counting on you.\nC: Are you really going to be all right?	
+DATA_MAT2_MAT02_A2.PAC_3.108.3	town	ネレイド	A：それでは修行したらいいのではないか？\nB：そんな事はないさ。頼りにしてるよ。\nC：本当に大丈夫なのか？	A: Then shouldn't you train more?\nB: Not true. I'm counting on you.\nC: Are you really all right?	
 DATA_MAT2_MAT02_A2.PAC_3.109.0	town	エト	それでは修行したらいいのではないか？	Then shouldn't you train more?	
 DATA_MAT2_MAT02_A2.PAC_3.109.5	town	エト	……。\n（し、しまった……）	...... (Wh-whoops...)	
 DATA_MAT2_MAT02_A2.PAC_3.110.0	town	エト	そんな事はないさ。頼りにしてるよ。	That's not true. I'm counting on you.	

@@ -80,7 +80,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Not extracted yet:** EXE/overlay strings (menus, name entry, save/load, battle UI labels), graphics text.
 - **Not covered by the debug tool:** game over. No save editor. Credits: warp `ending` + `tools/debug/credits.lua`
   (STAFF=true). Save menu: `tools/debug/book.lua` (header has the command).
-- **Open bugs:** none known (credits バンプレ企画 fixed 2026-12-14).
+- **Open bugs:** none known (credits バンプレ企画 fixed 2026-12-14; GitHub #1 choice options fixed 2026-12-19, not in v1.0:
+  needs a v1.1 release with the user).
 - **Waiting on the user:** Credits cast pages are the original's own Latin art ("Sail", "Burn", "Lucifon",
   "Lloydon", "SUPERVISER"...), spelled unlike the glossary. Default: keep as the game's own official English (D2;
   verdicts recheck_1/2). Redrawable now via `gfx_make.py` jobs on `BTLEND*.DAT` pages if you want glossary spellings.

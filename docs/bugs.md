@@ -6,6 +6,8 @@
 - [x] Unit box "Cannon" indented and cut (and "Priest"): strips moved to the u/w pairs in the HEX.BIN table.
 - [x] `Ohohoho` laughs to the glossary's "Oh ho ho"; MAT14 3.1.0, MAT17 3.2.3 / 3.5.4, MAT23 3.1.1 / 2.1,
       MAT03 3.0.0 wording.
+- [x] GitHub #1 (v1.0): love-point choice showed only A/B: an option over 39 tokens wrapped and pushed C to a page the
+      menu never shows. 39 options shortened; `batches.py` lint now fails any choice option that wraps.
 
 ## Ruled not bugs
 - [x] (waived) "LLOYDON" on the save book, "Sail"/"Zan"/"Trull" and the like on the credit pages: the game's own

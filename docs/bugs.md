@@ -10,7 +10,7 @@
       menu never shows. 39 options shortened; `batches.py` lint now fails any choice option that wraps.
 - [x] GitHub #2 (v1.0): party can never leave Poe. A softlock in the original game too: Seil turned Rosalind down in M17
       and she was lost before Poe (reproduced on the Japanese disc with `tools/debug/poe.lua`). One instruction changed in M20.BIN (`insert.poe_patch`, `docs/re/debug.md`).
-      The report doesn't say whether Rosalind was lost, so that this was the reporter's case is **not confirmed**.
+      The reporter confirmed both conditions on 2026-12-22 (turned Rosalind down, then lost Rosalind).
 
 ## Ruled not bugs
 - [x] (waived) "LLOYDON" on the save book, "Sail"/"Zan"/"Trull" and the like on the credit pages: the game's own

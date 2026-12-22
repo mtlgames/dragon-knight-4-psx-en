@@ -41,6 +41,8 @@ Credit cast names and some save-screen labels are the original game's own Englis
 
 Changes
 -------
+1.2  The party could never leave Poe if Seil had told Rosalind he doesn't like her and she was
+     then lost in battle. This bug is in the original Japanese game too.
 1.1  Choice menus (love point events) showed only two of their three options when an option
      ran past one line: 39 long options shortened so every option shows.
 1.0  First release.
@@ -48,5 +50,5 @@ Changes
 Credits
 -------
 Translation and hacking: minhnhattonthat, with extensive AI assistance (Claude by Anthropic).
-Bug reports: JangoFatt (choice menu options, 1.1).
+Bug reports: JangoFatt (choice menu options, 1.1), Irgendeina (stuck in Poe, 1.2).
 Dragon Knight 4 is (c) elf / Banpre Kikaku. Not affiliated with them.

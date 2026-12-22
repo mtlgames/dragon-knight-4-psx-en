@@ -2,10 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Next: v1.2 (user's call).** GitHub #2 (stuck in Poe) fixed 2026-12-22, not released: `insert.poe_patch`, one
-  instruction in M20.BIN. Build SHA-1 `56bd6e60c698a6fbd033f0e690a7870b42454d5d`; check steps and smoke pass;
-  `tools/debug/poe.lua` departs with Rosalind lost (v1.1 and the Japanese disc stick). No text changed; the QA gates
-  need re-scoping for the new build. Unconfirmed: whether the reporter had lost Rosalind (`docs/bugs.md`).
+- **v1.2 (2026-12-23):** hotfix for GitHub #2 (stuck in Poe; the reporter confirmed the cause): `insert.poe_patch`, one
+  instruction in M20.BIN. `release/DragonKnight4_PSX_EN_v1.2.zip`, patched .bin SHA-1
+  `56bd6e60c698a6fbd033f0e690a7870b42454d5d`, published as GitHub release v1.2. `release.py --version 1.2` exit 0,
+  patchaudit ok (fixed in the skill). Screenshot tour waived: one disc sector differs from v1.1. A stuck Poe memory
+  card (tables copied from a live town) sticks on v1.1 and leaves on v1.2 (`docs/re/debug.md`).
 - **v1.1 (2026-12-19):** hotfix for GitHub #1 (choice options), `release/DragonKnight4_PSX_EN_v1.1.zip`, patched
   .bin SHA-1 `02dfeb0d03e31d1de45408174cae057db2e42a26`; published on the private repo. `release.py` passes every gate
   but patchaudit (zip made with its `make_zip` by hand; D14). The patchaudit FAIL (1.3 MB "verbatim", v1.0 too) is a

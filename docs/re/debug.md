@@ -23,6 +23,9 @@ about 15 min). PCSX-Redux sometimes exits 0xC0000374 while quitting under 6 para
 - Leaving Poe: speak to Marlene (31) and Natasha (13), then Marlene again offers "Call Eto". If Seil turned Rosalind down
   in M17 (flag 0x400 at 0x8005EC34) Rosalind (21) must be spoken to first. The original wanted her state to be
   exactly 1, so losing her in battle locked the game (GitHub #2; `insert.poe_patch`). Probe: `tools/debug/poe.lua`.
+- Loading a save made in town skips that setup (bit 0x8000 at 0x8006FA50, tested at 0x800CB940): the talk table comes
+  from the card, 0xFF included. A save written from the title (`book.lua` alone) has an all-zero table, so it doesn't
+  stand for a real town save; copy 0x8006C800-0x8006CDFF from a live town first. Same stuck card: v1.1 sticks, v1.2 leaves.
 
 ## String viewer (`tools/debug/view.lua`)
 Warps to `opening` and writes the wanted string over OPEN.DAT's first line in RAM (loaded at 0x801dc000) before it is

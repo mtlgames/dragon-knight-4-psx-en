@@ -85,6 +85,8 @@ def overlay_writes():
     out[rel] += [(off, data[off:off + len(new)], new) for off, new in mini]
     out['DATA/MACBIN2/ENDING.BIN'].append((0x5568, bytes.fromhex('4010020021104600'),
                                          struct.pack('<II', 0x08004ba4, 0x03e0d821)))
+    off, old, new = insert.POE_PATCH
+    out[insert.POE] = [(off, struct.pack('<I', old), struct.pack('<I', new))]
     return out
 
 

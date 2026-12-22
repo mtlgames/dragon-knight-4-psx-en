@@ -277,6 +277,21 @@ def space_patch(data, sites):
     return bytes(out)
 
 
+# Original-game softlock (GitHub #2): in Poe, if Seil turned Rosalind down in M17, Marlene offers to leave only when
+# Rosalind's talk state (0x8006cc31) is 1. Lost in battle, she loads as 0xff and the party can never leave. Block only
+# on 0, present but not spoken to: `bne v1, v0(=1)` -> `beq v1, zero` at 0x800d01c0 (docs/re/debug.md).
+POE = 'DATA/MACBIN/M20.BIN'
+POE_PATCH = (0x8748, 0x14620085, 0x10600085)
+
+
+def poe_patch(data):
+    off, old, new = POE_PATCH
+    out = bytearray(data)
+    assert struct.unpack_from('<I', out, off)[0] == old, hex(off)
+    struct.pack_into('<I', out, off, new)
+    return bytes(out)
+
+
 # HEX.BIN's battle-name drawer (file 0x11cc, loaded at 0x800c7a78; docs/re/graphics.md mini-font row) maps game
 # kana codes to 8x8 cells. English: a byte table (gfx_make.mini_table(), written at file 0x1284 = 0x800c8cfc, in
 # the replaced mapping code) gives the cell of each code 0x32..0x98; other codes (the 0x08 space) draw a blank cell.
@@ -479,6 +494,7 @@ def apply(tree, marker=True):
         assert patch[0x5568:0x5570] == bytes.fromhex('4010020021104600')
         struct.pack_into('<II', patch, 0x5568, 0x08004ba4, 0x03e0d821)
         edits[ending] = bytes(patch)
+        edits[POE] = poe_patch(orig(POE))
         for rel, patched, _ in attacks.files(PRISTINE, load_english()[0]):
             edits[rel] = patched
         edits = gfx.files(edits)  # redrawn graphics text (gfx/index.tsv)

@@ -16,6 +16,14 @@ A scene counts as reached when the overlay in RAM equals the file on disc. Party
 `python -X utf8 tools/check_scenes.py` regenerates every state into `work/states/` (77/77 on the original disc,
 about 15 min). PCSX-Redux sometimes exits 0xC0000374 while quitting under 6 parallel jobs; the check retries misses.
 
+## Town talk (`MACBIN/M20.BIN`, read by disassembly at base 0x800c7a78)
+- 0x8006E010 = 0x80 + town talk id starts that talk (0 = idle); handlers at 0x800d1d94[id]. Script number: 0x8005ED40.
+- Talk state per id: 0x8006CAE1 + id*16. Town load sets it to 0xFF when that character's status byte
+  (0x8006C887 + character*16) is 0xFA or more. A map battle keeps status 0xF0 and up, so losses persist.
+- Leaving Poe: speak to Marlene (31) and Natasha (13), then Marlene again offers "Call Eto". If Seil turned Rosalind down
+  in M17 (flag 0x400 at 0x8005EC34) Rosalind (21) must be spoken to first. The original wanted her state to be
+  exactly 1, so losing her in battle locked the game (GitHub #2; `insert.poe_patch`). Probe: `tools/debug/poe.lua`.
+
 ## String viewer (`tools/debug/view.lua`)
 Warps to `opening` and writes the wanted string over OPEN.DAT's first line in RAM (loaded at 0x801dc000) before it is
 drawn, so it shows in the game's own dialogue box. **verified** with `DATA/ETC/OPEN.DAT:1ee`. String id until phase 4

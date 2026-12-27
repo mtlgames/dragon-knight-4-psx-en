@@ -11,7 +11,7 @@ Reference: the finished SNES translation in `../dragon-knight-4` (glossary, scri
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dk4_en.cue --out work/qa/smoke --frames 2600 --smoke` (route `tools/routes/boot.txt` once it exists)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dk4_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 9000 --sheet` (scenes: `tools/debug/scenes.tsv`; all states: `tools/check_scenes.py`; `docs/re/debug.md`; never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta vs the .bin; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py`
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"`
 
 ## Paths
 - Original disc: `rom/Dragon Knight 4 (Japan).bin/.cue` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: PCSX-Redux nightly in `tools/pcsx/` (gitignored; version and URL in `SOURCE.txt`), BIOS `tools/bios/scph5500.bin`; also `tools/mkpsxiso/` (2.30), `tools/armips/` (0.11.0), `tools/xdelta3/` (3.1.0), all via `fetch_emu.py`; `tools/jpsxdec/jpsxdec_v2.1-beta/` (copied from ../growlanser-en; Java; `tools/fmv.py`, prologue captions). Savestates: `work/states/`.
